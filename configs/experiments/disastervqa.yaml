@@ -79,3 +79,38 @@ experiments:
     memory_method: agent
     parent_selection: best
     eviction_policy: source_aware
+
+
+  # Qwen duplicate-memory ablation experiments.
+  short5_qwen_image_fix:
+    stream_length: 10
+    n_streams: 5
+    memory_agent: qwen2-vl-7b
+    memory_method: agent
+    profile: minimal_v2
+    parent_selection: best
+    eviction_policy: oldest
+    reject_duplicates: false
+    streams_from: qwen_run1
+
+  short5_qwen_dedup:
+    stream_length: 10
+    n_streams: 5
+    memory_agent: qwen2-vl-7b
+    memory_method: agent
+    profile: minimal
+    parent_selection: best
+    eviction_policy: oldest
+    reject_duplicates: true
+    streams_from: qwen_run1
+
+  short5_qwen_combined_fix:
+    stream_length: 10
+    n_streams: 5
+    memory_agent: qwen2-vl-7b
+    memory_method: agent
+    profile: minimal_v2
+    parent_selection: best
+    eviction_policy: oldest
+    reject_duplicates: true
+    streams_from: qwen_run1
