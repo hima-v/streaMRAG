@@ -8,3 +8,9 @@ disastervqa:
   questions_per_block: 5
   nondistinctive_min_photos: 3  # drop (question, answer) pairs that occur on >= this many photos of the stream
   format_order: [yesno, mc, open]   # round-robin preference when picking questions in a block
+m3bench:                        # M3-Bench-Robot transfer streams (one per video; streams.py build_m3bench)
+  videos: [bedroom_03, kitchen_03, living_room_23, study_18, office_01]   # test split, one per room type
+  window_s: 120                 # item = one window: keyframe at its midpoint + its subtitle lines
+  questions_per_stream: 5       # seeded, stratified by M3 question type; asked after the last item
+  keyframe_max_side: 896        # JPG keyframes are downscaled to this many pixels on the long side
+  keyframe_quality: 85

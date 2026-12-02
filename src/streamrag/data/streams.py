@@ -11,25 +11,47 @@ dataset's verified observations are stored as judge-only `reference_facts`.
 from __future__ import annotations
 
 import collections
+import csv
 import datetime as dt
 import hashlib
 import json
+import os
 import random
 import re
 from pathlib import Path
 
-from streamrag.config import PROCESSED_DIR, load_yaml
+from streamrag.config import DATA_DIR, PROCESSED_DIR, RAW_DIR, load_yaml
 
 ABSTAIN = "NOT_ENOUGH_EVIDENCE"
 _FORMAT = {"Binary": "yesno", "Multiple-Choice": "mc", "Open-Ended": "open"}
+MODALITIES = ("frames+dialogue", "frames")       # what the memory agent receives per M3-Bench item
 
 
 def stream_dir(dataset: str, split: str, version: str | None = None) -> Path:
     return PROCESSED_DIR / "streams" / (version or load_yaml("streams")["version"]) / dataset / split
 
 
-def load_stream(path: str | Path) -> dict:
-    return json.loads(Path(path).read_text())
+def load_stream(path: str | Path, modality: str | None = None) -> dict:
+    """Read a stream file. Relative frame paths (M3-Bench keyframes) are resolved against the data
+    directory; `modality` (M3-Bench) optionally drops the dialogue at load time (see apply_modality)."""
+    s = json.loads(Path(path).read_text(encoding="utf-8"))
+    for it in s.get("items", []):
+        for f in it.get("frames", []):
+            if not Path(f["path"]).is_absolute():
+                f["path"] = str(DATA_DIR / f["path"])
+    return apply_modality(s, modality) if modality else s
+
+
+def apply_modality(stream: dict, modality: str) -> dict:
+    """frames+dialogue: the stream as built.  frames: same items without the dialogue text, so a
+    frames-only run needs no rebuild."""
+    if modality not in MODALITIES:
+        raise ValueError(f"modality must be one of {MODALITIES}, not {modality!r}")
+    if modality == "frames":
+        stream = {**stream, "items": [{**it, "text": "", "dialogue": [],
+                                       "source": it.get("source_frames_only", it["source"])}
+                                      for it in stream["items"]]}
+    return {**stream, "modality": modality}
 
 
 def list_streams(dataset: str, split: str) -> list[Path]:
@@ -226,7 +248,7 @@ def write_streams(streams: list[dict]) -> list[Path]:
         d = stream_dir(s["dataset"], s["split"])
         d.mkdir(parents=True, exist_ok=True)
         p = d / f"{s['stream_id']}.json"
-        p.write_text(json.dumps(s, indent=1, ensure_ascii=False))
+        p.write_text(json.dumps(s, indent=1, ensure_ascii=False), encoding="utf-8")
         out.append(p)
     return out
 
@@ -299,3 +321,324 @@ def select_streams(streams: list[dict], n, method: str = "stratified", seed: int
             if groups[t] and len(out) < n:
                 out.append(groups[t].pop(0))
     return out
+
+
+# ----------------------------------------------------------------------------- M3-Bench-Robot
+# One stream per robot video, cut at the latest ask time of its chosen questions. Items are
+# consecutive windows (configs/streams.yaml m3bench.window_s, default 2 min): the keyframe at the
+# window midpoint (JPG, extracted once) + every subtitle line of the window with its speaker. The
+# chosen questions are asked after the last item. Candidate questions are listed in a curation
+# sheet (configs/curation/m3bench.csv); a human tags the evidence source and keep/drop, and the
+# builder reads the sheet back so only kept questions go into the streams.
+CURATION_FIELDS = ["video", "qa_id", "ask_time", "ask_window", "types", "question", "gold", "reasoning_zh",
+                   "in_stream", "nearby_keyframes", "nearby_dialogue", "evidence_source", "keep", "note"]
+HUMAN_FIELDS = ("evidence_source", "keep", "note")
+EVIDENCE_TAGS = ("frames", "dialogue", "both", "neither")
+_KEEP = {"keep", "yes", "y", "1", "true"}
+_DROP = {"drop", "no", "n", "0", "false"}
+_SPEAKER = re.compile(r"^\s*([^:：]{1,30}?)\s*[:：]\s*(.+)$")
+_SRC = "robot camera keyframe (middle of the {w}-min window) + dialogue heard in the window"
+_SRC_FRAMES = "robot camera keyframe (middle of the {w}-min window)"
+
+
+def mmss(s: float) -> str:
+    s = int(s)                                     # truncate: a line at 1:59.5 is shown as 01:59
+    h, m, sec = s // 3600, s % 3600 // 60, s % 60
+    return f"{h}:{m:02d}:{sec:02d}" if h else f"{m:02d}:{sec:02d}"
+
+
+def hms_seconds(ts: str) -> float:
+    from streamrag.data._io import hms_to_s
+    return hms_to_s(ts)
+
+
+def ask_seconds(q: dict) -> float:
+    return hms_seconds(q["timestamp"])
+
+
+def m3_root() -> Path:
+    return PROCESSED_DIR / "streams" / load_yaml("streams")["version"] / "m3bench"
+
+
+def m3_curation_path() -> Path:
+    from streamrag.config import CONFIG_DIR
+    return CONFIG_DIR / "curation" / "m3bench.csv"
+
+
+def _rel(p: Path) -> str:
+    """Path stored in stream files: relative to the data dir (portable to other machines) if possible."""
+    try:
+        return Path(p).relative_to(DATA_DIR).as_posix()
+    except ValueError:
+        return str(p)
+
+
+def read_dialogue(srt: Path) -> list[dict]:
+    """Subtitle lines as [{t, t_end, speaker, text}] ('Stella:Hello' -> speaker Stella)."""
+    from streamrag.data._io import parse_srt
+    out = []
+    for s, e, text in parse_srt(Path(srt)):
+        m = _SPEAKER.match(text)
+        spk, txt = (m.group(1).strip(), m.group(2).strip()) if m and len(m.group(1).split()) <= 3 else ("", text)
+        out.append({"t": round(s, 3), "t_end": round(e, 3), "speaker": spk, "text": txt})
+    return out
+
+
+def render_dialogue(lines: list[dict]) -> str:
+    return "\n".join(f"[{mmss(l['t'])}] {l['speaker'] + ': ' if l['speaker'] else ''}{l['text']}" for l in lines)
+
+
+def ensure_keyframes(video: Path, times: list[float], out_dir: Path, max_side: int, quality: int,
+                     grab=None) -> dict[float, Path]:
+    """JPG keyframe for each time (seconds), named t<seconds>.jpg. Existing files are reused, so the
+    video is only needed the first time. `grab(video_path, times) -> [PIL images, in sorted order]`."""
+    path = {t: out_dir / f"t{t:07.1f}.jpg" for t in times}
+    need = sorted({t for t in times if not path[t].exists()})
+    if need:
+        if not Path(video).exists():
+            raise FileNotFoundError(f"video {video} not found and {len(need)} keyframes not extracted yet")
+        if grab is None:
+            from streamrag.video.frames import frames_at as grab
+        out_dir.mkdir(parents=True, exist_ok=True)
+        for t, im in zip(need, grab(str(video), need)):
+            im = im.convert("RGB")
+            im.thumbnail((max_side, max_side))
+            im.save(path[t], "JPEG", quality=quality)
+    return path
+
+
+def pick_m3_questions(qas: list[dict], n: int, key: str) -> list[dict]:
+    """Seeded, stratified by M3 question type: round-robin over the types present (rarest first);
+    a question counts for every type it carries. Returned in ask-time order."""
+    pool = sorted(qas, key=lambda q: q["question_id"])
+    random.Random(key).shuffle(pool)
+    types = sorted({t for q in pool for t in q["type"]}, key=lambda t: (sum(t in q["type"] for q in pool), t))
+    picked: list[dict] = []
+    while len(picked) < min(n, len(pool)):
+        for t in types:
+            q = next((q for q in pool if q not in picked and t in q["type"]), None)
+            if q is not None and len(picked) < n:
+                picked.append(q)
+    return sorted(picked, key=lambda q: (ask_seconds(q), q["question_id"]))
+
+
+def read_curation(path: Path) -> dict[str, dict]:
+    """qa_id -> row of the curation sheet ({} if there is no sheet). Validates the human columns."""
+    path = Path(path)
+    if not path.exists():
+        return {}
+    rows = {}
+    with path.open(encoding="utf-8-sig", newline="") as f:
+        for r in csv.DictReader(f):
+            keep, ev = (r.get("keep") or "").strip().lower(), (r.get("evidence_source") or "").strip().lower()
+            if keep and keep not in _KEEP | _DROP:
+                raise ValueError(f"{path}: {r['qa_id']}: keep must be keep/drop (or empty), not {r['keep']!r}")
+            if ev and ev not in EVIDENCE_TAGS:
+                raise ValueError(f"{path}: {r['qa_id']}: evidence_source must be one of {EVIDENCE_TAGS}, "
+                                 f"not {r['evidence_source']!r}")
+            rows[r["qa_id"]] = r
+    return rows
+
+
+def choose_m3_questions(qas: list[dict], decisions: dict[str, dict], n: int, key: str) -> list[dict]:
+    """If any question of the video is marked keep, choose only among kept ones; otherwise among
+    all questions not marked drop."""
+    mark = {q["question_id"]: (decisions.get(q["question_id"], {}).get("keep") or "").strip().lower() for q in qas}
+    kept = [q for q in qas if mark[q["question_id"]] in _KEEP]
+    return pick_m3_questions(kept or [q for q in qas if mark[q["question_id"]] not in _DROP], n, key)
+
+
+def _windows(t_end: float, W: float) -> list[tuple[float, float]]:
+    out, lo = [], 0.0
+    while lo < t_end:
+        out.append((lo, min(lo + W, t_end)))
+        lo += W
+    return out
+
+
+def _window_index(ask: float, W: float) -> int:
+    """0-based window holding the ask time (an ask time exactly on a boundary closes the earlier window)."""
+    return max(0, int(-(-ask // W)) - 1)
+
+
+def _m3_question(q: dict, items: list[dict], W: float, decision: dict) -> dict:
+    ask = ask_seconds(q)
+    N = len(items)
+    step = min(_window_index(ask, W) + 1, N)
+    ev = (decision.get("evidence_source") or "").strip().lower() or None
+    return {"qa_id": q["question_id"], "question": f"(Asked at {mmss(ask)} of the video) {q['question']}",
+            "original": q["question"], "gold": q["answer"], "accepted_answers": [q["answer"]], "options": None,
+            "format": "open", "qtype": "; ".join(q["type"]), "m3_types": list(q["type"]),
+            "ask_time": mmss(ask), "ask_s": ask, "ask_item": items[step - 1]["item_id"],
+            "evidence_scope": [it["item_id"] for it in items[:step]],    # evidence lies somewhere before the ask time
+            "evidence_source": ev, "reasoning_zh": q.get("reasoning"), "block": "A",
+            "answerability": ["answerable" if k >= step else "not_yet" for k in range(1, N + 1)]}
+
+
+def _make_m3_stream(vid: str, chosen: list[dict], dialogue: list[dict], video: Path, cfg: dict,
+                    decisions: dict, seed, grab=None) -> dict:
+    W = float(cfg["window_s"])
+    t_end = max(ask_seconds(q) for q in chosen)
+    wins = _windows(t_end, W)
+    mids = [round((lo + hi) / 2, 1) for lo, hi in wins]
+    kf = ensure_keyframes(video, mids, m3_root() / "frames" / vid, cfg["keyframe_max_side"],
+                          cfg["keyframe_quality"], grab)
+    w_min = f"{W / 60:g}"
+    items = []
+    for k, ((lo, hi), mid) in enumerate(zip(wins, mids), 1):
+        last = k == len(wins)
+        lines = [l for l in dialogue if lo <= l["t"] < hi or (last and l["t"] == hi)]
+        items.append({"item_id": f"E{k:02d}", "step": k, "t": lo, "t_end": hi,
+                      "time_str": f"{mmss(lo)}-{mmss(hi)} of the video",
+                      "source": _SRC.format(w=w_min), "source_frames_only": _SRC_FRAMES.format(w=w_min),
+                      "text": ("Dialogue heard in this window:\n" + render_dialogue(lines)) if lines
+                              else "(no speech in this window)",
+                      "dialogue": lines,
+                      "frames": [{"path": _rel(kf[mid]), "t": mid}],
+                      "provenance": {"dataset": "M3-Bench-Robot", "video": vid, "window": [lo, hi],
+                                     "keyframe_t": mid}})
+    questions = [_m3_question(q, items, W, decisions.get(q["question_id"], {})) for q in chosen]
+    stream = {"stream_id": f"m3r-{vid}", "dataset": "m3bench", "split": f"w{int(W)}", "video": vid,
+              "modality": "frames+dialogue", "window_s": W, "t_end": t_end, "n_steps": len(items),
+              "boundary_step": None, "block_size": len(items), "items": items,
+              "reference_facts": {it["item_id"]: [] for it in items}, "questions": questions}
+    body = json.dumps(stream, sort_keys=True).encode()
+    stream["manifest"] = {
+        "builder": "streamrag.data.streams.build_m3bench", "version": load_yaml("streams")["version"],
+        "config_sha256": hashlib.sha256(json.dumps({"seed": seed, **cfg}, sort_keys=True).encode()).hexdigest()[:16],
+        "dataset": {"name": "M3-Bench-Robot", "annotations": "m3-agent data/annotations/robot.json"},
+        "content_sha256": hashlib.sha256(body).hexdigest()[:16],
+    }
+    check_m3_stream(stream)
+    return stream
+
+
+def check_m3_stream(s: dict) -> None:
+    """Invariants of an M3-Bench stream (raises AssertionError)."""
+    N = s["n_steps"]
+    assert len(s["items"]) == N and [it["step"] for it in s["items"]] == list(range(1, N + 1))
+    assert all(a["t_end"] == b["t"] for a, b in zip(s["items"], s["items"][1:])), "windows not contiguous"
+    assert s["items"][-1]["t_end"] == s["t_end"]
+    ids = [it["item_id"] for it in s["items"]]
+    for it in s["items"]:
+        assert len(it["frames"]) == 1 and it["t"] <= it["frames"][0]["t"] <= it["t_end"]
+        assert all(it["t"] <= l["t"] <= it["t_end"] for l in it["dialogue"])
+    for q in s["questions"]:
+        assert q["ask_s"] <= s["t_end"] and q["answerability"][-1] == "answerable", q["qa_id"]
+        assert q["evidence_scope"] == ids[:len(q["evidence_scope"])] and q["ask_item"] == q["evidence_scope"][-1]
+
+
+def _curation_rows(vid: str, qas: list[dict], chosen: list[dict], dialogue: list[dict], video: Path,
+                   cfg: dict, decisions: dict, grab=None) -> list[dict]:
+    """One row per candidate question, with the keyframes of the ask window (midpoint up to the ask
+    time) and of the two windows before it, and the dialogue from the previous window's start up to
+    the ask time."""
+    W = float(cfg["window_s"])
+    in_stream = {q["question_id"] for q in chosen}
+    rows = []
+    for q in sorted(qas, key=lambda q: (ask_seconds(q), q["question_id"])):
+        ask = ask_seconds(q)
+        k = _window_index(ask, W)
+        mids = [round(j * W + W / 2, 1) for j in range(max(0, k - 2), k)] + [round((k * W + ask) / 2, 1)]
+        kf = ensure_keyframes(video, mids, m3_root() / "frames" / vid, cfg["keyframe_max_side"],
+                              cfg["keyframe_quality"], grab)
+        lines = [l for l in dialogue if max(0.0, (k - 1) * W) <= l["t"] <= ask]
+        prev = decisions.get(q["question_id"], {})
+        rows.append({"video": vid, "qa_id": q["question_id"], "ask_time": mmss(ask),
+                     "ask_window": f"E{k + 1:02d} ({mmss(k * W)}-{mmss(min((k + 1) * W, ask))})",
+                     "types": "; ".join(q["type"]), "question": q["question"], "gold": q["answer"],
+                     "reasoning_zh": q.get("reasoning", ""),
+                     "in_stream": "yes" if q["question_id"] in in_stream else "",
+                     "nearby_keyframes": " ".join(f"{mmss(t)}={_rel(kf[t])}" for t in mids),
+                     "nearby_dialogue": render_dialogue(lines),
+                     **{f: prev.get(f, "") for f in HUMAN_FIELDS}})
+    return rows
+
+
+def write_m3_curation(rows: list[dict], csv_path: Path, md_path: Path) -> None:
+    """Write the sheet (CSV = the editable one, markdown = a read-only view with the keyframes).
+    Rows of videos not in `rows` are kept from the existing CSV, so a partial build never loses
+    someone's tags; human columns of rebuilt videos are carried over by _curation_rows."""
+    csv_path, md_path = Path(csv_path), Path(md_path)
+    done = {r["video"] for r in rows}
+    old = [r for r in read_curation(csv_path).values() if r["video"] not in done]
+    allrows = sorted(old + rows, key=lambda r: (r["video"], hms_seconds(r["ask_time"]), r["qa_id"]))
+    csv_path.parent.mkdir(parents=True, exist_ok=True)
+    with csv_path.open("w", encoding="utf-8-sig", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=CURATION_FIELDS, extrasaction="ignore")
+        w.writeheader()
+        w.writerows(allrows)
+    L = ["# M3-Bench-Robot question curation", "",
+         f"Edit the CSV, not this file: `configs/curation/{csv_path.name}`. For each question fill",
+         "`evidence_source` = frames / dialogue / both / neither (where the answer can be found before the ask time)",
+         "and `keep` = keep / drop, then rerun `python scripts/build_streams.py m3bench`.",
+         "If any question of a video is marked keep, the stream uses only kept questions (up to 5, stratified by",
+         "type); otherwise all questions not marked drop are candidates. `in_stream` = chosen by the last build.", "",
+         "All questions are asked at the END of the stream (after the latest chosen ask time): drop questions",
+         "whose answer changes later in the video (e.g. an object is moved again).", ""]
+    for vid in sorted({r["video"] for r in allrows}):
+        vr = [r for r in allrows if r["video"] == vid]
+        L += [f"## {vid}", "", "| qa_id | ask | types | in stream | evidence | keep |", "|---|---|---|---|---|---|"]
+        L += [f"| {r['qa_id']} | {r['ask_time']} | {r['types']} | {r['in_stream']} | {r['evidence_source']} | "
+              f"{r['keep']} |" for r in vr]
+        L.append("")
+        for r in vr:
+            L += [f"### {r['qa_id']} — asked at {r['ask_time']} (window {r['ask_window']})", "",
+                  f"- **Q:** {r['question']}", f"- **Gold:** {r['gold']}", f"- **Types:** {r['types']}",
+                  f"- **Annotator reasoning (zh):** {r['reasoning_zh']}",
+                  f"- **In stream:** {r['in_stream'] or 'no'} | **evidence_source:** {r['evidence_source'] or '—'} | "
+                  f"**keep:** {r['keep'] or '—'}", ""]
+            kvs = [kv.split("=", 1) for kv in r["nearby_keyframes"].split()]
+            for t, p in kvs:
+                full = Path(p) if Path(p).is_absolute() else DATA_DIR / p
+                try:
+                    src = Path(os.path.relpath(full, md_path.parent)).as_posix()
+                except ValueError:
+                    src = full.as_posix()
+                L.append(f'<img src="{src}" width="280" title="{t}">')
+            L += ["", "Keyframes at " + ", ".join(t for t, _ in kvs), "",
+                  "<details><summary>Dialogue from the previous window up to the ask time</summary>", "", "```",
+                  r["nearby_dialogue"] or "(none)", "```", "", "</details>", ""]
+    md_path.parent.mkdir(parents=True, exist_ok=True)
+    md_path.write_text("\n".join(L) + "\n", encoding="utf-8")
+
+
+def build_m3bench(videos: list[str] | None = None, window_s: float | None = None, n_questions: int | None = None,
+                  curation: Path | None = None, grab=None, write_sheet: bool = True) -> list[dict]:
+    """One stream per video (default: configs/streams.yaml m3bench.videos); also refreshes the
+    curation sheet. A video whose .mp4 is missing and whose keyframes are not extracted yet is skipped
+    with a message."""
+    cfg_all = load_yaml("streams")
+    cfg = {**cfg_all["m3bench"]}
+    if window_s:
+        cfg["window_s"] = window_s
+    n = n_questions or cfg["questions_per_stream"]
+    raw = RAW_DIR / "m3bench"
+    data = json.loads((raw / "robot.json").read_text(encoding="utf-8"))
+    curation = Path(curation) if curation else m3_curation_path()
+    decisions = read_curation(curation)
+    streams, rows = [], []
+    for vid in videos or cfg["videos"]:
+        if vid not in data:
+            raise SystemExit(f"unknown M3-Bench robot video '{vid}'")
+        qas = data[vid]["qa_list"]
+        srt = raw / "subtitles" / "robot" / f"{vid}.srt"
+        dialogue = read_dialogue(srt) if srt.exists() else []
+        if not dialogue:
+            print(f"[m3bench] warning: no subtitles for {vid} ({srt})")
+        chosen = choose_m3_questions(qas, decisions, n, f"{cfg_all['seed']}-m3r-{vid}")
+        if len(chosen) < n:
+            print(f"[m3bench] warning: {vid}: only {len(chosen)} questions available (wanted {n})")
+        if not chosen:
+            continue
+        video = raw / "videos" / "robot" / f"{vid}.mp4"
+        try:
+            s = _make_m3_stream(vid, chosen, dialogue, video, cfg, decisions, cfg_all["seed"], grab)
+            rows += _curation_rows(vid, qas, chosen, dialogue, video, cfg, decisions, grab)
+        except FileNotFoundError as e:
+            print(f"[m3bench] skipping {vid}: {e}")
+            continue
+        streams.append(s)
+    if write_sheet and rows:
+        write_m3_curation(rows, curation, m3_root() / "curation.md")
+    return streams

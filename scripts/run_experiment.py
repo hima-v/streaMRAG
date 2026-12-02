@@ -40,7 +40,8 @@ from streamrag.quiet import quiet
 quiet()                                   # silence library logging before any model code is imported
 
 from streamrag.config import CONFIG_DIR, OUTPUT_DIR, load_yaml  # noqa: E402
-from streamrag.data.streams import list_streams, load_stream, segment_stream, select_streams, stream_dir  # noqa: E402
+from streamrag.data.streams import (MODALITIES, list_streams, load_stream, segment_stream,  # noqa: E402
+                                    select_streams, stream_dir)
 from streamrag.eval.judge import (EVALUATOR_VERSION, Evaluator, answer_text_of, build_meta_log,  # noqa: E402
                                   combine, evaluate, summarize)
 from streamrag.memory.agent import run_memory_pass  # noqa: E402
@@ -89,7 +90,8 @@ def prompt_versions(profile: str, dataset: str) -> dict:
 def eval_streams(node: Node) -> list[dict]:
     if node.eval_streams:                               # experiment-config archives: fixed list of stream ids
         d = stream_dir(node.dataset, node.eval_stream)
-        return [load_stream(d / f"{sid}.json") for sid in node.eval_streams]
+        modality = (node.models.get("experiment") or {}).get("modality")    # M3-Bench: frames | frames+dialogue
+        return [load_stream(d / f"{sid}.json", modality) for sid in node.eval_streams]
     for p in list_streams(node.dataset, "dev"):         # older archives: one base stream, split into segments
         s = load_stream(p)
         if s["stream_id"] == node.eval_stream:
@@ -132,11 +134,11 @@ def resolve_streams(setup: dict, progress: Progress) -> None:
 # ----------------------------------------------------------------------------- steps
 def create_root(arch: Archive, setup: dict, roles: dict, progress: Progress) -> Node:
     resolve_streams(setup, progress)
-    pool = f"len{setup['stream_length']}"
-    pool_streams = [load_stream(p) for p in list_streams(setup["dataset"], pool)]
+    pool = setup.get("pool") or f"len{setup['stream_length']}"     # M3-Bench: pool w<window seconds>
+    pool_streams = [load_stream(p, setup.get("modality")) for p in list_streams(setup["dataset"], pool)]
     if not pool_streams:
-        raise SystemExit(f"no {pool} streams; run: python scripts/build_streams.py {setup['dataset']} "
-                         f"--length {setup['stream_length']}")
+        raise SystemExit(f"no {pool} streams; run: python scripts/build_streams.py {setup['dataset']}"
+                         + ("" if setup.get("pool") else f" --length {setup['stream_length']}"))
     if setup["excluded_streams"]:
         n0 = len(pool_streams)
         pool_streams = [s for s in pool_streams if s["stream_id"] not in set(setup["excluded_streams"])]
@@ -339,7 +341,7 @@ def write_summary(arch: Archive) -> None:
 # ----------------------------------------------------------------------------- main
 OVERRIDABLE = ["profile", "budget", "memory_strategy", "meta_harness", "parent_selection", "stream_length",
                "n_streams", "stream_selection", "selection_seed", "memory_agent", "streams_from",
-               "exclude_streams_from"]
+               "exclude_streams_from", "modality"]
 
 
 def load_setup(a) -> dict:
@@ -385,6 +387,8 @@ def load_setup(a) -> dict:
         raise SystemExit(
             "Source-aware eviction requires memory_method=agent"
         )
+    if setup.get("modality") and setup["modality"] not in MODALITIES:
+        raise SystemExit(f"Invalid modality: expected one of {MODALITIES}")
 
     return setup
 
@@ -425,6 +429,8 @@ def main() -> None:
                    help="use exactly the evaluation streams of this archive (same dataset), e.g. run3")
     g.add_argument("--exclude-streams-from", nargs="+", metavar="ARCHIVE",
                    help="choose streams that none of these archives used, e.g. run3")
+    g.add_argument("--modality", choices=list(MODALITIES),
+                   help="M3-Bench: what the memory agent receives per item (frames drops the dialogue at load time)")
     a = ap.parse_args()
     setup = load_setup(a)
     a.memory_method = setup["memory_method"]
