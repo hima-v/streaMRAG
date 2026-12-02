@@ -87,7 +87,7 @@ def main() -> None:
             rows = evaluate(seg, snaps, answers, ev, run_dir / "judgments.json", progress)
             sc = summarize(seg, rows, mem_logs, snaps)
             write_json(run_dir / "scores.json", sc)
-            write_stream_eval_md(run_dir, seg, snaps[-1], answers, rows, sc, node.node_id, node.budget)
+            write_stream_eval_md(run_dir, seg, snaps[-1], answers, rows, sc, node.node_id, node.budget, snaps)
             for r in rows:
                 o = old_rows.get(r["qa_id"], {})
                 if (o.get("category"), o.get("score")) != (r["category"], r["score"]):

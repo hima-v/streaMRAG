@@ -84,6 +84,8 @@ def prompt_versions(profile: str, dataset: str) -> dict:
     pf = profile_files(profile, dataset)
     files = [pf["memory_frame"], pf["harness_frame"], pf["strategy_frame"],
              "answering/prompt.txt", "judge/answer.txt", "judge/evidence.txt"]
+    if (CONFIG_DIR / "judge" / f"answer_{dataset}.txt").exists():    # dataset-specific judge prompt (M3-Bench)
+        files.append(f"judge/answer_{dataset}.txt")
     return {f: text_id(read_cfg(f)) for f in files}
 
 
@@ -161,8 +163,9 @@ def create_root(arch: Archive, setup: dict, roles: dict, progress: Progress) -> 
     progress.node = 0
     progress(f"created root node 0 from the {setup['profile']} seeds | memory agent {roles['memory_agent']} | "
              f"experiment {setup['experiment']}: "
-             f"{len(chosen)} streams of {setup['stream_length']} photos "
-             f"({sum(len(c['questions']) for c in chosen)} questions), budget {setup['budget']} tokens | {md.name}")
+             + (f"{len(chosen)} streams of {setup['stream_length']} photos " if setup["stream_length"]
+                else f"{len(chosen)} streams of {', '.join(str(c['n_steps']) for c in chosen)} items ")
+             + f"({sum(len(c['questions']) for c in chosen)} questions), budget {setup['budget']} tokens | {md.name}")
     return node
 
 
@@ -252,15 +255,20 @@ def answer_and_evaluate(arch: Archive, node: Node, roles: dict, runs: list[tuple
     qwen = load_model(roles["answering_agent"])
     ev = Evaluator(load_model(roles["evaluator"]), roles["evaluator"])
     per_stream, results = {}, []
+    at_ask = (node.models.get("experiment") or {}).get("answer_at", "end") == "ask_time"
     for seg, run_dir, snaps in runs:
         progress.stream = seg["stream_id"]
-        progress(f"answer pass: {len(seg['questions'])} questions asked after the last item ({seg['items'][-1]['item_id']})")
-        answers = run_answer_pass(qwen, seg, [snaps[-1]], run_dir / "answers.json", lambda m: None)
+        if at_ask:
+            progress(f"answer pass: {len(seg['questions'])} questions, each answered from the memory at its ask time")
+            answers = run_answer_pass(qwen, seg, snaps, run_dir / "answers.json", lambda m: None, at_ask_time=True)
+        else:
+            progress(f"answer pass: {len(seg['questions'])} questions asked after the last item ({seg['items'][-1]['item_id']})")
+            answers = run_answer_pass(qwen, seg, [snaps[-1]], run_dir / "answers.json", lambda m: None)
         rows = evaluate(seg, snaps, answers, ev, run_dir / "judgments.json", progress)
         mem_logs = read_records(run_dir / "memory_log")
         sc = summarize(seg, rows, mem_logs, snaps)
         write_json(run_dir / "scores.json", sc)
-        write_stream_eval_md(run_dir, seg, snaps[-1], answers, rows, sc, node.node_id, node.budget)
+        write_stream_eval_md(run_dir, seg, snaps[-1], answers, rows, sc, node.node_id, node.budget, snaps)
         per_stream[seg["stream_id"]] = sc
         log = build_meta_log(seg, rows, snaps, mem_logs, sc, node.budget, cfg["meta_agent"]["max_failure_cases"])
         results.append((seg, rows, sc, log, snaps))
@@ -276,7 +284,7 @@ def answer_and_evaluate(arch: Archive, node: Node, roles: dict, runs: list[tuple
     progress.stream = None
     progress(f"DONE node {node.node_id}: score {scores['esqa_mean']} ("
              + ", ".join(f"{sid.rsplit('-', 1)[-1]} {s['esqa_mean']}" for sid, s in per_stream.items())
-             + f") | correct {scores['correct_count']} | evidence retained {scores['retention_final']}")
+             + f") | correct {scores['correct_count']}" + (f" | evidence retained {scores['retention_final']}" if scores['retention_final'] is not None else ""))
     return scores
 
 
@@ -289,7 +297,10 @@ def write_report(arch: Archive, node: Node, results: list[tuple]) -> None:
           f"profile `{node.models.get('profile')}` · switches {node.switches}", "",
           f"Memory agent `{node.models.get('memory_agent')}` · meta agent `{node.models.get('meta_agent')}` · "
           f"answering agent `{node.models.get('answering_agent')}` · evaluator `{node.models.get('evaluator')}`",
-          "", "Questions are asked only after the last item of each stream; the memory agent never sees them.", ""]
+          "", ("Each question is answered from the memory at its ask time"
+               if (node.models.get("experiment") or {}).get("answer_at") == "ask_time"
+               else "Questions are asked only after the last item of each stream")
+          + "; the memory agent never sees them.", ""]
     if cb.get("kind") == "meta":
         md += ["## How this node was created", "",
                f"The meta agent took parent node {node.parent_id}'s strategy, meta harness and evaluation log "
@@ -316,9 +327,11 @@ def write_report(arch: Archive, node: Node, results: list[tuple]) -> None:
         for r in rows:
             q = qs[r["qa_id"]]
             ans = "NOT_ENOUGH_EVIDENCE" if r["abstained"] else answer_text_of(q, r["pred"])
-            md.append(f"| {q['evidence_scope'][0]} | {q['original'].replace('|', '/')} | "
+            item = f"{q['ask_item']} @{q['ask_time']}" if q.get("ask_item") else q["evidence_scope"][0]
+            kept = "—" if r["retained"] is None else "yes" if r["retained"] else "no"     # None: not measured (M3)
+            md.append(f"| {item} | {q['original'].replace('|', '/')} | "
                       f"{answer_text_of(q, q['gold']).replace('|', '/')} | {str(ans).replace('|', '/')} | "
-                      f"`{r['category']}` | {'yes' if r['retained'] else 'no'} |")
+                      f"`{r['category']}` | {kept} |")
         md += ["", "Final memory:", "", "```"] + \
               [f"{l['id']} [src {', '.join(l['sources'])}] {l['text']}" for l in snaps[-1]["lines"]] + ["```"]
     md += ["", "## Evaluation log (fed to the meta agent if this node is chosen as a parent)", "", "```",
@@ -389,6 +402,8 @@ def load_setup(a) -> dict:
         )
     if setup.get("modality") and setup["modality"] not in MODALITIES:
         raise SystemExit(f"Invalid modality: expected one of {MODALITIES}")
+    if setup.setdefault("answer_at", "end") not in ("end", "ask_time"):
+        raise SystemExit("Invalid answer_at: expected end or ask_time")
 
     return setup
 

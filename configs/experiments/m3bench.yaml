@@ -1,5 +1,6 @@
 # Transfer experiments on M3-Bench-Robot (codebase_plan.md §11.6): 5 robot videos, one stream each,
-# 2-minute items (midpoint keyframe + dialogue), 5 questions per stream asked at the end = 25 questions.
+# 2-minute items (midpoint keyframe + dialogue), 5 questions per stream = 25 questions, each answered
+# from the memory at its ask time (answer_at: ask_time).
 #
 #   python scripts/build_streams.py m3bench          # build once (keyframes + dialogue; refreshes the curation sheet)
 #   python scripts/pack_m3bench.py                    # zip streams + keyframes for the GPU machine
@@ -8,8 +9,8 @@
 # modality: frames+dialogue (as built) | frames (dialogue dropped at load time, no rebuild needed).
 # Override per run with --modality frames. Transfer from a DisasterVQA node (--transfer-from) is a
 # separate step, not implemented yet.
-# NOTE: the evaluator / reports still assume DisasterVQA fields (one evidence photo per question,
-# reference facts); an M3 path for them (no reference facts, evidence judge skipped) is still to do.
+# Scoring: answer correctness + citation validity only (no evidence judge, no reference facts;
+# streamrag.eval.judge.NO_EVIDENCE_JUDGE).
 
 dataset: m3bench
 default_experiment: transfer5
@@ -24,6 +25,7 @@ defaults:
   pool: w120                     # data/processed/streams/v2/m3bench/w120 (window_s = 120)
   stream_length: null            # M3 streams have variable length (cut at the latest ask time)
   modality: frames+dialogue
+  answer_at: ask_time           # each question answered from the memory after the item containing its ask time (end = after the last item)
   n_streams: all                 # all 5 videos of configs/streams.yaml m3bench.videos
   stream_selection: random       # irrelevant with n_streams: all (every stream of the pool is used)
   streams: []

@@ -327,7 +327,7 @@ def select_streams(streams: list[dict], n, method: str = "stratified", seed: int
 # One stream per robot video, cut at the latest ask time of its chosen questions. Items are
 # consecutive windows (configs/streams.yaml m3bench.window_s, default 2 min): the keyframe at the
 # window midpoint (JPG, extracted once) + every subtitle line of the window with its speaker. The
-# chosen questions are asked after the last item. Candidate questions are listed in a curation
+# chosen questions are answered from the memory after the item holding their ask time (answer_at: ask_time). Candidate questions are listed in a curation
 # sheet (configs/curation/m3bench.csv); a human tags the evidence source and keep/drop, and the
 # builder reads the sheet back so only kept questions go into the streams.
 CURATION_FIELDS = ["video", "qa_id", "ask_time", "ask_window", "types", "question", "gold", "reasoning_zh",
@@ -574,8 +574,8 @@ def write_m3_curation(rows: list[dict], csv_path: Path, md_path: Path) -> None:
          "and `keep` = keep / drop, then rerun `python scripts/build_streams.py m3bench`.",
          "If any question of a video is marked keep, the stream uses only kept questions (up to 5, stratified by",
          "type); otherwise all questions not marked drop are candidates. `in_stream` = chosen by the last build.", "",
-         "All questions are asked at the END of the stream (after the latest chosen ask time): drop questions",
-         "whose answer changes later in the video (e.g. an object is moved again).", ""]
+         "Each question is answered from the memory right after the 2-minute item that contains its ask time, so",
+         "the memory may include up to one window after the ask time: drop questions answered or changed right after it.", ""]
     for vid in sorted({r["video"] for r in allrows}):
         vr = [r for r in allrows if r["video"] == vid]
         L += [f"## {vid}", "", "| qa_id | ask | types | in stream | evidence | keep |", "|---|---|---|---|---|---|"]
