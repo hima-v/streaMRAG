@@ -328,7 +328,7 @@ def select_streams(streams: list[dict], n, method: str = "stratified", seed: int
 # consecutive windows (configs/streams.yaml m3bench.window_s, default 2 min): the keyframe at the
 # window midpoint (JPG, extracted once) + every subtitle line of the window with its speaker. The
 # chosen questions are answered from the memory after the item holding their ask time (answer_at: ask_time). Candidate questions are listed in a curation
-# sheet (configs/curation/m3bench.csv); a human tags the evidence source and keep/drop, and the
+# sheet (one CSV per video, configs/curation/m3bench/<video>.csv); a human tags the evidence source and keep/drop, and the
 # builder reads the sheet back so only kept questions go into the streams.
 CURATION_FIELDS = ["video", "qa_id", "ask_time", "ask_window", "types", "question", "gold", "reasoning_zh",
                    "in_stream", "nearby_keyframes", "nearby_dialogue", "evidence_source", "keep", "note"]
@@ -361,8 +361,9 @@ def m3_root() -> Path:
 
 
 def m3_curation_path() -> Path:
+    """Folder of curation sheets, one CSV per video: configs/curation/m3bench/<video>.csv."""
     from streamrag.config import CONFIG_DIR
-    return CONFIG_DIR / "curation" / "m3bench.csv"
+    return CONFIG_DIR / "curation" / "m3bench"
 
 
 def _rel(p: Path) -> str:
@@ -423,10 +424,17 @@ def pick_m3_questions(qas: list[dict], n: int, key: str) -> list[dict]:
 
 
 def read_curation(path: Path) -> dict[str, dict]:
-    """qa_id -> row of the curation sheet ({} if there is no sheet). Validates the human columns."""
+    """qa_id -> row of the curation sheets ({} if there are none). `path` is the folder of per-video
+    CSVs (every *.csv in it is read) or a single CSV. Validates the human columns."""
     path = Path(path)
-    if not path.exists():
-        return {}
+    files = sorted(path.glob("*.csv")) if path.is_dir() else [path] if path.exists() else []
+    rows = {}
+    for p in files:
+        rows.update(_read_curation_csv(p))
+    return rows
+
+
+def _read_curation_csv(path: Path) -> dict[str, dict]:
     rows = {}
     with path.open(encoding="utf-8-sig", newline="") as f:
         for r in csv.DictReader(f):
@@ -555,21 +563,24 @@ def _curation_rows(vid: str, qas: list[dict], chosen: list[dict], dialogue: list
     return rows
 
 
-def write_m3_curation(rows: list[dict], csv_path: Path, md_path: Path) -> None:
-    """Write the sheet (CSV = the editable one, markdown = a read-only view with the keyframes).
-    Rows of videos not in `rows` are kept from the existing CSV, so a partial build never loses
-    someone's tags; human columns of rebuilt videos are carried over by _curation_rows."""
-    csv_path, md_path = Path(csv_path), Path(md_path)
+def write_m3_curation(rows: list[dict], cur_dir: Path, md_path: Path) -> None:
+    """Write one CSV per rebuilt video to `cur_dir`/<video>.csv (the editable sheets) and a markdown
+    view of all sheets with the keyframes. CSVs of videos not in `rows` are left untouched, so a
+    partial build never loses someone's tags; human columns of rebuilt videos are carried over by
+    _curation_rows."""
+    cur_dir, md_path = Path(cur_dir), Path(md_path)
+    cur_dir.mkdir(parents=True, exist_ok=True)
+    order = lambda r: (r["video"], hms_seconds(r["ask_time"]), r["qa_id"])
+    for vid in sorted({r["video"] for r in rows}):
+        with (cur_dir / f"{vid}.csv").open("w", encoding="utf-8-sig", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=CURATION_FIELDS, extrasaction="ignore")
+            w.writeheader()
+            w.writerows(sorted((r for r in rows if r["video"] == vid), key=order))
     done = {r["video"] for r in rows}
-    old = [r for r in read_curation(csv_path).values() if r["video"] not in done]
-    allrows = sorted(old + rows, key=lambda r: (r["video"], hms_seconds(r["ask_time"]), r["qa_id"]))
-    csv_path.parent.mkdir(parents=True, exist_ok=True)
-    with csv_path.open("w", encoding="utf-8-sig", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=CURATION_FIELDS, extrasaction="ignore")
-        w.writeheader()
-        w.writerows(allrows)
+    old = [r for r in read_curation(cur_dir).values() if r["video"] not in done]
+    allrows = sorted(old + rows, key=order)
     L = ["# M3-Bench-Robot question curation", "",
-         f"Edit the CSV, not this file: `configs/curation/{csv_path.name}`. For each question fill",
+         f"Edit the CSVs, not this file: `configs/curation/{cur_dir.name}/<video>.csv`. For each question fill",
          "`evidence_source` = frames / dialogue / both / neither (where the answer can be found before the ask time)",
          "and `keep` = keep / drop, then rerun `python scripts/build_streams.py m3bench`.",
          "If any question of a video is marked keep, the stream uses only kept questions (up to 5, stratified by",

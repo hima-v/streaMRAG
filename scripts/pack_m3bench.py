@@ -36,8 +36,8 @@ def pack(window: int, out: Path) -> tuple[Path, int, int]:
         for fp in files + sorted(frames):
             z.write(fp, fp.relative_to(DATA_DIR).as_posix())
         cur = m3_curation_path()
-        if cur.exists():                                   # provenance only; the streams already apply it
-            z.write(cur, f"processed/streams/{load_yaml('streams')['version']}/m3bench/{cur.name}")
+        for c in sorted(cur.glob("*.csv")) if cur.is_dir() else []:    # provenance only; streams already apply it
+            z.write(c, f"processed/streams/{load_yaml('streams')['version']}/m3bench/curation/{c.name}")
     return out, len(files), len(frames)
 
 

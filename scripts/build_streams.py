@@ -10,7 +10,7 @@ streams never share photos. Files go to data/processed/streams/v2/disastervqa/le
 
 M3-Bench: one stream per video (2-minute items: midpoint keyframe + dialogue), files go to
 data/processed/streams/v2/m3bench/w<window>/, keyframes to .../m3bench/frames/. Also refreshes the
-curation sheet configs/curation/m3bench.csv (+ a markdown view with keyframes in .../m3bench/curation.md);
+curation sheets configs/curation/m3bench/<video>.csv (+ a markdown view with keyframes in .../m3bench/curation.md);
 kept/dropped questions in that sheet are applied on the next build.
 """
 from __future__ import annotations

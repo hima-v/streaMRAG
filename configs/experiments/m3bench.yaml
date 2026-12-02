@@ -26,6 +26,8 @@ defaults:
   stream_length: null            # M3 streams have variable length (cut at the latest ask time)
   modality: frames+dialogue
   answer_at: ask_time           # each question answered from the memory after the item containing its ask time (end = after the last item)
+  # Known limitation: that memory may include up to 2 min (one item) of video/dialogue after the ask time;
+  # items are deliberately not split at ask times.
   n_streams: all                 # all 5 videos of configs/streams.yaml m3bench.videos
   stream_selection: random       # irrelevant with n_streams: all (every stream of the pool is used)
   streams: []

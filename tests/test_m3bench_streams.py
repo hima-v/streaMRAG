@@ -68,7 +68,7 @@ def env(tmp_path, monkeypatch):
     monkeypatch.setattr(S, "PROCESSED_DIR", data / "processed")
     real = S.load_yaml
     monkeypatch.setattr(S, "load_yaml", lambda n: {**real(n), "m3bench": dict(CFG)} if n == "streams" else real(n))
-    return {"data": data, "raw": raw, "csv": tmp_path / "curation" / "m3bench.csv", "grab": FakeGrab()}
+    return {"data": data, "raw": raw, "csv": tmp_path / "curation" / "m3bench", "grab": FakeGrab()}
 
 
 def build(env, **kw):
@@ -150,7 +150,7 @@ def test_missing_video_without_frames_is_skipped(env):
 
 def test_curation_sheet_written_and_read_back(env):
     [s] = build(env)
-    rows = list(csv.DictReader(env["csv"].open(encoding="utf-8-sig")))
+    rows = list(csv.DictReader((env["csv"] / "v.csv").open(encoding="utf-8-sig")))
     assert len(rows) == len(QA) and rows[0].keys() >= {"evidence_source", "keep", "in_stream", "nearby_dialogue"}
     assert {r["qa_id"] for r in rows if r["in_stream"] == "yes"} == {q["qa_id"] for q in s["questions"]}
     md = (env["data"] / "processed" / "streams" / "v2" / "m3bench" / "curation.md").read_text(encoding="utf-8")
@@ -159,23 +159,23 @@ def test_curation_sheet_written_and_read_back(env):
     keep = {"v_Q01": "dialogue", "v_Q03": "frames", "v_Q04": "both"}
     for r in rows:
         r["keep"], r["evidence_source"] = ("keep", keep[r["qa_id"]]) if r["qa_id"] in keep else ("drop", "")
-    with env["csv"].open("w", encoding="utf-8-sig", newline="") as f:
+    with (env["csv"] / "v.csv").open("w", encoding="utf-8-sig", newline="") as f:
         w = csv.DictWriter(f, fieldnames=S.CURATION_FIELDS)
         w.writeheader()
         w.writerows(rows)
     [s2] = build(env)
     assert {q["qa_id"]: q["evidence_source"] for q in s2["questions"]} == keep
     assert s2["t_end"] == 400.0                          # cut at the latest KEPT ask time (06:40)
-    rows2 = {r["qa_id"]: r for r in csv.DictReader(env["csv"].open(encoding="utf-8-sig"))}
+    rows2 = {r["qa_id"]: r for r in csv.DictReader((env["csv"] / "v.csv").open(encoding="utf-8-sig"))}
     assert rows2["v_Q03"]["evidence_source"] == "frames" and rows2["v_Q02"]["keep"] == "drop"   # tags survive rebuild
 
 
 def test_drop_only_marks_exclude_questions(env):
     build(env)
-    rows = list(csv.DictReader(env["csv"].open(encoding="utf-8-sig")))
+    rows = list(csv.DictReader((env["csv"] / "v.csv").open(encoding="utf-8-sig")))
     for r in rows:
         r["keep"] = "drop" if r["qa_id"] == "v_Q07" else ""
-    with env["csv"].open("w", encoding="utf-8-sig", newline="") as f:
+    with (env["csv"] / "v.csv").open("w", encoding="utf-8-sig", newline="") as f:
         w = csv.DictWriter(f, fieldnames=S.CURATION_FIELDS)
         w.writeheader()
         w.writerows(rows)
@@ -185,9 +185,9 @@ def test_drop_only_marks_exclude_questions(env):
 
 def test_bad_curation_value_rejected(env):
     build(env)
-    rows = list(csv.DictReader(env["csv"].open(encoding="utf-8-sig")))
+    rows = list(csv.DictReader((env["csv"] / "v.csv").open(encoding="utf-8-sig")))
     rows[0]["keep"] = "maybe"
-    with env["csv"].open("w", encoding="utf-8-sig", newline="") as f:
+    with (env["csv"] / "v.csv").open("w", encoding="utf-8-sig", newline="") as f:
         w = csv.DictWriter(f, fieldnames=S.CURATION_FIELDS)
         w.writeheader()
         w.writerows(rows)
@@ -195,17 +195,21 @@ def test_bad_curation_value_rejected(env):
         build(env)
 
 
-def test_rows_of_other_videos_are_preserved(env):
+def test_one_csv_per_video_and_other_videos_untouched(env):
     build(env)
-    rows = list(csv.DictReader(env["csv"].open(encoding="utf-8-sig")))
-    other = {**rows[0], "video": "other", "qa_id": "other_Q01", "keep": "keep"}
-    with env["csv"].open("w", encoding="utf-8-sig", newline="") as f:
+    assert sorted(p.name for p in env["csv"].glob("*.csv")) == ["v.csv"]
+    rows = list(csv.DictReader((env["csv"] / "v.csv").open(encoding="utf-8-sig")))
+    other = {**rows[0], "video": "other", "qa_id": "other_Q01", "keep": "keep", "evidence_source": "frames"}
+    with (env["csv"] / "other.csv").open("w", encoding="utf-8-sig", newline="") as f:
         w = csv.DictWriter(f, fieldnames=S.CURATION_FIELDS)
         w.writeheader()
-        w.writerows(rows + [other])
-    build(env)
-    ids = {r["qa_id"]: r for r in csv.DictReader(env["csv"].open(encoding="utf-8-sig"))}
-    assert ids["other_Q01"]["keep"] == "keep"
+        w.writerows([other])
+    before = (env["csv"] / "other.csv").read_bytes()
+    build(env)                                           # rebuilds only video "v"
+    assert (env["csv"] / "other.csv").read_bytes() == before
+    assert S.read_curation(env["csv"])["other_Q01"]["evidence_source"] == "frames"   # builder reads every CSV
+    md = (env["data"] / "processed" / "streams" / "v2" / "m3bench" / "curation.md").read_text(encoding="utf-8")
+    assert "## other" in md and "## v" in md
 
 
 def test_pack_zips_streams_and_used_keyframes_only(env, monkeypatch, tmp_path):
@@ -222,5 +226,6 @@ def test_pack_zips_streams_and_used_keyframes_only(env, monkeypatch, tmp_path):
     names = zipfile.ZipFile(out).namelist()
     assert n_s == 1 and n_f == s["n_steps"]
     assert "processed/streams/v2/m3bench/w120/m3r-v.json" in names
+    assert "processed/streams/v2/m3bench/curation/v.csv" in names
     assert sum(n.endswith(".jpg") for n in names) == s["n_steps"]          # curation-only frames not shipped
     assert not any(n.endswith(".mp4") for n in names)
