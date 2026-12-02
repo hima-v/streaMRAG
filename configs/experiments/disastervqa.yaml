@@ -79,3 +79,51 @@ experiments:
     memory_method: agent
     parent_selection: best
     eviction_policy: source_aware
+  # ---- fixed-strategy baselines (prompt only): the memory agent follows one hand-written strategy, nothing evolves.
+  # Same memory-agent harness, budget fallback and streams as the evolving archives, so scores are directly comparable.
+  #   python scripts/run_experiment.py --dataset disastervqa --experiment short5_qwen_nli_prompt --archive nli_prompt --streams-from qwen_run1
+  short5_qwen_nli_prompt:        # NLI-guided updates (reinforce / new / state change / conflict), done by the memory agent itself
+    stream_length: 10
+    n_streams: 5
+    memory_agent: qwen2-vl-7b
+    memory_method: agent
+    memory_strategy: fixed
+    meta_harness: fixed
+    seed_strategy: strategies/seeds/nli_prompt.md
+    iterations: 1
+  short5_qwen_entity_index:      # one line per tracked thing with its latest state; evict least recently seen
+    stream_length: 10
+    n_streams: 5
+    memory_agent: qwen2-vl-7b
+    memory_method: agent
+    memory_strategy: fixed
+    meta_harness: fixed
+    seed_strategy: strategies/seeds/entity_index.md
+    iterations: 1
+  short5_qwen_rolling_summary:   # one summary line + per-item lines; merge oldest items into the summary when full
+    stream_length: 10
+    n_streams: 5
+    memory_agent: qwen2-vl-7b
+    memory_method: agent
+    memory_strategy: fixed
+    meta_harness: fixed
+    seed_strategy: strategies/seeds/rolling_summary.md
+    iterations: 1
+
+  # ---- NLI-guided temporal memory (proposal Phase 1) as a code baseline: src/streamrag/baselines/nli_memory.py
+  # The memory VLM lists (thing, attribute, value) facts per photo; an NLI cross-encoder + time gate labels each fact
+  # reinforce / add / state change / conflict; eviction protects current states, history and conflicts.
+  #   python scripts/run_experiment.py --dataset disastervqa --experiment short5_qwen_nli --archive nli_baseline --streams-from qwen_run1
+  short5_qwen_nli:
+    stream_length: 10
+    n_streams: 5
+    memory_agent: qwen2-vl-7b
+    memory_method: nli
+    memory_strategy: fixed
+    meta_harness: fixed
+    iterations: 1
+    nli:
+      model: nli-deberta-large   # configs/models.yaml (0.8 GB, shares the GPU with the memory VLM)
+      tau_seconds: 1800          # contradiction >= 30 min after the old fact was last seen -> state change, else conflict
+      threshold: 0.5             # NLI probability needed for entailment / contradiction
+      max_facts: 6               # facts per photo
