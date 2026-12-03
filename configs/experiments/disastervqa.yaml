@@ -71,6 +71,7 @@ experiments:
     n_streams: 5
     memory_agent: qwen2-vl-7b
     memory_method: agent
+    profile: minimal_v2          # fixed Qwen memory prompt (image after NEW ITEM), from fix-qwen-copy
     reject_duplicates: true      # reject duplicate memory lines, retry once (fix-qwen-copy)
     parent_selection: score_child_prop
   short5_qwen_source_aware:
@@ -78,6 +79,7 @@ experiments:
     n_streams: 5
     memory_agent: qwen2-vl-7b
     memory_method: agent
+    profile: minimal_v2          # fixed Qwen memory prompt (image after NEW ITEM), from fix-qwen-copy
     reject_duplicates: true      # reject duplicate memory lines, retry once (fix-qwen-copy)
     parent_selection: best
     eviction_policy: source_aware
