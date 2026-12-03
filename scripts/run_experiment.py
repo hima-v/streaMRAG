@@ -206,6 +206,7 @@ def propose_child(arch: Archive, parent: Node, roles: dict, meta_vlm, progress: 
     return child
 
 
+
 def memory_passes(
     arch: Archive,
     node: Node,
@@ -213,14 +214,35 @@ def memory_passes(
     progress: Progress,
     memory_method: str = "agent",
     eviction_policy: str = "oldest",
+    reject_duplicates: bool = False,
 ) -> list[tuple]:
-    pf = profile_files(arch.nodes[0].models.get("profile", "minimal"), node.dataset)
+
+    pf = profile_files(
+        arch.nodes[0].models.get("profile", "minimal"),
+        node.dataset,
+    )
+
     out = []
+
     for seg in eval_streams(node):
-        run_dir = arch.node_dir(node.node_id) / "runs" / seg["stream_id"]
-        progress.node, progress.stream = node.node_id, seg["stream_id"]
-        progress(f"memory pass: {seg['n_steps']} evidence items ({seg['items'][0]['item_id']}-"
-                 f"{seg['items'][-1]['item_id']}), starting from empty memory")
+        run_dir = (
+            arch.node_dir(node.node_id)
+            / "runs"
+            / seg["stream_id"]
+        )
+
+        progress.node, progress.stream = (
+            node.node_id,
+            seg["stream_id"],
+        )
+
+        progress(
+            f"memory pass: {seg['n_steps']} evidence items "
+            f"({seg['items'][0]['item_id']}-"
+            f"{seg['items'][-1]['item_id']}), "
+            "starting from empty memory"
+        )
+
         if memory_method == "fifo":
             snaps = run_fifo_pass(
                 memory_vlm,
@@ -229,6 +251,7 @@ def memory_passes(
                 run_dir,
                 progress=progress,
             )
+
         else:
             snaps = run_memory_pass(
                 memory_vlm,
@@ -239,9 +262,14 @@ def memory_passes(
                 read_cfg(pf["memory_frame"]),
                 progress,
                 eviction_policy=eviction_policy,
+                reject_duplicates=reject_duplicates,
             )
+
         out.append((seg, run_dir, snaps))
+
     return out
+
+
 
 
 def answer_and_evaluate(arch: Archive, node: Node, roles: dict, runs: list[tuple], cfg, progress: Progress):
@@ -342,32 +370,62 @@ OVERRIDABLE = ["profile", "budget", "memory_strategy", "meta_harness", "parent_s
                "exclude_streams_from"]
 
 
+
 def load_setup(a) -> dict:
-    path = Path(a.config) if a.config else Path(CONFIG_DIR) / "experiments" / f"{a.dataset}.yaml"
+    path = (
+        Path(a.config)
+        if a.config
+        else Path(CONFIG_DIR) / "experiments" / f"{a.dataset}.yaml"
+    )
+
     if not path.exists():
-        raise SystemExit(f"no experiment config for dataset '{a.dataset}': expected {path} "
-                         f"(copy configs/experiments/disastervqa.yaml and adapt it; the dataset also needs a "
-                         f"stream builder in streamrag.data.streams)")
+        raise SystemExit(
+            f"no experiment config for dataset '{a.dataset}': expected {path} "
+            f"(copy configs/experiments/disastervqa.yaml and adapt it; "
+            f"the dataset also needs a stream builder in streamrag.data.streams)"
+        )
+
     a.config = str(path)
     cfg = yaml.safe_load(path.read_text())
+
     if cfg.get("dataset") != a.dataset:
-        raise SystemExit(f"{path} is for dataset '{cfg.get('dataset')}', not '{a.dataset}'")
+        raise SystemExit(
+            f"{path} is for dataset '{cfg.get('dataset')}', "
+            f"not '{a.dataset}'"
+        )
+
     name = a.experiment or cfg["default_experiment"]
+
     if name not in cfg["experiments"]:
-        raise SystemExit(f"unknown experiment '{name}'; choose from {sorted(cfg['experiments'])}")
-    setup = {**cfg.get("defaults", {}), **cfg["experiments"][name], "experiment": name, "dataset": cfg["dataset"],
-             "config": str(a.config)}
+        raise SystemExit(
+            f"unknown experiment '{name}'; "
+            f"choose from {sorted(cfg['experiments'])}"
+        )
+
+    setup = {
+        **cfg.get("defaults", {}),
+        **cfg["experiments"][name],
+        "experiment": name,
+        "dataset": cfg["dataset"],
+        "config": str(a.config),
+    }
+
     for k in OVERRIDABLE:
         if getattr(a, k) is not None:
             setup[k] = getattr(a, k)
+
     if a.iterations is not None:
         setup["iterations"] = a.iterations
 
     setup["memory_method"] = (
-       a.memory_method or setup.get("memory_method", "agent")
+        a.memory_method or setup.get("memory_method", "agent")
     )
+
     if setup["memory_method"] not in ("agent", "fifo"):
-       raise SystemExit("Invalid memory_method: expected agent or fifo")
+        raise SystemExit(
+            "Invalid memory_method: expected agent or fifo"
+        )
+
     setup["eviction_policy"] = (
         getattr(a, "eviction_policy", None)
         or setup.get("eviction_policy", "oldest")
@@ -384,6 +442,28 @@ def load_setup(a) -> dict:
     ):
         raise SystemExit(
             "Source-aware eviction requires memory_method=agent"
+        )
+
+    # Optional duplicate rejection.
+    duplicate_override = getattr(a, "reject_duplicates", None)
+
+    setup["reject_duplicates"] = (
+        duplicate_override
+        if duplicate_override is not None
+        else setup.get("reject_duplicates", False)
+    )
+
+    if not isinstance(setup["reject_duplicates"], bool):
+        raise SystemExit(
+            "Invalid reject_duplicates: expected true or false"
+        )
+
+    if (
+        setup["memory_method"] == "fifo"
+        and setup["reject_duplicates"]
+    ):
+        raise SystemExit(
+            "Duplicate rejection requires memory_method=agent"
         )
 
     return setup
@@ -412,6 +492,14 @@ def main() -> None:
         default=None,
         help="Memory agent budget fallback policy",
     )
+
+    g.add_argument(
+        "--reject-duplicates",
+        action=argparse.BooleanOptionalAction,
+        default=None,
+        help="Reject duplicate memory additions and retry",
+    )
+
     g.add_argument("--budget", type=int)
     g.add_argument("--memory-strategy", choices=["fixed", "dynamic"])
     g.add_argument("--meta-harness", choices=["fixed", "dynamic"])
@@ -435,6 +523,19 @@ def main() -> None:
         stored = arch.nodes[0].models.get("experiment") or {}
         stored_method = stored.get("memory_method", "agent")
         stored_policy = stored.get("eviction_policy", "oldest")
+
+        stored_duplicates = stored.get(
+            "reject_duplicates", False
+        )
+
+        if stored_duplicates != setup["reject_duplicates"]:
+            ap.error(
+                "Archive uses reject_duplicates="
+                f"{stored_duplicates}, but "
+                f"{setup['reject_duplicates']} was requested. "
+                "Use a new archive for this configuration."
+            )
+
 
         if stored_policy != setup["eviction_policy"]:
             ap.error(
@@ -501,11 +602,14 @@ def main() -> None:
         progress.node, progress.stream = node.node_id, None
         progress(f"loading memory agent ({roles['memory_agent']})")
         memory_vlm = load_model(roles["memory_agent"])     # cached: no reload if it is also the meta agent
+
         runs = memory_passes(
             arch, node, memory_vlm, progress,
             memory_method=a.memory_method,
             eviction_policy=setup["eviction_policy"],
+            reject_duplicates=setup["reject_duplicates"],
         )
+
         del memory_vlm
         if roles["memory_agent"] not in (roles["answering_agent"], roles["evaluator"]):
             unload()                                       # a Qwen memory agent stays loaded for answering
