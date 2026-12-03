@@ -196,6 +196,7 @@ class MemoryAgent:
             source=item["source"],
             time_str=item["time_str"],
             text=text,
+            item_text=item.get("text") or "(none)",
         )
 
         return p + (f"\n\nNOTE: {note}" if note else "")

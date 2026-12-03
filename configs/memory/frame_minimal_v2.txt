@@ -4,10 +4,15 @@ MEMORY STRATEGY:
 MEMORY ({used}/{budget} tokens):
 {memory}
 
-NEW ITEM {item_id}: {source}, posted {time_str}.{text}
+NEW ITEM {item_id}
+received: {time_str}
+kind: {source}
+image:
 <<IMAGE>>
+text: {item_text}
 
-Questions about the stream will later be answered using only this memory.
-Reply with ONLY a JSON object of memory edits:
-{{"add": [{{"text": "...", "sources": ["{item_id}"]}}], "update": [{{"id": "m1", "text": "...", "sources": ["E01"]}}], "delete": ["m2"]}}
-Sources must be ids of items received so far. The memory must stay within {budget} tokens.
+Questions about the stream will later be answered using only the memory notes; whoever answers never sees the images or texts.
+Look at the image and read the text of item {item_id} together, and write ONE memory note with the key evidence they contain: who and what is visible, what is happening, where, any readable text, and anything said. Do not restate the item id, time or kind: they are attached to the note automatically.
+Reply with ONLY a JSON object:
+{{"add": [{{"text": "<note for {item_id}>", "sources": ["{item_id}"]}}], "update": [], "delete": []}}
+To change an existing note, put {{"id": "<note id>", "text": "<new text>", "sources": ["<item ids>"]}} under "update"; to remove one, put its id under "delete". Sources must be ids of items received so far. The memory must stay within {budget} tokens.
