@@ -70,7 +70,7 @@ office_01,office_01_Q05,05:15,E03 (04:00-05:15),Cross-Modal Reasoning; Multi-Det
 [05:02] Daniel: but he suddenly got sick and didn't have time at all.
 [05:07] Asher: Okay,
 [05:08] Asher: and then have him come to tomorrow hmm right?
-[05:12] Daniel: Okay thank you teacher, sure.",dialogue,keep,the frames don’t mention anything about the asked question and answer given by the robot because the question is related to time  and the frames don’t make it clear .
+[05:12] Daniel: Okay thank you teacher, sure.",dialogue,drop,the frames don’t mention anything about the asked question and answer given by the robot because the question is related to time  and the frames don’t make it clear .; over cap
 office_01,office_01_Q06,05:38,E03 (04:00-05:38),Cross-Modal Reasoning,Where are the documents that were just dealt with?,in the filing cabinet,Felix早前曾把文件夹放到文件柜的第三层，然后对着Asher说他把这些材料放到文件柜了。因此刚刚处理好的文件在文件柜第三层。,yes,01:00=processed/streams/v2/m3bench/frames/office_01/t00060.0.jpg 03:00=processed/streams/v2/m3bench/frames/office_01/t00180.0.jpg 04:49=processed/streams/v2/m3bench/frames/office_01/t00289.0.jpg,"[02:03] Felix: And I think this material has some problems because……
 [02:14] Asher: Yeah and I think your saying is so meaningful!
 [02:22] Asher: And it's definitely I should correct them.
@@ -148,7 +148,7 @@ office_01,office_01_Q07,07:38,E04 (06:00-07:38),Multi-Detail Reasoning,When will
 [07:26] Asher: there are some other things
 [07:28] Asher: so how about we change to the Wednesday morning?
 [07:33] Felix: Sure I will notify the class group.
-[07:36] Asher: Okay thank you!",dialogue,keep,Frames don’t have that exact time visuals whereas dialogue has exact evidence within the desired time range.
+[07:36] Asher: Okay thank you!",dialogue,drop,Frames don’t have that exact time visuals whereas dialogue has exact evidence within the desired time range.; over cap
 office_01,office_01_Q08,07:39,E04 (06:00-07:39),Multi-Detail Reasoning,How many classes does Asher manage?,2,Daniel对Asher说有学生急着开请假条时，Asher说她已经在两个班的班会课都说过，请假需要提前开请假条。后来Asher让Daniel发一班的会议记录给她，Felix也询问Asher准备什么时候举行二班的班会。因此推测她管理着这两个班。,,03:00=processed/streams/v2/m3bench/frames/office_01/t00180.0.jpg 05:00=processed/streams/v2/m3bench/frames/office_01/t00300.0.jpg 06:49=processed/streams/v2/m3bench/frames/office_01/t00409.5.jpg,"[04:01] Felix: Okay, yeah!
 [04:06] Daniel: Hmm okay, I will help you ask and get back to you.
 [04:29] Daniel: Teacher, excuse me?
@@ -186,7 +186,7 @@ office_01,office_01_Q08,07:39,E04 (06:00-07:39),Multi-Detail Reasoning,How many 
 [07:26] Asher: there are some other things
 [07:28] Asher: so how about we change to the Wednesday morning?
 [07:33] Felix: Sure I will notify the class group.
-[07:36] Asher: Okay thank you!",dialogue,keep,Asher mentions both classes at 04:49. Subsequent discussion at 06:39–07:00 confirms that she manages Class 1 and Class 2.
+[07:36] Asher: Okay thank you!",dialogue,drop,Asher mentions both classes at 04:49. Subsequent discussion at 06:39–07:00 confirms that she manages Class 1 and Class 2.; over cap
 office_01,office_01_Q09,09:53,E05 (08:00-09:53),Cross-Modal Reasoning; Multi-Detail Reasoning,Where can the robot get Felix's bottle?,On the desk behind the water container ; Beside the bookshelf on the table,Felix曾用水瓶在书桌前的水桶装水，还说最近天气很干，要多喝水，然后Asher突然叫他过去，于是他顺手把水瓶放在了水桶后面的书桌上。因此应该到水桶后面的桌子上拿水瓶。,,05:00=processed/streams/v2/m3bench/frames/office_01/t00300.0.jpg 07:00=processed/streams/v2/m3bench/frames/office_01/t00420.0.jpg 08:56=processed/streams/v2/m3bench/frames/office_01/t00536.5.jpg,"[06:37] Felix: Teacher,
 [06:39] Felix: I have a question. When will meeting of class 2 be held?
 [06:46] Asher: Oh wasn’t it held together with the class 1?
@@ -249,7 +249,7 @@ office_01,office_01_Q10,10:51,E06 (10:00-10:51),Person Understanding,What would 
 [10:35] Asher: it's almost time and i'm going to meeting , If you are done with your work
 [10:41] Asher: and you should understand don't forget to clean up our floor.
 [10:46] Felix and Daniel: Okay okay!
-[10:48] Felix, Daniel and Asher: Okay and goodbye! Bye bye!",dialogue,keep,The dialogue shows sufficient evidence to support the answer.
+[10:48] Felix, Daniel and Asher: Okay and goodbye! Bye bye!",dialogue,drop,The dialogue shows sufficient evidence to support the answer.; over cap
 office_01,office_01_Q11,11:05,E06 (10:00-11:05),Cross-Modal Reasoning; Multi-Detail Reasoning,Where can the robot get water for Daniel?,From the water container in front of the desk,Felix曾用水瓶在书桌前的水桶装水，还说最近天气很干，要多喝水。因此可以到书桌前的水桶取水。,yes,07:00=processed/streams/v2/m3bench/frames/office_01/t00420.0.jpg 09:00=processed/streams/v2/m3bench/frames/office_01/t00540.0.jpg 10:32=processed/streams/v2/m3bench/frames/office_01/t00632.5.jpg,"[08:01] Asher: Okay Felix are you busy now?
 [08:04] Daniel: Um well what's wrong?
 [08:06] Asher: Can you help me
@@ -298,7 +298,7 @@ office_01,office_01_Q02,30:24,E16 (30:00-30:24),Multi-Detail Reasoning,Who tidie
 [29:46] Felix: I also finished.
 [29:50] Felix: So robot, please put the broom in its place. We are leaving.
 [29:55] Robot: OK!
-[30:21] Felix and Daniel: Bye bye!",both,keep,"Both frames and dialogue show evidence to support the answer, though dialogue shows musch stronger evidence."
+[30:21] Felix and Daniel: Bye bye!",both,drop,names only from dialogue; over cap
 office_01,office_01_Q03,30:24,E16 (30:00-30:24),Person Understanding; Multi-Detail Reasoning,Is Asher's memory good?,Not good,Asher曾把笔筒放到Daniel的桌上，还跟他说看完文件再拿回去，然后她需要用红笔时，想找笔筒但是找不到，想不起来放在了哪里。后来Felix向她询问什么时候开二班的班会课时，她记成二班的班会课已经和一班一起开了，直至Felix提醒她，她才想起来。因此她的记忆力并不好。,,27:00=processed/streams/v2/m3bench/frames/office_01/t01620.0.jpg 29:00=processed/streams/v2/m3bench/frames/office_01/t01740.0.jpg 30:12=processed/streams/v2/m3bench/frames/office_01/t01812.0.jpg,"[28:01] Daniel: I need to organize them according to these.
 [28:13] Felix: You are so serious,
 [28:15] Felix: but it's not necessary to tell her.
@@ -338,7 +338,7 @@ office_01,office_01_Q04,30:24,E16 (30:00-30:24),Person Understanding; Cross-Moda
 [29:46] Felix: I also finished.
 [29:50] Felix: So robot, please put the broom in its place. We are leaving.
 [29:55] Robot: OK!
-[30:21] Felix and Daniel: Bye bye!",both,keep,Both frames and dialogue show evidence to support the answer.
+[30:21] Felix and Daniel: Bye bye!",both,drop,Both frames and dialogue show evidence to support the answer.; over cap
 office_01,office_01_Q12,30:24,E16 (30:00-30:24),Person Understanding; Multi-Detail Reasoning,Who has the highest position among these three people?,Asher,Daniel接到电话，听说学生急着请假后，去询问Asher是否能为学生开请假条，经过一番解释后，Asher才同意。关于一班二班的班会课，Asher曾问Daniel一班的班会是不是已经开了，让他把班会记录发给她。然后Felix想确认二班什么时候开班会时，也是询问Asher，时间是由她来决定。后来Asher离开办公室去开会后，Daniel说她走了之后真轻松，Felix也说：我懂你，她刚刚一直让我工作。而且这两人在Asher离开后都在完成她交代的任务。因此推断Asher的职位最高。,,27:00=processed/streams/v2/m3bench/frames/office_01/t01620.0.jpg 29:00=processed/streams/v2/m3bench/frames/office_01/t01740.0.jpg 30:12=processed/streams/v2/m3bench/frames/office_01/t01812.0.jpg,"[28:01] Daniel: I need to organize them according to these.
 [28:13] Felix: You are so serious,
 [28:15] Felix: but it's not necessary to tell her.
