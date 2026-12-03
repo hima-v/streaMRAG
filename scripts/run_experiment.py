@@ -32,6 +32,7 @@ import time
 from pathlib import Path
 
 from streamrag.baselines.fifo import run_fifo_pass
+from streamrag.baselines.nli_memory import run_nli_pass
 
 import yaml
 
@@ -73,6 +74,20 @@ class Progress:
 
 def profile_files(profile: str, dataset: str) -> dict:
     return {k: v.format(dataset=dataset) for k, v in load_yaml("eval")["profiles"][profile].items()}
+
+
+def seed_files(setup: dict) -> dict:
+    """The profile's files, with the seed strategy replaced by the experiment's `seed_strategy` if it sets one.
+
+    With memory_strategy and meta_harness both fixed, this scores a hand-written strategy as a baseline
+    (e.g. strategies/seeds/nli_prompt.md) on the same memory-agent harness the evolving archives use.
+    """
+    pf = profile_files(setup["profile"], setup["dataset"])
+    if setup.get("seed_strategy"):
+        if not (CONFIG_DIR / setup["seed_strategy"]).is_file():
+            raise SystemExit(f"seed_strategy not found: configs/{setup['seed_strategy']}")
+        pf["seed_strategy"] = setup["seed_strategy"]
+    return pf
 
 
 def read_cfg(rel: str) -> str:
@@ -146,7 +161,7 @@ def create_root(arch: Archive, setup: dict, roles: dict, progress: Progress) -> 
             raise SystemExit(f"only {len(pool_streams)} streams left after exclusion, {setup['n_streams']} requested")
     chosen = select_streams(pool_streams, setup["n_streams"], setup["stream_selection"],
                             setup["selection_seed"], setup.get("streams"))
-    pf = profile_files(setup["profile"], setup["dataset"])
+    pf = seed_files(setup)
     S, H = read_cfg(pf["seed_strategy"]), read_cfg(pf["seed_harness"])
     node = Node(0, None, setup["dataset"], pool, setup["budget"], text_id(S), text_id(H),
                 {"memory_strategy": setup["memory_strategy"], "meta_harness": setup["meta_harness"]},
@@ -215,35 +230,24 @@ def memory_passes(
     memory_method: str = "agent",
     eviction_policy: str = "oldest",
     reject_duplicates: bool = False,
+    nli_settings: dict | None = None,
 ) -> list[tuple]:
-
-    pf = profile_files(
-        arch.nodes[0].models.get("profile", "minimal"),
-        node.dataset,
-    )
-
+    pf = profile_files(arch.nodes[0].models.get("profile", "minimal"), node.dataset)
+    nli_settings = dict(nli_settings or {})
+    nli_model = None
+    if memory_method == "nli":
+        nli_model = load_model(nli_settings.pop("model", "nli-deberta-large"))
     out = []
 
     for seg in eval_streams(node):
-        run_dir = (
-            arch.node_dir(node.node_id)
-            / "runs"
-            / seg["stream_id"]
-        )
-
-        progress.node, progress.stream = (
-            node.node_id,
-            seg["stream_id"],
-        )
-
-        progress(
-            f"memory pass: {seg['n_steps']} evidence items "
-            f"({seg['items'][0]['item_id']}-"
-            f"{seg['items'][-1]['item_id']}), "
-            "starting from empty memory"
-        )
-
-        if memory_method == "fifo":
+        run_dir = arch.node_dir(node.node_id) / "runs" / seg["stream_id"]
+        progress.node, progress.stream = node.node_id, seg["stream_id"]
+        progress(f"memory pass: {seg['n_steps']} evidence items ({seg['items'][0]['item_id']}-"
+                 f"{seg['items'][-1]['item_id']}), starting from empty memory")
+        if memory_method == "nli":
+            snaps = run_nli_pass(memory_vlm, nli_model, seg, node.budget, run_dir, progress=progress,
+                                 **nli_settings)
+        elif memory_method == "fifo":
             snaps = run_fifo_pass(
                 memory_vlm,
                 seg,
@@ -365,9 +369,11 @@ def write_summary(arch: Archive) -> None:
 
 
 # ----------------------------------------------------------------------------- main
+MEMORY_METHODS = ["agent", "fifo", "nli"]
+FIXED_METHODS = ("fifo", "nli")                       # code baselines (no strategy text, nothing to evolve)
 OVERRIDABLE = ["profile", "budget", "memory_strategy", "meta_harness", "parent_selection", "stream_length",
                "n_streams", "stream_selection", "selection_seed", "memory_agent", "streams_from",
-               "exclude_streams_from"]
+               "exclude_streams_from", "seed_strategy"]
 
 
 
@@ -420,11 +426,8 @@ def load_setup(a) -> dict:
     setup["memory_method"] = (
         a.memory_method or setup.get("memory_method", "agent")
     )
-
-    if setup["memory_method"] not in ("agent", "fifo"):
-        raise SystemExit(
-            "Invalid memory_method: expected agent or fifo"
-        )
+    if setup["memory_method"] not in MEMORY_METHODS:
+       raise SystemExit(f"Invalid memory_method: expected one of {MEMORY_METHODS}")
 
     setup["eviction_policy"] = (
         getattr(a, "eviction_policy", None)
@@ -437,12 +440,15 @@ def load_setup(a) -> dict:
         )
 
     if (
-        setup["memory_method"] == "fifo"
+        setup["memory_method"] != "agent"
         and setup["eviction_policy"] != "oldest"
     ):
         raise SystemExit(
             "Source-aware eviction requires memory_method=agent"
         )
+    if setup["memory_method"] == "nli":
+        setup["nli"] = {"model": "nli-deberta-large", "tau_seconds": 1800.0, "threshold": 0.5, "max_facts": 6,
+                        **(setup.get("nli") or {})}
 
     # Optional duplicate rejection.
     duplicate_override = getattr(a, "reject_duplicates", None)
@@ -459,7 +465,7 @@ def load_setup(a) -> dict:
         )
 
     if (
-        setup["memory_method"] == "fifo"
+        setup["memory_method"] != "agent"
         and setup["reject_duplicates"]
     ):
         raise SystemExit(
@@ -479,7 +485,7 @@ def main() -> None:
 
     ap.add_argument(
         "--memory-method",
-        choices=["agent", "fifo"],
+        choices=MEMORY_METHODS,
         default=None,
         help="Memory method to evaluate",
     )
@@ -500,6 +506,8 @@ def main() -> None:
         help="Reject duplicate memory additions and retry",
     )
 
+    g.add_argument("--seed-strategy", metavar="PATH",
+                   help="root strategy file under configs/, e.g. strategies/seeds/nli_prompt.md")
     g.add_argument("--budget", type=int)
     g.add_argument("--memory-strategy", choices=["fixed", "dynamic"])
     g.add_argument("--meta-harness", choices=["fixed", "dynamic"])
@@ -549,10 +557,10 @@ def main() -> None:
                 f"but '{a.memory_method}' was requested."
             )
 
-        if stored_method == "fifo":
-            ap.error("FIFO requires a new archive.")
+        if stored_method in FIXED_METHODS:
+            ap.error(f"memory method '{stored_method}' is a fixed baseline and requires a new archive.")
 
-    if a.memory_method == "fifo":
+    if a.memory_method in FIXED_METHODS:                 # code baselines: nothing evolves, one node
         setup["iterations"] = 1
 
     progress = Progress(a.archive, setup["iterations"])
@@ -608,6 +616,7 @@ def main() -> None:
             memory_method=a.memory_method,
             eviction_policy=setup["eviction_policy"],
             reject_duplicates=setup["reject_duplicates"],
+            nli_settings=setup.get("nli"),
         )
 
         del memory_vlm
