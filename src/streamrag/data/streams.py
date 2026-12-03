@@ -448,6 +448,89 @@ def _read_curation_csv(path: Path) -> dict[str, dict]:
     return rows
 
 
+# Generated, stream-grounded questions (configs/curation/m3bench/generated/<video>.csv; rules in GUIDE.md
+# there). A stream holds `questions_per_stream` questions: every kept original first, then generated ones
+# marked verified=yes and keep=keep, chosen deterministically (one unanswerable control always; then the
+# least-used question type, then the evidence age farthest from those already chosen, then gen_id).
+GEN_FIELDS = ["gen_id", "type", "question", "gold", "evidence_items", "evidence_time", "ask_time",
+              "evidence_age_min", "why", "verified", "keep"]
+GEN_TYPES = ("stable_fact", "time_anchored", "state_change", "count_across_items", "temporal_order", "unanswerable")
+_MMSS = re.compile(r"^\d{1,3}:[0-5]\d$")
+
+
+def m3_generated_path(curation: Path | None = None) -> Path:
+    """Folder of generated-question sheets: <curation folder>/generated/<video>.csv."""
+    return Path(curation or m3_curation_path()) / "generated"
+
+
+def read_generated(path: Path, window_s: float | None = None) -> list[dict]:
+    """Rows of one generated-question sheet ([] if missing), validated. Times must be mm:ss. With
+    window_s, every row (chosen or not) is also checked against the item grid: evidence items lie at or
+    before the ask item, and evidence_time falls in one of them."""
+    path = Path(path)
+    if not path.exists():
+        return []
+    rows = []
+    with path.open(encoding="utf-8-sig", newline="") as f:
+        for r in csv.DictReader(f):
+            r = {k: (v or "").strip() for k, v in r.items() if k}
+            gid = r.get("gen_id") or "?"
+            if r.get("type") not in GEN_TYPES:
+                raise ValueError(f"{path}: {gid}: type must be one of {GEN_TYPES}, not {r.get('type')!r}")
+            for col in ("ask_time", "evidence_time"):
+                if r.get(col) and not _MMSS.match(r[col]):
+                    raise ValueError(f"{path}: {gid}: {col} must be mm:ss, not {r[col]!r} "
+                                     f"(Excel turns 37:14 into 37:14:00)")
+            if not r.get("ask_time"):
+                raise ValueError(f"{path}: {gid}: ask_time is empty")
+            ev = [e.strip() for e in r.get("evidence_items", "").split(";") if e.strip()]
+            if (r["type"] == "unanswerable") != (not ev):
+                raise ValueError(f"{path}: {gid}: evidence_items must be empty exactly for unanswerable questions")
+            if ev and not r.get("evidence_time"):
+                raise ValueError(f"{path}: {gid}: evidence_time is empty")
+            for col, ok in (("verified", _KEEP | _DROP), ("keep", _KEEP | _DROP)):
+                if r.get(col) and r[col].lower() not in ok:
+                    raise ValueError(f"{path}: {gid}: {col} must be yes/no or keep/drop (or empty), not {r[col]!r}")
+            if window_s and ev:
+                ask_step = _window_index(hms_seconds(r["ask_time"]), window_s) + 1
+                steps = [int(e[1:]) if re.fullmatch(r"E\d+", e) else 0 for e in ev]
+                if min(steps) < 1 or max(steps) > ask_step:
+                    raise ValueError(f"{path}: {gid}: evidence_items {ev} not all before the ask item E{ask_step:02d}")
+                t = hms_seconds(r["evidence_time"])
+                if not any((k - 1) * window_s <= t <= k * window_s for k in steps):
+                    raise ValueError(f"{path}: {gid}: evidence_time {r['evidence_time']} is not inside any of {ev}")
+            rows.append({**r, "evidence_items": ev})
+    ids = [r["gen_id"] for r in rows]
+    if len(set(ids)) != len(ids):
+        raise ValueError(f"{path}: duplicate gen_id")
+    return rows
+
+
+def _gen_age(r: dict) -> float | None:
+    return round((hms_seconds(r["ask_time"]) - hms_seconds(r["evidence_time"])) / 60, 1) if r["evidence_items"] else None
+
+
+def choose_generated(rows: list[dict], slots: int) -> list[dict]:
+    """Verified + kept rows, deterministic: the first unanswerable control always (even with no slot
+    left), then up to `slots` in total by least-used type, farthest evidence age, gen_id."""
+    pool = sorted((r for r in rows if r.get("verified", "").lower() in _KEEP and r.get("keep", "").lower() in _KEEP),
+                  key=lambda r: r["gen_id"])
+    control = next((r for r in pool if r["type"] == "unanswerable"), None)
+    picked = [control] if control else []
+    rest = [r for r in pool if r is not control]
+    while rest and len(picked) < slots:
+        ages = [_gen_age(p) for p in picked if _gen_age(p) is not None]
+        def rank(r):
+            used = sum(p["type"] == r["type"] for p in picked)
+            a = _gen_age(r)
+            spread = min((abs(a - x) for x in ages), default=float("inf")) if a is not None else 0.0
+            return (used, -spread)
+        best = min(rest, key=rank)                    # min() keeps the first (lowest gen_id) on ties
+        picked.append(best)
+        rest.remove(best)
+    return picked
+
+
 def choose_m3_questions(qas: list[dict], decisions: dict[str, dict], n: int, key: str) -> list[dict]:
     """If any question of the video is marked keep, choose only among kept ones; otherwise among
     all questions not marked drop."""
@@ -479,14 +562,34 @@ def _m3_question(q: dict, items: list[dict], W: float, decision: dict) -> dict:
             "format": "open", "qtype": "; ".join(q["type"]), "m3_types": list(q["type"]),
             "ask_time": mmss(ask), "ask_s": ask, "ask_item": items[step - 1]["item_id"],
             "evidence_scope": [it["item_id"] for it in items[:step]],    # evidence lies somewhere before the ask time
-            "evidence_source": ev, "reasoning_zh": q.get("reasoning"), "block": "A",
+            "evidence_source": ev, "reasoning_zh": q.get("reasoning"), "block": "A", "set": "m3",
             "answerability": ["answerable" if k >= step else "not_yet" for k in range(1, N + 1)]}
 
 
+def _gen_question(vid: str, r: dict, items: list[dict], W: float) -> dict:
+    """A generated question. Its gold is visible in the keyframes of `evidence_items`; evidence age =
+    ask time - evidence_time (the keyframe of the oldest item the answer still needs)."""
+    ask = hms_seconds(r["ask_time"])
+    N = len(items)
+    step = min(_window_index(ask, W) + 1, N)
+    scope = [it["item_id"] for it in items[:step]]
+    if not set(r["evidence_items"]) <= set(scope):
+        raise ValueError(f"{vid} {r['gen_id']}: evidence_items {r['evidence_items']} not all before the ask item {scope[-1]}")
+    unans = r["type"] == "unanswerable"
+    return {"qa_id": f"{vid}_{r['gen_id']}", "question": f"(Asked at {mmss(ask)} of the video) {r['question']}",
+            "original": r["question"], "gold": r["gold"], "accepted_answers": [r["gold"]], "options": None,
+            "format": "open", "qtype": r["type"], "m3_types": [], "ask_time": mmss(ask), "ask_s": ask,
+            "ask_item": scope[-1], "evidence_scope": scope, "evidence_items": r["evidence_items"],
+            "evidence_time": r.get("evidence_time") or None, "evidence_age_min": _gen_age(r),
+            "evidence_source": "neither" if unans else "frames", "block": "A", "set": "generated",
+            "answerability": ["unanswerable"] * N if unans
+                             else ["answerable" if k >= step else "not_yet" for k in range(1, N + 1)]}
+
+
 def _make_m3_stream(vid: str, chosen: list[dict], dialogue: list[dict], video: Path, cfg: dict,
-                    decisions: dict, seed, grab=None) -> dict:
+                    decisions: dict, seed, grab=None, generated: list[dict] = ()) -> dict:
     W = float(cfg["window_s"])
-    t_end = max(ask_seconds(q) for q in chosen)
+    t_end = max([ask_seconds(q) for q in chosen] + [hms_seconds(r["ask_time"]) for r in generated])
     wins = _windows(t_end, W)
     mids = [round((lo + hi) / 2, 1) for lo, hi in wins]
     kf = ensure_keyframes(video, mids, m3_root() / "frames" / vid, cfg["keyframe_max_side"],
@@ -506,6 +609,8 @@ def _make_m3_stream(vid: str, chosen: list[dict], dialogue: list[dict], video: P
                       "provenance": {"dataset": "M3-Bench-Robot", "video": vid, "window": [lo, hi],
                                      "keyframe_t": mid}})
     questions = [_m3_question(q, items, W, decisions.get(q["question_id"], {})) for q in chosen]
+    questions = sorted(questions + [_gen_question(vid, r, items, W) for r in generated],
+                       key=lambda q: (q["ask_s"], q["set"] != "m3", q["qa_id"]))
     stream = {"stream_id": f"m3r-{vid}", "dataset": "m3bench", "split": f"w{int(W)}", "video": vid,
               "modality": "frames+dialogue", "window_s": W, "t_end": t_end, "n_steps": len(items),
               "boundary_step": None, "block_size": len(items), "items": items,
@@ -531,9 +636,12 @@ def check_m3_stream(s: dict) -> None:
     for it in s["items"]:
         assert len(it["frames"]) == 1 and it["t"] <= it["frames"][0]["t"] <= it["t_end"]
         assert all(it["t"] <= l["t"] <= it["t_end"] for l in it["dialogue"])
+    assert len({q["qa_id"] for q in s["questions"]}) == len(s["questions"]), "duplicate qa_id"
     for q in s["questions"]:
-        assert q["ask_s"] <= s["t_end"] and q["answerability"][-1] == "answerable", q["qa_id"]
+        ok = {"answerable"} if q.get("qtype") != "unanswerable" else {"unanswerable"}
+        assert q["ask_s"] <= s["t_end"] and q["answerability"][-1] in ok, q["qa_id"]
         assert q["evidence_scope"] == ids[:len(q["evidence_scope"])] and q["ask_item"] == q["evidence_scope"][-1]
+        assert set(q.get("evidence_items") or []) <= set(q["evidence_scope"]), q["qa_id"]
 
 
 def _curation_rows(vid: str, qas: list[dict], chosen: list[dict], dialogue: list[dict], video: Path,
@@ -637,14 +745,19 @@ def build_m3bench(videos: list[str] | None = None, window_s: float | None = None
         dialogue = read_dialogue(srt) if srt.exists() else []
         if not dialogue:
             print(f"[m3bench] warning: no subtitles for {vid} ({srt})")
-        chosen = choose_m3_questions(qas, decisions, n, f"{cfg_all['seed']}-m3r-{vid}")
-        if len(chosen) < n:
-            print(f"[m3bench] warning: {vid}: only {len(chosen)} questions available (wanted {n})")
-        if not chosen:
+        kept = [q for q in qas if (decisions.get(q["question_id"], {}).get("keep") or "").strip().lower() in _KEEP]
+        # all kept originals (no cap); an uncurated video falls back to a seeded stratified pick of n
+        chosen = (sorted(kept, key=lambda q: (ask_seconds(q), q["question_id"])) if kept
+                  else choose_m3_questions(qas, decisions, n, f"{cfg_all['seed']}-m3r-{vid}"))
+        gen = choose_generated(read_generated(m3_generated_path(curation) / f"{vid}.csv", float(cfg["window_s"])), n - len(chosen))
+        if len(chosen) + len(gen) < n:
+            print(f"[m3bench] warning: {vid}: only {len(chosen)} original + {len(gen)} generated questions "
+                  f"(wanted {n})")
+        if not chosen and not gen:
             continue
         video = raw / "videos" / "robot" / f"{vid}.mp4"
         try:
-            s = _make_m3_stream(vid, chosen, dialogue, video, cfg, decisions, cfg_all["seed"], grab)
+            s = _make_m3_stream(vid, chosen, dialogue, video, cfg, decisions, cfg_all["seed"], grab, gen)
             rows += _curation_rows(vid, qas, chosen, dialogue, video, cfg, decisions, grab)
         except FileNotFoundError as e:
             print(f"[m3bench] skipping {vid}: {e}")

@@ -26,10 +26,11 @@ OUTCOME = {
     "wrong_answer_evidence_missing": "wrong answer; memory had no note about the photo",
     "unnecessary_abstention": "abstained although memory had a note about the photo",
     "abstained_evidence_missing": "abstained; memory had no note about the photo",
-    "correct_abstention": "correctly abstained (photo not yet received)",
+    "correct_abstention": "correctly abstained (evidence not received yet, or an unanswerable control)",
     "wrong_answer": "wrong answer",                     # datasets without an evidence judge (M3-Bench)
     "abstained": "abstained (NOT_ENOUGH_EVIDENCE)",
     "premature_answer": "answered before the photo was received",
+    "answered_unanswerable": "answered an unanswerable control question (should abstain)",
 }
 
 
@@ -161,6 +162,29 @@ def write_stream_eval_md(run_dir: Path, seg: dict, snap: dict, answers: list[dic
 
 
 # ----------------------------------------------------------------------------- M3-Bench (no evidence judge)
+def _ev_items(q: dict) -> str:
+    if q.get("set") != "generated":
+        return "—"
+    if not q.get("evidence_items"):
+        return "none (unanswerable control)"
+    return f"{', '.join(q['evidence_items'])} ({q.get('evidence_age_min')} min)"
+
+
+def _breakdown_md(sc: dict) -> list[str]:
+    L = []
+    for key, title in (("by_set", "question set"), ("by_evidence_source", "evidence source")):
+        b = sc.get(key) or {}
+        if not b:
+            continue
+        L += [f"**Score by {title}:**", "", "| value | questions | mean score | correct | abstained | evidence in memory |",
+              "|---|---|---|---|---|---|"]
+        for k, v in sorted(b.items()):
+            ret = f"{v['retained']}/{v['retention_n']}" if v.get("retention_n") else "not measured"
+            L.append(f"| {k} | {v['n']} | {v['mean']} | {v['correct']} | {v['abstained']} | {ret} |")
+        L.append("")
+    return L
+
+
 def _write_streams_md_m3(arch_dir: Path, streams: list[dict], setup: dict) -> Path:
     md_path = arch_dir / "evaluation_streams.md"
     nq = sum(len(s["questions"]) for s in streams)
@@ -185,11 +209,12 @@ def _write_streams_md_m3(arch_dir: Path, streams: list[dict], setup: dict) -> Pa
             L.append(f"| {it['step']} | {it['item_id']}{mark} | {it['time_str']} | "
                      f"{_img(it['frames'][0]['path'], arch_dir, 160)} | {len(it.get('dialogue') or [])} |")
         L += ["", "**Questions:**", "",
-              "| asked at | item | types | question | gold answer | evidence source (curation) |",
-              "|---|---|---|---|---|---|"]
+              "| asked at | item | set | types | question | gold answer | evidence source | evidence items (age) |",
+              "|---|---|---|---|---|---|---|---|"]
         for q in s["questions"]:
-            L.append(f"| {q['ask_time']} | {q['ask_item']} | {_cell(q['qtype'])} | {_cell(q['original'])} | "
-                     f"{_cell(q['gold'])} | {q.get('evidence_source') or '—'} |")
+            L.append(f"| {q['ask_time']} | {q['ask_item']} | {q.get('set', 'm3')} | {_cell(q['qtype'])} | "
+                     f"{_cell(q['original'])} | {_cell(q['gold'])} | {q.get('evidence_source') or '—'} | "
+                     f"{_ev_items(q)} |")
     md_path.write_text("\n".join(L) + "\n", encoding="utf-8")
     return md_path
 
@@ -207,7 +232,7 @@ def _write_stream_eval_md_m3(run_dir: Path, seg: dict, snaps: list[dict], answer
          f"answered from the memory after step(s) {', '.join(map(str, steps))}", "",
          f"**Stream score: {sc['esqa_mean']}** · {sc['correct_count']} correct with a valid citation · "
          f"abstained on {sc['abstained']} · scored on answer correctness + citation validity (no evidence judge)", "",
-         "## 1. Memory available to the answering agent", ""]
+         *_breakdown_md(sc), "## 1. Memory available to the answering agent", ""]
     for st in steps:
         snap = snap_at[st]
         asked = [qs[a["qa_id"]]["ask_time"] for a in answers if a["step"] == st]
@@ -221,13 +246,14 @@ def _write_stream_eval_md_m3(run_dir: Path, seg: dict, snaps: list[dict], answer
             L.append("| — | — | (memory is empty) |")
         L.append("")
     L += ["## 2. Questions, answers and evaluation", "",
-          "| # | asked at | question | gold answer | agent's answer | cited lines | outcome | score |",
-          "|---|---|---|---|---|---|---|---|"]
+          "| # | asked at | set | question | gold answer | agent's answer | cited lines | outcome | score |",
+          "|---|---|---|---|---|---|---|---|---|"]
     for i, (a, r) in enumerate(zip(answers, rows), 1):
         q = qs[a["qa_id"]]
         given = "NOT_ENOUGH_EVIDENCE" if a["abstained"] else answer_text_of(q, a["pred"])
-        L.append(f"| {i} | {q['ask_time']} ({q['ask_item']}) | {_cell(q['original'])} | {_cell(q['gold'])} | "
-                 f"{_cell(given)} | {', '.join(a['cited_lines']) or '—'} | `{r['category']}` | {r['score']} |")
+        L.append(f"| {i} | {q['ask_time']} ({q['ask_item']}) | {q.get('set', 'm3')} | {_cell(q['original'])} | "
+                 f"{_cell(q['gold'])} | {_cell(given)} | {', '.join(a['cited_lines']) or '—'} | `{r['category']}` | "
+                 f"{r['score']} |")
     for i, (a, r) in enumerate(zip(answers, rows), 1):
         q = qs[a["qa_id"]]
         lines = {l["id"]: l for l in snap_at[a["step"]]["lines"]}
@@ -235,7 +261,9 @@ def _write_stream_eval_md_m3(run_dir: Path, seg: dict, snaps: list[dict], answer
         given = "NOT_ENOUGH_EVIDENCE" if a["abstained"] else answer_text_of(q, a["pred"])
         L += ["", f"### Question {i}: asked at {q['ask_time']} (during {q['ask_item']}, {it['time_str']})", "",
               f"{_img(it['frames'][0]['path'], run_dir, 220)}", "", f"**Question:** {q['question']}", "",
-              f"- **Types:** {q['qtype']} · **evidence source (curation):** {q.get('evidence_source') or '—'}",
+              f"- **Set:** {q.get('set', 'm3')} · **types:** {q['qtype']} · **evidence source:** "
+              f"{q.get('evidence_source') or '—'} · **evidence items (age):** {_ev_items(q)}"
+              + ("" if r.get("retained") is None else f" · **evidence in memory:** {'yes' if r['retained'] else 'no'}"),
               f"- **Gold answer:** {q['gold']}",
               f"- **Agent's answer:** {given}  (raw: `{_cell(a['answer_raw'])}`)",
               f"- **Cited memory lines:** {', '.join(a['cited_lines']) or 'none'}"]

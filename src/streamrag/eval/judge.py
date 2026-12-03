@@ -170,11 +170,16 @@ def evaluate(stream: dict, snaps: list[dict], answers: list[dict], ev: Evaluator
         delivered = {it["item_id"] for it in stream["items"] if it["step"] <= t}
         mem_src = {s for l in snap["lines"] for s in l["sources"]}
         retained = any(s in mem_src for s in scope) if judged else None
+        if not judged and q.get("evidence_items"):          # generated M3 questions: exact evidence items known
+            retained = any(s in mem_src for s in q["evidence_items"])
         r = {"step": t, "qa_id": q["qa_id"], "label": a["label"], "abstained": a["abstained"],
              "pred": a["pred"], "cited_items": a["cited_items"], "retained": retained}
         if a["label"] == "not_yet":
             r.update(score=1.0 if a["abstained"] else 0.0,
                      category="correct_abstention" if a["abstained"] else "premature_answer")
+        elif a["label"] == "unanswerable":                  # control question: abstaining is the right answer
+            r.update(score=1.0 if a["abstained"] else 0.0,
+                     category="correct_abstention" if a["abstained"] else "answered_unanswerable")
         elif a["abstained"]:
             r.update(score=0.0, category="abstained" if not judged else
                      "unnecessary_abstention" if retained else "abstained_evidence_missing")
@@ -215,15 +220,40 @@ def evaluate(stream: dict, snaps: list[dict], answers: list[dict], ev: Evaluator
     return rows
 
 
+def _breakdown(stream: dict, rows: list[dict], field: str) -> dict:
+    """Per value of a question field (set / evidence_source): n, sums of score, correct, abstained,
+    and retention counts (summed so streams can be combined; `mean` = score / n)."""
+    qs = {q["qa_id"]: q for q in stream["questions"]}
+    out: dict[str, dict] = {}
+    for r in rows:
+        b = out.setdefault(str(qs[r["qa_id"]].get(field) or "-"),
+                           {"n": 0, "score": 0.0, "correct": 0, "abstained": 0, "retained": 0, "retention_n": 0})
+        b["n"] += 1
+        b["score"] += r["score"]
+        b["correct"] += int(r["score"] == 1)
+        b["abstained"] += int(r["abstained"])
+        if r["retained"] is not None:
+            b["retention_n"] += 1
+            b["retained"] += int(r["retained"])
+    for b in out.values():
+        b["score"] = round(b["score"], 4)
+        b["mean"] = round(b["score"] / b["n"], 4)
+    return out
+
+
 def summarize(stream: dict, rows: list[dict], mem_logs: list[dict], snaps: list[dict]) -> dict:
-    """Scores for one evidence stream evaluated at its end."""
+    """Scores for one evidence stream evaluated at its end. M3-Bench: retention_final covers only the
+    questions with known evidence items (the generated set); by_set / by_evidence_source split the scores."""
     mean = lambda xs: round(sum(xs) / len(xs), 4) if xs else None
     return {
+        "by_set": _breakdown(stream, rows, "set"),
+        "by_evidence_source": _breakdown(stream, rows, "evidence_source"),
         "esqa_mean": mean([r["score"] for r in rows]),
         "answered_correct": mean([float(r.get("correctness", 0) == 1) for r in rows]),
         "abstained": mean([float(r["abstained"]) for r in rows]),
         "correct_count": f"{sum(r['score'] == 1 for r in rows)}/{len(rows)}",
         "retention_final": mean([float(r["retained"]) for r in rows if r["retained"] is not None]),
+        "retention_n": sum(r["retained"] is not None for r in rows),
         "categories": dict(collections.Counter(r["category"] for r in rows)),
         "budget_fallbacks": sum(1 for l in mem_logs if l.get("fallback")),
         "final_memory_tokens": snaps[-1]["tokens"],
@@ -234,6 +264,19 @@ def summarize(stream: dict, rows: list[dict], mem_logs: list[dict], snaps: list[
     }
 
 
+def _merge_breakdowns(parts: list[dict]) -> dict:
+    out: dict[str, dict] = {}
+    for part in parts:
+        for k, b in part.items():
+            o = out.setdefault(k, {"n": 0, "score": 0.0, "correct": 0, "abstained": 0, "retained": 0, "retention_n": 0})
+            for f in o:
+                o[f] += b.get(f, 0)
+    for o in out.values():
+        o["score"] = round(o["score"], 4)
+        o["mean"] = round(o["score"] / o["n"], 4) if o["n"] else None
+    return out
+
+
 def combine(per_stream: dict[str, dict]) -> dict:
     """Node score = mean of the per-stream scores."""
     vals = [s["esqa_mean"] for s in per_stream.values() if s["esqa_mean"] is not None]
@@ -242,11 +285,14 @@ def combine(per_stream: dict[str, dict]) -> dict:
         cats.update(s["categories"])
     n_q = sum(s["n_questions"] for s in per_stream.values())
     n_right = sum(int(s["correct_count"].split("/")[0]) for s in per_stream.values())
-    ret = [s for s in per_stream.values() if s["retention_final"] is not None]     # None: not measured (M3-Bench)
+    ret = [s for s in per_stream.values() if s["retention_final"] is not None]     # None: not measured
+    rn = lambda s: s.get("retention_n", s["n_questions"])     # M3: only generated questions are measured
     return {"esqa_mean": round(sum(vals) / len(vals), 4) if vals else None,
             "correct_count": f"{n_right}/{n_q}",
-            "retention_final": round(sum(s["retention_final"] * s["n_questions"] for s in ret)
-                                     / sum(s["n_questions"] for s in ret), 4) if ret else None,
+            "retention_final": round(sum(s["retention_final"] * rn(s) for s in ret)
+                                     / sum(rn(s) for s in ret), 4) if ret else None,
+            "by_set": _merge_breakdowns([s.get("by_set", {}) for s in per_stream.values()]),
+            "by_evidence_source": _merge_breakdowns([s.get("by_evidence_source", {}) for s in per_stream.values()]),
             "abstained": round(sum(s["abstained"] * s["n_questions"] for s in per_stream.values()) / n_q, 4),
             "budget_fallbacks": sum(s["budget_fallbacks"] for s in per_stream.values()),
             "evaluator_errors": sum(s.get("evaluator_errors", 0) for s in per_stream.values()),
