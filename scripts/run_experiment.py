@@ -41,7 +41,8 @@ from streamrag.quiet import quiet
 quiet()                                   # silence library logging before any model code is imported
 
 from streamrag.config import CONFIG_DIR, OUTPUT_DIR, load_yaml  # noqa: E402
-from streamrag.data.streams import list_streams, load_stream, segment_stream, select_streams, stream_dir  # noqa: E402
+from streamrag.data.streams import (MODALITIES, list_streams, load_stream, segment_stream,  # noqa: E402
+                                    select_streams, stream_dir)
 from streamrag.eval.judge import (EVALUATOR_VERSION, Evaluator, answer_text_of, build_meta_log,  # noqa: E402
                                   combine, evaluate, summarize)
 from streamrag.memory.agent import run_memory_pass  # noqa: E402
@@ -98,13 +99,16 @@ def prompt_versions(profile: str, dataset: str) -> dict:
     pf = profile_files(profile, dataset)
     files = [pf["memory_frame"], pf["harness_frame"], pf["strategy_frame"],
              "answering/prompt.txt", "judge/answer.txt", "judge/evidence.txt"]
+    if (CONFIG_DIR / "judge" / f"answer_{dataset}.txt").exists():    # dataset-specific judge prompt (M3-Bench)
+        files.append(f"judge/answer_{dataset}.txt")
     return {f: text_id(read_cfg(f)) for f in files}
 
 
 def eval_streams(node: Node) -> list[dict]:
     if node.eval_streams:                               # experiment-config archives: fixed list of stream ids
         d = stream_dir(node.dataset, node.eval_stream)
-        return [load_stream(d / f"{sid}.json") for sid in node.eval_streams]
+        modality = (node.models.get("experiment") or {}).get("modality")    # M3-Bench: frames | frames+dialogue
+        return [load_stream(d / f"{sid}.json", modality) for sid in node.eval_streams]
     for p in list_streams(node.dataset, "dev"):         # older archives: one base stream, split into segments
         s = load_stream(p)
         if s["stream_id"] == node.eval_stream:
@@ -147,11 +151,11 @@ def resolve_streams(setup: dict, progress: Progress) -> None:
 # ----------------------------------------------------------------------------- steps
 def create_root(arch: Archive, setup: dict, roles: dict, progress: Progress) -> Node:
     resolve_streams(setup, progress)
-    pool = f"len{setup['stream_length']}"
-    pool_streams = [load_stream(p) for p in list_streams(setup["dataset"], pool)]
+    pool = setup.get("pool") or f"len{setup['stream_length']}"     # M3-Bench: pool w<window seconds>
+    pool_streams = [load_stream(p, setup.get("modality")) for p in list_streams(setup["dataset"], pool)]
     if not pool_streams:
-        raise SystemExit(f"no {pool} streams; run: python scripts/build_streams.py {setup['dataset']} "
-                         f"--length {setup['stream_length']}")
+        raise SystemExit(f"no {pool} streams; run: python scripts/build_streams.py {setup['dataset']}"
+                         + ("" if setup.get("pool") else f" --length {setup['stream_length']}"))
     if setup["excluded_streams"]:
         n0 = len(pool_streams)
         pool_streams = [s for s in pool_streams if s["stream_id"] not in set(setup["excluded_streams"])]
@@ -174,8 +178,9 @@ def create_root(arch: Archive, setup: dict, roles: dict, progress: Progress) -> 
     progress.node = 0
     progress(f"created root node 0 from the {setup['profile']} seeds | memory agent {roles['memory_agent']} | "
              f"experiment {setup['experiment']}: "
-             f"{len(chosen)} streams of {setup['stream_length']} photos "
-             f"({sum(len(c['questions']) for c in chosen)} questions), budget {setup['budget']} tokens | {md.name}")
+             + (f"{len(chosen)} streams of {setup['stream_length']} photos " if setup["stream_length"]
+                else f"{len(chosen)} streams of {', '.join(str(c['n_steps']) for c in chosen)} items ")
+             + f"({sum(len(c['questions']) for c in chosen)} questions), budget {setup['budget']} tokens | {md.name}")
     return node
 
 
@@ -282,15 +287,20 @@ def answer_and_evaluate(arch: Archive, node: Node, roles: dict, runs: list[tuple
     qwen = load_model(roles["answering_agent"])
     ev = Evaluator(load_model(roles["evaluator"]), roles["evaluator"])
     per_stream, results = {}, []
+    at_ask = (node.models.get("experiment") or {}).get("answer_at", "end") == "ask_time"
     for seg, run_dir, snaps in runs:
         progress.stream = seg["stream_id"]
-        progress(f"answer pass: {len(seg['questions'])} questions asked after the last item ({seg['items'][-1]['item_id']})")
-        answers = run_answer_pass(qwen, seg, [snaps[-1]], run_dir / "answers.json", lambda m: None)
+        if at_ask:
+            progress(f"answer pass: {len(seg['questions'])} questions, each answered from the memory at its ask time")
+            answers = run_answer_pass(qwen, seg, snaps, run_dir / "answers.json", lambda m: None, at_ask_time=True)
+        else:
+            progress(f"answer pass: {len(seg['questions'])} questions asked after the last item ({seg['items'][-1]['item_id']})")
+            answers = run_answer_pass(qwen, seg, [snaps[-1]], run_dir / "answers.json", lambda m: None)
         rows = evaluate(seg, snaps, answers, ev, run_dir / "judgments.json", progress)
         mem_logs = read_records(run_dir / "memory_log")
         sc = summarize(seg, rows, mem_logs, snaps)
         write_json(run_dir / "scores.json", sc)
-        write_stream_eval_md(run_dir, seg, snaps[-1], answers, rows, sc, node.node_id, node.budget)
+        write_stream_eval_md(run_dir, seg, snaps[-1], answers, rows, sc, node.node_id, node.budget, snaps)
         per_stream[seg["stream_id"]] = sc
         log = build_meta_log(seg, rows, snaps, mem_logs, sc, node.budget, cfg["meta_agent"]["max_failure_cases"])
         results.append((seg, rows, sc, log, snaps))
@@ -306,7 +316,7 @@ def answer_and_evaluate(arch: Archive, node: Node, roles: dict, runs: list[tuple
     progress.stream = None
     progress(f"DONE node {node.node_id}: score {scores['esqa_mean']} ("
              + ", ".join(f"{sid.rsplit('-', 1)[-1]} {s['esqa_mean']}" for sid, s in per_stream.items())
-             + f") | correct {scores['correct_count']} | evidence retained {scores['retention_final']}")
+             + f") | correct {scores['correct_count']}" + (f" | evidence retained {scores['retention_final']}" if scores['retention_final'] is not None else ""))
     return scores
 
 
@@ -319,7 +329,10 @@ def write_report(arch: Archive, node: Node, results: list[tuple]) -> None:
           f"profile `{node.models.get('profile')}` · switches {node.switches}", "",
           f"Memory agent `{node.models.get('memory_agent')}` · meta agent `{node.models.get('meta_agent')}` · "
           f"answering agent `{node.models.get('answering_agent')}` · evaluator `{node.models.get('evaluator')}`",
-          "", "Questions are asked only after the last item of each stream; the memory agent never sees them.", ""]
+          "", ("Each question is answered from the memory at its ask time"
+               if (node.models.get("experiment") or {}).get("answer_at") == "ask_time"
+               else "Questions are asked only after the last item of each stream")
+          + "; the memory agent never sees them.", ""]
     if cb.get("kind") == "meta":
         md += ["## How this node was created", "",
                f"The meta agent took parent node {node.parent_id}'s strategy, meta harness and evaluation log "
@@ -346,9 +359,11 @@ def write_report(arch: Archive, node: Node, results: list[tuple]) -> None:
         for r in rows:
             q = qs[r["qa_id"]]
             ans = "NOT_ENOUGH_EVIDENCE" if r["abstained"] else answer_text_of(q, r["pred"])
-            md.append(f"| {q['evidence_scope'][0]} | {q['original'].replace('|', '/')} | "
+            item = f"{q['ask_item']} @{q['ask_time']}" if q.get("ask_item") else q["evidence_scope"][0]
+            kept = "—" if r["retained"] is None else "yes" if r["retained"] else "no"     # None: not measured (M3)
+            md.append(f"| {item} | {q['original'].replace('|', '/')} | "
                       f"{answer_text_of(q, q['gold']).replace('|', '/')} | {str(ans).replace('|', '/')} | "
-                      f"`{r['category']}` | {'yes' if r['retained'] else 'no'} |")
+                      f"`{r['category']}` | {kept} |")
         md += ["", "Final memory:", "", "```"] + \
               [f"{l['id']} [src {', '.join(l['sources'])}] {l['text']}" for l in snaps[-1]["lines"]] + ["```"]
     md += ["", "## Evaluation log (fed to the meta agent if this node is chosen as a parent)", "", "```",
@@ -373,7 +388,7 @@ MEMORY_METHODS = ["agent", "fifo", "nli"]
 FIXED_METHODS = ("fifo", "nli")                       # code baselines (no strategy text, nothing to evolve)
 OVERRIDABLE = ["profile", "budget", "memory_strategy", "meta_harness", "parent_selection", "stream_length",
                "n_streams", "stream_selection", "selection_seed", "memory_agent", "streams_from",
-               "exclude_streams_from", "seed_strategy"]
+               "exclude_streams_from", "seed_strategy", "modality"]
 
 
 
@@ -471,6 +486,10 @@ def load_setup(a) -> dict:
         raise SystemExit(
             "Duplicate rejection requires memory_method=agent"
         )
+    if setup.get("modality") and setup["modality"] not in MODALITIES:
+        raise SystemExit(f"Invalid modality: expected one of {MODALITIES}")
+    if setup.setdefault("answer_at", "end") not in ("end", "ask_time"):
+        raise SystemExit("Invalid answer_at: expected end or ask_time")
 
     return setup
 
@@ -521,6 +540,8 @@ def main() -> None:
                    help="use exactly the evaluation streams of this archive (same dataset), e.g. run3")
     g.add_argument("--exclude-streams-from", nargs="+", metavar="ARCHIVE",
                    help="choose streams that none of these archives used, e.g. run3")
+    g.add_argument("--modality", choices=list(MODALITIES),
+                   help="M3-Bench: what the memory agent receives per item (frames drops the dialogue at load time)")
     a = ap.parse_args()
     setup = load_setup(a)
     a.memory_method = setup["memory_method"]

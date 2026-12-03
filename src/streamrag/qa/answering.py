@@ -57,13 +57,30 @@ def parse_answer(raw: str, fmt: str, line_ids: set[str]) -> dict:
             "cited_lines": cited, "cited_unknown": [c for c in cited if c not in line_ids], "parsed": bool(obj)}
 
 
-def run_answer_pass(vlm, stream: dict, snaps: list[dict], out_path: Path, progress=print) -> list[dict]:
+def ask_step(stream: dict, q: dict) -> int:
+    """Step of the item during which the question is asked (M3-Bench: `ask_item`); else the last step."""
+    steps = {it["item_id"]: it["step"] for it in stream["items"]}
+    return steps.get(q.get("ask_item"), stream["items"][-1]["step"])
+
+
+def run_answer_pass(vlm, stream: dict, snaps: list[dict], out_path: Path, progress=print,
+                    at_ask_time: bool = False) -> list[dict]:
+    """Answer the stream's questions. Default: every question from every snapshot in `snaps`.
+    at_ask_time: each question once, from the snapshot after the item that contains its ask time
+    (`snaps` must then hold the snapshot of every step)."""
     item_time = {it["item_id"]: it["time_str"] for it in stream["items"]}
     rows, cache = [], {}
-    N, nq = len(snaps), len(stream["questions"])
-    for snap in snaps:
+    if at_ask_time:
+        snap_at = {sn["step"]: sn for sn in snaps}
+        plan = [(snap_at[st], [q for q in stream["questions"] if ask_step(stream, q) == st])
+                for st in sorted({ask_step(stream, q) for q in stream["questions"]})]
+    else:
+        plan = [(snap, stream["questions"]) for snap in snaps]
+    N = len(plan)
+    for snap, questions in plan:
+        nq = len(questions)
         line_src = {l["id"]: l["sources"] for l in snap["lines"]}
-        for q in stream["questions"]:
+        for q in questions:
             prompt = build_prompt(q, snap, item_time)
             key = hashlib.sha256(prompt.encode()).hexdigest()
             if key not in cache:
