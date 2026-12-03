@@ -7,8 +7,8 @@
 #   python scripts/run_experiment.py --dataset m3bench --experiment transfer5 --archive m3_run1
 #
 # modality: frames+dialogue (as built) | frames (dialogue dropped at load time, no rebuild needed).
-# Override per run with --modality frames. Transfer from a DisasterVQA node (--transfer-from) is a
-# separate step, not implemented yet.
+# Override per run with --modality frames. Transfer a DisasterVQA node's memory strategy + meta harness
+# into the root node with --transfer-from <archive>/<node> (e.g. qwen_population/19).
 # Scoring: answer correctness + citation validity only (no evidence judge, no reference facts;
 # streamrag.eval.judge.NO_EVIDENCE_JUDGE).
 
@@ -17,6 +17,8 @@ default_experiment: transfer5
 
 defaults:
   profile: minimal_v2             # fixed Qwen memory prompt (image after NEW ITEM); Nemotron/vLLM drop the marker
+  memory_agent: qwen2-vl-7b      # same memory agent the DisasterVQA strategies were evolved with (transfer)
+  reject_duplicates: true        # reject duplicate memory lines, retry once (fix-qwen-copy)
   budget: 512
   memory_strategy: dynamic
   meta_harness: dynamic
@@ -36,15 +38,16 @@ defaults:
   exclude_streams_from: []
 
 experiments:
-  transfer5:                     # all 5 streams, frames + dialogue, Nemotron memory agent (eval.yaml roles)
+  transfer5:                     # all 5 streams, frames + dialogue, Qwen2-VL-7B memory agent
     {}
   transfer5_frames:              # same streams, frames only
     modality: frames
-  transfer5_qwen_memory:         # Qwen2-VL-7B memory agent (as DisasterVQA short5_qwen_memory)
+  transfer5_qwen_memory:         # now identical to transfer5 (Qwen is the default memory agent); kept for old commands
     memory_agent: qwen2-vl-7b
   transfer5_qwen_memory_frames:
     memory_agent: qwen2-vl-7b
     modality: frames
   transfer5_fifo:                # FIFO baseline on the same streams
     memory_method: fifo
+    reject_duplicates: false       # FIFO has no memory agent edits
     iterations: 1

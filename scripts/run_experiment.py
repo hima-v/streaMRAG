@@ -10,6 +10,9 @@ Each dataset has its own setups file, configs/experiments/<dataset>.yaml, with n
   # new archive from the minimal seeds: 3 iterations -> 3 scored nodes, each on the same 5 short streams
   python scripts/run_experiment.py --dataset disastervqa --experiment short5 --archive run3
 
+  # transfer: root node = an evolved DisasterVQA node's strategy + meta harness, scored on M3-Bench
+  python scripts/run_experiment.py --dataset m3bench --experiment transfer5 --archive m3_transfer --transfer-from qwen_population/19
+
   # continue it (settings and streams are read from the archive)
   python scripts/run_experiment.py --dataset disastervqa --archive run3 --iterations 5
 
@@ -131,6 +134,36 @@ def archive_streams(dataset: str, name: str) -> tuple[list[str], int]:
     return list(root["eval_streams"]), root["stream_length"]
 
 
+def resolve_transfer(spec: str) -> dict:
+    """--transfer-from: '<archive>/<node>' (archive name unique across datasets) or '<dataset>/<archive>/<node>'.
+    Returns the source node's memory strategy and meta harness (exact texts) and where they came from."""
+    parts = [p for p in str(spec).strip().strip("/").split("/") if p]
+    if len(parts) not in (2, 3) or not parts[-1].isdigit():
+        raise SystemExit(f"--transfer-from expects <archive>/<node> or <dataset>/<archive>/<node>, not '{spec}'")
+    node_id, base = int(parts[-1]), OUTPUT_DIR / "archive"
+    has = lambda d: (d / "archive.json").exists() or (d / "archive.jsonl").exists()
+    dirs = [base / parts[0] / parts[1]] if len(parts) == 3 else sorted(base.glob(f"*/{parts[0]}"))
+    dirs = [d for d in dirs if d.is_dir() and has(d)]
+    if not dirs:
+        raise SystemExit(f"--transfer-from: archive '{'/'.join(parts[:-1])}' not found under {base}")
+    if len(dirs) > 1:
+        raise SystemExit(f"--transfer-from: archive '{parts[0]}' exists for several datasets "
+                         f"({', '.join(d.parent.name for d in dirs)}); use <dataset>/<archive>/<node>")
+    d = dirs[0]
+    src = Archive(d.parent.name, d.name)
+    if node_id not in src.nodes:
+        raise SystemExit(f"--transfer-from: archive {d.parent.name}/{d.name} has no node {node_id} "
+                         f"(nodes {sorted(src.nodes)})")
+    n = src.nodes[node_id]
+    nd = d / f"node_{node_id:04d}"
+    if not (nd / "strategy.md").exists() or not (nd / "meta_harness.md").exists():
+        raise SystemExit(f"--transfer-from: {nd} lacks strategy.md or meta_harness.md")
+    return {"from": f"{d.parent.name}/{d.name}/{node_id}", "strategy": src.strategy(node_id),
+            "harness": src.harness(node_id), "source_strategy_id": n.strategy_id,
+            "source_harness_id": n.harness_id, "source_score": (n.scores or {}).get("esqa_mean"),
+            "source_memory_agent": n.models.get("memory_agent"), "source_profile": n.models.get("profile")}
+
+
 def resolve_streams(setup: dict, progress: Progress) -> None:
     """Apply streams_from / exclude_streams_from (new archives only) to the setup, in place."""
     if setup.get("streams_from"):
@@ -166,17 +199,28 @@ def create_root(arch: Archive, setup: dict, roles: dict, progress: Progress) -> 
     chosen = select_streams(pool_streams, setup["n_streams"], setup["stream_selection"],
                             setup["selection_seed"], setup.get("streams"))
     pf = seed_files(setup)
-    S, H = read_cfg(pf["seed_strategy"]), read_cfg(pf["seed_harness"])
+    if setup.get("transfer_from"):                      # root = another archive's node (strategy + meta harness)
+        t = resolve_transfer(setup["transfer_from"])
+        S, H = t["strategy"], t["harness"]
+        created = {"kind": "transfer", **{k: v for k, v in t.items() if k not in ("strategy", "harness")}}
+        origin = f"node {t['from']} (score {t['source_score']})"
+        if t["source_memory_agent"] and t["source_memory_agent"] != roles["memory_agent"]:
+            progress(f"warning: node {t['from']} was evolved with memory agent {t['source_memory_agent']}, "
+                     f"this archive uses {roles['memory_agent']}")
+    else:
+        S, H = read_cfg(pf["seed_strategy"]), read_cfg(pf["seed_harness"])
+        created = {"kind": "seed", "strategy": f"configs/{pf['seed_strategy']}", "harness": f"configs/{pf['seed_harness']}"}
+        origin = f"the {setup['profile']} seeds"
     node = Node(0, None, setup["dataset"], pool, setup["budget"], text_id(S), text_id(H),
                 {"memory_strategy": setup["memory_strategy"], "meta_harness": setup["meta_harness"]},
-                {"kind": "seed", "strategy": f"configs/{pf['seed_strategy']}", "harness": f"configs/{pf['seed_harness']}"},
+                created,
                 models={**roles, "profile": setup["profile"], "prompts": prompt_versions(setup["profile"], setup["dataset"]),
                         "experiment": setup},
                 stream_length=setup["stream_length"], eval_streams=[c["stream_id"] for c in chosen])
     arch.save(node, S, H)
     md = write_streams_md(arch.dir, chosen, setup)
     progress.node = 0
-    progress(f"created root node 0 from the {setup['profile']} seeds | memory agent {roles['memory_agent']} | "
+    progress(f"created root node 0 from {origin} | memory agent {roles['memory_agent']} | "
              f"experiment {setup['experiment']}: "
              + (f"{len(chosen)} streams of {setup['stream_length']} photos " if setup["stream_length"]
                 else f"{len(chosen)} streams of {', '.join(str(c['n_steps']) for c in chosen)} items ")
@@ -341,6 +385,9 @@ def write_report(arch: Archive, node: Node, results: list[tuple]) -> None:
                f"- Harness rationale: {cb.get('harness_rationale') or '(none given)'}",
                f"- Strategy rationale: {cb.get('strategy_rationale') or '(none given)'}",
                *[f"- Change: {c}" for c in (cb.get("changes") or [])], ""]
+    elif cb.get("kind") == "transfer":
+        md += [f"Root node transferred from node `{cb.get('from')}` (score there {cb.get('source_score')}, memory "
+               f"agent {cb.get('source_memory_agent')}): its memory strategy and meta harness, unchanged.", ""]
     else:
         md += [f"Root node: seed strategy `{cb.get('strategy')}`, seed meta harness `{cb.get('harness')}`.", ""]
     md += [f"## Memory strategy (`{node.strategy_id}`)", "", "```", arch.strategy(node.node_id).strip(), "```", "",
@@ -388,7 +435,7 @@ MEMORY_METHODS = ["agent", "fifo", "nli"]
 FIXED_METHODS = ("fifo", "nli")                       # code baselines (no strategy text, nothing to evolve)
 OVERRIDABLE = ["profile", "budget", "memory_strategy", "meta_harness", "parent_selection", "stream_length",
                "n_streams", "stream_selection", "selection_seed", "memory_agent", "streams_from",
-               "exclude_streams_from", "seed_strategy", "modality"]
+               "exclude_streams_from", "seed_strategy", "modality", "transfer_from"]
 
 
 
@@ -486,6 +533,11 @@ def load_setup(a) -> dict:
         raise SystemExit(
             "Duplicate rejection requires memory_method=agent"
         )
+    if setup.get("transfer_from"):
+        if setup.get("seed_strategy"):
+            raise SystemExit("use either transfer_from or seed_strategy, not both")
+        if setup["memory_method"] in FIXED_METHODS:
+            raise SystemExit(f"transfer_from needs memory_method=agent (a {setup['memory_method']} baseline has no strategy)")
     if setup.get("modality") and setup["modality"] not in MODALITIES:
         raise SystemExit(f"Invalid modality: expected one of {MODALITIES}")
     if setup.setdefault("answer_at", "end") not in ("end", "ask_time"):
@@ -527,6 +579,9 @@ def main() -> None:
 
     g.add_argument("--seed-strategy", metavar="PATH",
                    help="root strategy file under configs/, e.g. strategies/seeds/nli_prompt.md")
+    g.add_argument("--transfer-from", metavar="ARCHIVE/NODE",
+                   help="new archive only: root node = this node's memory strategy + meta harness, e.g. "
+                        "qwen_population/19 or disastervqa/qwen_population/19")
     g.add_argument("--budget", type=int)
     g.add_argument("--memory-strategy", choices=["fixed", "dynamic"])
     g.add_argument("--meta-harness", choices=["fixed", "dynamic"])
@@ -597,8 +652,9 @@ def main() -> None:
                              f"mixing versions would make parent selection compare inconsistent scores. Rescore "
                              f"first: python scripts/rescore_archive.py --dataset {a.dataset} --archive {a.archive}")
         r = arch.nodes[0]
-        if a.streams_from or a.exclude_streams_from or a.memory_agent:
-            progress("note: --streams-from / --exclude-streams-from / --memory-agent only apply to a new archive; ignored")
+        if a.streams_from or a.exclude_streams_from or a.memory_agent or a.transfer_from:
+            progress("note: --streams-from / --exclude-streams-from / --memory-agent / --transfer-from only apply "
+                     "to a new archive; ignored")
         stored = r.models.get("experiment") or {}
         parent_sel = a.parent_selection or stored.get("parent_selection", "best")
         progress(f"continuing archive with {len(arch.nodes)} nodes (experiment {stored.get('experiment', '?')}, "
