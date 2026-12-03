@@ -1,0 +1,374 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A flooded area with multiple campers submerged in water. The water is brown and the campers are white. The scene is surrounded by trees and vegetation. There is a guardrail in the foreground.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A flooded area with multiple campers submerged in water. The water is brown and the campers are white. The scene is surrounded by trees and vegetation. There is a guardrail in the foreground.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 67,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 67,
+    "n_lines": 1,
+    "secs": 2.27
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A flooded street with multiple vehicles submerged in water. The water is brown and the street is surrounded by buildings and shops. There is a minivan with a yellow stripe on the side parked on the right side of the street.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A flooded street with multiple vehicles submerged in water. The water is brown and the street is surrounded by buildings and shops. There is a minivan with a yellow stripe on the side parked on the right side of the street.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 139,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 139,
+    "n_lines": 2,
+    "secs": 2.42
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A flooded area with multiple campers submerged in water. The water is brown and the campers are white. The scene is surrounded by trees and vegetation. There is a guardrail in the foreground.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A flooded area with multiple campers submerged in water. The water is brown and the campers are white. The scene is surrounded by trees and vegetation. There is a guardrail in the foreground.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A flooded area with multiple campers submerged in water. The water is brown and the campers are white. The scene is surrounded by trees and vegetation. There is a guardrail in the foreground."
+        ],
+        "tokens_after": 139,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A flooded area with multiple campers submerged in water. The water is brown and the campers are white. The scene is surrounded by trees and vegetation. There is a guardrail in the foreground.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A flooded area with multiple campers submerged in water. The water is brown and the campers are white. The scene is surrounded by trees and vegetation. There is a guardrail in the foreground.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A flooded area with multiple campers submerged in water. The water is brown and the campers are white. The scene is surrounded by trees and vegetation. There is a guardrail in the foreground."
+        ],
+        "tokens_after": 139,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 139,
+    "n_lines": 2,
+    "secs": 4.28
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A flooded street with multiple people walking through the water. The water is brown and the street is surrounded by buildings and shops. There is a minivan with a yellow stripe on the side parked on the right side of the street.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A flooded street with multiple people walking through the water. The water is brown and the street is surrounded by buildings and shops. There is a minivan with a yellow stripe on the side parked on the right side of the street.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 212,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 212,
+    "n_lines": 3,
+    "secs": 2.34
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A man is swimming in brown water, holding onto a rope. He is wearing a white shirt and has dark hair. There is a boat with spikes in the water behind him. The scene is likely a flooded area with a body of water.\"}, {\"text\": \"A man is swimming in brown water, holding onto a rope. He is wearing a white shirt and has dark hair. There is a boat with spikes in the water behind him. The scene is likely a flooded area with a body of water.\"}, {\"text\": \"A man is swimming in brown water, holding onto a rope. He is wearing a white shirt and has dark hair. There is a boat with spikes in the water behind him. The scene is likely a flooded area with a body of water.\"}, {\"text\": \"A man is swimming in brown water, holding onto a rope. He is wearing a white shirt and has dark hair. There is a boat with spikes in the water behind him. The scene is likely a flooded area with a body of water.\"}, {\"text\": \"A man is swimming in brown water, holding onto a rope. He is wearing a white shirt and has dark hair. There is a boat with spikes in the water behind him. The scene is likely a flooded area with a body of water.\"}, {\"text\": \"A man is swimming in brown water, holding onto a rope. He is wearing a white shirt and has dark hair. There is a boat with spikes in the water behind him. The scene is likely a flooded area with a body of water.\"}, {\"text\": \"A man is swimming in brown water, holding onto a rope. He is wearing a white shirt and has dark hair. There is a boat with spikes in the water behind him. The scene is likely a flooded area with a body of water.\"}, {\"text\": \"A man is swimming in brown water, holding onto a rope. He is"
+        ],
+        "valid_json": true,
+        "edits": {
+          "text": "A man is swimming in brown water, holding onto a rope. He is wearing a white shirt and has dark hair. There is a boat with spikes in the water behind him. The scene is likely a flooded area with a body of water."
+        },
+        "problems": [],
+        "tokens_after": 212,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 212,
+    "n_lines": 3,
+    "secs": 11.35
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A flooded street with multiple people walking through the water. The water is brown and the street is surrounded by buildings and shops. There is a minivan with a yellow stripe on the side parked on the right side of the street.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A flooded street with multiple people walking through the water. The water is brown and the street is surrounded by buildings and shops. There is a minivan with a yellow stripe on the side parked on the right side of the street.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A flooded street with multiple people walking through the water. The water is brown and the street is surrounded by buildings and shops. There is a minivan with a yellow stripe on the side parked on the right side of the street."
+        ],
+        "tokens_after": 212,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A flooded street with multiple people walking through the water. The water is brown and the street is surrounded by buildings and shops. There is a minivan with a yellow stripe on the side parked on the right side of the street.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A flooded street with multiple people walking through the water. The water is brown and the street is surrounded by buildings and shops. There is a minivan with a yellow stripe on the side parked on the right side of the street.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A flooded street with multiple people walking through the water. The water is brown and the street is surrounded by buildings and shops. There is a minivan with a yellow stripe on the side parked on the right side of the street."
+        ],
+        "tokens_after": 212,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 212,
+    "n_lines": 3,
+    "secs": 4.4
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A group of people, including soldiers, are rescuing civilians in a flooded area. The water is brown and the scene is surrounded by trees and vegetation. There is a boat with a green cover and a group of people in it. The soldiers are wearing life jackets and carrying equipment. The text mentions 'soldiers' and 'rescue' but no readable text is provided.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A group of people, including soldiers, are rescuing civilians in a flooded area. The water is brown and the scene is surrounded by trees and vegetation. There is a boat with a green cover and a group of people in it. The soldiers are wearing life jackets and carrying equipment. The text mentions 'soldiers' and 'rescue' but no readable text is provided.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 317,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 317,
+    "n_lines": 4,
+    "secs": 2.89
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A flooded train station with multiple train carriages submerged in water. The water is brown and the station is surrounded by trees and vegetation. There is a train with a blue and white roof parked on the right side of the station.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A flooded train station with multiple train carriages submerged in water. The water is brown and the station is surrounded by trees and vegetation. There is a train with a blue and white roof parked on the right side of the station.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 390,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 390,
+    "n_lines": 5,
+    "secs": 2.53
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A group of people, including adults and children, are walking through a flooded area. They are carrying items such as a bucket and a suitcase. The water is brown and the scene is surrounded by trees and vegetation. There is a building with a yellow sign in the background. The text mentions 'flooded area' and 'rescue' but no readable text is provided.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A group of people, including adults and children, are walking through a flooded area. They are carrying items such as a bucket and a suitcase. The water is brown and the scene is surrounded by trees and vegetation. There is a building with a yellow sign in the background. The text mentions 'flooded area' and 'rescue' but no readable text is provided.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 494,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 494,
+    "n_lines": 6,
+    "secs": 3.09
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A flooded street with multiple vehicles submerged in water. The water is brown and the street is surrounded by buildings and shops. There is a minivan with a yellow stripe on the side parked on the right side of the street.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A flooded street with multiple vehicles submerged in water. The water is brown and the street is surrounded by buildings and shops. There is a minivan with a yellow stripe on the side parked on the right side of the street.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A flooded street with multiple vehicles submerged in water. The water is brown and the street is surrounded by buildings and shops. There is a minivan with a yellow stripe on the side parked on the right side of the street."
+        ],
+        "tokens_after": 494,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A flooded street with multiple vehicles submerged in water. The water is brown and the street is surrounded by buildings and shops. There is a minivan with a yellow stripe on the side parked on the right side of the street.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A flooded street with multiple vehicles submerged in water. The water is brown and the street is surrounded by buildings and shops. There is a minivan with a yellow stripe on the side parked on the right side of the street.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A flooded street with multiple vehicles submerged in water. The water is brown and the street is surrounded by buildings and shops. There is a minivan with a yellow stripe on the side parked on the right side of the street."
+        ],
+        "tokens_after": 494,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 494,
+    "n_lines": 6,
+    "secs": 4.51
+  }
+]

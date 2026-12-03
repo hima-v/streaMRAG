@@ -1,0 +1,437 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo from Twitter on September 21, 2017, shows a scene of a building collapse. Two individuals are standing on a ladder, inspecting the damaged structure. The building appears to have suffered significant structural damage, with debris scattered around. The image is labeled as 'E01' and has a token count of 512.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo from Twitter on September 21, 2017, shows a scene of a building collapse. Two individuals are standing on a ladder, inspecting the damaged structure. The building appears to have suffered significant structural damage, with debris scattered around. The image is labeled as 'E01' and has a token count of 512.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 103,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 103,
+    "n_lines": 1,
+    "secs": 2.88
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo from Twitter on September 21, 2017, shows a scene of a building collapse. Two individuals are standing on a ladder, inspecting the damaged structure. The building appears to have suffered significant structural damage, with debris scattered around. The image is labeled as 'E01' and has a token count of 512.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo from Twitter on September 21, 2017, shows a scene of a building collapse. Two individuals are standing on a ladder, inspecting the damaged structure. The building appears to have suffered significant structural damage, with debris scattered around. The image is labeled as 'E01' and has a token count of 512.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A social media photo from Twitter on September 21, 2017, shows a scene of a building collapse. Two individuals are standing on a ladder, inspecting the damaged structure. The building appears to have suffered significant structural damage, with debris scattered around. The image is labeled as 'E01' and has a token count of 512."
+        ],
+        "tokens_after": 103,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo from Twitter on September 21, 2017, shows a scene of a building collapse. Two individuals are standing on a ladder, inspecting the damaged structure. The building appears to have suffered significant structural damage, with debris scattered around. The image is labeled as 'E01' and has a token count of 512.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo from Twitter on September 21, 2017, shows a scene of a building collapse. Two individuals are standing on a ladder, inspecting the damaged structure. The building appears to have suffered significant structural damage, with debris scattered around. The image is labeled as 'E01' and has a token count of 512.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A social media photo from Twitter on September 21, 2017, shows a scene of a building collapse. Two individuals are standing on a ladder, inspecting the damaged structure. The building appears to have suffered significant structural damage, with debris scattered around. The image is labeled as 'E01' and has a token count of 512."
+        ],
+        "tokens_after": 103,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 103,
+    "n_lines": 1,
+    "secs": 6.51
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo from Twitter on September 21, 2017, shows a scene of a building collapse. Two individuals are standing on a ladder, inspecting the damaged structure. The building appears to have suffered significant structural damage, with debris scattered around. The image is labeled as 'E01' and has a token count of 512.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo from Twitter on September 21, 2017, shows a scene of a building collapse. Two individuals are standing on a ladder, inspecting the damaged structure. The building appears to have suffered significant structural damage, with debris scattered around. The image is labeled as 'E01' and has a token count of 512.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A social media photo from Twitter on September 21, 2017, shows a scene of a building collapse. Two individuals are standing on a ladder, inspecting the damaged structure. The building appears to have suffered significant structural damage, with debris scattered around. The image is labeled as 'E01' and has a token count of 512."
+        ],
+        "tokens_after": 103,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo from Twitter on September 21, 2017, shows a scene of a building collapse. Debris is scattered around the site, and rescue workers are present. The image is labeled as 'E03' and has a token count of 512.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo from Twitter on September 21, 2017, shows a scene of a building collapse. Debris is scattered around the site, and rescue workers are present. The image is labeled as 'E03' and has a token count of 512.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 191,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "tokens": 191,
+    "n_lines": 2,
+    "secs": 6.12
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman is riding a tricycle with a cart attached, passing by a building that has collapsed. The building is surrounded by debris and there is a ladder leaning against it. The scene is from a social media photo on Twitter on September 21, 2017.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman is riding a tricycle with a cart attached, passing by a building that has collapsed. The building is surrounded by debris and there is a ladder leaning against it. The scene is from a social media photo on Twitter on September 21, 2017.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 275,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 275,
+    "n_lines": 3,
+    "secs": 2.76
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A rescue operation is underway at a building collapse site. Several rescue workers are seen carrying a stretcher with a person on it, while others are working on the debris. The scene is from a social media photo on Twitter on September 21, 2017.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A rescue operation is underway at a building collapse site. Several rescue workers are seen carrying a stretcher with a person on it, while others are working on the debris. The scene is from a social media photo on Twitter on September 21, 2017.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 358,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 358,
+    "n_lines": 4,
+    "secs": 2.42
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Aerial view of a building collapse site with numerous rescue workers and debris. The scene is from a social media photo on Twitter on September 21, 2017.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Aerial view of a building collapse site with numerous rescue workers and debris. The scene is from a social media photo on Twitter on September 21, 2017.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 422,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 422,
+    "n_lines": 5,
+    "secs": 2.31
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo from Twitter on September 21, 2017, shows a scene of a building collapse. A car is partially buried under debris, and rescue workers are present. The image is labeled as 'E07' and has a token count of 512.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo from Twitter on September 21, 2017, shows a scene of a building collapse. A car is partially buried under debris, and rescue workers are present. The image is labeled as 'E07' and has a token count of 512.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 510,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 510,
+    "n_lines": 6,
+    "secs": 2.77
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo from Twitter on September 21, 2017, shows a scene of a building collapse. A yellow excavator is visible, and rescue workers are present. The building appears to have suffered significant structural damage, with debris scattered around. The image is labeled as 'E08' and has a token count of 512.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo from Twitter on September 21, 2017, shows a scene of a building collapse. A yellow excavator is visible, and rescue workers are present. The building appears to have suffered significant structural damage, with debris scattered around. The image is labeled as 'E08' and has a token count of 512.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 612,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo from Twitter on September 21, 2017, shows a scene of a building collapse. A yellow excavator is visible, and rescue workers are present. The image is labeled as 'E08' and has a token count of 512.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo from Twitter on September 21, 2017, shows a scene of a building collapse. A yellow excavator is visible, and rescue workers are present. The image is labeled as 'E08' and has a token count of 512.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 597,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m1",
+        "text": "A social media photo from Twitter on September 21, 2017, shows a scene of a building collapse. Two individuals are standing on a ladder, inspecting the damaged structure. The building appears to have suffered significant structural damage, with debris scattered around. The image is labeled as 'E01' and has a token count of 512.",
+        "sources": ["E01"]
+      }
+    ],
+    "tokens": 494,
+    "n_lines": 6,
+    "secs": 5.77
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo from Twitter on September 21, 2017, shows a scene of a building collapse. Debris is scattered around the site, and rescue workers are present. The image is labeled as 'E09' and has a token count of 512.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo from Twitter on September 21, 2017, shows a scene of a building collapse. Debris is scattered around the site, and rescue workers are present. The image is labeled as 'E09' and has a token count of 512.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 582,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo from Twitter on September 21, 2017, shows a scene of a building collapse. Debris is scattered around the site, and rescue workers are present. The image is labeled as 'E09' and has a token count of 512.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo from Twitter on September 21, 2017, shows a scene of a building collapse. Debris is scattered around the site, and rescue workers are present. The image is labeled as 'E09' and has a token count of 512.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 582,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m2",
+        "text": "A social media photo from Twitter on September 21, 2017, shows a scene of a building collapse. Debris is scattered around the site, and rescue workers are present. The image is labeled as 'E03' and has a token count of 512.",
+        "sources": ["E03"]
+      }
+    ],
+    "tokens": 494,
+    "n_lines": 6,
+    "secs": 5.99
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A dog is searching for survivors in a building collapse site. The scene includes debris, clothes, and a red dress hanging on a hanger. The image is labeled as 'E10' and has a token count of 512.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A dog is searching for survivors in a building collapse site. The scene includes debris, clothes, and a red dress hanging on a hanger. The image is labeled as 'E10' and has a token count of 512.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 571,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A dog is searching for survivors in a building collapse site. The scene includes debris, clothes, and a yellow rope. The image is labeled as 'E10' and has a token count of 512.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A dog is searching for survivors in a building collapse site. The scene includes debris, clothes, and a yellow rope. The image is labeled as 'E10' and has a token count of 512.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 566,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m3",
+        "text": "A woman is riding a tricycle with a cart attached, passing by a building that has collapsed. The building is surrounded by debris and there is a ladder leaning against it. The scene is from a social media photo on Twitter on September 21, 2017.",
+        "sources": ["E04"]
+      }
+    ],
+    "tokens": 482,
+    "n_lines": 6,
+    "secs": 5.0
+  }
+]

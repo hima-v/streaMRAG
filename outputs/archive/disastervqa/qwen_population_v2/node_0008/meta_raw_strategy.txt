@@ -1,0 +1,11 @@
+<strategy>
+Prioritize storing multi-modal evidence (images/videos with identifiable landmarks/infrastructure) using structured templates `mX[source]: Key metric, Unique ID`. Retain quantifiable events (e.g., "structural collapse", "power grid failure") and avoid vague descriptors ("smoke"). Enforce <512-token limit via hierarchical eviction: remove lowest-value text summaries first, retain disaster specifics (fire spread, collapsed materials). Abbreviate recurring terms (vehicles→VHCL) without losing critical context. Update memory by comparing new evidence semantically, discarding duplicates, and replacing obsolete text with richer media. Maintain geospatial/hazard metadata for accurate retrieval.
+</strategy>
+
+<rationale>
+This strategy optimizes memory for rapid disaster response by focusing on verifiable, actionable data. Multi-modal content ensures reliable evidence retention, while token constraints force prioritization of high-stakes information. Structured templates standardize storage format, enabling efficient querying. Semantic comparison minimizes redundancy, preserving unique insights. By systematically replacing generic descriptions with measurable metrics, the system improves answer precision during crises where speed and accuracy are critical.
+</rationale>
+
+<changes>
+Added explicit emphasis on geospatial metadata retention for hazard tracking. Clarified that eviction prioritizes *both* irrelevance AND lower evidentiary value, not just recency. Specified that abbreviation rules require maintaining disambiguation capacity (e.g., keeping "bricks" if critical). Strengthened duplicate detection logic to include temporal proximity thresholds. Included maintenance protocol for periodic template validation audits.
+</changes>

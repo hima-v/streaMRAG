@@ -1,0 +1,11 @@
+<harness>
+"Optimize memory storage by strictly enforcing multi-modal preference (prioritize images/videos with identifiable landmarks/objects) and actionable summarization (numerical counts, categorical labels). Structure entries as `mX [source]: [Key detail];` with strict token caps (<512 total). Update logic: 1) Remove duplicates via semantic similarity checks (e.g., Jaccard index on keywords); 2) Evict lowest-value entries first, defined as: a) Non-disaster-specific descriptors (e.g., ‘crowds’ → replace with ‘brick debris’), b) Text-only records when richer media exists, c) Older timestamps. Contextual priority tiers during eviction: 1) Structural integrity changes (collapses/fires), 2) Infrastructure impacts (railways, roads), 3) Rescue operations. Prohibit vague terms (‘destroyed’ → ‘roof caved in’). Pre-commit validation ensures template compliance and keyword uniqueness."
+</harness>
+
+<rationale>
+This revision tightens three critical gaps in the original strategy:  
+1) **Precision in Multi-Modal Prioritization**: Explicitly mandates favoring images/videos with identifiable objects (e.g., "submerged railcars" vs. "vehicles"), reducing ambiguity in downstream QA.  
+2) **Dynamic Token Optimization**: Introduces algorithmic criteria for evictions (Jaccard similarity for duplicates, tiered value scoring) rather than relying on arbitrary recency/timestamp order, ensuring critical disaster metadata survives purging.  
+3) **Context-Aware Abstraction Replacement**: Forces specificity in retained details (e.g., mapping "chaotic" → "exposed rebar," "smoke" → "blackened timber"), directly addressing past failures in fire/wildfire and hurricane evaluations.  
+
+By codifying these rules, the system now systematically filters noise while preserving forensic-level evidence required for accurate disaster analysis, aligning memory management with real-world operational needs.

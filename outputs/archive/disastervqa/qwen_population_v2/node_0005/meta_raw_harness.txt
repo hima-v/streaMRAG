@@ -1,0 +1,16 @@
+<harness>
+"Optimize memory storage by strictly enforcing multi-modal preference (prioritize images/videos with identifiable landmarks/objects) and actionable summarization (numerical counts, categorical labels). Structure entries as `mX [source]: [Key detail];` with strict token caps (<512 total). Update logic: 1) Remove duplicates via semantic similarity checks (e.g., Jaccard index on keywords); 2) Evict lowest-value entries first, defined as: a) Non-disaster-specific descriptors (e.g., ‘crowds’ → replace with ‘brick debris’), b) Text-only records when richer media exists, c) Older timestamps. Prioritize contextual relevance during eviction: 1) Structural integrity changes (collapses/fires), 2) Infrastructure impacts (railways, roads), 3) Rescue operations. Pre-commit validation ensures template compliance, keyword uniqueness, and explicit inclusion of numerical/actionable details."
+</harness>
+<rationale>
+**Revised Meta Harness Enhancements:**  
+1. **Prioritized Eviction Criteria Clarity**: Restructured eviction tiers into explicit bullet points (`a`, `b`, `c`) for readability while retaining original intent. Added emphasis on replacing vague terms *and* obsolete descriptors (e.g., “crowds” → specific objects).  
+2. **Contextual Priority Tiers Explicitness**: Reordered context-based priorities to highlight critical disaster-related categories (structural/infrastructure/rescue) explicitly, avoiding ambiguity.  
+3. **Actionable Detail Mandate**: Strengthened enforcement of numerical/actionable content in summaries (e.g., “three roofs collapsed” vs. “buildings damaged”) to improve utility.  
+4. **Token Efficiency Focus**: Maintained `<512` constraint but added pre-validation to reject non-actionable entries early, reducing redundant processing.  
+
+**Impact Analysis**:  
+- Addresses weaknesses in prior streams (e.g., `dvqa-wildfire-len10-064`) where vague descriptors (“fire”) lacked specificity.  
+- Improves retention of high-value data (e.g., structural collapses in earthquakes) by locking them during eviction.  
+- Reduces partial/missing answers via stricter keyword uniqueness and citation alignment checks.  
+- Balances brevity with precision, ensuring mission-critical details persist within token limits.  
+This revision directly targets evaluation failures tied to missing citations and low-context recall, aligning memory management with downstream task requirements.

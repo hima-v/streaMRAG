@@ -1,0 +1,13 @@
+<strategy>
+Retain high-relevance details efficiently: Merge duplicate disaster types (e.g., floods), prioritize actionable specifics (vehicles submerged, structural collapses), and use concise formats (bullet points, abbreviations). Evict oldest entries first when nearing capacity, favoring recent data. Track contextual keywords per event (flood → "submerged," quake → "bricks"). Final output: 10 merged memory slots under 512 tokens.
+</strategy>
+
+<rationale>
+Balances precision and brevity by consolidating redundancies (e.g., merging flood-related memories) while preserving critical distinctions between disasters (e.g., "auto-rickshaw" vs. "car"). Token efficiency enables storing more nuanced details within constraints. Dynamic eviction ensures adaptability without violating limits.
+</rationale>
+
+<changes>
+1. Added explicit rules for keyword tracking (flood: submerged, quake: bricks)
+2. Specified token count target (≤512) for clarity
+3. Clarified eviction priority ("oldest first")
+4. Emphasized format consistency (bullet points/key-value pairs)

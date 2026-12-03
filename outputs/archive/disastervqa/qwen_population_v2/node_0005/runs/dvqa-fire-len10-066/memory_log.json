@@ -1,0 +1,404 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A night scene of a building fire with firefighters and emergency responders. The building is a multi-story brick structure with visible damage. Fire trucks and ladders are present, and there is a crowd of firefighters and paramedics. The scene is illuminated by the fire trucks' lights and streetlights.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A night scene of a building fire with firefighters and emergency responders. The building is a multi-story brick structure with visible damage. Fire trucks and ladders are present, and there is a crowd of firefighters and paramedics. The scene is illuminated by the fire trucks' lights and streetlights.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 89,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 89,
+    "n_lines": 1,
+    "secs": 2.69
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A firefighter is standing on top of a fire truck, observing a large building fire. The fire is consuming the building, and smoke is billowing into the sky. There are cars and a fire truck in the foreground, and the scene is illuminated by the fire's glow and streetlights. The image is taken during the evening or night.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A firefighter is standing on top of a fire truck, observing a large building fire. The fire is consuming the building, and smoke is billowing into the sky. There are cars and a fire truck in the foreground, and the scene is illuminated by the fire's glow and streetlights. The image is taken during the evening or night.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 185,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 185,
+    "n_lines": 2,
+    "secs": 3.0
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A scene of a building explosion with debris and smoke. There are cars and a fire truck in the foreground, and the scene is illuminated by the explosion's glow and streetlights. The image is taken during the daytime.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A scene of a building explosion with debris and smoke. There are cars and a fire truck in the foreground, and the scene is illuminated by the explosion's glow and streetlights. The image is taken during the daytime.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 256,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 256,
+    "n_lines": 3,
+    "secs": 2.23
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A night scene of a building fire with firefighters and emergency responders. The building is a multi-story brick structure with visible damage. Fire trucks and ladders are present, and there is a crowd of firefighters and paramedics. The scene is illuminated by the fire trucks' lights and streetlights.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A night scene of a building fire with firefighters and emergency responders. The building is a multi-story brick structure with visible damage. Fire trucks and ladders are present, and there is a crowd of firefighters and paramedics. The scene is illuminated by the fire trucks' lights and streetlights.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A night scene of a building fire with firefighters and emergency responders. The building is a multi-story brick structure with visible damage. Fire trucks and ladders are present, and there is a crowd of firefighters and paramedics. The scene is illuminated by the fire trucks' lights and streetlights."
+        ],
+        "tokens_after": 256,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A night scene of a building fire with firefighters and emergency responders. The building is a multi-story brick structure with visible damage. Fire trucks and ladders are present, and there is a crowd of firefighters and paramedics. The scene is illuminated by the fire trucks' lights and streetlights.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A night scene of a building fire with firefighters and emergency responders. The building is a multi-story brick structure with visible damage. Fire trucks and ladders are present, and there is a crowd of firefighters and paramedics. The scene is illuminated by the fire trucks' lights and streetlights.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A night scene of a building fire with firefighters and emergency responders. The building is a multi-story brick structure with visible damage. Fire trucks and ladders are present, and there is a crowd of firefighters and paramedics. The scene is illuminated by the fire trucks' lights and streetlights."
+        ],
+        "tokens_after": 256,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 256,
+    "n_lines": 3,
+    "secs": 5.61
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A night scene of a building fire with smoke. The building is a multi-story brick structure with visible smoke. There are cars and a fire truck in the foreground, and the scene is illuminated by the fire's glow and streetlights. The image is taken during the evening or night.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A night scene of a building fire with smoke. The building is a multi-story brick structure with visible smoke. There are cars and a fire truck in the foreground, and the scene is illuminated by the fire's glow and streetlights. The image is taken during the evening or night.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 340,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 340,
+    "n_lines": 4,
+    "secs": 2.49
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A night scene of a building fire with smoke. The building is a multi-story brick structure with visible smoke. There are cars and a fire truck in the foreground, and the scene is illuminated by the fire's glow and streetlights. The image is taken during the evening or night.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A night scene of a building fire with smoke. The building is a multi-story brick structure with visible smoke. There are cars and a fire truck in the foreground, and the scene is illuminated by the fire's glow and streetlights. The image is taken during the evening or night.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A night scene of a building fire with smoke. The building is a multi-story brick structure with visible smoke. There are cars and a fire truck in the foreground, and the scene is illuminated by the fire's glow and streetlights. The image is taken during the evening or night."
+        ],
+        "tokens_after": 340,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A night scene of a building fire with smoke. The building is a multi-story brick structure with visible smoke. There are cars and a fire truck in the foreground, and the scene is illuminated by the fire's glow and streetlights. The image is taken during the evening or night.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A night scene of a building fire with smoke. The building is a multi-story brick structure with visible smoke. There are cars and a fire truck in the foreground, and the scene is illuminated by the fire's glow and streetlights. The image is taken during the evening or night.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A night scene of a building fire with smoke. The building is a multi-story brick structure with visible smoke. There are cars and a fire truck in the foreground, and the scene is illuminated by the fire's glow and streetlights. The image is taken during the evening or night."
+        ],
+        "tokens_after": 340,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 340,
+    "n_lines": 4,
+    "secs": 5.69
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A night scene of a building fire with heavy smoke and flames. The building is a multi-story brick structure with visible damage. Fire trucks and ladders are present, and there is a crowd of firefighters and paramedics. The scene is illuminated by the fire trucks' lights and streetlights.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A night scene of a building fire with heavy smoke and flames. The building is a multi-story brick structure with visible damage. Fire trucks and ladders are present, and there is a crowd of firefighters and paramedics. The scene is illuminated by the fire trucks' lights and streetlights.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 428,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 428,
+    "n_lines": 5,
+    "secs": 2.83
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A night scene of a building explosion with debris and smoke. There are cars and a fire truck in the foreground, and the scene is illuminated by the explosion's glow and streetlights. The image is taken during the daytime.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A night scene of a building explosion with debris and smoke. There are cars and a fire truck in the foreground, and the scene is illuminated by the explosion's glow and streetlights. The image is taken during the daytime.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 500,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 500,
+    "n_lines": 6,
+    "secs": 2.21
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A night scene of a building fire with heavy smoke and flames. The building is a multi-story brick structure with visible damage. Fire trucks and ladders are present, and there is a crowd of firefighters and paramedics. The scene is illuminated by the fire trucks' lights and streetlights.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A night scene of a building fire with heavy smoke and flames. The building is a multi-story brick structure with visible damage. Fire trucks and ladders are present, and there is a crowd of firefighters and paramedics. The scene is illuminated by the fire trucks' lights and streetlights.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A night scene of a building fire with heavy smoke and flames. The building is a multi-story brick structure with visible damage. Fire trucks and ladders are present, and there is a crowd of firefighters and paramedics. The scene is illuminated by the fire trucks' lights and streetlights."
+        ],
+        "tokens_after": 500,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A night scene of a building fire with heavy smoke and flames. The building is a multi-story brick structure with visible damage. Fire trucks and ladders are present, and there is a crowd of firefighters and paramedics. The scene is illuminated by the fire trucks' lights and streetlights.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A night scene of a building fire with heavy smoke and flames. The building is a multi-story brick structure with visible damage. Fire trucks and ladders are present, and there is a crowd of firefighters and paramedics. The scene is illuminated by the fire trucks' lights and streetlights.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A night scene of a building fire with heavy smoke and flames. The building is a multi-story brick structure with visible damage. Fire trucks and ladders are present, and there is a crowd of firefighters and paramedics. The scene is illuminated by the fire trucks' lights and streetlights."
+        ],
+        "tokens_after": 500,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 500,
+    "n_lines": 6,
+    "secs": 5.15
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A night scene of a building fire with heavy smoke and flames. The building is a multi-story brick structure with visible damage. Fire trucks and ladders are present, and there is a crowd of firefighters and paramedics. The scene is illuminated by the fire trucks' lights and streetlights.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A night scene of a building fire with heavy smoke and flames. The building is a multi-story brick structure with visible damage. Fire trucks and ladders are present, and there is a crowd of firefighters and paramedics. The scene is illuminated by the fire trucks' lights and streetlights.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A night scene of a building fire with heavy smoke and flames. The building is a multi-story brick structure with visible damage. Fire trucks and ladders are present, and there is a crowd of firefighters and paramedics. The scene is illuminated by the fire trucks' lights and streetlights."
+        ],
+        "tokens_after": 500,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A night scene of a building fire with heavy smoke and flames. The building is a multi-story brick structure with visible damage. Fire trucks and ladders are present, and there is a crowd of firefighters and paramedics. The scene is illuminated by the fire trucks' lights and streetlights.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A night scene of a building fire with heavy smoke and flames. The building is a multi-story brick structure with visible damage. Fire trucks and ladders are present, and there is a crowd of firefighters and paramedics. The scene is illuminated by the fire trucks' lights and streetlights.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A night scene of a building fire with heavy smoke and flames. The building is a multi-story brick structure with visible damage. Fire trucks and ladders are present, and there is a crowd of firefighters and paramedics. The scene is illuminated by the fire trucks' lights and streetlights."
+        ],
+        "tokens_after": 500,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 500,
+    "n_lines": 6,
+    "secs": 5.73
+  }
+]
