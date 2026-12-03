@@ -1,0 +1,1094 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and a printer. There is a green tablecloth on the table, and a broom and dustpan are leaning against the wall. The room has a painting on the wall and a trash can on the floor.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and a printer. There is a green tablecloth on the table, and a broom and dustpan are leaning against the wall. The room has a painting on the wall and a trash can on the floor.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 78,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 78,
+    "n_lines": 1,
+    "secs": 2.35
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 149,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 149,
+    "n_lines": 2,
+    "secs": 2.24
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area."
+        ],
+        "tokens_after": 149,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area."
+        ],
+        "tokens_after": 149,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 149,
+    "n_lines": 2,
+    "secs": 4.54
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and a printer. There is a green tablecloth on the table, and a broom and dustpan are leaning against the wall. The room has a painting on the wall and a trash can on the floor.\", \"sources\": [\"E01\"]}, {\"text\": \"A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area.\", \"sources\": [\"E02\"]}, {\"text\": \"Two men are sitting at a table with a laptop and a printer. There is a green tablecloth on the table, and a broom and dustpan are leaning against the wall. The room has a painting on the wall and a trash can on the floor.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and a printer. There is a green tablecloth on the table, and a broom and dustpan are leaning against the wall. The room has a painting on the wall and a trash can on the floor.",
+              "sources": ["E01"]
+            },
+            {
+              "text": "A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area.",
+              "sources": ["E02"]
+            },
+            {
+              "text": "Two men are sitting at a table with a laptop and a printer. There is a green tablecloth on the table, and a broom and dustpan are leaning against the wall. The room has a painting on the wall and a trash can on the floor.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop and a printer. There is a green tablecloth on the table, and a broom and dustpan are leaning against the wall. The room has a painting on the wall and a trash can on the floor.",
+          "duplicate add rejected: A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area.",
+          "duplicate add rejected: Two men are sitting at a table with a laptop and a printer. There is a green tablecloth on the table, and a broom and dustpan are leaning against the wall. The room has a painting on the wall and a trash can on the floor."
+        ],
+        "tokens_after": 149,
+        "duplicates_rejected": 3
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area."
+        ],
+        "tokens_after": 149,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 4,
+    "tokens": 149,
+    "n_lines": 2,
+    "secs": 7.89
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area."
+        ],
+        "tokens_after": 149,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area."
+        ],
+        "tokens_after": 149,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 149,
+    "n_lines": 2,
+    "secs": 4.54
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and a printer. There is a green tablecloth on the table, and a broom and dustpan are leaning against the wall. The room has a painting on the wall and a trash can on the floor.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and a printer. There is a green tablecloth on the table, and a broom and dustpan are leaning against the wall. The room has a painting on the wall and a trash can on the floor.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop and a printer. There is a green tablecloth on the table, and a broom and dustpan are leaning against the wall. The room has a painting on the wall and a trash can on the floor."
+        ],
+        "tokens_after": 149,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area."
+        ],
+        "tokens_after": 149,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 149,
+    "n_lines": 2,
+    "secs": 4.69
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area."
+        ],
+        "tokens_after": 149,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area."
+        ],
+        "tokens_after": 149,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 149,
+    "n_lines": 2,
+    "secs": 4.54
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and a printer. There is a green tablecloth on the table, and a broom and dustpan are leaning against the wall. The room has a painting on the wall and a trash can on the floor.\", \"sources\": [\"E01\"]}, {\"text\": \"A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area.\", \"sources\": [\"E02\"]}, {\"text\": \"The image shows two men sitting at a table with a laptop and a printer. There is a green tablecloth on the table, and a broom and dustpan are leaning against the wall. The room has a painting on the wall and a trash can on the floor.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and a printer. There is a green tablecloth on the table, and a broom and dustpan are leaning against the wall. The room has a painting on the wall and a trash can on the floor.",
+              "sources": ["E01"]
+            },
+            {
+              "text": "A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area.",
+              "sources": ["E02"]
+            },
+            {
+              "text": "The image shows two men sitting at a table with a laptop and a printer. There is a green tablecloth on the table, and a broom and dustpan are leaning against the wall. The room has a painting on the wall and a trash can on the floor.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop and a printer. There is a green tablecloth on the table, and a broom and dustpan are leaning against the wall. The room has a painting on the wall and a trash can on the floor.",
+          "duplicate add rejected: A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area."
+        ],
+        "tokens_after": 229,
+        "duplicates_rejected": 2
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and a printer. There is a green tablecloth on the table, and a broom and dustpan are leaning against the wall. The room has a painting on the wall and a trash can on the floor.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and a printer. There is a green tablecloth on the table, and a broom and dustpan are leaning against the wall. The room has a painting on the wall and a trash can on the floor.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop and a printer. There is a green tablecloth on the table, and a broom and dustpan are leaning against the wall. The room has a painting on the wall and a trash can on the floor."
+        ],
+        "tokens_after": 149,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 3,
+    "tokens": 149,
+    "n_lines": 2,
+    "secs": 8.08
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are standing at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are standing at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 237,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 237,
+    "n_lines": 3,
+    "secs": 2.66
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 325,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 325,
+    "n_lines": 4,
+    "secs": 2.7
+  },
+  {
+    "item_id": "E11",
+    "step": 11,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area."
+        ],
+        "tokens_after": 325,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area."
+        ],
+        "tokens_after": 325,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 325,
+    "n_lines": 4,
+    "secs": 5.46
+  },
+  {
+    "item_id": "E12",
+    "step": 12,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area."
+        ],
+        "tokens_after": 325,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area."
+        ],
+        "tokens_after": 325,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 325,
+    "n_lines": 4,
+    "secs": 5.46
+  },
+  {
+    "item_id": "E13",
+    "step": 13,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area."
+        ],
+        "tokens_after": 325,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area."
+        ],
+        "tokens_after": 325,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 325,
+    "n_lines": 4,
+    "secs": 5.46
+  },
+  {
+    "item_id": "E14",
+    "step": 14,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area."
+        ],
+        "tokens_after": 325,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area."
+        ],
+        "tokens_after": 325,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 325,
+    "n_lines": 4,
+    "secs": 5.46
+  },
+  {
+    "item_id": "E15",
+    "step": 15,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area."
+        ],
+        "tokens_after": 325,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area."
+        ],
+        "tokens_after": 325,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 325,
+    "n_lines": 4,
+    "secs": 5.5
+  },
+  {
+    "item_id": "E16",
+    "step": 16,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person is wearing gloves and is interacting with a stack of papers on a metal shelf. There are books and a pen on the top shelf. The room appears to be a workspace or study area.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person is wearing gloves and is interacting with a stack of papers on a metal shelf. There are books and a pen on the top shelf. The room appears to be a workspace or study area.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 389,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 389,
+    "n_lines": 5,
+    "secs": 2.14
+  },
+  {
+    "item_id": "E17",
+    "step": 17,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area."
+        ],
+        "tokens_after": 389,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area."
+        ],
+        "tokens_after": 389,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 389,
+    "n_lines": 5,
+    "secs": 5.52
+  },
+  {
+    "item_id": "E18",
+    "step": 18,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person is wearing gloves and is interacting with a stack of papers on a metal shelf. There are books and a pen on the top shelf. The room appears to be a workspace or study area.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person is wearing gloves and is interacting with a stack of papers on a metal shelf. There are books and a pen on the top shelf. The room appears to be a workspace or study area.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A person is wearing gloves and is interacting with a stack of papers on a metal shelf. There are books and a pen on the top shelf. The room appears to be a workspace or study area."
+        ],
+        "tokens_after": 389,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person is wearing gloves and is interacting with a stack of papers on a metal shelf. There are books and a pen on the top shelf. The room appears to be a workspace or study area.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person is wearing gloves and is interacting with a stack of papers on a metal shelf. There are books and a pen on the top shelf. The room appears to be a workspace or study area.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A person is wearing gloves and is interacting with a stack of papers on a metal shelf. There are books and a pen on the top shelf. The room appears to be a workspace or study area."
+        ],
+        "tokens_after": 389,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 389,
+    "n_lines": 5,
+    "secs": 4.34
+  },
+  {
+    "item_id": "E19",
+    "step": 19,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.\", \"sources\": [\"E19\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area."
+        ],
+        "tokens_after": 389,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.\", \"sources\": [\"E19\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area."
+        ],
+        "tokens_after": 389,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 389,
+    "n_lines": 5,
+    "secs": 5.52
+  },
+  {
+    "item_id": "E20",
+    "step": 20,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.\", \"sources\": [\"E20\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.",
+              "sources": ["E20"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area."
+        ],
+        "tokens_after": 389,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.\", \"sources\": [\"E20\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.",
+              "sources": ["E20"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area."
+        ],
+        "tokens_after": 389,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 389,
+    "n_lines": 5,
+    "secs": 5.52
+  },
+  {
+    "item_id": "E21",
+    "step": 21,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.\", \"sources\": [\"E21\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.",
+              "sources": ["E21"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area."
+        ],
+        "tokens_after": 389,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.\", \"sources\": [\"E21\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area.",
+              "sources": ["E21"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop and a printer. The table has a green tablecloth, and there is a trash can on the floor. A robot camera is in the middle of the room, near a green chair and a white refrigerator. The room appears to be a kitchen or living area."
+        ],
+        "tokens_after": 389,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 389,
+    "n_lines": 5,
+    "secs": 5.52
+  },
+  {
+    "item_id": "E22",
+    "step": 22,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area.\", \"sources\": [\"E22\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area.",
+              "sources": ["E22"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area."
+        ],
+        "tokens_after": 389,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area.\", \"sources\": [\"E22\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area.",
+              "sources": ["E22"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is in the middle of the room, near a green chair and a white refrigerator. There is a trash can on the floor and a black TV on a stand. The room appears to be a kitchen or living area."
+        ],
+        "tokens_after": 389,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 389,
+    "n_lines": 5,
+    "secs": 4.7
+  }
+]

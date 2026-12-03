@@ -1,0 +1,848 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The women are engaged in a conversation.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The women are engaged in a conversation.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 84,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 84,
+    "n_lines": 1,
+    "secs": 2.49
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The women are engaged in a conversation.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The women are engaged in a conversation.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The women are engaged in a conversation."
+        ],
+        "tokens_after": 84,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 127,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "tokens": 127,
+    "n_lines": 2,
+    "secs": 4.09
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation."
+        ],
+        "tokens_after": 127,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation."
+        ],
+        "tokens_after": 127,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 127,
+    "n_lines": 2,
+    "secs": 3.11
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation."
+        ],
+        "tokens_after": 127,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation."
+        ],
+        "tokens_after": 127,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 127,
+    "n_lines": 2,
+    "secs": 3.11
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 227,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 227,
+    "n_lines": 3,
+    "secs": 2.95
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts."
+        ],
+        "tokens_after": 227,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts."
+        ],
+        "tokens_after": 227,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 227,
+    "n_lines": 3,
+    "secs": 6.01
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts."
+        ],
+        "tokens_after": 227,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts."
+        ],
+        "tokens_after": 227,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 227,
+    "n_lines": 3,
+    "secs": 6.01
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts."
+        ],
+        "tokens_after": 227,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts."
+        ],
+        "tokens_after": 227,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 227,
+    "n_lines": 3,
+    "secs": 6.01
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 320,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 320,
+    "n_lines": 4,
+    "secs": 2.82
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person is standing in front of a window in a living room. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The person is wearing a white shirt and camouflage pants. There is a teddy bear on the couch. The room has a marble wall with a red and gold decoration and blue curtains. There is a small table with a red and gold decoration and a white vase on it. The person is looking out the window.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person is standing in front of a window in a living room. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The person is wearing a white shirt and camouflage pants. There is a teddy bear on the couch. The room has a marble wall with a red and gold decoration and blue curtains. There is a small table with a red and gold decoration and a white vase on it. The person is looking out the window.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 462,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 462,
+    "n_lines": 5,
+    "secs": 4.08
+  },
+  {
+    "item_id": "E11",
+    "step": 11,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts."
+        ],
+        "tokens_after": 462,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts."
+        ],
+        "tokens_after": 462,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 462,
+    "n_lines": 5,
+    "secs": 6.02
+  },
+  {
+    "item_id": "E12",
+    "step": 12,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The women are engaged in a conversation.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The women are engaged in a conversation.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The women are engaged in a conversation."
+        ],
+        "tokens_after": 462,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts."
+        ],
+        "tokens_after": 462,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 462,
+    "n_lines": 5,
+    "secs": 5.79
+  },
+  {
+    "item_id": "E13",
+    "step": 13,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts."
+        ],
+        "tokens_after": 462,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts."
+        ],
+        "tokens_after": 462,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 462,
+    "n_lines": 5,
+    "secs": 6.2
+  },
+  {
+    "item_id": "E14",
+    "step": 14,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person is standing in front of a window in a living room. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The person is wearing a white shirt and camouflage pants. There is a teddy bear on the couch. The room has a marble wall with a red and gold decoration and blue curtains. There is a small table with a red and gold decoration and a white vase on it. The person is looking out the window.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person is standing in front of a window in a living room. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The person is wearing a white shirt and camouflage pants. There is a teddy bear on the couch. The room has a marble wall with a red and gold decoration and blue curtains. There is a small table with a red and gold decoration and a white vase on it. The person is looking out the window.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A person is standing in front of a window in a living room. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The person is wearing a white shirt and camouflage pants. There is a teddy bear on the couch. The room has a marble wall with a red and gold decoration and blue curtains. There is a small table with a red and gold decoration and a white vase on it. The person is looking out the window."
+        ],
+        "tokens_after": 462,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person is standing in front of a window in a living room. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The person is wearing a white shirt and camouflage pants. There is a teddy bear on the couch. The room has a marble wall with a red and gold decoration and blue curtains. There is a small table with a red and gold decoration and a white vase on it. The person is looking out the window.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person is standing in front of a window in a living room. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The person is wearing a white shirt and camouflage pants. There is a teddy bear on the couch. The room has a marble wall with a red and gold decoration and blue curtains. There is a small table with a red and gold decoration and a white vase on it. The person is looking out the window.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A person is standing in front of a window in a living room. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The person is wearing a white shirt and camouflage pants. There is a teddy bear on the couch. The room has a marble wall with a red and gold decoration and blue curtains. There is a small table with a red and gold decoration and a white vase on it. The person is looking out the window."
+        ],
+        "tokens_after": 462,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 462,
+    "n_lines": 5,
+    "secs": 8.32
+  },
+  {
+    "item_id": "E15",
+    "step": 15,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in a living room. One woman is holding a broom, and the other is cleaning a coffee table. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The women are wearing white shirts and camouflage pants. There is a teddy bear on the couch. The room has a marble wall with a red and gold decoration and blue curtains. There is a small table with a red and gold decoration and a white vase on it. The women are looking at each other and talking.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in a living room. One woman is holding a broom, and the other is cleaning a coffee table. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The women are wearing white shirts and camouflage pants. There is a teddy bear on the couch. The room has a marble wall with a red and gold decoration and blue curtains. There is a small table with a red and gold decoration and a white vase on it. The women are looking at each other and talking.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 617,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in a living room. One is holding a broom, and the other is cleaning a coffee table. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The women are wearing white shirts and camouflage pants. There is a teddy bear on the couch. The room has a marble wall with a red and gold decoration and blue curtains. There is a small table with a red and gold decoration and a white vase on it. The women are looking at each other.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in a living room. One is holding a broom, and the other is cleaning a coffee table. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The women are wearing white shirts and camouflage pants. There is a teddy bear on the couch. The room has a marble wall with a red and gold decoration and blue curtains. There is a small table with a red and gold decoration and a white vase on it. The women are looking at each other.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 614,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m1",
+        "text": "Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The women are engaged in a conversation.",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m2",
+        "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation.",
+        "sources": ["E02"]
+      }
+    ],
+    "tokens": 487,
+    "n_lines": 4,
+    "secs": 8.9
+  },
+  {
+    "item_id": "E16",
+    "step": 16,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in a living room. One is holding a black bag, and the other is standing next to a coffee table. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The women are wearing white shirts and camouflage pants. There is a teddy bear on the couch. The room has a marble wall with a red and gold decoration and blue curtains. There is a small table with a red and gold decoration and a white vase on it. The women are looking at each other.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in a living room. One is holding a black bag, and the other is standing next to a coffee table. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The women are wearing white shirts and camouflage pants. There is a teddy bear on the couch. The room has a marble wall with a red and gold decoration and blue curtains. There is a small table with a red and gold decoration and a white vase on it. The women are looking at each other.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 641,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in a living room. One is holding a black bag, and the other is standing next to a coffee table. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The women are wearing white shirts and camouflage pants. There is a teddy bear on the couch. The room has a marble wall with a red and gold decoration and blue curtains. There is a small table with a red and gold decoration and a white vase on it. The women are looking at each other.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in a living room. One is holding a black bag, and the other is standing next to a coffee table. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The women are wearing white shirts and camouflage pants. There is a teddy bear on the couch. The room has a marble wall with a red and gold decoration and blue curtains. There is a small table with a red and gold decoration and a white vase on it. The women are looking at each other.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 641,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m3",
+        "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts.",
+        "sources": ["E05"]
+      },
+      {
+        "id": "m4",
+        "text": "Two women are sitting on a couch in a living room. There is a coffee table in the center of the room with a book and a remote control. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a teddy bear on the couch. The women are wearing white shirts.",
+        "sources": ["E09"]
+      }
+    ],
+    "tokens": 448,
+    "n_lines": 3,
+    "secs": 8.95
+  },
+  {
+    "item_id": "E17",
+    "step": 17,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E17: Two women are sitting on a couch in a living room. They are looking at a TV. There is a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room has a marble wall with a red and gold decoration and blue curtains. There is a small table with a red and gold decoration and a white vase on it. The women are wearing white shirts and camouflage pants. There is a teddy bear on the couch. The room has a marble wall with a red and gold decoration and blue curtains. There is a small table with a red and gold decoration and a white vase on it. The women are looking at each other.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E17: Two women are sitting on a couch in a living room. They are looking at a TV. There is a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room has a marble wall with a red and gold decoration and blue curtains. There is a small table with a red and gold decoration and a white vase on it. The women are wearing white shirts and camouflage pants. There is a teddy bear on the couch. The room has a marble wall with a red and gold decoration and blue curtains. There is a small table with a red and gold decoration and a white vase on it. The women are looking at each other.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 631,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E17: Two women are sitting on a couch in a living room. They are looking at a TV. There are several stuffed animals on the couch. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The women are wearing white shirts and camouflage pants. There is a teddy bear on the couch. The room has a marble wall with a red and gold decoration and blue curtains. There is a small table with a red and gold decoration and a white vase on it. The women are looking at each other.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E17: Two women are sitting on a couch in a living room. They are looking at a TV. There are several stuffed animals on the couch. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The women are wearing white shirts and camouflage pants. There is a teddy bear on the couch. The room has a marble wall with a red and gold decoration and blue curtains. There is a small table with a red and gold decoration and a white vase on it. The women are looking at each other.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 607,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m5",
+        "text": "A person is standing in front of a window in a living room. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The person is wearing a white shirt and camouflage pants. There is a teddy bear on the couch. The room has a marble wall with a red and gold decoration and blue curtains. There is a small table with a red and gold decoration and a white vase on it. The person is looking out the window.",
+        "sources": ["E10"]
+      }
+    ],
+    "tokens": 465,
+    "n_lines": 3,
+    "secs": 9.8
+  }
+]

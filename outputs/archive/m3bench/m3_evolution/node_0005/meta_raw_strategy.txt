@@ -1,0 +1,11 @@
+<strategy>
+Dynamic token allocation prioritizes retention of spatially dense frames (>3 spatial relations/object interactions) and temporally proximate events (±5 min of queries). Semantic density scores determine token distribution: 80% allocated to high-density frames, 20% reserved for low-density contexts. Hybrid management uses LRU eviction for older entries but retains critical spatial details (e.g., "on the hanger") through content-based filtering. Citations must include frame IDs/timestamps; low-confidence answers are rejected instead of falling back to generics. Redundancy mechanisms compress repetitive spatial terms, while proportional truncation maintains precision in limited-budget scenarios. Metadata tags (#spatial, #object_state) enable efficient retrieval of contextually rich memories.
+</strategy>
+
+<rationale>
+This strategy enhances memory utility by focusing computational resources on semantically critical information. Spatial relationships and object states require precise recall for tasks like navigation or object interaction. Dynamic allocation prevents trivial data loss while maintaining sub-512-token compliance. Content-based filtering ensures mission-critical details survive evictions, unlike naive LRU approaches. Confidence thresholds reduce hallucinations, while redundancy optimization preserves recurring environmental features essential for spatial coherence.
+</rationale>
+
+<changes>
+Replaced static token caps with semantic-weighted allocation, added spatial relation thresholds (>3 relations), implemented temporal priority windows (±5min), introduced redundancy compression for frequent spatial terms, enforced citation requirements, and replaced default errors with confidence-rejected responses. Added periodic validation checks and proportional truncation logic.
+</changes>

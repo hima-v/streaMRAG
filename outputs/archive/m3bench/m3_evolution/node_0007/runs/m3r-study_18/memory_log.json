@@ -1,0 +1,1078 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left. A painting is on the wall above the table. The room appears to be a home office or study.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left. A painting is on the wall above the table. The room appears to be a home office or study.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 89,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 89,
+    "n_lines": 1,
+    "secs": 2.62
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in the middle of the room, capturing the scene. The room appears to be a kitchen, with a refrigerator, cabinets, and a sink visible in the background. A television is mounted on the wall to the right. There is a trash can on the floor to the left. The room is well-lit, with natural light coming from a window not visible in the image.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing the scene. The room appears to be a kitchen, with a refrigerator, cabinets, and a sink visible in the background. A television is mounted on the wall to the right. There is a trash can on the floor to the left. The room is well-lit, with natural light coming from a window not visible in the image.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 194,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 194,
+    "n_lines": 2,
+    "secs": 3.1
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left. A painting is on the wall above the table. The room appears to be a home office or study.\", \"sources\": [\"E01\"]}, {\"text\": \"A robot camera is positioned in the middle of the room, capturing the scene. The room appears to be a kitchen, with a refrigerator, cabinets, and a sink visible in the background. A television is mounted on the wall to the right. There is a trash can on the floor to the left. The room is well-lit, with natural light coming from a window not visible in the image.\", \"sources\": [\"E02\"]}, {\"text\": \"Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left. A painting is on the wall above the table. The room appears to be a home office or study.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left. A painting is on the wall above the table. The room appears to be a home office or study.",
+              "sources": ["E01"]
+            },
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing the scene. The room appears to be a kitchen, with a refrigerator, cabinets, and a sink visible in the background. A television is mounted on the wall to the right. There is a trash can on the floor to the left. The room is well-lit, with natural light coming from a window not visible in the image.",
+              "sources": ["E02"]
+            },
+            {
+              "text": "Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left. A painting is on the wall above the table. The room appears to be a home office or study.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left. A painting is on the wall above the table. The room appears to be a home office or study.",
+          "duplicate add rejected: A robot camera is positioned in the middle of the room, capturing the scene. The room appears to be a kitchen, with a refrigerator, cabinets, and a sink visible in the background. A television is mounted on the wall to the right. There is a trash can on the floor to the left. The room is well-lit, with natural light coming from a window not visible in the image.",
+          "duplicate add rejected: Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left. A painting is on the wall above the table. The room appears to be a home office or study."
+        ],
+        "tokens_after": 194,
+        "duplicates_rejected": 3
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in the middle of the room, capturing the scene. The room appears to be a kitchen, with a refrigerator, cabinets, and a sink visible in the background. A television is mounted on the wall to the right. There is a trash can on the floor to the left. The room is well-lit, with natural light coming from a window not visible in the image.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing the scene. The room appears to be a kitchen, with a refrigerator, cabinets, and a sink visible in the background. A television is mounted on the wall to the right. There is a trash can on the floor to the left. The room is well-lit, with natural light coming from a window not visible in the image.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in the middle of the room, capturing the scene. The room appears to be a kitchen, with a refrigerator, cabinets, and a sink visible in the background. A television is mounted on the wall to the right. There is a trash can on the floor to the left. The room is well-lit, with natural light coming from a window not visible in the image."
+        ],
+        "tokens_after": 194,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 4,
+    "tokens": 194,
+    "n_lines": 2,
+    "secs": 10.22
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left. A painting is on the wall above the table. The room appears to be a home office or study.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left. A painting is on the wall above the table. The room appears to be a home office or study.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left. A painting is on the wall above the table. The room appears to be a home office or study."
+        ],
+        "tokens_after": 194,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in the middle of the room, capturing the scene. The room appears to be a kitchen, with a refrigerator, cabinets, and a sink visible in the background. A television is mounted on the wall to the right. There is a trash can on the floor to the left. The room is well-lit, with natural light coming from a window not visible in the image.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing the scene. The room appears to be a kitchen, with a refrigerator, cabinets, and a sink visible in the background. A television is mounted on the wall to the right. There is a trash can on the floor to the left. The room is well-lit, with natural light coming from a window not visible in the image.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in the middle of the room, capturing the scene. The room appears to be a kitchen, with a refrigerator, cabinets, and a sink visible in the background. A television is mounted on the wall to the right. There is a trash can on the floor to the left. The room is well-lit, with natural light coming from a window not visible in the image."
+        ],
+        "tokens_after": 194,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 194,
+    "n_lines": 2,
+    "secs": 5.86
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left. A painting is on the wall above the table. The room appears to be a home office or study.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left. A painting is on the wall above the table. The room appears to be a home office or study.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left. A painting is on the wall above the table. The room appears to be a home office or study."
+        ],
+        "tokens_after": 194,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in the middle of the room, capturing the scene. The room appears to be a kitchen, with a refrigerator, cabinets, and a sink visible in the background. A television is mounted on the wall to the right. There is a trash can on the floor to the left. The room is well-lit, with natural light coming from a window not visible in the image.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing the scene. The room appears to be a kitchen, with a refrigerator, cabinets, and a sink visible in the background. A television is mounted on the wall to the right. There is a trash can on the floor to the left. The room is well-lit, with natural light coming from a window not visible in the image.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in the middle of the room, capturing the scene. The room appears to be a kitchen, with a refrigerator, cabinets, and a sink visible in the background. A television is mounted on the wall to the right. There is a trash can on the floor to the left. The room is well-lit, with natural light coming from a window not visible in the image."
+        ],
+        "tokens_after": 194,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 194,
+    "n_lines": 2,
+    "secs": 5.86
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left. A painting is on the wall above the table. The room appears to be a home office or study.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left. A painting is on the wall above the table. The room appears to be a home office or study.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left. A painting is on the wall above the table. The room appears to be a home office or study."
+        ],
+        "tokens_after": 194,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left. A painting is on the wall above the table. The room appears to be a home office or study.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left. A painting is on the wall above the table. The room appears to be a home office or study.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left. A painting is on the wall above the table. The room appears to be a home office or study."
+        ],
+        "tokens_after": 194,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 194,
+    "n_lines": 2,
+    "secs": 5.43
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left. A painting is on the wall above the table. The room appears to be a home office or study.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left. A painting is on the wall above the table. The room appears to be a home office or study.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left. A painting is on the wall above the table. The room appears to be a home office or study."
+        ],
+        "tokens_after": 194,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in the middle of the room, capturing the scene. The room appears to be a kitchen, with a refrigerator, cabinets, and a sink visible in the background. A television is mounted on the wall to the right. There is a trash can on the floor to the left. The room is well-lit, with natural light coming from a window not visible in the image.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing the scene. The room appears to be a kitchen, with a refrigerator, cabinets, and a sink visible in the background. A television is mounted on the wall to the right. There is a trash can on the floor to the left. The room is well-lit, with natural light coming from a window not visible in the image.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in the middle of the room, capturing the scene. The room appears to be a kitchen, with a refrigerator, cabinets, and a sink visible in the background. A television is mounted on the wall to the right. There is a trash can on the floor to the left. The room is well-lit, with natural light coming from a window not visible in the image."
+        ],
+        "tokens_after": 194,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 194,
+    "n_lines": 2,
+    "secs": 5.86
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left. A painting is on the wall above the table. The room appears to be a home office or study.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left. A painting is on the wall above the table. The room appears to be a home office or study.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left. A painting is on the wall above the table. The room appears to be a home office or study."
+        ],
+        "tokens_after": 194,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left. A painting is on the wall above the table. The room appears to be a home office or study.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left. A painting is on the wall above the table. The room appears to be a home office or study.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left. A painting is on the wall above the table. The room appears to be a home office or study."
+        ],
+        "tokens_after": 194,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 194,
+    "n_lines": 2,
+    "secs": 5.43
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are standing at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are standing at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 275,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 275,
+    "n_lines": 3,
+    "secs": 2.51
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 356,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 356,
+    "n_lines": 4,
+    "secs": 2.53
+  },
+  {
+    "item_id": "E11",
+    "step": 11,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study."
+        ],
+        "tokens_after": 356,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study."
+        ],
+        "tokens_after": 356,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 356,
+    "n_lines": 4,
+    "secs": 5.1
+  },
+  {
+    "item_id": "E12",
+    "step": 12,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study."
+        ],
+        "tokens_after": 356,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study."
+        ],
+        "tokens_after": 356,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 356,
+    "n_lines": 4,
+    "secs": 5.11
+  },
+  {
+    "item_id": "E13",
+    "step": 13,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study."
+        ],
+        "tokens_after": 356,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are standing at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are standing at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are standing at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study."
+        ],
+        "tokens_after": 356,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 356,
+    "n_lines": 4,
+    "secs": 5.11
+  },
+  {
+    "item_id": "E14",
+    "step": 14,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study."
+        ],
+        "tokens_after": 356,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study."
+        ],
+        "tokens_after": 356,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 356,
+    "n_lines": 4,
+    "secs": 5.1
+  },
+  {
+    "item_id": "E15",
+    "step": 15,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study."
+        ],
+        "tokens_after": 356,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study."
+        ],
+        "tokens_after": 356,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 356,
+    "n_lines": 4,
+    "secs": 5.11
+  },
+  {
+    "item_id": "E16",
+    "step": 16,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person is standing in front of a metal shelving unit, reaching for a piece of paper. The unit has a green and orange tablecloth on top, and there are several books and a pen on it. The room appears to be a home office or study.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person is standing in front of a metal shelving unit, reaching for a piece of paper. The unit has a green and orange tablecloth on top, and there are several books and a pen on it. The room appears to be a home office or study.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 435,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 435,
+    "n_lines": 5,
+    "secs": 2.5
+  },
+  {
+    "item_id": "E17",
+    "step": 17,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left. A painting is on the wall above the table. The room appears to be a home office or study.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left. A painting is on the wall above the table. The room appears to be a home office or study.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left. A painting is on the wall above the table. The room appears to be a home office or study."
+        ],
+        "tokens_after": 435,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left. A painting is on the wall above the table. The room appears to be a home office or study.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left. A painting is on the wall above the table. The room appears to be a home office or study.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left. A painting is on the wall above the table. The room appears to be a home office or study."
+        ],
+        "tokens_after": 435,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 435,
+    "n_lines": 5,
+    "secs": 5.62
+  },
+  {
+    "item_id": "E18",
+    "step": 18,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E18: A person is standing in front of a metal shelving unit, reaching for a piece of paper. The unit has a green and orange tablecloth on top, and there are several books and a pen on it. The room appears to be a home office or study.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E18: A person is standing in front of a metal shelving unit, reaching for a piece of paper. The unit has a green and orange tablecloth on top, and there are several books and a pen on it. The room appears to be a home office or study.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 518,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E18: A person is standing in front of a metal shelving unit, reaching for a piece of paper. The unit has a green and orange tablecloth on top, and there are several books and a pen on it. The room appears to be a home office or study.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E18: A person is standing in front of a metal shelving unit, reaching for a piece of paper. The unit has a green and orange tablecloth on top, and there are several books and a pen on it. The room appears to be a home office or study.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 518,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m1",
+        "text": "Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left. A painting is on the wall above the table. The room appears to be a home office or study.",
+        "sources": ["E01"]
+      }
+    ],
+    "tokens": 429,
+    "n_lines": 5,
+    "secs": 5.31
+  },
+  {
+    "item_id": "E19",
+    "step": 19,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E19: Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.\", \"sources\": [\"E19\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E19: Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 514,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E19: Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.\", \"sources\": [\"E19\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E19: Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 514,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m2",
+        "text": "A robot camera is positioned in the middle of the room, capturing the scene. The room appears to be a kitchen, with a refrigerator, cabinets, and a sink visible in the background. A television is mounted on the wall to the right. There is a trash can on the floor to the left. The room is well-lit, with natural light coming from a window not visible in the image.",
+        "sources": ["E02"]
+      }
+    ],
+    "tokens": 409,
+    "n_lines": 5,
+    "secs": 5.4
+  },
+  {
+    "item_id": "E20",
+    "step": 20,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E20: Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.\", \"sources\": [\"E20\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E20: Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.",
+              "sources": ["E20"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 494,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 494,
+    "n_lines": 6,
+    "secs": 2.66
+  },
+  {
+    "item_id": "E21",
+    "step": 21,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E21: Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.\", \"sources\": [\"E21\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E21: Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.",
+              "sources": ["E21"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 579,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E21: Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.\", \"sources\": [\"E21\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E21: Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.",
+              "sources": ["E21"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 579,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m3",
+        "text": "Two people are standing at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.",
+        "sources": ["E09"]
+      }
+    ],
+    "tokens": 498,
+    "n_lines": 6,
+    "secs": 5.45
+  },
+  {
+    "item_id": "E22",
+    "step": 22,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E22: A robot camera is positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.\", \"sources\": [\"E22\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E22: A robot camera is positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.",
+              "sources": ["E22"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 554,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E22: A robot camera is positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.\", \"sources\": [\"E22\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E22: A robot camera is positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.",
+              "sources": ["E22"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 554,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m4",
+        "text": "Two people are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a robot camera positioned in the middle of the room, capturing the scene. The room appears to be a home office or study.",
+        "sources": ["E10"]
+      }
+    ],
+    "tokens": 473,
+    "n_lines": 6,
+    "secs": 3.95
+  }
+]

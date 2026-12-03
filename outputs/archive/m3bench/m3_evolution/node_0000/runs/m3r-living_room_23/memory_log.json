@@ -1,0 +1,851 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 85,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 85,
+    "n_lines": 1,
+    "secs": 2.76
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style."
+        ],
+        "tokens_after": 85,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style."
+        ],
+        "tokens_after": 85,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 85,
+    "n_lines": 1,
+    "secs": 5.59
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.\", \"sources\": [\"E01\"]}], \"update\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.\", \"sources\": [\"E01\", \"E03\"]}], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.",
+              "sources": ["E01", "E03"]
+            }
+          ],
+          "delete": []
+        },
+        "problems": [
+          "update of unknown line None",
+          "duplicate add rejected: Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style."
+        ],
+        "tokens_after": 85,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style."
+        ],
+        "tokens_after": 85,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 85,
+    "n_lines": 1,
+    "secs": 7.48
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style."
+        ],
+        "tokens_after": 85,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style."
+        ],
+        "tokens_after": 85,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 85,
+    "n_lines": 1,
+    "secs": 5.39
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.\", \"sources\": [\"E01\"]}], \"update\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.\", \"sources\": [\"E01\", \"E05\"]}], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.",
+              "sources": ["E01", "E05"]
+            }
+          ],
+          "delete": []
+        },
+        "problems": [
+          "update of unknown line None",
+          "duplicate add rejected: Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style."
+        ],
+        "tokens_after": 85,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style."
+        ],
+        "tokens_after": 85,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 85,
+    "n_lines": 1,
+    "secs": 7.63
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style."
+        ],
+        "tokens_after": 85,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style."
+        ],
+        "tokens_after": 85,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 85,
+    "n_lines": 1,
+    "secs": 5.62
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.\", \"sources\": [\"E01\"]}], \"update\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.\", \"sources\": [\"E01\", \"E07\"]}], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.",
+              "sources": ["E01", "E07"]
+            }
+          ],
+          "delete": []
+        },
+        "problems": [
+          "update of unknown line None",
+          "duplicate add rejected: Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style."
+        ],
+        "tokens_after": 85,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style."
+        ],
+        "tokens_after": 85,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 85,
+    "n_lines": 1,
+    "secs": 7.53
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.\", \"sources\": [\"E01\"]}], \"update\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.\", \"sources\": [\"E01\", \"E08\"]}], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.",
+              "sources": ["E01", "E08"]
+            }
+          ],
+          "delete": []
+        },
+        "problems": [
+          "update of unknown line None",
+          "duplicate add rejected: Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style."
+        ],
+        "tokens_after": 85,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style."
+        ],
+        "tokens_after": 85,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 85,
+    "n_lines": 1,
+    "secs": 7.41
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style."
+        ],
+        "tokens_after": 85,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.\", \"sources\": [\"E01\"]}], \"update\": [{\"text\": \"The room has a large TV, a chandelier, and blue curtains.\", \"sources\": [\"E09\"]}], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [
+            {
+              "text": "The room has a large TV, a chandelier, and blue curtains.",
+              "sources": ["E09"]
+            }
+          ],
+          "delete": []
+        },
+        "problems": [
+          "update of unknown line None",
+          "duplicate add rejected: Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style."
+        ],
+        "tokens_after": 85,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 85,
+    "n_lines": 1,
+    "secs": 6.04
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is present in the living room, capturing the scene. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of the women. The room is well-lit and appears to be decorated in a modern style.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is present in the living room, capturing the scene. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of the women. The room is well-lit and appears to be decorated in a modern style.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 173,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 173,
+    "n_lines": 2,
+    "secs": 2.78
+  },
+  {
+    "item_id": "E11",
+    "step": 11,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style."
+        ],
+        "tokens_after": 173,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style."
+        ],
+        "tokens_after": 173,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 173,
+    "n_lines": 2,
+    "secs": 5.77
+  },
+  {
+    "item_id": "E12",
+    "step": 12,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style."
+        ],
+        "tokens_after": 173,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and blue curtains. There is a small table with a book and a remote control in front of them. The room is well-lit and appears to be decorated in a modern style."
+        ],
+        "tokens_after": 173,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 173,
+    "n_lines": 2,
+    "secs": 6.07
+  },
+  {
+    "item_id": "E13",
+    "step": 13,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, blue curtains, and a small table with a laptop and a remote control. The room is well-lit and appears to be decorated in a modern style.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, blue curtains, and a small table with a laptop and a remote control. The room is well-lit and appears to be decorated in a modern style.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 247,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 247,
+    "n_lines": 3,
+    "secs": 2.54
+  },
+  {
+    "item_id": "E14",
+    "step": 14,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, blue curtains, and a small table with a laptop and a remote control. The room is well-lit and appears to be decorated in a modern style.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, blue curtains, and a small table with a laptop and a remote control. The room is well-lit and appears to be decorated in a modern style.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. The room has a large TV, blue curtains, and a small table with a laptop and a remote control. The room is well-lit and appears to be decorated in a modern style."
+        ],
+        "tokens_after": 247,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, blue curtains, and a small table with a laptop and a remote control. The room is well-lit and appears to be decorated in a modern style.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, blue curtains, and a small table with a laptop and a remote control. The room is well-lit and appears to be decorated in a modern style.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. The room has a large TV, blue curtains, and a small table with a laptop and a remote control. The room is well-lit and appears to be decorated in a modern style."
+        ],
+        "tokens_after": 247,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 247,
+    "n_lines": 3,
+    "secs": 4.99
+  },
+  {
+    "item_id": "E15",
+    "step": 15,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in a living room. One is holding a broom, and the other is cleaning a robot camera. The room has a large TV, blue curtains, and a small table with a laptop and a remote control. The room is well-lit and appears to be decorated in a modern style. There are decorations on the walls, including red lanterns and a Chinese character. The door is open, leading to a balcony with a view of the outside.\"}, {\"text\": \"The women are cleaning a robot camera placed on a table in the living room. The room has a large TV, blue curtains, and a small table with a laptop and a remote control. The room is well-lit and appears to be decorated in a modern style. There are decorations on the walls, including red lanterns and a Chinese character. The door is open, leading to a balcony with a view of the outside.\"}, {\"text\": \"Two women are standing in a living room. One is holding a broom, and the other is cleaning a robot camera. The room has a large TV, blue curtains, and a small table with a laptop and a remote control. The room is well-lit and appears to be decorated in a modern style. There are decorations on the walls, including red lanterns and a Chinese character. The door is open, leading to a balcony with a view of the outside.\"}, {\"text\": \"The women are cleaning a robot camera placed on a table in the living room. The room has a large TV, blue curtains, and a small table with a laptop and a remote control. The room is well-lit and appears to be decorated in a modern style. There are decorations on the walls, including red lanterns and a Chinese character. The door is open, leading to a balcony with a view of the outside.\"}, {\"text\": \"Two women are standing in a living room. One is"
+        ],
+        "valid_json": true,
+        "edits": {
+          "text": "Two women are standing in a living room. One is holding a broom, and the other is cleaning a robot camera. The room has a large TV, blue curtains, and a small table with a laptop and a remote control. The room is well-lit and appears to be decorated in a modern style. There are decorations on the walls, including red lanterns and a Chinese character. The door is open, leading to a balcony with a view of the outside."
+        },
+        "problems": [],
+        "tokens_after": 247,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 247,
+    "n_lines": 3,
+    "secs": 11.13
+  },
+  {
+    "item_id": "E16",
+    "step": 16,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, blue curtains, and a small table with a laptop and a remote control. The room is well-lit and appears to be decorated in a modern style.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, blue curtains, and a small table with a laptop and a remote control. The room is well-lit and appears to be decorated in a modern style.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. The room has a large TV, blue curtains, and a small table with a laptop and a remote control. The room is well-lit and appears to be decorated in a modern style."
+        ],
+        "tokens_after": 247,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, blue curtains, and a small table with a laptop and a remote control. The room is well-lit and appears to be decorated in a modern style.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, blue curtains, and a small table with a laptop and a remote control. The room is well-lit and appears to be decorated in a modern style.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. The room has a large TV, blue curtains, and a small table with a laptop and a remote control. The room is well-lit and appears to be decorated in a modern style."
+        ],
+        "tokens_after": 247,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 247,
+    "n_lines": 3,
+    "secs": 4.83
+  },
+  {
+    "item_id": "E17",
+    "step": 17,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, blue curtains, and a small table with a laptop and a remote control. The room is well-lit and appears to be decorated in a modern style.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, blue curtains, and a small table with a laptop and a remote control. The room is well-lit and appears to be decorated in a modern style.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. The room has a large TV, blue curtains, and a small table with a laptop and a remote control. The room is well-lit and appears to be decorated in a modern style."
+        ],
+        "tokens_after": 247,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, blue curtains, and a small table with a laptop and a remote control. The room is well-lit and appears to be decorated in a modern style.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, blue curtains, and a small table with a laptop and a remote control. The room is well-lit and appears to be decorated in a modern style.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. The room has a large TV, blue curtains, and a small table with a laptop and a remote control. The room is well-lit and appears to be decorated in a modern style."
+        ],
+        "tokens_after": 247,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 247,
+    "n_lines": 3,
+    "secs": 5.12
+  }
+]

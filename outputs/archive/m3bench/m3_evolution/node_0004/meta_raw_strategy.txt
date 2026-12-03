@@ -1,0 +1,14 @@
+<strategy>
+Implements a hybrid approach combining weighted importance scoring (α×spatial relations + β×object interactions + γ×temporal proximity) and compressed hierarchical storage. Maintains three priority tiers for eviction resistance based on contextual density metrics. Enforces strict citation requirements ([FrameID@timestamp]) validated through cross-referencing with stored timelines and spatial relationships. Utilizes 10% token buffer reserved for transitional states during scene shifts. Applies content-based deduplication for repetitive spatial configurations and object descriptions to optimize token efficiency.
+</strategy>
+
+<rationale>
+Balances granular detail retention with systemic coherence challenges observed in multi-scene evaluations. Spatial relation weighting addresses frequent failure patterns where location-specific context proved crucial yet easily overlooked. Interaction flags prioritize human-robot coordination scenarios prevalent in test data. Temporal scoring compensates for episodic memory limitations in longer sequences. Strict validation prevents hallucination risks seen in prior implementations lacking provenance tracking.
+</rationale>
+
+<changes>
+Added: Explicit temporal proximity scoring parameters (γ∈[0.2,0.4])
+Modified: Memory hierarchy structure with formalized eviction priorities
+Removed: Previous fixed-time eviction policies replaced with continuous scoring evaluation
+Enhanced: Citation verification framework now includes entity existence validation
+Introduced: Content similarity detection for layout/object description merging

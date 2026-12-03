@@ -1,0 +1,16 @@
+<strategy>
+Implement dynamic token allocation prioritizing high-semantic-density entries (≥3 spatial relations/object interactions) through weighted scoring (semantic density × temporal decay × relevance match). Store compressed spatial layouts using templates (e.g., "Table with X on left/Y on right/Z center" → "Template ID: XYZ"). During eviction: 1) Remove low-score entries (<0.3 threshold) until 50% buffer exists; 2) Apply LRU to remaining. Require ≥2 citations for object-state claims and abstain if <60% of cited entries provide relevant context. Embed frame IDs/timestamps in outputs.
+</strategy>
+
+<rationale>
+This approach optimizes retention of spatially-rich details crucial for grounding answers. Semantic density weighting ensures compact yet informative frames dominate memory, while temporal decay adapts to recent query patterns. Hybrid eviction prevents premature loss of contextually vital information despite token limits. Compression preserves relational data efficiency, and citation requirements enforce traceability - addressing failures where vague spatial descriptions led to incorrect abstentions despite available evidence.
+</rationale>
+
+<changes>
+1. Added semantic density scoring focusing on spatial relations/object counts
+2. Introduced content-based pruning before LRU eviction
+3. Implemented minimum confidence thresholds for abstaining
+4. Added layout templating for spatial compression
+5. Modified eviction sequence to prioritize quality-filtered content
+6. Enhanced citation requirements for fact verification
+</changes>

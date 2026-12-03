@@ -1,0 +1,1139 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 00:00 and 02:00 of the video.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 00:00 and 02:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 108,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 108,
+    "n_lines": 1,
+    "secs": 3.06
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in the middle of the room, capturing a view of the floor and a wall with a green and white faucet. The room appears to be a kitchen or a utility area, with a trash can on the floor and a refrigerator in the background. The time is between 02:00 and 04:00 of the video.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing a view of the floor and a wall with a green and white faucet. The room appears to be a kitchen or a utility area, with a trash can on the floor and a refrigerator in the background. The time is between 02:00 and 04:00 of the video.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 209,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 209,
+    "n_lines": 2,
+    "secs": 2.94
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 00:00 and 02:00 of the video.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 00:00 and 02:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 00:00 and 02:00 of the video."
+        ],
+        "tokens_after": 209,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in the middle of the room, capturing a view of the floor and a wall with a green and white faucet. The room appears to be a kitchen or a utility area, with a trash can on the floor and a refrigerator in the background. The time is between 02:00 and 04:00 of the video.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing a view of the floor and a wall with a green and white faucet. The room appears to be a kitchen or a utility area, with a trash can on the floor and a refrigerator in the background. The time is between 02:00 and 04:00 of the video.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in the middle of the room, capturing a view of the floor and a wall with a green and white faucet. The room appears to be a kitchen or a utility area, with a trash can on the floor and a refrigerator in the background. The time is between 02:00 and 04:00 of the video."
+        ],
+        "tokens_after": 209,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 209,
+    "n_lines": 2,
+    "secs": 6.17
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 06:00 and 08:00 of the video.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 06:00 and 08:00 of the video.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 317,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 317,
+    "n_lines": 3,
+    "secs": 3.16
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 08:00 and 10:00 of the video.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 08:00 and 10:00 of the video.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 425,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 425,
+    "n_lines": 4,
+    "secs": 3.2
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 10:00 and 12:00 of the video.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 10:00 and 12:00 of the video.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 533,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E06: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 10:00 and 12:00 of the video.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E06: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 10:00 and 12:00 of the video.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 537,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m1",
+        "text": "Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 00:00 and 02:00 of the video.",
+        "sources": ["E01"]
+      }
+    ],
+    "tokens": 429,
+    "n_lines": 4,
+    "secs": 6.63
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E07: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 12:00 and 14:00 of the video.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E07: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 12:00 and 14:00 of the video.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 541,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E07: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 12:00 and 14:00 of the video.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E07: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 12:00 and 14:00 of the video.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 541,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m2",
+        "text": "A robot camera is positioned in the middle of the room, capturing a view of the floor and a wall with a green and white faucet. The room appears to be a kitchen or a utility area, with a trash can on the floor and a refrigerator in the background. The time is between 02:00 and 04:00 of the video.",
+        "sources": ["E02"]
+      }
+    ],
+    "tokens": 440,
+    "n_lines": 4,
+    "secs": 6.74
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E08: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 14:00 and 16:00 of the video.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E08: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 14:00 and 16:00 of the video.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 552,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E08: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 14:00 and 16:00 of the video.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E08: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 14:00 and 16:00 of the video.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 552,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m3",
+        "text": "Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 06:00 and 08:00 of the video.",
+        "sources": ["E04"]
+      }
+    ],
+    "tokens": 444,
+    "n_lines": 4,
+    "secs": 7.28
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E09: Two individuals are standing at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 16:00 and 18:00 of the video.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E09: Two individuals are standing at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 16:00 and 18:00 of the video.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 556,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E09: Two individuals are standing at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 16:00 and 18:00 of the video.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E09: Two individuals are standing at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 16:00 and 18:00 of the video.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 556,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m4",
+        "text": "Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 08:00 and 10:00 of the video.",
+        "sources": ["E05"]
+      }
+    ],
+    "tokens": 448,
+    "n_lines": 4,
+    "secs": 7.01
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E10: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 18:00 and 20:00 of the video.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E10: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 18:00 and 20:00 of the video.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 560,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E10: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 18:00 and 20:00 of the video.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E10: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 18:00 and 20:00 of the video.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 560,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m5",
+        "text": "E06: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 10:00 and 12:00 of the video.",
+        "sources": ["E06"]
+      }
+    ],
+    "tokens": 448,
+    "n_lines": 4,
+    "secs": 7.08
+  },
+  {
+    "item_id": "E11",
+    "step": 11,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E11: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 20:00 and 22:00 of the video.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E11: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 20:00 and 22:00 of the video.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 561,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E11: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 20:00 and 22:00 of the video.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E11: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 20:00 and 22:00 of the video.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 561,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m6",
+        "text": "E07: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 12:00 and 14:00 of the video.",
+        "sources": ["E07"]
+      }
+    ],
+    "tokens": 449,
+    "n_lines": 4,
+    "secs": 6.92
+  },
+  {
+    "item_id": "E12",
+    "step": 12,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E12: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 22:00 and 24:00 of the video.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E12: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 22:00 and 24:00 of the video.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 562,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E12: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 22:00 and 24:00 of the video.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E12: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 22:00 and 24:00 of the video.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 562,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m7",
+        "text": "E08: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 14:00 and 16:00 of the video.",
+        "sources": ["E08"]
+      }
+    ],
+    "tokens": 450,
+    "n_lines": 4,
+    "secs": 6.75
+  },
+  {
+    "item_id": "E13",
+    "step": 13,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E13: Two individuals are standing at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 24:00 and 26:00 of the video.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E13: Two individuals are standing at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 24:00 and 26:00 of the video.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 563,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E13: Two individuals are standing at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 24:00 and 26:00 of the video.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E13: Two individuals are standing at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 24:00 and 26:00 of the video.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 563,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m8",
+        "text": "E09: Two individuals are standing at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 16:00 and 18:00 of the video.",
+        "sources": ["E09"]
+      }
+    ],
+    "tokens": 451,
+    "n_lines": 4,
+    "secs": 6.74
+  },
+  {
+    "item_id": "E14",
+    "step": 14,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E14: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 26:00 and 28:00 of the video.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E14: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 26:00 and 28:00 of the video.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 564,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E14: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 26:00 and 28:00 of the video.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E14: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 26:00 and 28:00 of the video.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 564,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m9",
+        "text": "E10: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 18:00 and 20:00 of the video.",
+        "sources": ["E10"]
+      }
+    ],
+    "tokens": 452,
+    "n_lines": 4,
+    "secs": 6.74
+  },
+  {
+    "item_id": "E15",
+    "step": 15,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E15: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 28:00 and 30:00 of the video.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E15: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 28:00 and 30:00 of the video.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 565,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E15: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 28:00 and 30:00 of the video.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E15: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 28:00 and 30:00 of the video.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 565,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m10",
+        "text": "E11: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 20:00 and 22:00 of the video.",
+        "sources": ["E11"]
+      }
+    ],
+    "tokens": 452,
+    "n_lines": 4,
+    "secs": 6.75
+  },
+  {
+    "item_id": "E16",
+    "step": 16,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E16: A person is wearing black gloves and is interacting with a stack of papers on a metal shelf. The papers are on top of a blue folder. There is a pen and a red pen on top of a gray notebook. The background shows a wall with a light switch and a white floor. The time is between 30:00 and 32:00 of the video.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E16: A person is wearing black gloves and is interacting with a stack of papers on a metal shelf. The papers are on top of a blue folder. There is a pen and a red pen on top of a gray notebook. The background shows a wall with a light switch and a white floor. The time is between 30:00 and 32:00 of the video.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 560,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E16: A person is wearing black gloves and is interacting with a stack of papers on a metal shelf. The papers are on top of a blue folder. There is a pen and a red pen on top of a gray notebook. The background shows a wall with a light switch and a power outlet. The time is between 30:00 and 32:00 of the video.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E16: A person is wearing black gloves and is interacting with a stack of papers on a metal shelf. The papers are on top of a blue folder. There is a pen and a red pen on top of a gray notebook. The background shows a wall with a light switch and a power outlet. The time is between 30:00 and 32:00 of the video.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 560,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m11",
+        "text": "E12: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 22:00 and 24:00 of the video.",
+        "sources": ["E12"]
+      }
+    ],
+    "tokens": 447,
+    "n_lines": 4,
+    "secs": 6.6
+  },
+  {
+    "item_id": "E17",
+    "step": 17,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E17: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 32:00 and 34:00 of the video.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E17: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 32:00 and 34:00 of the video.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 560,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E17: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 32:00 and 34:00 of the video.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E17: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 32:00 and 34:00 of the video.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 560,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m12",
+        "text": "E13: Two individuals are standing at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 24:00 and 26:00 of the video.",
+        "sources": ["E13"]
+      }
+    ],
+    "tokens": 447,
+    "n_lines": 4,
+    "secs": 6.75
+  },
+  {
+    "item_id": "E18",
+    "step": 18,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E18: A person is standing near a table in a room. The table has a green and orange tablecloth, a laptop, a printer, and some papers on it. There is a broom and a trash can next to the table. The person is wearing a black shirt and has a pair of glasses. The time is between 34:00 and 36:00 of the video.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E18: A person is standing near a table in a room. The table has a green and orange tablecloth, a laptop, a printer, and some papers on it. There is a broom and a trash can next to the table. The person is wearing a black shirt and has a pair of glasses. The time is between 34:00 and 36:00 of the video.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 559,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E18: A person is standing near a table in a room. The table has a green and orange tablecloth, a laptop, a printer, and some papers on it. There is a broom and a trash can nearby. The time is between 34:00 and 36:00 of the video.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E18: A person is standing near a table in a room. The table has a green and orange tablecloth, a laptop, a printer, and some papers on it. There is a broom and a trash can nearby. The time is between 34:00 and 36:00 of the video.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 542,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m13",
+        "text": "E14: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 26:00 and 28:00 of the video.",
+        "sources": ["E14"]
+      }
+    ],
+    "tokens": 429,
+    "n_lines": 4,
+    "secs": 6.31
+  },
+  {
+    "item_id": "E19",
+    "step": 19,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E19: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 36:00 and 38:00 of the video.\", \"sources\": [\"E19\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E19: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 36:00 and 38:00 of the video.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 542,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E19: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 36:00 and 38:00 of the video.\", \"sources\": [\"E19\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E19: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 36:00 and 38:00 of the video.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 542,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m14",
+        "text": "E15: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 28:00 and 30:00 of the video.",
+        "sources": ["E15"]
+      }
+    ],
+    "tokens": 429,
+    "n_lines": 4,
+    "secs": 6.74
+  },
+  {
+    "item_id": "E20",
+    "step": 20,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E20: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 38:00 and 40:00 of the video.\", \"sources\": [\"E20\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E20: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 38:00 and 40:00 of the video.",
+              "sources": ["E20"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 542,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E20: Two individuals are seated at a table in a room. The table has a green and orange tablecloth, a laptop, a printer, and some papers on it. There is a broom and a trash can nearby. The time is between 38:00 and 40:00 of the video.\", \"sources\": [\"E20\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E20: Two individuals are seated at a table in a room. The table has a green and orange tablecloth, a laptop, a printer, and some papers on it. There is a broom and a trash can nearby. The time is between 38:00 and 40:00 of the video.",
+              "sources": ["E20"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 524,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m15",
+        "text": "E16: A person is wearing black gloves and is interacting with a stack of papers on a metal shelf. The papers are on top of a blue folder. There is a pen and a red pen on top of a gray notebook. The background shows a wall with a light switch and a power outlet. The time is between 30:00 and 32:00 of the video.",
+        "sources": ["E16"]
+      }
+    ],
+    "tokens": 416,
+    "n_lines": 4,
+    "secs": 6.3
+  },
+  {
+    "item_id": "E21",
+    "step": 21,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E21: Two individuals are seated at a table in a room. The table has a green and orange tablecloth, a laptop, a printer, and some papers on it. There is a broom and a trash can nearby. The time is between 40:00 and 42:00 of the video.\", \"sources\": [\"E21\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E21: Two individuals are seated at a table in a room. The table has a green and orange tablecloth, a laptop, a printer, and some papers on it. There is a broom and a trash can nearby. The time is between 40:00 and 42:00 of the video.",
+              "sources": ["E21"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 511,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 511,
+    "n_lines": 5,
+    "secs": 2.92
+  },
+  {
+    "item_id": "E22",
+    "step": 22,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E22: Two individuals are seated at a table in a room. The table has a green and orange tablecloth, a laptop, a printer, and some papers on it. There is a broom and a trash can nearby. The time is between 42:00 and 43:19 of the video.\", \"sources\": [\"E22\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E22: Two individuals are seated at a table in a room. The table has a green and orange tablecloth, a laptop, a printer, and some papers on it. There is a broom and a trash can nearby. The time is between 42:00 and 43:19 of the video.",
+              "sources": ["E22"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 606,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E22: A robot camera keyframe captures a scene in a room with a green and orange tablecloth, a laptop, a printer, and some papers on the table. There is a broom and a trash can nearby. The time is between 42:00 and 43:19 of the video.\", \"sources\": [\"E22\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E22: A robot camera keyframe captures a scene in a room with a green and orange tablecloth, a laptop, a printer, and some papers on the table. There is a broom and a trash can nearby. The time is between 42:00 and 43:19 of the video.",
+              "sources": ["E22"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 605,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m16",
+        "text": "E17: Two individuals are seated at a table in a room. One person is wearing a white hoodie and the other is wearing a black shirt. There is a laptop, a printer, and some papers on the table. The room has a green and orange tablecloth, a broom, and a trash can. The time is between 32:00 and 34:00 of the video.",
+        "sources": ["E17"]
+      }
+    ],
+    "tokens": 492,
+    "n_lines": 5,
+    "secs": 5.89
+  }
+]

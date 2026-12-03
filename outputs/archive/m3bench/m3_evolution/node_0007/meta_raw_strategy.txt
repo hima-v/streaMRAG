@@ -1,0 +1,15 @@
+<strategy>
+Prioritizes dynamic token allocation weighted toward spatially dense/frequent-object scenes using a three-tier system: Tier 1 merges duplicate spatial layouts (e.g., repetitive "TV on stand"), Tier 2 consolidates redundant object lists ("white walls + brown furniture" → "neutral tones"), Tier 3 strips non-essential adjectives ("red counter" → "counter"). Employs hybrid LRU/content-filtered eviction - low-priority items expire first, but spatially coherent content persists until full retention failure occurs. Maintains <512-token ceiling through compressed representations while preserving spatial specificity markers ("on hanger") and critical object-action pairs ("espresso machine on counter").
+</strategy>
+
+<rationale>
+Combines frequency-based prioritization with semantic coherence checks to maximize recall of critical context. Spatial specificity metrics ensure retention of actionable details while allowing generalizations where precision isn't required. Content tiering reduces redundancy without sacrificing utility, while temporal weighting ensures recency bias aligns with human memory patterns. Strict timestamp alignment guarantees traceability.
+</rationale>
+
+<changes>
+Implemented content-based filtering alongside LRU to prevent loss of semantically important data
+Added three-tier compression hierarchy targeting different redundancy types
+Enhanced evaluation framework tracking both accuracy and token efficiency
+Introduced temporal weighting factor (+2x score for ±3min windows)
+Revised fallback logging to enable policy optimization
+</changes>

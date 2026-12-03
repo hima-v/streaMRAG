@@ -1,0 +1,16 @@
+<strategy>
+Dynamic token allocation weights semantic density (spatial/object interactions) over raw length. Each memory fragment receives priority scores based on spatial specificity (e.g., "on hanger" scores ×2) and object action pairs (e.g., "espresso machine on counter" scores ×1.5). Evictions use a hybrid LRU/content filter: low-score fragments expire first, but high-coherence content overrides until token limit reached. Compression tiers merge spatial duplicates (tier 1), consolidate object lists (tier 2), then strip adjectives (tier 3). Cross-stream validation requires ≥2 frame confirmations for answers about shared spaces. Citations must match query segments exactly. Temporal relevance doubles weight for events ±3min of query time.
+</strategy>
+
+<rationale>
+Current systems fail due to static prioritization ignoring critical spatial/contextual details needed for tasks like navigation. This strategy retains action-object relationships through explicit scoring, prevents information collapse via progressive compression, and ensures verifiable answers through multi-source validation. Confidence thresholds prevent guesswork, while temporal anchoring reduces multi-scene ambiguity.
+</rationale>
+
+<changes>
+1. Added semantic scoring (spatial×2/action-pairs×1.5)
+2. Implemented three-tier compression preserving core details
+3. Introduced cross-stream validation (requires 2+ confirmations)
+4. Enhanced temporal weighting (double weight ±3min)
+5. Established strict citation alignment requirements
+6. Integrated confidence threshold for abstentions (0.6)
+</changes>
