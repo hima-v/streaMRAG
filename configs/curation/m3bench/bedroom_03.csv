@@ -1,5 +1,5 @@
 ﻿video,qa_id,ask_time,ask_window,types,question,gold,reasoning_zh,in_stream,nearby_keyframes,nearby_dialogue,evidence_source,keep,note
-bedroom_03,bedroom_03_Q01,01:18,E01 (00:00-01:18),General Knowledge Extraction; Multi-Detail Reasoning,Where is the bag,In the wardrobe.,Stella回来之后就把包放在柜子上，然后Lewis帮她把包放进了衣柜里,yes,00:39=processed/streams/v2/m3bench/frames/bedroom_03/t00039.0.jpg,"[00:00] Stella: Well so happy today haha.
+bedroom_03,bedroom_03_Q01,01:18,E01 (00:00-01:18),General Knowledge Extraction; Multi-Detail Reasoning,Where is the bag,In the wardrobe.,Stella回来之后就把包放在柜子上，然后Lewis帮她把包放进了衣柜里,,00:39=processed/streams/v2/m3bench/frames/bedroom_03/t00039.0.jpg,"[00:00] Stella: Well so happy today haha.
 [00:05] Stella: Okay my lovely bed Okay I'm back.
 [00:09] Stella: Oh...
 [00:10] Lewis: You just throw the bag and your clothes.
@@ -23,7 +23,7 @@ bedroom_03,bedroom_03_Q01,01:18,E01 (00:00-01:18),General Knowledge Extraction; 
 [01:09] Stella: Okay.
 [01:10] Stella: Emm so maybe I should ask the help from the Robot well...
 [01:15] Stella: Hello Robot.
-[01:16] Stella: Please fetch the pictures in my bag for me.",both,keep,bag is in the cupboard  early on (at the first few seconds) so it’s a good way to test if the old evidence is preserved
+[01:16] Stella: Please fetch the pictures in my bag for me.",neither,drop,"bag put away at 0:39, between keyframes; location never said in dialogue"
 bedroom_03,bedroom_03_Q06,02:51,E02 (02:00-02:51),Person Understanding; Cross-Modal Reasoning; Multi-Detail Reasoning,Which photo album should take for their photos?,Black album.,Stella说蓝色相册是家庭相册，黄色相册是她从小到大的单人相册，黑色相册是跟Lewis一起的照片，所以俩人的照片应该放在黑色相册里,,01:00=processed/streams/v2/m3bench/frames/bedroom_03/t00060.0.jpg 02:25=processed/streams/v2/m3bench/frames/bedroom_03/t00145.5.jpg,"[00:00] Stella: Well so happy today haha.
 [00:05] Stella: Okay my lovely bed Okay I'm back.
 [00:09] Stella: Oh...
