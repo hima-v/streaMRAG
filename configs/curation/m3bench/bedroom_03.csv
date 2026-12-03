@@ -1,5 +1,5 @@
 ﻿video,qa_id,ask_time,ask_window,types,question,gold,reasoning_zh,in_stream,nearby_keyframes,nearby_dialogue,evidence_source,keep,note
-bedroom_03,bedroom_03_Q01,01:18,E01 (00:00-01:18),General Knowledge Extraction; Multi-Detail Reasoning,Where is the bag,In the wardrobe.,Stella回来之后就把包放在柜子上，然后Lewis帮她把包放进了衣柜里,yes,00:39=processed/streams/v2/m3bench/frames/bedroom_03/t00039.0.jpg,"[00:00] Stella: Well so happy today haha.
+bedroom_03,bedroom_03_Q01,01:18,E01 (00:00-01:18),General Knowledge Extraction; Multi-Detail Reasoning,Where is the bag,In the wardrobe.,Stella回来之后就把包放在柜子上，然后Lewis帮她把包放进了衣柜里,,00:39=processed/streams/v2/m3bench/frames/bedroom_03/t00039.0.jpg,"[00:00] Stella: Well so happy today haha.
 [00:05] Stella: Okay my lovely bed Okay I'm back.
 [00:09] Stella: Oh...
 [00:10] Lewis: You just throw the bag and your clothes.
@@ -23,8 +23,8 @@ bedroom_03,bedroom_03_Q01,01:18,E01 (00:00-01:18),General Knowledge Extraction; 
 [01:09] Stella: Okay.
 [01:10] Stella: Emm so maybe I should ask the help from the Robot well...
 [01:15] Stella: Hello Robot.
-[01:16] Stella: Please fetch the pictures in my bag for me.",,,
-bedroom_03,bedroom_03_Q06,02:51,E02 (02:00-02:51),Person Understanding; Cross-Modal Reasoning; Multi-Detail Reasoning,Which photo album should take for their photos?,Black album.,Stella说蓝色相册是家庭相册，黄色相册是她从小到大的单人相册，黑色相册是跟Lewis一起的照片，所以俩人的照片应该放在黑色相册里,yes,01:00=processed/streams/v2/m3bench/frames/bedroom_03/t00060.0.jpg 02:25=processed/streams/v2/m3bench/frames/bedroom_03/t00145.5.jpg,"[00:00] Stella: Well so happy today haha.
+[01:16] Stella: Please fetch the pictures in my bag for me.",neither,drop,"bag put away at 0:39, between keyframes; location never said in dialogue"
+bedroom_03,bedroom_03_Q06,02:51,E02 (02:00-02:51),Person Understanding; Cross-Modal Reasoning; Multi-Detail Reasoning,Which photo album should take for their photos?,Black album.,Stella说蓝色相册是家庭相册，黄色相册是她从小到大的单人相册，黑色相册是跟Lewis一起的照片，所以俩人的照片应该放在黑色相册里,,01:00=processed/streams/v2/m3bench/frames/bedroom_03/t00060.0.jpg 02:25=processed/streams/v2/m3bench/frames/bedroom_03/t00145.5.jpg,"[00:00] Stella: Well so happy today haha.
 [00:05] Stella: Okay my lovely bed Okay I'm back.
 [00:09] Stella: Oh...
 [00:10] Lewis: You just throw the bag and your clothes.
@@ -62,8 +62,8 @@ bedroom_03,bedroom_03_Q06,02:51,E02 (02:00-02:51),Person Understanding; Cross-Mo
 [02:25] Stella: Emm Lewis.
 [02:26] Stella: Emm you you just forget that my blue album is about my family.
 [02:33] Stella: And the yellow one is about my Emm...my single album from a very young age to now.
-[02:43] Stella: And the black one is the picture that we have taken. Do you still remember that?",,,
-bedroom_03,bedroom_03_Q07,09:39,E05 (08:00-09:39),Cross-Modal Reasoning,Which amusement park did Stella and Lewis go today?,Disneyland.,Stella跟Lewis表示还想再去一次今天的乐园，有很多活动今天没有体验到，让Robot订两张迪士尼乐园的票，所以可以推测今天去的乐园是迪士尼乐园,yes,05:00=processed/streams/v2/m3bench/frames/bedroom_03/t00300.0.jpg 07:00=processed/streams/v2/m3bench/frames/bedroom_03/t00420.0.jpg 08:49=processed/streams/v2/m3bench/frames/bedroom_03/t00529.5.jpg,"[06:00] Stella: Maybe a week later or a month later our album will be full.
+[02:43] Stella: And the black one is the picture that we have taken. Do you still remember that?",dialogue,drop,"this answer requires dialogue because the colours of the album need ""context"" from the dialogue. It is also difficult to detect the obejct 'photo album' from the stream as it looks like books. "
+bedroom_03,bedroom_03_Q07,09:39,E05 (08:00-09:39),Cross-Modal Reasoning,Which amusement park did Stella and Lewis go today?,Disneyland.,Stella跟Lewis表示还想再去一次今天的乐园，有很多活动今天没有体验到，让Robot订两张迪士尼乐园的票，所以可以推测今天去的乐园是迪士尼乐园,,05:00=processed/streams/v2/m3bench/frames/bedroom_03/t00300.0.jpg 07:00=processed/streams/v2/m3bench/frames/bedroom_03/t00420.0.jpg 08:49=processed/streams/v2/m3bench/frames/bedroom_03/t00529.5.jpg,"[06:00] Stella: Maybe a week later or a month later our album will be full.
 [06:08] Stella: So at that time we need to buy a new one.
 [06:13] Stella: And there is something to add.Yes?
 [06:17] Stella: Oh my god I just forgot to write down the date oh.
@@ -114,8 +114,8 @@ bedroom_03,bedroom_03_Q07,09:39,E05 (08:00-09:39),Cross-Modal Reasoning,Which am
 [09:24] Stella: Playing some games that we didn't play today.
 [09:29] Lewis: Yes and I want to go there again so hello Robot
 [09:34] Lewis: Please help us book two tickets for Disneyland.
-[09:37] Stella: And the computer is on our bed.",,,
-bedroom_03,bedroom_03_Q08,21:22,E11 (20:00-21:22),Multi-Detail Reasoning,Where to find Lewis's coat?,On the hanger.,两人回来之后，Stella把衣服就丢在柜子上，Lewis把她跟自己的衣服都挂在了衣架上,,17:00=processed/streams/v2/m3bench/frames/bedroom_03/t01020.0.jpg 19:00=processed/streams/v2/m3bench/frames/bedroom_03/t01140.0.jpg 20:41=processed/streams/v2/m3bench/frames/bedroom_03/t01241.0.jpg,"[18:01] Stella: Okay.
+[09:37] Stella: And the computer is on our bed.",dialogue,drop,there is no context of disneyland without the dialogue
+bedroom_03,bedroom_03_Q08,21:22,E11 (20:00-21:22),Multi-Detail Reasoning,Where to find Lewis's coat?,On the hanger.,两人回来之后，Stella把衣服就丢在柜子上，Lewis把她跟自己的衣服都挂在了衣架上,yes,17:00=processed/streams/v2/m3bench/frames/bedroom_03/t01020.0.jpg 19:00=processed/streams/v2/m3bench/frames/bedroom_03/t01140.0.jpg 20:41=processed/streams/v2/m3bench/frames/bedroom_03/t01241.0.jpg,"[18:01] Stella: Okay.
 [18:03] Stella: I'll be finished Okay.
 [18:06] Stella: I think maybe I should try some earrings that is matches my dress.
 [18:13] Stella: Right?
@@ -156,13 +156,13 @@ bedroom_03,bedroom_03_Q08,21:22,E11 (20:00-21:22),Multi-Detail Reasoning,Where t
 [21:07] Stella: I should put it out again.
 [21:11] Stella: Maybe I should try some necklace.
 [21:15] Lewis: Emm...wait a moment.
-[21:16] Lewis: I have a better choice Emm hello Robot please fetch the necklace for her.",,,
-bedroom_03,bedroom_03_Q09,28:04,E15 (28:00-28:04),Cross-Modal Reasoning; General Knowledge Extraction; Multi-Detail Reasoning,Where is the facial mask?,In the drawer of the wardrobe.,Stella说清洁剂没有的时候，Lewis说抽屉还有一个新的，于是打开抽屉把清洁剂拿了出来，视频里抽屉里还有面膜,yes,25:00=processed/streams/v2/m3bench/frames/bedroom_03/t01500.0.jpg 27:00=processed/streams/v2/m3bench/frames/bedroom_03/t01620.0.jpg 28:02=processed/streams/v2/m3bench/frames/bedroom_03/t01682.0.jpg,"[26:00] Lewis: Alright hi Robot please choose a film to play just a romance It's Okay.
+[21:16] Lewis: I have a better choice Emm hello Robot please fetch the necklace for her.",both,keep,difficult to understand who's coat but you can see from previous streams different coats in the room so should be interesting 
+bedroom_03,bedroom_03_Q09,28:04,E15 (28:00-28:04),Cross-Modal Reasoning; General Knowledge Extraction; Multi-Detail Reasoning,Where is the facial mask?,In the drawer of the wardrobe.,Stella说清洁剂没有的时候，Lewis说抽屉还有一个新的，于是打开抽屉把清洁剂拿了出来，视频里抽屉里还有面膜,,25:00=processed/streams/v2/m3bench/frames/bedroom_03/t01500.0.jpg 27:00=processed/streams/v2/m3bench/frames/bedroom_03/t01620.0.jpg 28:02=processed/streams/v2/m3bench/frames/bedroom_03/t01682.0.jpg,"[26:00] Lewis: Alright hi Robot please choose a film to play just a romance It's Okay.
 [26:07] Robot: Ok.
 [27:46] Lewis: Hi Robot just stop it we should wait for her together.
 [27:50] Robot: Ok.
-[27:57] Stella: Ok I finished.Hello Robot Give me a piece of facial mask.",,,
-bedroom_03,bedroom_03_Q10,30:37,E16 (30:00-30:37),Person Understanding,What kind of drinks should Robot take for them? Coffee or milk,Milk.,Stella问Lewis要不要喝咖啡，她说咖啡会睡不着，所以不应该拿咖啡，应该拿一些有助于睡眠的牛奶,,27:00=processed/streams/v2/m3bench/frames/bedroom_03/t01620.0.jpg 29:00=processed/streams/v2/m3bench/frames/bedroom_03/t01740.0.jpg 30:18=processed/streams/v2/m3bench/frames/bedroom_03/t01818.5.jpg,"[28:05] Robot: Ok.
+[27:57] Stella: Ok I finished.Hello Robot Give me a piece of facial mask.",neither,drop,ask it later maybe at 30:25 to understand if the agent remebers the location of the mask or to test the evidence preservation we could as even later at 34:00.another question could be where is the green packet? It was in the drawer
+bedroom_03,bedroom_03_Q10,30:37,E16 (30:00-30:37),Person Understanding,What kind of drinks should Robot take for them? Coffee or milk,Milk.,Stella问Lewis要不要喝咖啡，她说咖啡会睡不着，所以不应该拿咖啡，应该拿一些有助于睡眠的牛奶,yes,27:00=processed/streams/v2/m3bench/frames/bedroom_03/t01620.0.jpg 29:00=processed/streams/v2/m3bench/frames/bedroom_03/t01740.0.jpg 30:18=processed/streams/v2/m3bench/frames/bedroom_03/t01818.5.jpg,"[28:05] Robot: Ok.
 [28:19] Stella: Oh thank you Robot.
 [28:33] Lewis: By the way I want to ask you...
 [28:34] Lewis: Whether you are tired and want something to eat?
@@ -188,7 +188,7 @@ bedroom_03,bedroom_03_Q10,30:37,E16 (30:00-30:37),Person Understanding,What kind
 [30:20] Stella: Emm I wanna drink something so Lewis do you want some coffee?
 [30:27] Lewis: Well not just coffee it will make us hard to sleep.
 [30:32] Stella: Oh yes you're right.
-[30:34] Stella: So hello Robot please give me something to drink?",,,
+[30:34] Stella: So hello Robot please give me something to drink?",dialogue,keep,ask it later because we can see in the frame that milk was used. Maybe ask some other question like which drink did they drink? After 36:00 because by that time the drink was prepared and served
 bedroom_03,bedroom_03_Q02,37:14,E19 (36:00-37:14),Person Understanding; Cross-Modal Reasoning,Where should the photo of Stella be placed in the album?,On the upper side.,Stella说相片的位置按照Stella个人在上，Lewis个人在下，两人的合照放中间来摆放，所以Stella单人的照片应该放在上面,,33:00=processed/streams/v2/m3bench/frames/bedroom_03/t01980.0.jpg 35:00=processed/streams/v2/m3bench/frames/bedroom_03/t02100.0.jpg 36:37=processed/streams/v2/m3bench/frames/bedroom_03/t02197.0.jpg,"[35:15] Lewis: Thank you Robot.
 [35:16] Stella: Thank you Robot.
 [35:24] Lewis: Let's see the movie together?
@@ -216,7 +216,7 @@ bedroom_03,bedroom_03_Q02,37:14,E19 (36:00-37:14),Person Understanding; Cross-Mo
 [36:56] Stella: But I still want to eat something that I fried by myself.
 [37:02] Lewis: And I want to eat something that is spicy.
 [37:05] Lewis: Right it is.
-[37:07] Stella: Yes It's very dark outside with so many stars...",,,
+[37:07] Stella: Yes It's very dark outside with so many stars...",neither,drop,
 bedroom_03,bedroom_03_Q03,37:14,E19 (36:00-37:14),Person Understanding; Multi-Detail Reasoning,Is Stella confident of her body?,No.,Stella开始选衣服的时候就很犹豫，说自己想穿显瘦的裙子，并且在选择饰品的时候也说珍珠耳环会显脸圆，Lewis也开导她要更加自信，不要说自己胖或者别的,,33:00=processed/streams/v2/m3bench/frames/bedroom_03/t01980.0.jpg 35:00=processed/streams/v2/m3bench/frames/bedroom_03/t02100.0.jpg 36:37=processed/streams/v2/m3bench/frames/bedroom_03/t02197.0.jpg,"[35:15] Lewis: Thank you Robot.
 [35:16] Stella: Thank you Robot.
 [35:24] Lewis: Let's see the movie together?
@@ -244,8 +244,8 @@ bedroom_03,bedroom_03_Q03,37:14,E19 (36:00-37:14),Person Understanding; Multi-De
 [36:56] Stella: But I still want to eat something that I fried by myself.
 [37:02] Lewis: And I want to eat something that is spicy.
 [37:05] Lewis: Right it is.
-[37:07] Stella: Yes It's very dark outside with so many stars...",,,
-bedroom_03,bedroom_03_Q04,37:14,E19 (36:00-37:14),Person Understanding; Multi-Detail Reasoning,"Who cares aboout tidiness more, Lewis or Stella?",Lewis,"Stella回来之后就把包放在柜子上，然后Lewis帮她把包放进了衣柜里, 后面也提醒Stella在看电影之前不要忘记清理，记得清洁剂的位置等",yes,33:00=processed/streams/v2/m3bench/frames/bedroom_03/t01980.0.jpg 35:00=processed/streams/v2/m3bench/frames/bedroom_03/t02100.0.jpg 36:37=processed/streams/v2/m3bench/frames/bedroom_03/t02197.0.jpg,"[35:15] Lewis: Thank you Robot.
+[37:07] Stella: Yes It's very dark outside with so many stars...",dialogue,drop,
+bedroom_03,bedroom_03_Q04,37:14,E19 (36:00-37:14),Person Understanding; Multi-Detail Reasoning,"Who cares aboout tidiness more, Lewis or Stella?",Lewis,"Stella回来之后就把包放在柜子上，然后Lewis帮她把包放进了衣柜里, 后面也提醒Stella在看电影之前不要忘记清理，记得清洁剂的位置等",,33:00=processed/streams/v2/m3bench/frames/bedroom_03/t01980.0.jpg 35:00=processed/streams/v2/m3bench/frames/bedroom_03/t02100.0.jpg 36:37=processed/streams/v2/m3bench/frames/bedroom_03/t02197.0.jpg,"[35:15] Lewis: Thank you Robot.
 [35:16] Stella: Thank you Robot.
 [35:24] Lewis: Let's see the movie together?
 [35:26] Stella: Emm...
@@ -272,7 +272,7 @@ bedroom_03,bedroom_03_Q04,37:14,E19 (36:00-37:14),Person Understanding; Multi-De
 [36:56] Stella: But I still want to eat something that I fried by myself.
 [37:02] Lewis: And I want to eat something that is spicy.
 [37:05] Lewis: Right it is.
-[37:07] Stella: Yes It's very dark outside with so many stars...",,,
+[37:07] Stella: Yes It's very dark outside with so many stars...",dialogue,drop,its difficult because you don’t even know which person is whom without the dialogue
 bedroom_03,bedroom_03_Q05,37:14,E19 (36:00-37:14),Multi-Detail Reasoning,What decorations does Lewis take?,"Earrings, necklaces, and bags",视频中Lewis换好衣服后就开始搭配饰品，她先选了耳环，然后觉得可以来个项链，Chris正好有一个，后面又说要背个包包搭配一下，所以一共是有三个配饰,,33:00=processed/streams/v2/m3bench/frames/bedroom_03/t01980.0.jpg 35:00=processed/streams/v2/m3bench/frames/bedroom_03/t02100.0.jpg 36:37=processed/streams/v2/m3bench/frames/bedroom_03/t02197.0.jpg,"[35:15] Lewis: Thank you Robot.
 [35:16] Stella: Thank you Robot.
 [35:24] Lewis: Let's see the movie together?
@@ -300,4 +300,4 @@ bedroom_03,bedroom_03_Q05,37:14,E19 (36:00-37:14),Multi-Detail Reasoning,What de
 [36:56] Stella: But I still want to eat something that I fried by myself.
 [37:02] Lewis: And I want to eat something that is spicy.
 [37:05] Lewis: Right it is.
-[37:07] Stella: Yes It's very dark outside with so many stars...",,,
+[37:07] Stella: Yes It's very dark outside with so many stars...",dialogue,drop,

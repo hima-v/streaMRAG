@@ -140,3 +140,35 @@ def test_meta_log_and_reports(tmp_path):
     assert "no evidence judge" in md and "dataset facts" not in md
     sm = write_streams_md(tmp_path, [s], {"experiment": "transfer5", "dataset": "m3bench", "answer_at": "ask_time"})
     assert "E03 **(asked)**" in sm.read_text(encoding="utf-8")
+
+
+def test_generated_set_unanswerable_control_retention_and_breakdowns(tmp_path):
+    s = _stream(tmp_path)
+    for q in s["questions"]:
+        q["set"] = "m3"
+    gen = {**_q(4, "E04", "07:00"), "qa_id": "v_G01", "set": "generated", "evidence_source": "frames",
+           "evidence_items": ["E03"], "evidence_age_min": 4.0}
+    ctrl = {**_q(5, "E04", "07:00"), "qa_id": "v_G02", "set": "generated", "evidence_source": "neither",
+            "qtype": "unanswerable", "evidence_items": [], "answerability": ["unanswerable"] * 4}
+    s["questions"] += [gen, ctrl]
+    answers = run_answer_pass(EchoAnswerer(), s, SNAPS, tmp_path / "a.json", lambda m: None, at_ask_time=True)
+    assert {a["qa_id"]: a["label"] for a in answers}["v_G02"] == "unanswerable"
+    rows = J.evaluate(s, SNAPS, answers, CountingEvaluator(), tmp_path / "j.json", lambda m: None)
+    r = {x["qa_id"]: x for x in rows}
+    assert (r["v_G02"]["category"], r["v_G02"]["score"]) == ("answered_unanswerable", 0.0)   # echo always answers
+    assert r["v_G01"]["retained"] is True and r["q3"]["retained"] is None    # m2 (from E03) still in memory at step 4
+    abst = J.evaluate(s, SNAPS, [{**_ans("v_G02", 4, abstained=True), "label": "unanswerable"}],
+                      CountingEvaluator(), tmp_path / "j.json", lambda m: None)
+    assert (abst[0]["category"], abst[0]["score"]) == ("correct_abstention", 1.0)
+    sc = J.summarize(s, rows, [], SNAPS)
+    assert sc["retention_final"] == 1.0 and sc["retention_n"] == 1
+    assert sc["by_set"]["m3"]["n"] == 3 and sc["by_set"]["generated"]["n"] == 2
+    assert sc["by_set"]["generated"]["retention_n"] == 1 and sc["by_set"]["m3"]["retention_n"] == 0
+    assert set(sc["by_evidence_source"]) == {"dialogue", "frames", "neither"}
+    comb = J.combine({"a": sc, "b": sc})
+    assert comb["by_set"]["generated"]["n"] == 4 and comb["retention_final"] == 1.0
+    assert comb["by_set"]["m3"]["mean"] == sc["by_set"]["m3"]["mean"]
+    md = write_stream_eval_md(tmp_path, s, SNAPS[-1], answers, rows, sc, 0, 512, SNAPS).read_text(encoding="utf-8")
+    assert "Score by question set" in md and "E03 (4.0 min)" in md and "none (unanswerable control)" in md
+    sm = write_streams_md(tmp_path, [s], {"experiment": "t", "dataset": "m3bench", "answer_at": "ask_time"})
+    assert "| generated |" in sm.read_text(encoding="utf-8")

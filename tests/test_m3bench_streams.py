@@ -229,3 +229,104 @@ def test_pack_zips_streams_and_used_keyframes_only(env, monkeypatch, tmp_path):
     assert "processed/streams/v2/m3bench/curation/v.csv" in names
     assert sum(n.endswith(".jpg") for n in names) == s["n_steps"]          # curation-only frames not shipped
     assert not any(n.endswith(".mp4") for n in names)
+
+
+# ----------------------------------------------------------------------------- generated questions
+GEN = [  # gen_id, type, evidence_items, evidence_time, ask_time, verified, keep
+    ("G01", "stable_fact", "E01", "01:00", "07:00", "yes", "keep"),
+    ("G02", "stable_fact", "E02", "03:00", "07:00", "yes", "keep"),
+    ("G03", "state_change", "E01;E03", "01:00", "07:00", "yes", "keep"),
+    ("G04", "unanswerable", "", "", "07:00", "yes", "keep"),
+    ("G05", "time_anchored", "E03", "05:00", "07:00", "", "keep"),        # not verified -> never used
+    ("G06", "time_anchored", "E02", "03:00", "07:00", "yes", "drop"),     # dropped -> never used
+]
+
+
+def write_gen(env, rows=GEN):
+    d = env["csv"] / "generated"
+    d.mkdir(parents=True, exist_ok=True)
+    with (d / "v.csv").open("w", encoding="utf-8-sig", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=S.GEN_FIELDS)
+        w.writeheader()
+        for g, ty, ev, et, at, ver, keep in rows:
+            w.writerow({"gen_id": g, "type": ty, "question": f"gen question {g}?", "gold": f"gold {g}",
+                        "evidence_items": ev, "evidence_time": et, "ask_time": at, "evidence_age_min": "",
+                        "why": "", "verified": ver, "keep": keep})
+
+
+def keep_originals(env, keep):
+    rows = list(csv.DictReader((env["csv"] / "v.csv").open(encoding="utf-8-sig")))
+    for r in rows:
+        r["keep"], r["evidence_source"] = ("keep", keep[r["qa_id"]]) if r["qa_id"] in keep else ("drop", "")
+    with (env["csv"] / "v.csv").open("w", encoding="utf-8-sig", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=S.CURATION_FIELDS)
+        w.writeheader()
+        w.writerows(rows)
+
+
+def test_kept_originals_first_then_generated_up_to_total(env, capsys):
+    build(env)
+    keep_originals(env, {"v_Q01": "both", "v_Q03": "frames", "v_Q04": "dialogue"})
+    write_gen(env)
+    [s] = build(env)                                     # total 5 = 3 kept + control + 1 generated
+    S.check_m3_stream(s)
+    by_set = {q["qa_id"]: q["set"] for q in s["questions"]}
+    assert by_set == {"v_Q01": "m3", "v_Q03": "m3", "v_Q04": "m3", "v_G04": "generated", "v_G01": "generated"}
+    g1 = next(q for q in s["questions"] if q["qa_id"] == "v_G01")
+    assert g1["evidence_items"] == ["E01"] and g1["evidence_age_min"] == 6.0 and g1["evidence_source"] == "frames"
+    assert g1["ask_item"] == "E04" and g1["question"] == "(Asked at 07:00 of the video) gen question G01?"
+    ctrl = next(q for q in s["questions"] if q["qa_id"] == "v_G04")
+    assert ctrl["answerability"] == ["unanswerable"] * s["n_steps"] and ctrl["evidence_source"] == "neither"
+    assert s["t_end"] == 420.0                           # extended to the generated ask time (07:00 > 06:40)
+    assert [q["ask_s"] for q in s["questions"]] == sorted(q["ask_s"] for q in s["questions"])
+    assert "only" not in capsys.readouterr().out
+    assert [q["qa_id"] for q in build(env)[0]["questions"]] == [q["qa_id"] for q in s["questions"]]  # deterministic
+
+
+def test_fewer_than_total_warns_and_kept_originals_are_not_capped(env, capsys):
+    build(env)
+    keep_originals(env, {"v_Q01": "both"})
+    write_gen(env, GEN[:1])
+    [s] = build(env)
+    assert len(s["questions"]) == 2 and "only 1 original + 1 generated questions (wanted 5)" in capsys.readouterr().out
+    keep_originals(env, {f"v_Q0{i}": "frames" for i in range(1, 8)})          # 7 kept > total 5: all kept
+    write_gen(env)
+    [s] = build(env)
+    assert sum(q["set"] == "m3" for q in s["questions"]) == 7
+    assert [q["qa_id"] for q in s["questions"] if q["set"] == "generated"] == ["v_G04"]   # control always
+
+
+def test_choose_generated_balances_type_then_evidence_age():
+    def row(g, ty, age):
+        return {"gen_id": g, "type": ty, "verified": "yes", "keep": "keep", "ask_time": "30:00",
+                "evidence_items": [] if ty == "unanswerable" else ["E01"],
+                "evidence_time": "" if ty == "unanswerable" else S.mmss(1800 - age * 60)}
+    rows = [row("G01", "stable_fact", 20), row("G02", "stable_fact", 19), row("G03", "stable_fact", 5),
+            row("G04", "time_anchored", 18), row("G05", "time_anchored", 2), row("G06", "unanswerable", 0)]
+    picked = [r["gen_id"] for r in S.choose_generated(rows, 4)]
+    # control; G01 (all tied, lowest gen_id); G05 (unused type, farthest from 20); G03 (farthest from 20 and 2)
+    assert picked == ["G06", "G01", "G05", "G03"]
+    assert [r["gen_id"] for r in S.choose_generated(rows, 0)] == ["G06"]     # control even with no slot
+
+
+@pytest.mark.parametrize("bad, msg", [
+    (("G01", "stable_fact", "E01", "01:00", "07:00:00", "yes", "keep"), "mm:ss"),
+    (("G01", "opinion", "E01", "01:00", "07:00", "yes", "keep"), "type must be"),
+    (("G01", "unanswerable", "E01", "01:00", "07:00", "yes", "keep"), "empty exactly for unanswerable"),
+    (("G01", "stable_fact", "E01", "01:00", "07:00", "maybe", "keep"), "verified must be"),
+])
+def test_bad_generated_rows_rejected(env, bad, msg):
+    build(env)
+    write_gen(env, [bad])
+    with pytest.raises(ValueError, match=msg):
+        build(env)
+
+
+def test_generated_evidence_after_ask_item_rejected(env):
+    build(env)
+    write_gen(env, [("G01", "stable_fact", "E04", "07:00", "03:00", "yes", "keep")])
+    with pytest.raises(ValueError, match="not all before the ask item"):
+        build(env)
+    write_gen(env, [("G01", "stable_fact", "E01", "05:00", "07:00", "yes", "keep")])
+    with pytest.raises(ValueError, match="not inside any of"):
+        build(env)
