@@ -1,5 +1,5 @@
 # Transfer experiments on M3-Bench-Robot (codebase_plan.md §11.6): 5 robot videos, one stream each,
-# 2-minute items (midpoint keyframe + dialogue), 5 questions per stream = 25 questions, each answered
+# 2-minute items (midpoint keyframe + dialogue), 10 questions per stream (kept originals + generated), each answered
 # from the memory at its ask time (answer_at: ask_time).
 #
 #   python scripts/build_streams.py m3bench          # build once (keyframes + dialogue; refreshes the curation sheet)
@@ -16,7 +16,7 @@ dataset: m3bench
 default_experiment: transfer5
 
 defaults:
-  profile: minimal
+  profile: minimal_v2             # fixed Qwen memory prompt (image after NEW ITEM); Nemotron/vLLM drop the marker
   budget: 512
   memory_strategy: dynamic
   meta_harness: dynamic

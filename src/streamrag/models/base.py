@@ -6,6 +6,10 @@ from abc import ABC, abstractmethod
 import torch
 from PIL import Image
 
+# Memory frames of profile minimal_v2 mark where the item image goes. Qwen2-VL places the image there
+# (models/qwen2_vl.py); models that always put images before the text just drop the marker.
+IMAGE_MARK = "<<IMAGE>>"
+
 
 class VLM(ABC):
     """Vision-language model. Text-only calls pass neither images nor frames."""

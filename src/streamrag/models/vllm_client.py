@@ -11,7 +11,7 @@ import io
 
 from PIL import Image
 
-from streamrag.models.base import VLM
+from streamrag.models.base import IMAGE_MARK, VLM
 
 
 def _data_url(im: Image.Image) -> str:
@@ -30,7 +30,7 @@ class VLLMClient(VLM):
     def generate(self, prompt, images=None, frames=None, system=None, max_new_tokens=256):
         content = [{"type": "image_url", "image_url": {"url": _data_url(im)}}
                    for im in (images or []) + (frames or [])]
-        content.append({"type": "text", "text": prompt})
+        content.append({"type": "text", "text": prompt.replace(IMAGE_MARK, "")})   # images go first here
         msgs = ([{"role": "system", "content": system}] if system else []) + \
                [{"role": "user", "content": content}]
         r = self.client.chat.completions.create(model=self.cfg["hf_id"], messages=msgs,

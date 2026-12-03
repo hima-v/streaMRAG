@@ -14,7 +14,7 @@ from PIL import Image
 from transformers import (AutoModelForCausalLM, AutoProcessor, AutoTokenizer,
                           BitsAndBytesConfig)
 
-from streamrag.models.base import VLM
+from streamrag.models.base import IMAGE_MARK, VLM
 
 
 class NemotronVL(VLM):
@@ -72,7 +72,7 @@ class NemotronVL(VLM):
             vcfg = self.cfg.get("video", {})
             frames = _clip_frames(frames, vcfg.get("min_frames", 8), vcfg.get("max_frames", 128))
             content.append({"type": "video", "video": ""})
-        content.append({"type": "text", "text": prompt})
+        content.append({"type": "text", "text": prompt.replace(IMAGE_MARK, "")})   # images go first here
         messages = [{"role": "system", "content": self._system(system)},
                     {"role": "user", "content": content}]
         text = self.tokenizer.apply_chat_template(messages, tokenize=False,
