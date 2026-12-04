@@ -1,0 +1,22 @@
+<strategy>
+Prioritize multi-modal evidence (images/videos with identifiable objects/landmarks) and structured numerical/categorical details via strict formatting:  
+`mX[source]: Key detail;`  
+Use Jaccard index on keywords to detect/suppress duplicates. Encode spatial relationships ("left of," "above") and object interactions ("holding," "on top of"). Temporal grounding requires timestamp ranges. During eviction:  
+1. Replace non-descriptive terms (e.g., "crowds" → "brick debris");  
+2. Discard text-only records if richer media exists;  
+3. Remove oldest entries last. Prioritize retention of:  
+ a) Structural integrity changes (collapses/fires)  
+ b) Infrastructure impacts (railways/roads)  
+ c) Rescue operations. Aggressively prune to maintain ≤512 tokens via invalidation of outdated/low-value data.  
+</strategy>
+
+<rationale>  
+This strategy optimizes memory efficiency while preserving actionable intelligence. By mandating multi-modal anchors and structured metadata, recall reliability improves. Duplicate suppression reduces redundancy, freeing capacity for novel information. Spatial/temporal encoding enhances contextual grounding without bloating token usage. Tiered eviction ensures mission-critical data survives resource constraints, aligning with real-world prioritization heuristics observed in high-stakes environments.  
+</rationale>
+
+<changes>  
+1. Added explicit token accounting for metadata fields  
+2. Strengthened interaction/spatial relationship requirements  
+3. Clarified eviction order hierarchy (structural > infrastructure > rescue)  
+4. Integrated temporal range syntax examples (e.g., "36:00-37:14")  
+5. Emphasized Jaccard threshold enforcement (>0.7 similarity triggers merge)

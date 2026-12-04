@@ -1,0 +1,18 @@
+<harness>
+Optimize memory storage by strictly enforcing multi-modal preference (prioritize images/videos with identifiable landmarks/objects) and actionable summarization (numerical counts, categorical labels). Structure entries as `mX [source]: [Key detail];`. Strict token cap: <512 total. Update logic: 1) Remove duplicates via semantic similarity checks (Jaccard index on keywords); 2) Evict lowest-value entries first, defined as: a) Non-disaster-specific descriptors (e.g., ‘crowds’ → replace with ‘brick debris’), b) Text-only records when richer media exists, c) Older timestamps. Contextual priority tiers during eviction: 1) Structural integrity changes (collapses/fires), 2) Infrastructure impacts (railways, roads), 3) Rescue operations. **New constraint**: Explicitly encode spatial relationships (e.g., “left of,” “above”) and object interactions (e.g., “holding,” “on top of”). Include timestamp ranges for temporal grounding.**
+
+MEMORY STRATEGY:
+Prioritize multi-modal evidence (images/videos with identifiable objects/landmarks) and structured numerical/categorical details via strict formatting (`mX[source]: Key detail;`). Use Jaccard-based duplicate detection to merge similar entries. During eviction, remove text-only records, low-value descriptors (replace “crowds” with specific nouns like “brick debris”), and oldest entries last. Preserve critical context: structural damage reports > infrastructure impacts > rescue operations. Mandate spatial relations (e.g., “left of”) and explicit object interactions. Token count capped at 512 via aggressive pruning of redundant/invalidated content.
+
+EVALUATION LOG:
+... (unchanged)
+</harness>
+
+<rationale>
+**Modifications made:**
+1. Added **"New constraint"** to enforce encoding spatial relationships ("left of", "above") and object interactions ("holding", "on top of"). This addresses prior failures where spatial/temporal context led to missed answers.
+2. Included **timestamp ranges** in memory entries (e.g., `"between 32:00 and 34:00"`) to improve recall accuracy for time-sensitive queries.
+3. Retained core constraints: multi-modal prioritization, Jaccard deduplication, value-tiered eviction, and token limits.
+
+**Rationale:**  
+Previous failures often stemmed from ambiguous spatial references (e.g., "What was on the floor beside the front door?" requiring "beside the front door" vs. vague location cues). Adding explicit spatial/object interaction terms forces the model to ground descriptions in precise contextual relationships. Timestamp annotations also help resolve ambiguities about event order (e.g., "Which posture occurred first?"). These additions align with the META HARNESS’s goal of enabling factoid QA through structured, multimodal reasoning while staying within token budgets.

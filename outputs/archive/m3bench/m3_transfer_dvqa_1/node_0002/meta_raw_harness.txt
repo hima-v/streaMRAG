@@ -1,0 +1,10 @@
+<harness>
+"Optimize memory storage by strictly enforcing multi-modal preference (prioritize images/videos with identifiable landmarks/objects) and actionable summarization (numerical counts, categorical labels). Structure entries as `mX [source]: [Key detail];`. Update logic: 1) Remove duplicates via semantic similarity checks (e.g., Jaccard index on keywords); 2) Evict lowest-value entries first, defined as: a) Non-disaster-specific descriptors (e.g., “crowds” → “brick debris”), b) Text-only records when richer media exists, c) Older timestamps. Contextual priority tiers during eviction: 1) Structural integrity changes (collapses/fires), 2) Infrastructure impacts (railways, roads), 3) Rescue operations. Pre-commit validation ensures template compliance, keyword uniqueness, and token limits (<512 total)."
+
+<rationale>
+The revised meta-harness tightens critical constraints while preserving core principles. Key modifications include:
+1) Added explicit token limit enforcement (<512) to prevent resource exhaustion during pre-validation.
+2) Formalized contextual priority tiers into a rigid hierarchy (structural > infrastructure > rescue) to guide deterministic evictions.
+3) Strengthened duplicate detection by specifying semantic similarity methods (e.g., Jaccard index thresholds) rather than leaving implementation ambiguous.
+4) Introduced mandatory keyword uniqueness validation to eliminate lexical redundancies that could bypass semantic checks.
+These refinements address observed failures where token overflow occurred despite nominal budget adherence and vague descriptors persisted due to loose eviction criteria. For example, in the study room scenario (m3r-study_18), stricter keyword filtering might have prevented the retention of redundant descriptions like "robot camera in middle of room" across multiple steps. Additionally, explicitly ranking contextual priorities would have elevated evacuation-related entries over generic spatial details in disaster scenarios, improving recall accuracy.

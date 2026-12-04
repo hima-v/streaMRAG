@@ -1,0 +1,11 @@
+<strategy>
+Strictly prioritize multi-modal evidence (images/video frames with identifiable landmarks/objects) using `mX[source]: [key detail]` format for structured, searchable summaries (<512 tokens). Enforce spatial relationships ("left of", "above") and object interactions ("holding", "on top of"). Apply Jaccard index to detect/replace duplicates (e.g., "crowd"→"debris"). Tiered eviction: preserve disaster-specific structural data > infrastructure > rescue ops; purge text-only/missing-media records first. Track temporal consistency—retain contradictory object locations/actions only if later confirmation overrides prior claims.
+</strategy>
+
+<rationale>
+Balances multimodal precision with compact storage through forced specificity. Spatial/temporal constraints enable relational reasoning while token limits demand ruthless curation. Duplicate removal via semantic checks prevents redundancy, while value-tiered eviction retains crisis-critical information despite capacity pressures.
+</rationale>
+
+<changes>
+Added explicit mandate for spatial relationships and interaction verbs; refined duplication criteria to target generic terms; reinforced chronological contradiction resolution rules per observational conflicts observed across streams.
+</changes>

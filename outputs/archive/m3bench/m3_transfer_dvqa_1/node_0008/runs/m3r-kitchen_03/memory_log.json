@@ -1,0 +1,994 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen, one holding a plastic bag with food items. The kitchen has a white countertop, a red base, and a gray sofa with a backpack on it. A trash can is visible on the floor. The timestamp is between 00:00-02:00 of the video.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen, one holding a plastic bag with food items. The kitchen has a white countertop, a red base, and a gray sofa with a backpack on it. A trash can is visible on the floor. The timestamp is between 00:00-02:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 92,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 92,
+    "n_lines": 1,
+    "secs": 2.68
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen, one holding a plastic bag with food items. The kitchen has a white countertop, a red base, and a gray sofa with a backpack on it. A trash can is visible on the floor. The timestamp is between 00:00-02:00 of the video.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen, one holding a plastic bag with food items. The kitchen has a white countertop, a red base, and a gray sofa with a backpack on it. A trash can is visible on the floor. The timestamp is between 00:00-02:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are standing in a kitchen, one holding a plastic bag with food items. The kitchen has a white countertop, a red base, and a gray sofa with a backpack on it. A trash can is visible on the floor. The timestamp is between 00:00-02:00 of the video."
+        ],
+        "tokens_after": 92,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen, one holding a plastic bag with food items. The kitchen has a white countertop, a red base, and a gray sofa with a backpack on it. A trash can is visible on the floor.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen, one holding a plastic bag with food items. The kitchen has a white countertop, a red base, and a gray sofa with a backpack on it. A trash can is visible on the floor.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 164,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "tokens": 164,
+    "n_lines": 2,
+    "secs": 4.98
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen, one holding a plastic bag with food items. The kitchen has a white countertop, a red base, and a gray sofa with a backpack on it. A trash can is visible on the floor.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen, one holding a plastic bag with food items. The kitchen has a white countertop, a red base, and a gray sofa with a backpack on it. A trash can is visible on the floor.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are standing in a kitchen, one holding a plastic bag with food items. The kitchen has a white countertop, a red base, and a gray sofa with a backpack on it. A trash can is visible on the floor."
+        ],
+        "tokens_after": 164,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen, one holding a plastic bag with food items. The kitchen has a white countertop, a red base, and a gray sofa with a backpack on it. A trash can is visible on the floor.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen, one holding a plastic bag with food items. The kitchen has a white countertop, a red base, and a gray sofa with a backpack on it. A trash can is visible on the floor.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are standing in a kitchen, one holding a plastic bag with food items. The kitchen has a white countertop, a red base, and a gray sofa with a backpack on it. A trash can is visible on the floor."
+        ],
+        "tokens_after": 164,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 164,
+    "n_lines": 2,
+    "secs": 4.51
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen, one holding a plastic bag with food items. The kitchen has a white countertop, a red base, and a gray sofa with a backpack on it. A trash can is visible on the floor. The timestamp is between 00:00-02:00 of the video.\", \"sources\": [\"E01\", \"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen, one holding a plastic bag with food items. The kitchen has a white countertop, a red base, and a gray sofa with a backpack on it. A trash can is visible on the floor. The timestamp is between 00:00-02:00 of the video.",
+              "sources": ["E01", "E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are standing in a kitchen, one holding a plastic bag with food items. The kitchen has a white countertop, a red base, and a gray sofa with a backpack on it. A trash can is visible on the floor. The timestamp is between 00:00-02:00 of the video."
+        ],
+        "tokens_after": 164,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe captures two individuals in a kitchen. One person is cutting meat on a cutting board, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe captures two individuals in a kitchen. One person is cutting meat on a cutting board, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 238,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "tokens": 238,
+    "n_lines": 3,
+    "secs": 5.19
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen. One person is cutting meat on a cutting board, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen. One person is cutting meat on a cutting board, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 308,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 308,
+    "n_lines": 4,
+    "secs": 2.22
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen. One person is cutting meat on a cutting board, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen. One person is cutting meat on a cutting board, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are standing in a kitchen. One person is cutting meat on a cutting board, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor."
+        ],
+        "tokens_after": 308,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen, one cutting meat on a cutting board while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen, one cutting meat on a cutting board while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 375,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "tokens": 375,
+    "n_lines": 5,
+    "secs": 4.42
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe captures two individuals in a kitchen. One person is cutting meat on a cutting board, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe captures two individuals in a kitchen. One person is cutting meat on a cutting board, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera keyframe captures two individuals in a kitchen. One person is cutting meat on a cutting board, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor."
+        ],
+        "tokens_after": 375,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe captures two individuals in a kitchen. One person is cutting meat on a cutting board, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe captures two individuals in a kitchen. One person is cutting meat on a cutting board, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera keyframe captures two individuals in a kitchen. One person is cutting meat on a cutting board, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor."
+        ],
+        "tokens_after": 375,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 375,
+    "n_lines": 5,
+    "secs": 4.77
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe captures a refrigerator with two containers of yogurt and a carton of milk. The timestamp is between 14:00-16:00 of the video.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe captures a refrigerator with two containers of yogurt and a carton of milk. The timestamp is between 14:00-16:00 of the video.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 439,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 439,
+    "n_lines": 6,
+    "secs": 2.11
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is cutting meat on a cutting board. The kitchen has a white countertop and a red base. A trash can is visible on the floor. The timestamp is between 16:00-18:00 of the video.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is cutting meat on a cutting board. The kitchen has a white countertop and a red base. A trash can is visible on the floor. The timestamp is between 16:00-18:00 of the video.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 534,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor. The timestamp is between 16:00-18:00 of the video.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor. The timestamp is between 16:00-18:00 of the video.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 530,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m1",
+        "text": "Two individuals are standing in a kitchen, one holding a plastic bag with food items. The kitchen has a white countertop, a red base, and a gray sofa with a backpack on it. A trash can is visible on the floor. The timestamp is between 00:00-02:00 of the video.",
+        "sources": ["E01"]
+      }
+    ],
+    "tokens": 438,
+    "n_lines": 6,
+    "secs": 5.77
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor. The timestamp is between 18:00-20:00 of the video.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor. The timestamp is between 18:00-20:00 of the video.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 529,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor. The timestamp is between 18:00-20:00 of the video.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor. The timestamp is between 18:00-20:00 of the video.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 529,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m2",
+        "text": "Two individuals are standing in a kitchen, one holding a plastic bag with food items. The kitchen has a white countertop, a red base, and a gray sofa with a backpack on it. A trash can is visible on the floor.",
+        "sources": ["E02"]
+      }
+    ],
+    "tokens": 457,
+    "n_lines": 6,
+    "secs": 5.62
+  },
+  {
+    "item_id": "E11",
+    "step": 11,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor. The timestamp is between 20:00-22:00 of the video.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor. The timestamp is between 20:00-22:00 of the video.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 548,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor. The timestamp is between 20:00-22:00 of the video.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor. The timestamp is between 20:00-22:00 of the video.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 548,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m3",
+        "text": "A robot camera keyframe captures two individuals in a kitchen. One person is cutting meat on a cutting board, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor.",
+        "sources": ["E04"]
+      }
+    ],
+    "tokens": 474,
+    "n_lines": 6,
+    "secs": 5.67
+  },
+  {
+    "item_id": "E12",
+    "step": 12,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 546,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor. The timestamp is between 22:00-24:00 of the video.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor. The timestamp is between 22:00-24:00 of the video.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 566,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m4",
+        "text": "Two individuals are standing in a kitchen. One person is cutting meat on a cutting board, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor.",
+        "sources": ["E05"]
+      }
+    ],
+    "tokens": 496,
+    "n_lines": 6,
+    "secs": 5.19
+  },
+  {
+    "item_id": "E13",
+    "step": 13,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 568,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor.\", \"sources\": [\"E09\", \"E10\", \"E11\", \"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor.",
+              "sources": ["E09", "E10", "E11", "E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 625,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m5",
+        "text": "Two individuals are standing in a kitchen, one cutting meat on a cutting board while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor.",
+        "sources": ["E06"]
+      },
+      {
+        "id": "m6",
+        "text": "A robot camera keyframe captures a refrigerator with two containers of yogurt and a carton of milk. The timestamp is between 14:00-16:00 of the video.",
+        "sources": ["E08"]
+      }
+    ],
+    "tokens": 494,
+    "n_lines": 5,
+    "secs": 5.1
+  },
+  {
+    "item_id": "E14",
+    "step": 14,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor. The timestamp is between 26:00-28:00 of the video.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor. The timestamp is between 26:00-28:00 of the video.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 586,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor. The timestamp is between 26:00-28:00 of the video.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor. The timestamp is between 26:00-28:00 of the video.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 586,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m7",
+        "text": "Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor. The timestamp is between 16:00-18:00 of the video.",
+        "sources": ["E09"]
+      }
+    ],
+    "tokens": 495,
+    "n_lines": 5,
+    "secs": 5.73
+  },
+  {
+    "item_id": "E15",
+    "step": 15,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A plastic bag with a green label is placed on a white surface. There are stains on the surface, possibly from a drink. The timestamp is between 28:00-30:00 of the video.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A plastic bag with a green label is placed on a white surface. There are stains on the surface, possibly from a drink. The timestamp is between 28:00-30:00 of the video.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 566,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A plastic bag with a green label is placed on a white surface. There are stains on the surface, possibly from a drink. The timestamp is between 28:00-30:00 of the video.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A plastic bag with a green label is placed on a white surface. There are stains on the surface, possibly from a drink. The timestamp is between 28:00-30:00 of the video.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 566,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m8",
+        "text": "Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor. The timestamp is between 18:00-20:00 of the video.",
+        "sources": ["E10"]
+      }
+    ],
+    "tokens": 475,
+    "n_lines": 5,
+    "secs": 4.64
+  },
+  {
+    "item_id": "E16",
+    "step": 16,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor. The timestamp is between 30:00-32:00 of the video.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor. The timestamp is between 30:00-32:00 of the video.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 567,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor. The timestamp is between 30:00-32:00 of the video.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor. The timestamp is between 30:00-32:00 of the video.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 567,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m9",
+        "text": "Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor. The timestamp is between 20:00-22:00 of the video.",
+        "sources": ["E11"]
+      }
+    ],
+    "tokens": 476,
+    "n_lines": 5,
+    "secs": 5.71
+  },
+  {
+    "item_id": "E17",
+    "step": 17,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor. The timestamp is between 32:00-34:00 of the video.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor. The timestamp is between 32:00-34:00 of the video.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 568,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor. The timestamp is between 32:00-34:00 of the video.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor. The timestamp is between 32:00-34:00 of the video.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 568,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m10",
+        "text": "Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor. The timestamp is between 22:00-24:00 of the video.",
+        "sources": ["E12"]
+      }
+    ],
+    "tokens": 476,
+    "n_lines": 5,
+    "secs": 5.7
+  },
+  {
+    "item_id": "E18",
+    "step": 18,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person wearing gloves is washing dishes in a sink. A roll of paper towels, a knife, a sponge, and a green bottle are visible on the countertop. The timestamp is between 34:00-36:00 of the video.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person wearing gloves is washing dishes in a sink. A roll of paper towels, a knife, a sponge, and a green bottle are visible on the countertop. The timestamp is between 34:00-36:00 of the video.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 556,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person wearing black gloves is washing dishes in a stainless steel sink. A roll of paper towels, a knife, a sponge, and a green bottle are visible on the countertop. The timestamp is between 34:00-36:00 of the video.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person wearing black gloves is washing dishes in a stainless steel sink. A roll of paper towels, a knife, a sponge, and a green bottle are visible on the countertop. The timestamp is between 34:00-36:00 of the video.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 559,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m11",
+        "text": "Two individuals are standing in a kitchen. One person is holding a plastic bag with food items, while the other is standing nearby. The kitchen has a white countertop and a red base. A trash can is visible on the floor.",
+        "sources": ["E09", "E10", "E11", "E12"]
+      }
+    ],
+    "tokens": 430,
+    "n_lines": 5,
+    "secs": 5.11
+  },
+  {
+    "item_id": "E19",
+    "step": 19,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a room. One person is holding a plastic bag with food items, while the other is standing nearby. The room has a white table, a brown couch, a black chair, and a white shelf with a basketball. The timestamp is between 36:00-36:53 of the video.\", \"sources\": [\"E19\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a room. One person is holding a plastic bag with food items, while the other is standing nearby. The room has a white table, a brown couch, a black chair, and a white shelf with a basketball. The timestamp is between 36:00-36:53 of the video.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 524,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a room with a white table, a brown couch, and a green chair. A purple tissue box is on the table. The timestamp is between 36:00-36:53 of the video.\", \"sources\": [\"E19\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a room with a white table, a brown couch, and a green chair. A purple tissue box is on the table. The timestamp is between 36:00-36:53 of the video.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 505,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 505,
+    "n_lines": 6,
+    "secs": 5.24
+  }
+]

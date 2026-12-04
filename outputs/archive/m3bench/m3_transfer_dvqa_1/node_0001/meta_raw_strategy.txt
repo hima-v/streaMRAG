@@ -1,0 +1,14 @@
+<strategy>  
+Prioritize multi-modal verified details (landmarks, objects) in `mX[source]: [specific detail]` format. Strictly cap memory at 512 tokens via:  
+1) Duplicate elimination using semantic similarity (keywords/Jaccard index).  
+2) Eviction order: text-only > generic descriptors (e.g., "crowds") > oldest entries. Contextual tiers during eviction: critical infrastructure (Tier 1: structural damage/resource sites like water sources/exits) > rescue ops > others.  
+Reject vague terms (e.g., "destroyed" → "ceiling collapsed"). Mandate visual grounding (e.g., "blue binder on desk" vs. "document"). Pre-commit validation blocks entries exceeding 15% of remaining token budget or lacking unique identifiers.  
+</strategy>  
+
+<rationale>  
+The system optimizes recall accuracy by anchoring memories to concrete visual references, reducing hallucinations. Numerical/actionable summaries enable precise retrieval, while strict token limits force efficient abstraction. Contextual priorities ensure mission-critical disaster response knowledge persists. Validation steps prevent redundant/invalid storage.  
+</rationale>  
+
+<changes>  
+Added explicit Tier 1 inclusion of "critical resource locations" (water sources, emergency exits). Reinforced mandatory visual cues per-entry. Maintained core structure but tightened validation penalties for oversized updates. Clarified conflict-resolution order for duplicate entries.  
+</changes>

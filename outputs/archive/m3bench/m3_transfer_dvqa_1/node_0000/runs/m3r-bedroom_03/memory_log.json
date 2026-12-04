@@ -1,0 +1,906 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting on a bed in a bedroom. One person is holding a phone and the other is holding a book. There is a wooden wardrobe, a clock, and a door in the background. The room appears to be well-lit.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting on a bed in a bedroom. One person is holding a phone and the other is holding a book. There is a wooden wardrobe, a clock, and a door in the background. The room appears to be well-lit.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 76,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 76,
+    "n_lines": 1,
+    "secs": 3.74
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a bedroom. One person is holding a phone and the other is holding a book. There is a wooden wardrobe, a clock, and a door in the background. The room appears to be well-lit.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a bedroom. One person is holding a phone and the other is holding a book. There is a wooden wardrobe, a clock, and a door in the background. The room appears to be well-lit.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 149,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 149,
+    "n_lines": 2,
+    "secs": 2.29
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. There is a wooden wardrobe, a clock, and a door in the background. The room appears to be well-lit.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. There is a wooden wardrobe, a clock, and a door in the background. The room appears to be well-lit.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 225,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 225,
+    "n_lines": 3,
+    "secs": 2.35
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman is sitting on a bed in a bedroom, holding a tablet. There is a wooden wardrobe, a clock, and a door in the background. The room appears to be well-lit.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman is sitting on a bed in a bedroom, holding a tablet. There is a wooden wardrobe, a clock, and a door in the background. The room appears to be well-lit.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 291,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 291,
+    "n_lines": 4,
+    "secs": 2.14
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. There is a wooden wardrobe, a clock, and a door in the background. The room appears to be well-lit.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. There is a wooden wardrobe, a clock, and a door in the background. The room appears to be well-lit.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. There is a wooden wardrobe, a clock, and a door in the background. The room appears to be well-lit."
+        ],
+        "tokens_after": 291,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. There is a wooden wardrobe, a clock, and a door in the background. The room appears to be well-lit.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. There is a wooden wardrobe, a clock, and a door in the background. The room appears to be well-lit.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. There is a wooden wardrobe, a clock, and a door in the background. The room appears to be well-lit."
+        ],
+        "tokens_after": 291,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 291,
+    "n_lines": 4,
+    "secs": 5.28
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person wearing black gloves is typing on a MacBook Pro laptop on a bed. The laptop screen shows a Chinese error message. The room appears to be well-lit.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person wearing black gloves is typing on a MacBook Pro laptop on a bed. The laptop screen shows a Chinese error message. The room appears to be well-lit.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 350,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 350,
+    "n_lines": 5,
+    "secs": 2.09
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman is standing in a bedroom, holding a phone. There is a wooden wardrobe, a clock, and a door in the background. The room appears to be well-lit.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman is standing in a bedroom, holding a phone. There is a wooden wardrobe, a clock, and a door in the background. The room appears to be well-lit.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 413,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 413,
+    "n_lines": 6,
+    "secs": 2.17
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman is standing in a bedroom, holding a phone. There is a wooden wardrobe, a clock, and a door in the background. The room appears to be well-lit.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman is standing in a bedroom, holding a phone. There is a wooden wardrobe, a clock, and a door in the background. The room appears to be well-lit.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman is standing in a bedroom, holding a phone. There is a wooden wardrobe, a clock, and a door in the background. The room appears to be well-lit."
+        ],
+        "tokens_after": 413,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman is standing in a bedroom, holding a phone. There is a wooden wardrobe, a clock, and a door in the background. The room appears to be well-lit.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman is standing in a bedroom, holding a phone. There is a wooden wardrobe, a clock, and a door in the background. The room appears to be well-lit.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman is standing in a bedroom, holding a phone. There is a wooden wardrobe, a clock, and a door in the background. The room appears to be well-lit."
+        ],
+        "tokens_after": 413,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 413,
+    "n_lines": 6,
+    "secs": 4.39
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person is sitting on a bed in a bedroom. The room appears to be well-lit. There is a wooden wardrobe, a clock, and a door in the background. The person is wearing black gloves and is typing on a MacBook Pro laptop.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person is sitting on a bed in a bedroom. The room appears to be well-lit. There is a wooden wardrobe, a clock, and a door in the background. The person is wearing black gloves and is typing on a MacBook Pro laptop.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 491,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 491,
+    "n_lines": 7,
+    "secs": 2.55
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person is standing in a doorway, wearing a black jacket and carrying a backpack. The room appears to be well-lit. There is a red door and a light fixture in the background.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person is standing in a doorway, wearing a black jacket and carrying a backpack. The room appears to be well-lit. There is a red door and a light fixture in the background.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 554,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person is standing in a doorway, facing a bedroom. The room is well-lit, with a wooden door and a light fixture visible. The person is wearing a black jacket and appears to be in motion.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person is standing in a doorway, facing a bedroom. The room is well-lit, with a wooden door and a light fixture visible. The person is wearing a black jacket and appears to be in motion.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 558,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m1",
+        "text": "Two individuals are sitting on a bed in a bedroom. One person is holding a phone and the other is holding a book. There is a wooden wardrobe, a clock, and a door in the background. The room appears to be well-lit.",
+        "sources": ["E01"]
+      }
+    ],
+    "tokens": 482,
+    "n_lines": 7,
+    "secs": 4.63
+  },
+  {
+    "item_id": "E11",
+    "step": 11,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person is standing in a doorway, facing a bedroom. The room is well-lit, with a wooden door and a light fixture visible. The person is wearing a black jacket and appears to be in motion.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person is standing in a doorway, facing a bedroom. The room is well-lit, with a wooden door and a light fixture visible. The person is wearing a black jacket and appears to be in motion.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A person is standing in a doorway, facing a bedroom. The room is well-lit, with a wooden door and a light fixture visible. The person is wearing a black jacket and appears to be in motion."
+        ],
+        "tokens_after": 482,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person is standing in a doorway, facing a bedroom. The room is well-lit, with a wooden door and a light fixture visible. The person is wearing a black jacket and appears to be in motion.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person is standing in a doorway, facing a bedroom. The room is well-lit, with a wooden door and a light fixture visible. The person is wearing a black jacket and appears to be in motion.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A person is standing in a doorway, facing a bedroom. The room is well-lit, with a wooden door and a light fixture visible. The person is wearing a black jacket and appears to be in motion."
+        ],
+        "tokens_after": 482,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 482,
+    "n_lines": 7,
+    "secs": 4.69
+  },
+  {
+    "item_id": "E12",
+    "step": 12,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person is standing in a doorway, facing a bedroom. The room is well-lit, with a wooden door and a light fixture visible. The person is wearing a black jacket and appears to be in motion.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person is standing in a doorway, facing a bedroom. The room is well-lit, with a wooden door and a light fixture visible. The person is wearing a black jacket and appears to be in motion.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A person is standing in a doorway, facing a bedroom. The room is well-lit, with a wooden door and a light fixture visible. The person is wearing a black jacket and appears to be in motion."
+        ],
+        "tokens_after": 482,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person is standing in a doorway, facing a bedroom. The room is well-lit, with a wooden door and a light fixture visible. The person is wearing a black jacket and appears to be in motion.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person is standing in a doorway, facing a bedroom. The room is well-lit, with a wooden door and a light fixture visible. The person is wearing a black jacket and appears to be in motion.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A person is standing in a doorway, facing a bedroom. The room is well-lit, with a wooden door and a light fixture visible. The person is wearing a black jacket and appears to be in motion."
+        ],
+        "tokens_after": 482,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 482,
+    "n_lines": 7,
+    "secs": 4.59
+  },
+  {
+    "item_id": "E13",
+    "step": 13,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in a doorway, looking at their phones. One woman is holding a white handbag. The room appears to be well-lit, with a wooden door and a light fixture visible. The women are wearing black clothing.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in a doorway, looking at their phones. One woman is holding a white handbag. The room appears to be well-lit, with a wooden door and a light fixture visible. The women are wearing black clothing.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 554,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a doorway, facing a bedroom. The room is well-lit, with a wooden door and a light fixture visible. The person on the left is holding a white handbag.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a doorway, facing a bedroom. The room is well-lit, with a wooden door and a light fixture visible. The person on the left is holding a white handbag.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 547,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m2",
+        "text": "Two individuals are standing in a bedroom. One person is holding a phone and the other is holding a book. There is a wooden wardrobe, a clock, and a door in the background. The room appears to be well-lit.",
+        "sources": ["E02"]
+      }
+    ],
+    "tokens": 474,
+    "n_lines": 7,
+    "secs": 4.62
+  },
+  {
+    "item_id": "E14",
+    "step": 14,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person wearing black gloves is typing on a MacBook Pro laptop on a bed. The laptop screen shows a 404 Not Found error message. There is a white handbag on the bed next to the laptop. The room appears to be well-lit.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person wearing black gloves is typing on a MacBook Pro laptop on a bed. The laptop screen shows a 404 Not Found error message. There is a white handbag on the bed next to the laptop. The room appears to be well-lit.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 553,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person wearing black gloves is typing on a MacBook Pro laptop on a bed. The laptop screen shows a 404 Not Found error message. There is a white handbag on the bed.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person wearing black gloves is typing on a MacBook Pro laptop on a bed. The laptop screen shows a 404 Not Found error message. There is a white handbag on the bed.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 540,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m3",
+        "text": "Two individuals are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. There is a wooden wardrobe, a clock, and a door in the background. The room appears to be well-lit.",
+        "sources": ["E03"]
+      }
+    ],
+    "tokens": 464,
+    "n_lines": 7,
+    "secs": 5.08
+  },
+  {
+    "item_id": "E15",
+    "step": 15,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person is standing in a doorway, facing a bedroom. The room is well-lit, with a wooden door and a light fixture visible. The person is wearing a black jacket and appears to be in motion.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person is standing in a doorway, facing a bedroom. The room is well-lit, with a wooden door and a light fixture visible. The person is wearing a black jacket and appears to be in motion.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A person is standing in a doorway, facing a bedroom. The room is well-lit, with a wooden door and a light fixture visible. The person is wearing a black jacket and appears to be in motion."
+        ],
+        "tokens_after": 464,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in the middle of the room, capturing a view of the living area. The room is well-lit, with a television on the wall displaying a blue screen. There is a wooden dresser with various items on top, including a fan and a statue. A bed is visible in the foreground, and a glass door leads to another room. The robot camera is likely recording the scene for monitoring or surveillance purposes.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing a view of the living area. The room is well-lit, with a television on the wall displaying a blue screen. There is a wooden dresser with various items on top, including a fan and a statue. A bed is visible in the foreground, and a glass door leads to another room. The robot camera is likely recording the scene for monitoring or surveillance purposes.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 577,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m4",
+        "text": "A woman is sitting on a bed in a bedroom, holding a tablet. There is a wooden wardrobe, a clock, and a door in the background. The room appears to be well-lit.",
+        "sources": ["E04"]
+      }
+    ],
+    "tokens": 511,
+    "n_lines": 7,
+    "secs": 6.02
+  },
+  {
+    "item_id": "E16",
+    "step": 16,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person wearing black gloves is reaching for a glass on a counter. The room appears to be well-lit, with a white wall and a red counter. There is a blue sign on the wall and a white handbag on the counter.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person wearing black gloves is reaching for a glass on a counter. The room appears to be well-lit, with a white wall and a red counter. There is a blue sign on the wall and a white handbag on the counter.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 585,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person wearing black gloves is reaching for a glass on a counter. The room appears to be well-lit, with a white wall and a red shelf visible in the background. There is a blue sign on the wall.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person wearing black gloves is reaching for a glass on a counter. The room appears to be well-lit, with a white wall and a red shelf visible in the background. There is a blue sign on the wall.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 581,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m5",
+        "text": "A person wearing black gloves is typing on a MacBook Pro laptop on a bed. The laptop screen shows a Chinese error message. The room appears to be well-lit.",
+        "sources": ["E06"]
+      },
+      {
+        "id": "m6",
+        "text": "A woman is standing in a bedroom, holding a phone. There is a wooden wardrobe, a clock, and a door in the background. The room appears to be well-lit.",
+        "sources": ["E07"]
+      }
+    ],
+    "tokens": 459,
+    "n_lines": 6,
+    "secs": 5.0
+  },
+  {
+    "item_id": "E17",
+    "step": 17,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in the middle of the room, capturing a view of the kitchen area. The kitchen is well-lit, with a coffee machine, a pan on the stove, and a sign on the wall. The robot camera is likely recording the scene for monitoring or surveillance purposes.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing a view of the kitchen area. The kitchen is well-lit, with a coffee machine, a pan on the stove, and a sign on the wall. The robot camera is likely recording the scene for monitoring or surveillance purposes.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 543,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in the middle of the room, capturing a view of the kitchen area. The kitchen is well-lit, with a coffee machine, a pan on the stove, and a sign on the wall. The robot camera is likely recording the scene for monitoring or surveillance purposes.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing a view of the kitchen area. The kitchen is well-lit, with a coffee machine, a pan on the stove, and a sign on the wall. The robot camera is likely recording the scene for monitoring or surveillance purposes.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 543,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m7",
+        "text": "A person is sitting on a bed in a bedroom. The room appears to be well-lit. There is a wooden wardrobe, a clock, and a door in the background. The person is wearing black gloves and is typing on a MacBook Pro laptop.",
+        "sources": ["E09"]
+      }
+    ],
+    "tokens": 465,
+    "n_lines": 6,
+    "secs": 5.41
+  },
+  {
+    "item_id": "E18",
+    "step": 18,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person wearing black gloves is washing a yellow sponge in a sink. A steel wool and a blue bottle are visible on the counter next to the sink. The room is well-lit, with a white wall and a stainless steel sink. The robot camera is positioned in the middle of the room, capturing a view of the kitchen area. The robot camera is likely recording the scene for monitoring or surveillance purposes.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person wearing black gloves is washing a yellow sponge in a sink. A steel wool and a blue bottle are visible on the counter next to the sink. The room is well-lit, with a white wall and a stainless steel sink. The robot camera is positioned in the middle of the room, capturing a view of the kitchen area. The robot camera is likely recording the scene for monitoring or surveillance purposes.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 572,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person wearing black gloves is washing a yellow sponge in a sink. A steel wool and a blue bottle are on the counter next to the sink. The room is well-lit, with a white wall and a stainless steel faucet visible.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person wearing black gloves is washing a yellow sponge in a sink. A steel wool and a blue bottle are on the counter next to the sink. The room is well-lit, with a white wall and a stainless steel faucet visible.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 540,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m8",
+        "text": "A person is standing in a doorway, facing a bedroom. The room is well-lit, with a wooden door and a light fixture visible. The person is wearing a black jacket and appears to be in motion.",
+        "sources": ["E10"]
+      }
+    ],
+    "tokens": 473,
+    "n_lines": 6,
+    "secs": 6.01
+  },
+  {
+    "item_id": "E19",
+    "step": 19,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting on a bed, using their smartphones. A laptop is open on the bed, and a glass of milk is placed in front of them. The room is well-lit, with a wooden door and a light fixture visible. There is a white handbag on the bed.\", \"sources\": [\"E19\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting on a bed, using their smartphones. A laptop is open on the bed, and a glass of milk is placed in front of them. The room is well-lit, with a wooden door and a light fixture visible. There is a white handbag on the bed.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 557,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting on a bed, using their phones. A laptop is open on the bed, and a glass of milk is on the table. The room is well-lit, with a wooden door and a light fixture visible. The robot camera is positioned in the middle of the room, capturing a view of the living area.\", \"sources\": [\"E19\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting on a bed, using their phones. A laptop is open on the bed, and a glass of milk is on the table. The room is well-lit, with a wooden door and a light fixture visible. The robot camera is positioned in the middle of the room, capturing a view of the living area.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 565,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m9",
+        "text": "Two individuals are standing in a doorway, facing a bedroom. The room is well-lit, with a wooden door and a light fixture visible. The person on the left is holding a white handbag.",
+        "sources": ["E13"]
+      }
+    ],
+    "tokens": 500,
+    "n_lines": 6,
+    "secs": 5.89
+  }
+]

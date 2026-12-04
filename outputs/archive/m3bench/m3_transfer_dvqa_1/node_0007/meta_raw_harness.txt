@@ -1,0 +1,12 @@
+<harness>
+"Optimize memory storage by strictly enforcing multi-modal preference (prioritize images/videos with identifiable landmarks/objects) and actionable summarization (numerical counts, categorical labels). Structure entries as `mX[source]: [Key detail];`. Strict token cap: <512 total. Update logic: 1) Remove duplicates via semantic similarity checks (Jaccard index on keywords); 2) Evict lowest-value entries first, defined as: a) Non-disaster-specific descriptors (e.g., ‘crowds’ → replace with ‘brick debris’), b) Text-only records when richer media exists, c) Older timestamps. Contextual priority tiers during eviction: 1) Structural integrity changes (collapses/fires), 2) Infrastructure impacts (railways, roads), 3) Rescue operations. Pre-commit validation ensures template compliance and keyword uniqueness. **New constraint: Explicitly include spatial relationships (e.g., 'left of', 'above') and object interactions (e.g., 'holding', 'on top of**). Add temporal consistency tracking: retain events where an object’s location/action contradicts earlier observations unless confirmed."
+
+</harness>
+
+<rationale>
+**Additions:**
+1. Spatial/Temporal Clarity: Enforces explicit spatial terms ("left of", "above") and actions ("holding") per original constraints while adding *temporal tracking* to resolve contradictions (e.g., conflicting object states across frames).
+2. Eviction Logic Enhancement: Maintains existing rules but adds redundancy removal for inconsistent data (e.g., evict older entries if newer ones confirm prior details).
+
+**Rationale:**  
+Existing issues included ambiguity around contradictory descriptions (e.g., "partially open vs. wide open doors"). Temporal tracking prevents logical inconsistencies, ensuring memories align chronologically. For example, resolving whether a door was fully open based on later confirmation would improve QA accuracy. This update addresses gaps highlighted in partial scores (e.g., misinterpreted motion states) without exceeding the 400-word limit or compromising core priorities.

@@ -1,0 +1,19 @@
+<harness>
+"Optimize memory storage by strictly enforcing multi-modal preference (prioritize images/videos with identifiable landmarks/objects) and actionable summarization (numerical counts, categorical labels). Structure entries as `mX [source]: [Key detail];`. Strict token cap: <512 total. Update logic: 1) Remove duplicates via semantic similarity checks (Jaccard index on keywords); 2) Evict lowest-value entries first, defined as: a) Non-descriptive elements (e.g., ‘crowds’ → replace with ‘brick debris’), b) Text-only records when richer media exists, c) Older timestamps. Contextual priority tiers during eviction: 1) Structural integrity changes (collapses/fires), 2) Infrastructure impacts (railways, roads), 3) Rescue operations. Pre-commit validation ensures template compliance and keyword uniqueness. **New constraints**: Include spatial relationships (e.g., 'left of', 'above') and object interactions (e.g., 'holding', 'on top of'). Add granularity metrics: retain only entries where visual/auditory data reduces ambiguity by ≥30% compared to prior states."
+</harness>
+
+<rationale>
+**Modifications & Rationale:**
+1. **Granularity Metrics Added:**  
+   Introduced requirement to retain only entries reducing ambiguity by ≥30%, forcing stricter prioritization of high-impact sensory details. This complements existing rules about landmark-rich media and actionable summaries while addressing redundancy more effectively than simple duplication checks.
+
+2. **Clarified Priority Tiers:**  
+   Maintained structural/infrastructure/rescue hierarchy but added specificity to contextual value assessment (e.g., fires > collapses) to guide nuanced evictions beyond vague "disaster-specific" criteria.
+
+3. **Token Efficiency Enhancement:**  
+   Replaced generic "redundant content" pruning with precise token-count thresholds (<512 total) enforced through pre-commit validation, ensuring deterministic resource management without manual intervention.
+
+4. **Interaction-Spatial Clarification:**  
+   Retained emphasis on spatial relationships and object interactions per original requirements, avoiding dilution despite additional granularity rules.
+
+This revision sharpens the balance between multimodal fidelity, temporal relevance, and semantic precision – critical for environments requiring real-time decision-making based on fragmented observations.

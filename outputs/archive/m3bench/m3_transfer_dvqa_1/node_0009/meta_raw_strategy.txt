@@ -1,0 +1,10 @@
+<strategy>
+Prioritize multi-modal evidence (images/videos with identifiable landmarks/objects) and actionable summaries using numerical/categorical data. Format entries as `mX[source]: Key detail;`. Remove duplicates via Jaccard similarity on keywords, replacing vague terms ("crowd") with specific nouns ("brick debris"). Evict text-only records, non-critical descriptors, and oldest entries first. Contextual priority: structural collapses/fires > infrastructure disruptions > rescue ops. Explicitly encode spatial relations ("left of," "above") and object interactions ("holding," "on top of"). Strict token cap: 512 total; validate pre-commit for template compliance and keyword uniqueness. Prune redundancies aggressively.
+</strategy>
+
+<rationale>
+The strategy enforces precise, multimodal-centric encoding to maximize retrieval accuracy while adhering to strict token limits. By merging semantically similar entries (e.g., collapsing "crowd" to "brick debris") and prioritizing high-value data (structural damage over generic descriptors), it reduces noise and preserves critical context. Spatial and interaction metadata enhance situational grounding, enabling better QA alignment. Aggressive eviction ensures only mission-critical information persists within bounds. Validation checks prevent drift toward irrelevant or repetitive content.
+</rationale>
+
+<changes>
+Revised from initial draft to explicitly mandate spatial relations/interactions and clarify eviction logic. Added emphasis on contextual hierarchies (structural > infrastructure > rescue) and stricter validation rules. Adjusted wording for conciseness while retaining core principles.
