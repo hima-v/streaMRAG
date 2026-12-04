@@ -1,0 +1,325 @@
+{
+  "node_id": 0,
+  "parent_id": null,
+  "dataset": "disastervqa",
+  "eval_stream": "len10",
+  "budget": 512,
+  "strategy_id": "fa57fae6d87b",
+  "harness_id": "af8d313246b8",
+  "switches": {
+    "memory_strategy": "dynamic",
+    "meta_harness": "dynamic"
+  },
+  "created_by": {
+    "kind": "transfer",
+    "from": "m3bench/m3_evolution/6",
+    "source_strategy_id": "fa57fae6d87b",
+    "source_harness_id": "af8d313246b8",
+    "source_score": 0.19,
+    "source_memory_agent": "qwen2-vl-7b",
+    "source_profile": "minimal_v2"
+  },
+  "scores": {
+    "esqa_mean": 0.36,
+    "correct_count": "9/25",
+    "retention_final": 0.68,
+    "by_set": {
+      "-": {
+        "n": 25,
+        "score": 9.0,
+        "correct": 9,
+        "abstained": 7,
+        "retained": 17,
+        "retention_n": 25,
+        "mean": 0.36
+      }
+    },
+    "by_evidence_source": {
+      "-": {
+        "n": 25,
+        "score": 9.0,
+        "correct": 9,
+        "abstained": 7,
+        "retained": 17,
+        "retention_n": 25,
+        "mean": 0.36
+      }
+    },
+    "abstained": 0.28,
+    "budget_fallbacks": 4,
+    "evaluator_errors": 0,
+    "evaluator_version": 2,
+    "categories": {
+      "correct": 9,
+      "invalid_citation": 4,
+      "wrong_answer_evidence_in_memory": 1,
+      "wrong_answer_evidence_missing": 3,
+      "abstained_evidence_missing": 3,
+      "unnecessary_abstention": 4,
+      "unsupported": 1
+    },
+    "streams": {
+      "dvqa-hurricane-len10-010": {
+        "by_set": {
+          "-": {
+            "n": 5,
+            "score": 2.0,
+            "correct": 2,
+            "abstained": 0,
+            "retained": 3,
+            "retention_n": 5,
+            "mean": 0.4
+          }
+        },
+        "by_evidence_source": {
+          "-": {
+            "n": 5,
+            "score": 2.0,
+            "correct": 2,
+            "abstained": 0,
+            "retained": 3,
+            "retention_n": 5,
+            "mean": 0.4
+          }
+        },
+        "esqa_mean": 0.4,
+        "answered_correct": 0.4,
+        "abstained": 0.0,
+        "correct_count": "2/5",
+        "retention_final": 0.6,
+        "retention_n": 5,
+        "categories": {
+          "correct": 2,
+          "invalid_citation": 1,
+          "wrong_answer_evidence_in_memory": 1,
+          "wrong_answer_evidence_missing": 1
+        },
+        "budget_fallbacks": 0,
+        "final_memory_tokens": 490,
+        "final_memory_lines": 7,
+        "n_questions": 5,
+        "n_items": 10,
+        "evaluator_errors": 0,
+        "evaluator_version": 2
+      },
+      "dvqa-flood-len10-024": {
+        "by_set": {
+          "-": {
+            "n": 5,
+            "score": 1.0,
+            "correct": 1,
+            "abstained": 2,
+            "retained": 2,
+            "retention_n": 5,
+            "mean": 0.2
+          }
+        },
+        "by_evidence_source": {
+          "-": {
+            "n": 5,
+            "score": 1.0,
+            "correct": 1,
+            "abstained": 2,
+            "retained": 2,
+            "retention_n": 5,
+            "mean": 0.2
+          }
+        },
+        "esqa_mean": 0.2,
+        "answered_correct": 0.4,
+        "abstained": 0.4,
+        "correct_count": "1/5",
+        "retention_final": 0.4,
+        "retention_n": 5,
+        "categories": {
+          "wrong_answer_evidence_missing": 1,
+          "correct": 1,
+          "abstained_evidence_missing": 2,
+          "invalid_citation": 1
+        },
+        "budget_fallbacks": 0,
+        "final_memory_tokens": 480,
+        "final_memory_lines": 7,
+        "n_questions": 5,
+        "n_items": 10,
+        "evaluator_errors": 0,
+        "evaluator_version": 2
+      },
+      "dvqa-earthquake-len10-054": {
+        "by_set": {
+          "-": {
+            "n": 5,
+            "score": 2.0,
+            "correct": 2,
+            "abstained": 3,
+            "retained": 5,
+            "retention_n": 5,
+            "mean": 0.4
+          }
+        },
+        "by_evidence_source": {
+          "-": {
+            "n": 5,
+            "score": 2.0,
+            "correct": 2,
+            "abstained": 3,
+            "retained": 5,
+            "retention_n": 5,
+            "mean": 0.4
+          }
+        },
+        "esqa_mean": 0.4,
+        "answered_correct": 0.4,
+        "abstained": 0.6,
+        "correct_count": "2/5",
+        "retention_final": 1.0,
+        "retention_n": 5,
+        "categories": {
+          "unnecessary_abstention": 3,
+          "correct": 2
+        },
+        "budget_fallbacks": 2,
+        "final_memory_tokens": 433,
+        "final_memory_lines": 6,
+        "n_questions": 5,
+        "n_items": 10,
+        "evaluator_errors": 0,
+        "evaluator_version": 2
+      },
+      "dvqa-wildfire-len10-064": {
+        "by_set": {
+          "-": {
+            "n": 5,
+            "score": 2.0,
+            "correct": 2,
+            "abstained": 0,
+            "retained": 4,
+            "retention_n": 5,
+            "mean": 0.4
+          }
+        },
+        "by_evidence_source": {
+          "-": {
+            "n": 5,
+            "score": 2.0,
+            "correct": 2,
+            "abstained": 0,
+            "retained": 4,
+            "retention_n": 5,
+            "mean": 0.4
+          }
+        },
+        "esqa_mean": 0.4,
+        "answered_correct": 0.8,
+        "abstained": 0.0,
+        "correct_count": "2/5",
+        "retention_final": 0.8,
+        "retention_n": 5,
+        "categories": {
+          "wrong_answer_evidence_missing": 1,
+          "correct": 2,
+          "invalid_citation": 1,
+          "unsupported": 1
+        },
+        "budget_fallbacks": 2,
+        "final_memory_tokens": 509,
+        "final_memory_lines": 7,
+        "n_questions": 5,
+        "n_items": 10,
+        "evaluator_errors": 0,
+        "evaluator_version": 2
+      },
+      "dvqa-fire-len10-066": {
+        "by_set": {
+          "-": {
+            "n": 5,
+            "score": 2.0,
+            "correct": 2,
+            "abstained": 2,
+            "retained": 3,
+            "retention_n": 5,
+            "mean": 0.4
+          }
+        },
+        "by_evidence_source": {
+          "-": {
+            "n": 5,
+            "score": 2.0,
+            "correct": 2,
+            "abstained": 2,
+            "retained": 3,
+            "retention_n": 5,
+            "mean": 0.4
+          }
+        },
+        "esqa_mean": 0.4,
+        "answered_correct": 0.6,
+        "abstained": 0.4,
+        "correct_count": "2/5",
+        "retention_final": 0.6,
+        "retention_n": 5,
+        "categories": {
+          "unnecessary_abstention": 1,
+          "correct": 2,
+          "invalid_citation": 1,
+          "abstained_evidence_missing": 1
+        },
+        "budget_fallbacks": 0,
+        "final_memory_tokens": 416,
+        "final_memory_lines": 6,
+        "n_questions": 5,
+        "n_items": 10,
+        "evaluator_errors": 0,
+        "evaluator_version": 2
+      }
+    }
+  },
+  "models": {
+    "memory_agent": "qwen2-vl-7b",
+    "meta_agent": "nemotron-12b-vl",
+    "answering_agent": "qwen2-vl-7b",
+    "evaluator": "qwen2-vl-7b",
+    "profile": "minimal_v2",
+    "prompts": {
+      "memory/frame_minimal_v2.txt": "07503b79cdb8",
+      "meta/frames/harness_update_minimal.txt": "3d742a993eff",
+      "meta/frames/strategy_update_minimal.txt": "ff236306ed78",
+      "answering/prompt.txt": "27ea786833a0",
+      "judge/answer.txt": "62f39b3e1b14",
+      "judge/evidence.txt": "48a317919cb6"
+    },
+    "experiment": {
+      "profile": "minimal_v2",
+      "budget": 512,
+      "memory_strategy": "dynamic",
+      "meta_harness": "dynamic",
+      "parent_selection": "score_child_prop",
+      "iterations": 10,
+      "stream_selection": "stratified",
+      "selection_seed": 0,
+      "streams": [],
+      "streams_from": null,
+      "exclude_streams_from": [],
+      "stream_length": 10,
+      "n_streams": 5,
+      "memory_agent": "qwen2-vl-7b",
+      "memory_method": "agent",
+      "reject_duplicates": true,
+      "experiment": "short5_qwen_population",
+      "dataset": "disastervqa",
+      "config": "/home/blahb/Projects/Agents282/configs/experiments/disastervqa.yaml",
+      "transfer_from": "m3bench/m3_evolution/6",
+      "eviction_policy": "oldest",
+      "answer_at": "end",
+      "excluded_streams": []
+    }
+  },
+  "stream_length": 10,
+  "eval_streams": [
+    "dvqa-hurricane-len10-010",
+    "dvqa-flood-len10-024",
+    "dvqa-earthquake-len10-054",
+    "dvqa-wildfire-len10-064",
+    "dvqa-fire-len10-066"
+  ]
+}

@@ -1,0 +1,16 @@
+<strategy>  
+Memory prioritizes retention of spatially dense information (e.g., "on hanger," "near front door") via dynamic scoring (+2×), followed by object-action pairs (+1.5×). Lower-density descriptors (-0.5×) face higher eviction risk. Hybrid eviction combines Least Recently Used (LRU) with coherence checks, retaining high-value memories even if older. Semantic coherence penalizes summaries missing spatial/causal links (e.g., dropping "on hanger" reduces validity below 0.6, triggering abstention). Timestamps anchor relevance: events ±3 minutes gain double weight. Three compression tiers reduce redundancy—merging spatial duplicates (tier 1), consolidating objects (tier 2), stripping adjectives (tier 3). Multi-stream validation ensures accuracy by requiring ≥2 confirmations across overlapping frames. Timestamp-aligned citations mandate exact segment matches (e.g., "24:00–26:00").  
+</strategy>  
+
+<rationale>  
+Prioritizing spatial/object interaction data minimizes abstraction errors common in previous systems. Temporal weighting ensures recency bias doesn’t overshadow critical context. Hybrid eviction balances freshness with long-term utility, while cross-stream validation combats hallucinations in ambiguous scenarios. Confidence thresholds prevent unreliable outputs despite partial overlaps between streams. This aligns with evaluation outcomes where improved retention of spatial details boosted correctness (e.g., identifying "residential areas" correctly in floods).  
+</rationale>  
+
+<changes>  
+1. Added **dynamic token allocation** scoring spatial/object interactions, replacing flat-length-based priorities.  
+2. Implemented **hybrid eviction** combining LRU with coherence-driven pruning instead of pure LRU.  
+3. Introduced **confidence thresholds (C≥0.6)** to reject conflicting evidence.  
+4. Integrated **cross-stream validation** requiring ≥2 confirmations per answer.  
+5. Enhanced **citation alignment** to enforce timestamp/event ID precision.  
+6. Streamlined compression tiers to target redundancy more aggressively (e.g., merging spatial duplicates).  
+These changes address prior issues like premature eviction of key context and poor handling of ambiguous queries, directly improving metrics like "evidence still in memory" rates and reducing invalid citations.

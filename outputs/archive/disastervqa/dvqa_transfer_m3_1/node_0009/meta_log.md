@@ -1,0 +1,159 @@
+NODE SCORE: 0.32 = mean over 5 evidence stream(s): dvqa-hurricane-len10-010 0.4, dvqa-flood-len10-024 0.2, dvqa-earthquake-len10-054 0.2, dvqa-wildfire-len10-064 0.4, dvqa-fire-len10-066 0.4
+STREAM dvqa-hurricane-len10-010: 10 photos (E01-E10), memory budget 512 tokens. The memory agent never sees the questions; 5 questions were asked once, after the last photo.
+SCORE: 0.4 (2/5 questions correct with valid evidence; abstained on 0.0; evidence still in memory for 0.6 of the questions; final memory 7 lines / 468 tokens; budget fallbacks 0).
+OUTCOMES: correct=2, invalid_citation=1, wrong_answer_evidence_in_memory=1, wrong_answer_evidence_missing=1
+
+PER QUESTION (asked after the last photo):
+* correct | E01 (posted 2017-09-19 16:33 UTC): What type of disaster is depicted in the image? Select all that apply.
+  gold: B (Flood) | given: B (Flood) | evidence in memory (stored at step 1)
+* invalid_citation | E03 (posted 2017-09-19 17:03 UTC): What type of area is affected? Answer with one or two words.
+  gold: Residential | given: Flooded area | evidence never stored (no memory line ever cited this photo)
+  memory about E03: (none)
+  what the photo actually shows (dataset facts): Is flooding visible in the image? Yes; Are there any vehicles on the flooded road? Yes; Can emergency vehicles pass through this area? Yes; What type of area is affected? Residential
+* wrong_answer_evidence_in_memory | E05 (posted 2017-09-19 18:05 UTC): What is the condition of the road? Select all that apply.
+  gold: B (Partially blocked) | given: C (Fully blocked) | evidence in memory (stored at step 5)
+  memory about E05: A fallen tree blocks a street, with a house and palm trees visible in the background. The scene appears to be post-disaster recovery.
+  what the photo actually shows (dataset facts): Are there any visible emergency vehicles in the image? No; Is there any visible flooding on the road? No; What is the condition of the road? Partially blocked
+* wrong_answer_evidence_missing | E06 (posted 2017-09-19 18:16 UTC): Is there a fallen tree blocking the road? Answer with Yes or No.
+  gold: No | given: Yes | evidence never stored (no memory line ever cited this photo)
+  memory about E06: (none)
+  what the photo actually shows (dataset facts): Is there a fallen tree blocking the road? No; Are there any power lines down in the image? Yes; What is the primary obstruction on the road? Broken power pole
+* correct | E08 (posted 2017-09-19 19:20 UTC): Are there any fallen trees visible in the image? Answer with Yes or No.
+  gold: Yes | given: Yes | evidence in memory (stored at step 8)
+MEMORY PER STEP (lines / tokens / fallback): 1:1/81; 2:2/153; 3:2/153; 4:3/222; 5:4/277; 6:4/277; 7:5/337; 8:6/397; 9:7/468; 10:7/468
+FINAL MEMORY:
+  m1 [src E01] Aerial view of a flooded area with multiple buildings and cars submerged in water. The scene includes a parking lot with cars and a few trees visible. The water level is high, covering most of the ground and some buildings. There is no readable text in the image.
+  m2 [src E02] A police car with flashing lights is parked on a flooded road with a fallen power pole and wires. The scene is dark and rainy, with a fence and trees in the background. There is no readable text in the image.
+  m3 [src E04] A group of military personnel in camouflage uniforms are clearing debris from a road near a body of water. There are fallen trees and a fence in the background. The scene appears to be post-disaster recovery.
+  m4 [src E05] A fallen tree blocks a street, with a house and palm trees visible in the background. The scene appears to be post-disaster recovery.
+  m5 [src E07] A flooded area with a damaged house, fallen trees, and debris. A yellow barrier is visible in the water. The scene appears to be post-disaster recovery.
+  m6 [src E08] A flooded area with fallen palm trees and debris. A damaged house and a yellow barrier are visible in the water. The scene appears to be post-disaster recovery.
+  m7 [src E09] A large indoor shelter with numerous cots covered with Red Cross blankets. People are sitting or lying on the cots, and there are personal belongings scattered around. The scene appears to be a temporary shelter for disaster victims.
+
+STREAM dvqa-flood-len10-024: 10 photos (E01-E10), memory budget 512 tokens. The memory agent never sees the questions; 5 questions were asked once, after the last photo.
+SCORE: 0.2 (1/5 questions correct with valid evidence; abstained on 0.2; evidence still in memory for 0.6 of the questions; final memory 7 lines / 469 tokens; budget fallbacks 0).
+OUTCOMES: abstained_evidence_missing=1, correct=1, invalid_citation=2, wrong_answer_evidence_missing=1
+
+PER QUESTION (asked after the last photo):
+* correct | E03 (posted 2015-12-03 16:52 UTC): Are there any vehicles submerged in water? Answer with Yes or No.
+  gold: Yes | given: Yes | evidence in memory (stored at step 3)
+* invalid_citation | E04 (posted 2015-12-03 17:20 UTC): What is the primary obstacle on the road? Answer with one or two words.
+  gold: Floodwater | given: flooded | evidence in memory (stored at step 4)
+  cited memory line(s) that do not exist: E04
+  memory about E04: A flooded street with people walking through the water. The street is lined with buildings and shops, and the water level is high. No readable text in the image.
+  what the photo actually shows (dataset facts): What is the condition of the road in the image? Flooded; What is the primary obstacle on the road? Floodwater
+* abstained_evidence_missing | E06 (posted 2015-12-04 03:38 UTC): Are there any visible risks such as downed power lines or open manholes? Answer with Yes or No.
+  gold: No | given: NOT_ENOUGH_EVIDENCE | evidence never stored (no memory line ever cited this photo)
+  memory about E06: (none)
+  what the photo actually shows (dataset facts): Are there any visible risks such as downed power lines or open manholes? No; Is the main road in the image navigable by emergency vehicles? Yes; How many vehicles appear to be stranded or damaged in the floodwaters? None
+* invalid_citation | E08 (posted 2015-12-04 07:54 UTC): What infrastructure is affected by the flooding? Select all that apply.
+  gold: A (Railway) | given: A (Railway) | evidence in memory (stored at step 8)
+  cited memory line(s) that do not exist: E08
+  memory about E08: A flooded railway station with multiple train carriages submerged in water. The water level is high, and the railway tracks are partially submerged. No readable text in the image.
+  what the photo actually shows (dataset facts): What infrastructure is affected by the flooding? Railway
+* wrong_answer_evidence_missing | E10 (posted 2015-12-04 17:45 UTC): What type of vehicle is partially submerged in the water? Select all that apply.
+  gold: C (Auto-rickshaw) | given: A (Car) | evidence never stored (no memory line ever cited this photo)
+  memory about E10: (none)
+  what the photo actually shows (dataset facts): Are there any vehicles partially submerged in water? Yes; What type of vehicle is partially submerged in the water? Auto-rickshaw; What is the condition of the road in the image? Flooded
+MEMORY PER STEP (lines / tokens / fallback): 1:1/70; 2:2/136; 3:3/198; 4:4/258; 5:5/323; 6:5/323; 7:5/323; 8:6/384; 9:7/469; 10:7/469
+FINAL MEMORY:
+  m1 [src E01] A flooded area with multiple campers submerged in water. The scene is surrounded by trees and vegetation. The water level is high, and the campers are partially submerged. There is no readable text in the image.
+  m2 [src E02] A flooded street with vehicles, including a minivan, partially submerged in water. The street is lined with buildings and shops, and the water level is high. No readable text in the image.
+  m3 [src E03] A flooded street with a minivan partially submerged in water. The street is lined with buildings and shops, and the water level is high. No readable text in the image.
+  m4 [src E04] A flooded street with people walking through the water. The street is lined with buildings and shops, and the water level is high. No readable text in the image.
+  m5 [src E05] A man is swimming in a flooded area, holding onto a rope. The water is brown and murky, and there is a boat in the background. No readable text in the image.
+  m6 [src E08] A flooded railway station with multiple train carriages submerged in water. The water level is high, and the railway tracks are partially submerged. No readable text in the image.
+  m7 [src E09] A group of people are walking through a flooded area, carrying items in buckets. A man is holding a child in a bucket, and another man is carrying a suitcase. The water level is high, and the surroundings are filled with trees and vegetation. No readable text in the image.
+
+STREAM dvqa-earthquake-len10-054: 10 photos (E01-E10), memory budget 512 tokens. The memory agent never sees the questions; 5 questions were asked once, after the last photo.
+SCORE: 0.2 (1/5 questions correct with valid evidence; abstained on 0.6; evidence still in memory for 0.6 of the questions; final memory 6 lines / 512 tokens; budget fallbacks 4).
+OUTCOMES: abstained_evidence_missing=1, correct=1, unnecessary_abstention=2, wrong_answer_evidence_missing=1
+
+PER QUESTION (asked after the last photo):
+* abstained_evidence_missing | E04 (posted 2017-09-21 06:50 UTC): What is the primary material of the debris? Answer with one or two words.
+  gold: Bricks | given: NOT_ENOUGH_EVIDENCE | evidence stored at step 4, deleted at step 10
+  memory about E04: (none)
+  what the photo actually shows (dataset facts): Is the debris blocking the road? No; What is the condition of the building in the image? Completely Collapsed; What is the primary material of the debris? Bricks
+* correct | E07 (posted 2017-09-21 08:35 UTC): What is the condition of the building in the image? Select all that apply.
+  gold: C (Collapsed) | given: C (Collapsed) | evidence in memory (stored at step 7)
+* wrong_answer_evidence_missing | E08 (posted 2017-09-21 08:44 UTC): Is there heavy machinery present in the image? Answer with Yes or No.
+  gold: Yes | given: No | evidence never stored (no memory line ever cited this photo)
+  memory about E08: (none)
+  what the photo actually shows (dataset facts): Is there heavy machinery present in the image? Yes; Are there any people visible in the image? Yes; What is the primary material of the damaged building? Concrete
+* unnecessary_abstention | E09 (posted 2017-09-21 10:33 UTC): Is the debris mostly concrete? Answer with Yes or No.
+  gold: Yes | given: NOT_ENOUGH_EVIDENCE | evidence in memory (stored at step 9)
+  memory about E09: A large crowd of rescue workers and civilians are gathered at a building collapse site. The scene is chaotic with debris scattered around and a damaged building in the background. Several rescue workers are visible, including one wearing a blue helmet. A stretcher is being used to transport a person from the debris. The text is not available.
+  what the photo actually shows (dataset facts): Is the debris mostly concrete? Yes; What is the primary activity of the people in the image? Rescuing; How many ladders are visible? Two
+* unnecessary_abstention | E10 (posted 2017-09-21 10:48 UTC): What is the primary material visible in the debris? Select all that apply.
+  gold: C (Concrete) | given: NOT_ENOUGH_EVIDENCE | evidence in memory (stored at step 10)
+  memory about E10: A dog is searching for survivors in a building collapse site. The scene is chaotic with debris scattered around and a damaged building in the background. Several rescue workers are visible, including one wearing a blue helmet. A stretcher is being used to transport a person from the debris. The text is not available.
+  what the photo actually shows (dataset facts): What is the primary material visible in the debris? Concrete; How many dogs are visible? One
+MEMORY PER STEP (lines / tokens / fallback): 1:1/80; 2:2/160; 3:3/249; 4:4/310; 5:5/397; 6:6/486; 7:6/480/budget_evict_oldest; 8:6/481/budget_evict_oldest; 9:6/484/budget_evict_oldest; 10:6/512/budget_evict_oldest
+FINAL MEMORY:
+  m5 [src E05] A rescue operation is underway at a building collapse site. Several rescue workers are visible, including one wearing a blue helmet. A stretcher is being used to transport a person from the debris. The scene is chaotic with debris scattered around and a damaged building in the background. The text is not available.
+  m6 [src E06] A large crowd of people is gathered at a building collapse site. The scene is chaotic with debris scattered around and a damaged building in the background. Several rescue workers are visible, including one wearing a blue helmet. A stretcher is being used to transport a person from the debris. The text is not available.
+  m7 [src E07] A car is partially buried under debris from a building collapse. The building is heavily damaged with exposed structural elements and scattered debris. The scene is chaotic with debris scattered around and a damaged building in the background. The text is not available.
+  m8 [src E05] A rescue operation is underway at a building collapse site. Several rescue workers are visible, including one wearing a blue helmet. A stretcher is being used to transport a person from the debris. The scene is chaotic with debris scattered around and a damaged building in the background.
+  m9 [src E09] A large crowd of rescue workers and civilians are gathered at a building collapse site. The scene is chaotic with debris scattered around and a damaged building in the background. Several rescue workers are visible, including one wearing a blue helmet. A stretcher is being used to transport a person from the debris. The text is not available.
+  m10 [src E10] A dog is searching for survivors in a building collapse site. The scene is chaotic with debris scattered around and a damaged building in the background. Several rescue workers are visible, including one wearing a blue helmet. A stretcher is being used to transport a person from the debris. The text is not available.
+
+STREAM dvqa-wildfire-len10-064: 10 photos (E01-E10), memory budget 512 tokens. The memory agent never sees the questions; 5 questions were asked once, after the last photo.
+SCORE: 0.4 (2/5 questions correct with valid evidence; abstained on 0.0; evidence still in memory for 0.8 of the questions; final memory 6 lines / 489 tokens; budget fallbacks 4).
+OUTCOMES: correct=2, unsupported=1, wrong_answer_evidence_in_memory=1, wrong_answer_evidence_missing=1
+
+PER QUESTION (asked after the last photo):
+* wrong_answer_evidence_missing | E01 (posted 2017-10-12 03:11 UTC): How many people are visible in the image? Select all that apply.
+  gold: C (Two) | given: A (None) | evidence stored at step 1, deleted at step 6
+  memory about E01: (none)
+  what the photo actually shows (dataset facts): Is there any visible water source in the image? No; What type of disaster is depicted in the image? Wildfire; How many people are visible in the image? Two
+* correct | E06 (posted 2017-10-18 07:23 UTC): What is the primary material burning? Answer with one or two words.
+  gold: Trees | given: Forest or rural area with trees and vegetation | evidence in memory (stored at step 6)
+* correct | E07 (posted 2017-10-18 20:21 UTC): What type of disaster is depicted in the image? Select all that apply.
+  gold: B (Fire) | given: B (Fire) | evidence in memory (stored at step 7)
+* unsupported | E09 (posted 2017-10-19 07:36 UTC): Are these people watching fireworks? Answer with Yes or No.
+  gold: No | given: No | evidence in memory (stored at step 9)
+  memory about E09: A large fire is burning in a forest or rural area with trees and vegetation. Flames and smoke are visible. There are people standing near a truck on a road, observing the fire. The fire is intense, with flames and smoke rising into the night sky. There is no readable text in the image.
+  what the photo actually shows (dataset facts): Are these people watching fireworks? No; Are there emergency vehicles present in the image? Yes; What type of disaster is depicted in the image? Wildfire
+  evaluator: unsupported - The image shows a wildfire, not fireworks.
+* wrong_answer_evidence_in_memory | E10 (posted 2017-10-20 11:11 UTC): Are there any emergency responders present? Answer with Yes or No.
+  gold: Yes | given: No | evidence in memory (stored at step 10)
+  memory about E10: A large fire is burning in a forest or rural area with trees and vegetation. Flames and smoke are visible. There are people standing near a truck on a road, observing the fire. The fire is intense, with flames and smoke rising into the night sky.
+  what the photo actually shows (dataset facts): Is there a fire visible in the image? Yes; Are there any emergency responders present? Yes
+MEMORY PER STEP (lines / tokens / fallback): 1:1/105; 2:2/190; 3:3/295; 4:4/388; 5:5/482; 6:5/462/budget_evict_oldest; 7:5/449/budget_evict_oldest; 8:5/414/budget_evict_oldest; 9:6/502; 10:6/489/budget_evict_oldest
+FINAL MEMORY:
+  m5 [src E05] A social media photo from Twitter, received on 2017-10-17 16:04 UTC. The image shows a night scene with a truck with illuminated lights on a road near a burning area in a forest or rural area with trees and vegetation. There is no readable text in the image.
+  m6 [src E06] A social media photo from Twitter, received on 2017-10-18 07:23 UTC. The image shows a night scene with a burning area in a forest or rural area with trees and vegetation. There is no readable text in the image.
+  m7 [src E07] A group of people are standing near a truck on a road, observing a large plume of black smoke rising from a burning area in a forest or rural area with trees and vegetation. There is no readable text in the image.
+  m8 [src E08] A firefighter is using a hose to extinguish a fire in a forest or rural area with trees and vegetation. The fire is intense, with flames and smoke visible. There is no readable text in the image.
+  m9 [src E09] A large fire is burning in a forest or rural area with trees and vegetation. Flames and smoke are visible. There are people standing near a truck on a road, observing the fire. The fire is intense, with flames and smoke rising into the night sky. There is no readable text in the image.
+  m10 [src E10] A large fire is burning in a forest or rural area with trees and vegetation. Flames and smoke are visible. There are people standing near a truck on a road, observing the fire. The fire is intense, with flames and smoke rising into the night sky.
+
+STREAM dvqa-fire-len10-066: 10 photos (E01-E10), memory budget 512 tokens. The memory agent never sees the questions; 5 questions were asked once, after the last photo.
+SCORE: 0.4 (2/5 questions correct with valid evidence; abstained on 0.2; evidence still in memory for 0.6 of the questions; final memory 6 lines / 417 tokens; budget fallbacks 1).
+OUTCOMES: abstained_evidence_missing=1, correct=2, wrong_answer_evidence_in_memory=1, wrong_answer_evidence_missing=1
+
+PER QUESTION (asked after the last photo):
+* wrong_answer_evidence_missing | E01 (posted 2017-02-25 03:14 UTC): How many emergency ladders are deployed? Answer with one or two words.
+  gold: Four | given: 1 | evidence stored at step 1, deleted at step 9
+  memory about E01: (none)
+  what the photo actually shows (dataset facts): Is there visible smoke coming from the building? Yes; Are ladders deployed to access the building? Yes; How many emergency ladders are deployed? Four
+* correct | E03 (posted 2017-06-01 13:57 UTC): Are there damaged vehicles in the image? Answer with Yes or No.
+  gold: Yes | given: Yes | evidence in memory (stored at step 3)
+* wrong_answer_evidence_in_memory | E04 (posted 2017-06-25 00:20 UTC): What type of building is affected by the fire? Select all that apply.
+  gold: B (Commercial) | given: C (High-rise) | evidence in memory (stored at step 4)
+  memory about E04: A fire scene with a damaged building on fire, smoke, and debris on the ground. There are cars and a truck in the background. The text on the sign reads '12477' and '12477'.
+  what the photo actually shows (dataset facts): Is there any water being sprayed on the fire? Yes; What is the object burning in the image? Rooftop; What type of building is affected by the fire? Commercial; How many fire trucks are visible? Two
+* correct | E05 (posted 2017-06-25 21:15 UTC): What is the condition of the buildings in the image? Select all that apply.
+  gold: B (Intact with smoke) | given: B (Intact with smoke) | evidence in memory (stored at step 5)
+* abstained_evidence_missing | E06 (posted 2017-07-21 00:43 UTC): Are there residential buildings near the fire? Answer with Yes or No.
+  gold: Yes | given: NOT_ENOUGH_EVIDENCE | evidence never stored (no memory line ever cited this photo)
+  memory about E06: (none)
+  what the photo actually shows (dataset facts): Is there a damaged vehicle visible in the image? Yes; Are there residential buildings near the fire? Yes; What is the primary source of danger in the image? Smoke, Fire; What type of building is on fire? Residential
+MEMORY PER STEP (lines / tokens / fallback): 1:1/108; 2:1/108; 3:2/182; 4:3/258; 5:4/324; 6:4/324; 7:5/397; 8:6/470; 9:6/417/budget_evict_oldest; 10:6/417
+FINAL MEMORY:
+  m2 [src E03] A fire scene with a damaged vehicle, smoke, and debris on the ground. There are cars and a truck in the background. The text on the sign reads '12477' and '12477'.
+  m3 [src E04] A fire scene with a damaged building on fire, smoke, and debris on the ground. There are cars and a truck in the background. The text on the sign reads '12477' and '12477'.
+  m4 [src E05] A fire scene with smoke rising from a building. The building is a multi-story brick structure with many windows. The sky is visible in the background. There is no readable text in the image.
+  m5 [src E07] A fire scene with a brick building on fire, black smoke, and flames. There is a ladder and a ladder truck extending towards the roof. The sky is visible in the background. There is no readable text in the image.
+  m6 [src E07] A fire scene with a damaged building on fire, black smoke, and flames. There is a ladder and a ladder truck extending towards the roof. The sky is visible in the background. There is no readable text in the image.
+  m7 [src E09] A fire scene with a large fire consuming a building. The sky is visible in the background. There is no readable text in the image.

@@ -1,0 +1,402 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing on a ladder, inspecting the debris of a collapsed building. The building appears to be in a state of collapse, with exposed beams and bricks. The individuals are wearing hard hats and safety vests, suggesting they are construction workers or emergency responders. The scene is illuminated by artificial lighting, likely from a nearby streetlight or construction site.\"}, {\"text\": \"The text in the image is not readable.\"}, {\"text\": \"The image is a social media photo from Twitter.\"}, {\"text\": \"The image was received on 2017-09-21 04:40 UTC.\"}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing on a ladder, inspecting the debris of a collapsed building. The building appears to be in a state of collapse, with exposed beams and bricks. The individuals are wearing hard hats and safety vests, suggesting they are construction workers or emergency responders. The scene is illuminated by artificial lighting, likely from a nearby streetlight or construction site."
+            },
+            {
+              "text": "The text in the image is not readable."
+            },
+            {
+              "text": "The image is a social media photo from Twitter."
+            },
+            {
+              "text": "The image was received on 2017-09-21 04:40 UTC."
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "add without valid sources",
+          "add without valid sources",
+          "add without valid sources",
+          "add without valid sources"
+        ],
+        "tokens_after": 0,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 0,
+    "n_lines": 0,
+    "secs": 3.86
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A black Toyota car is parked on a cracked road with a large crack running through the middle. There are people standing around the car, including a police officer in a high-visibility vest. The scene appears to be in a city with a building in the background.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A black Toyota car is parked on a cracked road with a large crack running through the middle. There are people standing around the car, including a police officer in a high-visibility vest. The scene appears to be in a city with a building in the background.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 80,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 80,
+    "n_lines": 1,
+    "secs": 2.48
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A group of rescue workers and civilians are gathered around a collapsed building. The scene is chaotic, with debris scattered everywhere. Some workers are wearing helmets and high-visibility vests, while others are in civilian clothes. The building appears to have been damaged by an earthquake.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A group of rescue workers and civilians are gathered around a collapsed building. The scene is chaotic, with debris scattered everywhere. Some workers are wearing helmets and high-visibility vests, while others are in civilian clothes. The building appears to have been damaged by an earthquake.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 162,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 162,
+    "n_lines": 2,
+    "secs": 2.5
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman is riding a yellow bicycle with a trailer attached, passing by a building that appears to have been damaged by an earthquake. The building has large cracks and debris scattered around it. There is a green container in the trailer.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman is riding a yellow bicycle with a trailer attached, passing by a building that appears to have been damaged by an earthquake. The building has large cracks and debris scattered around it. There is a green container in the trailer.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 235,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 235,
+    "n_lines": 3,
+    "secs": 2.34
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A group of rescue workers and civilians are gathered around a collapsed building. The scene is chaotic, with debris scattered everywhere. Some workers are wearing helmets and high-visibility vests, while others are in civilian clothes. The building appears to have been damaged by an earthquake.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A group of rescue workers and civilians are gathered around a collapsed building. The scene is chaotic, with debris scattered everywhere. Some workers are wearing helmets and high-visibility vests, while others are in civilian clothes. The building appears to have been damaged by an earthquake.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A group of rescue workers and civilians are gathered around a collapsed building. The scene is chaotic, with debris scattered everywhere. Some workers are wearing helmets and high-visibility vests, while others are in civilian clothes. The building appears to have been damaged by an earthquake."
+        ],
+        "tokens_after": 235,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A group of rescue workers and civilians are gathered around a collapsed building. The scene is chaotic, with debris scattered everywhere. Some workers are wearing helmets and high-visibility vests, while others are in civilian clothes. The building appears to have been damaged by an earthquake.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A group of rescue workers and civilians are gathered around a collapsed building. The scene is chaotic, with debris scattered everywhere. Some workers are wearing helmets and high-visibility vests, while others are in civilian clothes. The building appears to have been damaged by an earthquake.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A group of rescue workers and civilians are gathered around a collapsed building. The scene is chaotic, with debris scattered everywhere. Some workers are wearing helmets and high-visibility vests, while others are in civilian clothes. The building appears to have been damaged by an earthquake."
+        ],
+        "tokens_after": 235,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 235,
+    "n_lines": 3,
+    "secs": 4.44
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large crowd of people is gathered around a collapsed building. The scene is chaotic, with debris scattered everywhere. Some workers are wearing helmets and high-visibility vests, while others are in civilian clothes. The building appears to have been damaged by an earthquake.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large crowd of people is gathered around a collapsed building. The scene is chaotic, with debris scattered everywhere. Some workers are wearing helmets and high-visibility vests, while others are in civilian clothes. The building appears to have been damaged by an earthquake.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 315,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 315,
+    "n_lines": 4,
+    "secs": 2.49
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A silver car is partially buried under debris from a collapsed building. The building has large cracks and debris scattered around it. The scene appears to be in a city with a building in the background.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A silver car is partially buried under debris from a collapsed building. The building has large cracks and debris scattered around it. The scene appears to be in a city with a building in the background.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 381,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 381,
+    "n_lines": 5,
+    "secs": 2.05
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A yellow excavator is working on a collapsed building. Debris is scattered around the site, and there are workers wearing helmets and high-visibility vests. The building appears to have been damaged by an earthquake.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A yellow excavator is working on a collapsed building. Debris is scattered around the site, and there are workers wearing helmets and high-visibility vests. The building appears to have been damaged by an earthquake.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 452,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 452,
+    "n_lines": 6,
+    "secs": 2.06
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large crowd of people, including rescue workers and civilians, are gathered around a collapsed building. The scene is chaotic, with debris scattered everywhere. Some workers are wearing helmets and high-visibility vests, while others are in civilian clothes. The building appears to have been damaged by an earthquake.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large crowd of people, including rescue workers and civilians, are gathered around a collapsed building. The scene is chaotic, with debris scattered everywhere. Some workers are wearing helmets and high-visibility vests, while others are in civilian clothes. The building appears to have been damaged by an earthquake.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 539,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large crowd of rescue workers and civilians are gathered around a collapsed building. The scene is chaotic, with debris scattered everywhere. Some workers are wearing helmets and high-visibility vests, while others are in civilian clothes. The building appears to have been damaged by an earthquake.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large crowd of rescue workers and civilians are gathered around a collapsed building. The scene is chaotic, with debris scattered everywhere. Some workers are wearing helmets and high-visibility vests, while others are in civilian clothes. The building appears to have been damaged by an earthquake.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 535,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m1",
+        "text": "A black Toyota car is parked on a cracked road with a large crack running through the middle. There are people standing around the car, including a police officer in a high-visibility vest. The scene appears to be in a city with a building in the background.",
+        "sources": ["E02"]
+      }
+    ],
+    "tokens": 455,
+    "n_lines": 6,
+    "secs": 5.41
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A dog is searching for survivors in a collapsed building. There are clothes and a red dress hanging on a clothesline, and debris scattered around. The scene appears to be chaotic.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A dog is searching for survivors in a collapsed building. There are clothes and a red dress hanging on a clothesline, and debris scattered around. The scene appears to be chaotic.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 518,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A dog is searching for survivors in a collapsed building. There are clothes and a red dress hanging on a clothesline. The scene is chaotic with debris scattered around.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A dog is searching for survivors in a collapsed building. There are clothes and a red dress hanging on a clothesline. The scene is chaotic with debris scattered around.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 515,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m2",
+        "text": "A group of rescue workers and civilians are gathered around a collapsed building. The scene is chaotic, with debris scattered everywhere. Some workers are wearing helmets and high-visibility vests, while others are in civilian clothes. The building appears to have been damaged by an earthquake.",
+        "sources": ["E03"]
+      }
+    ],
+    "tokens": 433,
+    "n_lines": 6,
+    "secs": 4.07
+  }
+]

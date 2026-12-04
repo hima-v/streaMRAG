@@ -1,0 +1,20 @@
+<strategy>
+The memory strategy dynamically allocates tokens to preserve critical spatial, temporal, and causal relationships while adhering to strict 512-token limits. Semantic density—defined by spatial specificity (×2 weighting), object-action pairs (×1.5 weighting), and recentness (×2 for ±3-minute proximity)—drives prioritization. Hybrid eviction merges LRU principles with content-based filtering: low-scoring memories expire first unless overriding coherence requirements justify retention. Three-tier compression minimizes redundancy without eroding contextual integrity:  
+1. **Tier 1**: Merge spatially collocated objects into singular descriptors (e.g., "TV on stand" → "entertainment unit").  
+2. **Tier 2**: Consolidate repeated object lists (e.g., "wooden shelves, wooden table" → "wood furnishings").  
+3. **Tier 3**: Strip non-defining adjectives (e.g., "blue sofa" → "sofa").  
+Citations link answers to exact timestamps/event IDs. Cross-stream validation (≥2 frame overlaps) ensures spatial consistency across adjacent scenes. Abstention occurs below confidence thresholds (default 0.6), penalized only if critical evidence gaps exist. Logging captures eviction triggers (token overflows, incoherence failures).  
+</strategy>
+
+<rationale>  
+This approach balances recall and efficiency by emphasizing actionable context (object interactions, locations) and recency. Weighted scoring prevents loss of mission-critical details (e.g., "fallen tree blocking road" retains higher value than generic descriptors like "damaged building"). Compression tiers progressively remove redundant phrasing while preserving unique identifiers (e.g., retaining "forest" over vague terms). Validation mechanisms reduce hallucinations by cross-referencing adjacent frames. However, improvements could include explicit sequence tracking for before/after dependencies and finer-grained compression rules to discriminate between essential and peripheral details (e.g., differentiating "rescue operation" from incidental elements). Metadata tagging for recurring patterns would further optimize storage.  
+</rationale>
+
+<changes>  
+**Key Updates:**  
+1. **Priority Scoring Refinement**: Explicitly define how spatial/object/action/temporal features contribute to memory value calculations.  
+2. **Enhanced Compression Granularity**: Introduce sub-tiers within existing layers to differentiate between functionally identical vs. uniquely descriptive phrases.  
+3. **Sequential Dependency Handling**: Add logic to retain "causal bridges" (e.g., pre/post-event relationships affecting narrative flow).  
+4. **Metadata Tagging**: Propose schema for categorizing persistent spatial configurations (e.g., "workshop right zone") to accelerate pattern recognition.  
+5. **Validation Rule Adjustment**: Clarify whether cross-stream overlap applies *only* to adjacent scenes or extends to temporally proximate ones.  
+</changes>

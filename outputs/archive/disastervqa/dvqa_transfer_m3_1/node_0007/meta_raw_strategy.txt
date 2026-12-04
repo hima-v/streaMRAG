@@ -1,0 +1,15 @@
+<strategy>
+Prioritizes memory retention via priority-based weighting (+2x for spatial relations, +1.5x for object-action pairs) and temporal proximity scoring (±1h boosts fragment weight). Implements dynamic eviction: deletes lowest-weighted fragments only when exceeding 512-token budget, preserving high-priority content. Ensures semantic validity through co-occurrence requirements (≥3 linked fragments per event) and contradiction checks. Maintains context via adaptive compression (clustering spatial redundancies) and decay-resistant tags (`CRITICAL`, `RARE`). Abstains when confidence <0.6 or conflicts >20%. Stores citations with exact timestamps (e.g., `24:00–26:00`) and merges hourly segments. Balances precision/efficiency through iterative evaluation metrics tracking accuracy, citation validity, and evidence retention rates.
+</strategy>
+
+<rationale>
+The strategy optimizes memory reliability by emphasizing actionable details (spatial/object-action pairs) and recent events while preventing information gaps. Priority-based weighting ensures critical context survives deletions, while co-occurrence validation reduces fragmented recall errors. Temporal proximity scoring enhances retrieval relevance for time-sensitive queries. Decay-resistant tags safeguard unique/high-stakes data, and adaptive compression mitigates redundancy within constraints. Hybrid evaluation metrics balance operational performance (token usage) with cognitive outcomes (accuracy/validity), enabling continuous improvement under fixed budgets.
+</rationale>
+
+<changes>
+1. Added explicit temporal proximity scoring (weights increase by 0.3× for fragments within ±1 hour of query time)
+2. Modified conflict detection parameters: lowered abstention threshold to C=0.5 for urgent scenarios
+3. Enhanced compression logic to cluster spatial redundancies more aggressively
+4. Introduced multi-source verification requiring ≥2 independent confirmations of geospatial claims
+5. Updated tagging system to include risk-level indicators (SECURE/RISK/PRIORITY)
+</changes>
