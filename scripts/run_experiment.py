@@ -102,6 +102,8 @@ def prompt_versions(profile: str, dataset: str) -> dict:
     pf = profile_files(profile, dataset)
     files = [pf["memory_frame"], pf["harness_frame"], pf["strategy_frame"],
              "answering/prompt.txt", "judge/answer.txt", "judge/evidence.txt"]
+    if pf.get("perception_frame"):                       # two-stage profiles (minimal_v3)
+        files.insert(0, pf["perception_frame"])
     if (CONFIG_DIR / "judge" / f"answer_{dataset}.txt").exists():    # dataset-specific judge prompt (M3-Bench)
         files.append(f"judge/answer_{dataset}.txt")
     return {f: text_id(read_cfg(f)) for f in files}
@@ -316,6 +318,7 @@ def memory_passes(
                 progress,
                 eviction_policy=eviction_policy,
                 reject_duplicates=reject_duplicates,
+                perception_frame=read_cfg(pf["perception_frame"]) if pf.get("perception_frame") else None,
             )
 
         out.append((seg, run_dir, snaps))

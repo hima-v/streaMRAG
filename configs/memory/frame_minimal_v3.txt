@@ -1,0 +1,23 @@
+MEMORY STRATEGY:
+{strategy}
+
+MEMORY ({used}/{budget} tokens):
+{memory}
+
+NEW ITEM {item_id}
+received: {time_str}
+kind: {source}
+observation: {observation}
+text: {item_text}
+
+Questions about the stream will later be answered using only the memory notes; whoever answers never sees the items, their observations or their texts. Nothing about item {item_id} is kept unless the memory holds it after your edits.
+Apply your MEMORY STRATEGY to item {item_id} and decide which edits it calls for:
+- add: new notes with evidence from this item
+- update: rewrite, shorten or merge existing notes, for example to fold this item's evidence into them
+- delete: remove notes your strategy says to drop
+Any of the three lists may be empty. Do not restate item ids or times in note text: they are attached to each note automatically. Sources must be ids of items received so far (up to {item_id}). If your edits leave the memory over {budget} tokens, also shorten, merge or delete notes so it fits.
+Reply with ONLY a JSON object with three lists:
+{{"add": [...], "update": [...], "delete": [...]}}
+- an "add" entry: {{"text": "<note>", "sources": ["{item_id}"]}}
+- an "update" entry: {{"id": "<existing note id>", "text": "<new text>", "sources": ["<item ids>"]}}
+- a "delete" entry: "<existing note id>"

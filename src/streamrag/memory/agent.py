@@ -7,6 +7,12 @@ with its strategy text and current memory, and replies with JSON edits.
 The harness enforces provenance and the token budget, optionally rejects
 duplicate additions, retries once on invalid, duplicate or over-budget
 output, falls back deterministically, and logs every step.
+
+Two-stage mode (profiles with a perception frame, e.g. minimal_v3): the
+agent first perceives the item alone (image + item text, no memory and no
+strategy, so it cannot copy old notes), then a text-only call applies the
+strategy to that observation and the current memory and replies with the
+JSON edits. Without a perception frame the single-call behaviour is kept.
 """
 from __future__ import annotations
 
@@ -163,7 +169,8 @@ class MemoryAgent:
     def __init__(self, vlm, strategy: str, budget: int,
                  frame: str | None = None,
                  eviction_policy: str = "oldest",
-                 reject_duplicates: bool = False):
+                 reject_duplicates: bool = False,
+                 perception_frame: str | None = None):
 
         if eviction_policy not in EVICTION_POLICIES:
             raise ValueError(
@@ -177,13 +184,47 @@ class MemoryAgent:
         self.eviction_policy = eviction_policy
         self.reject_duplicates = reject_duplicates
         self.frame = frame or FRAME
+        self.perception_frame = perception_frame
 
-        self.max_new_tokens = load_yaml("eval")[
-            "memory_agent"
-        ]["max_new_tokens"]
+        cfg = load_yaml("eval")["memory_agent"]
+        self.max_new_tokens = cfg["max_new_tokens"]
+        self.perception_max_new_tokens = cfg.get(
+            "perception_max_new_tokens", 96
+        )
+
+    def perceive(self, item: dict,
+                 images: list[Image.Image]) -> tuple[str, dict]:
+        """Stage 1 of two-stage mode: describe the item on its own.
+
+        The prompt holds only the item (image + text): no memory and no
+        strategy. An item without an image is not sent to the model; its
+        text reaches the edit call through the frame's text field.
+        """
+        if not images:
+            return "(no image)", {"skipped": "no image"}
+
+        t0 = time.time()
+        prompt = self.perception_frame.format(
+            item_id=item["item_id"],
+            source=item["source"],
+            time_str=item["time_str"],
+            item_text=item.get("text") or "(none)",
+        )
+        raw = self.vlm.generate(
+            prompt,
+            images=images,
+            max_new_tokens=self.perception_max_new_tokens,
+        )
+        observation = " ".join(raw.split()) or "(empty observation)"
+
+        return observation, {
+            "observation": observation,
+            "secs": round(time.time() - t0, 2),
+        }
 
     def _prompt(self, mem: Memory, item: dict,
-                item_time: dict, note: str = "") -> str:
+                item_time: dict, note: str = "",
+                observation: str = "") -> str:
 
         text = f"\nText: {item['text']}" if item.get("text") else ""
 
@@ -197,6 +238,7 @@ class MemoryAgent:
             time_str=item["time_str"],
             text=text,
             item_text=item.get("text") or "(none)",
+            observation=observation,
         )
 
         return p + (f"\n\nNOTE: {note}" if note else "")
@@ -219,10 +261,18 @@ class MemoryAgent:
         t0 = time.time()
         result = None
 
+        # Two-stage mode: perceive first, then edit from text alone.
+        observation = ""
+        edit_images = images or None
+
+        if self.perception_frame:
+            observation, log["perception"] = self.perceive(item, images)
+            edit_images = None
+
         for attempt in range(2):
             raw = self.vlm.generate(
-                self._prompt(mem, item, item_time, note),
-                images=images or None,
+                self._prompt(mem, item, item_time, note, observation),
+                images=edit_images,
                 max_new_tokens=self.max_new_tokens,
             )
 
@@ -340,7 +390,8 @@ def run_memory_pass(vlm, strategy: str, stream: dict, budget: int,
                     out_dir: Path, frame: str | None = None,
                     progress=print,
                     eviction_policy: str = "oldest",
-                    reject_duplicates: bool = False) -> list[dict]:
+                    reject_duplicates: bool = False,
+                    perception_frame: str | None = None) -> list[dict]:
 
     """Feed the stream from step 1; write snapshots.json and
     memory_log.json after every step. Returns the snapshots."""
@@ -354,6 +405,7 @@ def run_memory_pass(vlm, strategy: str, stream: dict, budget: int,
         frame,
         eviction_policy=eviction_policy,
         reject_duplicates=reject_duplicates,
+        perception_frame=perception_frame,
     )
 
     item_time = {

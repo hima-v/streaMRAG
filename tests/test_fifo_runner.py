@@ -93,6 +93,7 @@ def test_memory_method_dispatch(
             progress,
             eviction_policy=eviction_policy,
             reject_duplicates=False,
+            perception_frame=None,
         )
         fifo_mock.assert_not_called()
 

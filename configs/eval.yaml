@@ -27,6 +27,7 @@ roles:                             # codebase_plan.md §11 (decisions 11-13)
 memory_agent:
   max_new_tokens: 400
   max_strategy_words: 250
+  perception_max_new_tokens: 96   # two-stage profiles (perception_frame): length of the observation of each item (= FIFO caption)
 meta_agent:
   max_new_tokens: 1500
   max_harness_words: 400
@@ -51,6 +52,13 @@ profiles:                          # fixed frames + seeds per experiment profile
     seed_harness: meta/minimal.md
   minimal_v2:
     memory_frame: memory/frame_minimal_v2.txt
+    harness_frame: meta/frames/harness_update_minimal.txt
+    strategy_frame: meta/frames/strategy_update_minimal.txt
+    seed_strategy: strategies/seeds/minimal.md
+    seed_harness: meta/minimal.md
+  minimal_v3:                      # two-stage memory agent: perceive the item alone, then edit memory by the strategy
+    perception_frame: memory/perceive_minimal_v3.txt   # call 1: image + item text only (no memory, no strategy)
+    memory_frame: memory/frame_minimal_v3.txt          # call 2: text only: strategy + memory + observation -> add/update/delete
     harness_frame: meta/frames/harness_update_minimal.txt
     strategy_frame: meta/frames/strategy_update_minimal.txt
     seed_strategy: strategies/seeds/minimal.md

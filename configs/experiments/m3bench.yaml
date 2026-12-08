@@ -47,6 +47,9 @@ experiments:
   transfer5_qwen_memory_frames:
     memory_agent: qwen2-vl-7b
     modality: frames
+  transfer5_frames_v3:           # frames only, two-stage memory agent (profile minimal_v3): perceive each keyframe
+    modality: frames             # alone, then a text-only call applies the strategy (add / update / delete)
+    profile: minimal_v3
   transfer5_fifo:                # FIFO baseline on the same streams
     memory_method: fifo
     reject_duplicates: false       # FIFO has no memory agent edits
