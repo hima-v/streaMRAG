@@ -1,0 +1,237 @@
+[
+  {
+    "step": 1,
+    "tokens": 52,
+    "lines": [
+      {
+        "id": "m1",
+        "text": "road | condition = flooded | since 2015-10-08 23:05 UTC",
+        "sources": ["E01"]
+      }
+    ]
+  },
+  {
+    "step": 2,
+    "tokens": 79,
+    "lines": [
+      {
+        "id": "m1",
+        "text": "road | condition = flooded | since 2015-10-08 23:05 UTC | seen 2x",
+        "sources": ["E01", "E02"]
+      }
+    ]
+  },
+  {
+    "step": 3,
+    "tokens": 101,
+    "lines": [
+      {
+        "id": "m1",
+        "text": "road | condition = flooded | since 2015-10-08 23:05 UTC | seen 3x",
+        "sources": ["E01", "E02", "E03"]
+      }
+    ]
+  },
+  {
+    "step": 4,
+    "tokens": 123,
+    "lines": [
+      {
+        "id": "m1",
+        "text": "road | condition = flooded | since 2015-10-08 23:05 UTC | seen 4x",
+        "sources": ["E01", "E02", "E03", "E04"]
+      }
+    ]
+  },
+  {
+    "step": 5,
+    "tokens": 280,
+    "lines": [
+      {
+        "id": "m1",
+        "text": "road | condition = flooded | since 2015-10-08 23:05 UTC | seen 4x",
+        "sources": ["E01", "E02", "E03", "E04"]
+      },
+      {
+        "id": "m2",
+        "text": "water | condition = flooded | since 2015-12-03 17:45 UTC",
+        "sources": ["E05"]
+      },
+      {
+        "id": "m3",
+        "text": "people | activity = rescue | since 2015-12-03 17:45 UTC",
+        "sources": ["E05"]
+      },
+      {
+        "id": "m4",
+        "text": "rescue workers | activity = rescue | since 2015-12-03 17:45 UTC",
+        "sources": ["E05"]
+      }
+    ]
+  },
+  {
+    "step": 6,
+    "tokens": 302,
+    "lines": [
+      {
+        "id": "m1",
+        "text": "road | condition = flooded | since 2015-10-08 23:05 UTC | seen 5x",
+        "sources": ["E01", "E02", "E03", "E04", "E06"]
+      },
+      {
+        "id": "m2",
+        "text": "water | condition = flooded | since 2015-12-03 17:45 UTC",
+        "sources": ["E05"]
+      },
+      {
+        "id": "m3",
+        "text": "people | activity = rescue | since 2015-12-03 17:45 UTC",
+        "sources": ["E05"]
+      },
+      {
+        "id": "m4",
+        "text": "rescue workers | activity = rescue | since 2015-12-03 17:45 UTC",
+        "sources": ["E05"]
+      }
+    ]
+  },
+  {
+    "step": 7,
+    "tokens": 466,
+    "lines": [
+      {
+        "id": "m1",
+        "text": "road | condition = flooded | since 2015-10-08 23:05 UTC | seen 5x",
+        "sources": ["E01", "E02", "E03", "E04", "E06"]
+      },
+      {
+        "id": "m3",
+        "text": "people | activity = rescue | since 2015-12-03 17:45 UTC | seen 2x",
+        "sources": ["E05", "E07"]
+      },
+      {
+        "id": "m6",
+        "text": "vehicle | type = boat | since 2015-12-04 04:24 UTC",
+        "sources": ["E07"]
+      },
+      {
+        "id": "m7",
+        "text": "CONFLICT (with m8): people | clothing = military uniform | since 2015-12-04 04:24 UTC",
+        "sources": ["E07"]
+      },
+      {
+        "id": "m8",
+        "text": "CONFLICT (with m7, m9): people | clothing = life jacket | since 2015-12-04 04:24 UTC",
+        "sources": ["E07"]
+      },
+      {
+        "id": "m9",
+        "text": "CONFLICT (with m8): people | clothing = headscarf | since 2015-12-04 04:24 UTC",
+        "sources": ["E07"]
+      }
+    ]
+  },
+  {
+    "step": 8,
+    "tokens": 488,
+    "lines": [
+      {
+        "id": "m1",
+        "text": "road | condition = flooded | since 2015-10-08 23:05 UTC | seen 6x",
+        "sources": ["E01", "E02", "E03", "E04", "E06", "E08"]
+      },
+      {
+        "id": "m3",
+        "text": "people | activity = rescue | since 2015-12-03 17:45 UTC | seen 2x",
+        "sources": ["E05", "E07"]
+      },
+      {
+        "id": "m6",
+        "text": "vehicle | type = boat | since 2015-12-04 04:24 UTC",
+        "sources": ["E07"]
+      },
+      {
+        "id": "m7",
+        "text": "CONFLICT (with m8): people | clothing = military uniform | since 2015-12-04 04:24 UTC",
+        "sources": ["E07"]
+      },
+      {
+        "id": "m8",
+        "text": "CONFLICT (with m7, m9): people | clothing = life jacket | since 2015-12-04 04:24 UTC",
+        "sources": ["E07"]
+      },
+      {
+        "id": "m9",
+        "text": "CONFLICT (with m8): people | clothing = headscarf | since 2015-12-04 04:24 UTC",
+        "sources": ["E07"]
+      }
+    ]
+  },
+  {
+    "step": 9,
+    "tokens": 510,
+    "lines": [
+      {
+        "id": "m1",
+        "text": "road | condition = flooded | since 2015-10-08 23:05 UTC | seen 7x",
+        "sources": ["E01", "E02", "E03", "E04", "E06", "E08", "E09"]
+      },
+      {
+        "id": "m3",
+        "text": "people | activity = rescue | since 2015-12-03 17:45 UTC | seen 2x",
+        "sources": ["E05", "E07"]
+      },
+      {
+        "id": "m6",
+        "text": "vehicle | type = boat | since 2015-12-04 04:24 UTC",
+        "sources": ["E07"]
+      },
+      {
+        "id": "m7",
+        "text": "CONFLICT (with m8): people | clothing = military uniform | since 2015-12-04 04:24 UTC",
+        "sources": ["E07"]
+      },
+      {
+        "id": "m8",
+        "text": "CONFLICT (with m7, m9): people | clothing = life jacket | since 2015-12-04 04:24 UTC",
+        "sources": ["E07"]
+      },
+      {
+        "id": "m9",
+        "text": "CONFLICT (with m8): people | clothing = headscarf | since 2015-12-04 04:24 UTC",
+        "sources": ["E07"]
+      }
+    ]
+  },
+  {
+    "step": 10,
+    "tokens": 480,
+    "lines": [
+      {
+        "id": "m1",
+        "text": "road | condition = flooded | since 2015-10-08 23:05 UTC | seen 8x",
+        "sources": ["E01", "E02", "E03", "E04", "E06", "E08", "E09", "E10"]
+      },
+      {
+        "id": "m3",
+        "text": "people | activity = rescue | since 2015-12-03 17:45 UTC | seen 2x",
+        "sources": ["E05", "E07"]
+      },
+      {
+        "id": "m7",
+        "text": "CONFLICT (with m8): people | clothing = military uniform | since 2015-12-04 04:24 UTC",
+        "sources": ["E07"]
+      },
+      {
+        "id": "m8",
+        "text": "CONFLICT (with m7, m9): people | clothing = life jacket | since 2015-12-04 04:24 UTC",
+        "sources": ["E07"]
+      },
+      {
+        "id": "m9",
+        "text": "CONFLICT (with m8): people | clothing = headscarf | since 2015-12-04 04:24 UTC",
+        "sources": ["E07"]
+      }
+    ]
+  }
+]

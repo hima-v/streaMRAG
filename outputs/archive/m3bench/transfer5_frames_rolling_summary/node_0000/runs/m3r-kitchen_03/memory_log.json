@@ -1,0 +1,840 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe captures a scene in a kitchen. A woman is standing in front of a table, holding a plastic bag. Another woman is standing in front of her, also holding a plastic bag. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch. The image is from the middle of a 2-minute window, received between 00:00 and 02:00.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe captures a scene in a kitchen. A woman is standing in front of a table, holding a plastic bag. Another woman is standing in front of her, also holding a plastic bag. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch. The image is from the middle of a 2-minute window, received between 00:00 and 02:00.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 130,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 130,
+    "n_lines": 1,
+    "secs": 3.64
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman is standing in front of a table, holding a plastic bag. Another woman is standing in front of her, also holding a plastic bag. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman is standing in front of a table, holding a plastic bag. Another woman is standing in front of her, also holding a plastic bag. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 219,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 219,
+    "n_lines": 2,
+    "secs": 2.63
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in front of a table, holding plastic bags. They are preparing food on the table. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in front of a table, holding plastic bags. They are preparing food on the table. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 300,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 300,
+    "n_lines": 3,
+    "secs": 2.5
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in front of a table, preparing food. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in front of a table, preparing food. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 372,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 372,
+    "n_lines": 4,
+    "secs": 2.27
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in front of a table, preparing food. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in front of a table, preparing food. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are standing in front of a table, preparing food. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch."
+        ],
+        "tokens_after": 372,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in front of a table, preparing food. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in front of a table, preparing food. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are standing in front of a table, preparing food. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch."
+        ],
+        "tokens_after": 372,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 372,
+    "n_lines": 4,
+    "secs": 4.63
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in front of a table, preparing food. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in front of a table, preparing food. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are standing in front of a table, preparing food. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch."
+        ],
+        "tokens_after": 372,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in front of a table, preparing food. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in front of a table, preparing food. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are standing in front of a table, preparing food. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch."
+        ],
+        "tokens_after": 372,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 372,
+    "n_lines": 4,
+    "secs": 4.64
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A white wall with a light source casting a shadow on it. No people or objects are visible.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A white wall with a light source casting a shadow on it. No people or objects are visible.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 416,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 416,
+    "n_lines": 5,
+    "secs": 1.6
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person is reaching into a refrigerator, which contains two containers of yogurt and a box of cereal. The refrigerator is located in a kitchen with a white wall and a light source casting a shadow on it.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person is reaching into a refrigerator, which contains two containers of yogurt and a box of cereal. The refrigerator is located in a kitchen with a white wall and a light source casting a shadow on it.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 482,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 482,
+    "n_lines": 6,
+    "secs": 2.14
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in front of a table, preparing food. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in front of a table, preparing food. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are standing in front of a table, preparing food. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch."
+        ],
+        "tokens_after": 482,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in front of a table, preparing food. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in front of a table, preparing food. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are standing in front of a table, preparing food. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch."
+        ],
+        "tokens_after": 482,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 482,
+    "n_lines": 6,
+    "secs": 4.69
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman is standing in front of a table, holding a plastic bag. Another woman is standing in front of her, also holding a plastic bag. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman is standing in front of a table, holding a plastic bag. Another woman is standing in front of her, also holding a plastic bag. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman is standing in front of a table, holding a plastic bag. Another woman is standing in front of her, also holding a plastic bag. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch."
+        ],
+        "tokens_after": 482,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman is standing in front of a table, holding a plastic bag. Another woman is standing in front of her, also holding a plastic bag. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman is standing in front of a table, holding a plastic bag. Another woman is standing in front of her, also holding a plastic bag. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman is standing in front of a table, holding a plastic bag. Another woman is standing in front of her, also holding a plastic bag. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch."
+        ],
+        "tokens_after": 482,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 482,
+    "n_lines": 6,
+    "secs": 5.57
+  },
+  {
+    "item_id": "E11",
+    "step": 11,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in front of a table, one wearing a beige hoodie and the other wearing a white coat. They are looking at a smartphone on the table. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch. The image is from the middle of a 2-minute window, received between 20:00 and 22:00.\"}, {\"text\": \"The women are preparing food on the table. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.\"}, {\"text\": \"Two women are standing in front of a table, preparing food. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.\"}, {\"text\": \"Two women are standing in front of a table, preparing food. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.\"}, {\"text\": \"A white wall with a light source casting a shadow on it. No people or objects are visible.\"}, {\"text\": \"A person is reaching into a refrigerator, which contains two containers of yogurt and a box of cereal. The refrigerator is located in a kitchen with a white wall and a light source casting a shadow on it.\"}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in front of a table, one wearing a beige hoodie and the other wearing a white coat. They are looking at a smartphone on the table. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch. The image is from the middle of a 2-minute window, received between 20:00 and 22:00."
+            },
+            {
+              "text": "The women are preparing food on the table. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch."
+            },
+            {
+              "text": "Two women are standing in front of a table, preparing food. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch."
+            },
+            {
+              "text": "Two women are standing in front of a table, preparing food. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch."
+            },
+            {
+              "text": "A white wall with a light source casting a shadow on it. No people or objects are visible."
+            },
+            {
+              "text": "A person is reaching into a refrigerator, which contains two containers of yogurt and a box of cereal. The refrigerator is located in a kitchen with a white wall and a light source casting a shadow on it."
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "add without valid sources",
+          "add without valid sources",
+          "add without valid sources",
+          "add without valid sources",
+          "add without valid sources",
+          "add without valid sources"
+        ],
+        "tokens_after": 482,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 482,
+    "n_lines": 6,
+    "secs": 9.28
+  },
+  {
+    "item_id": "E12",
+    "step": 12,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in front of a table, one wearing a beige hoodie and the other a white jacket with a black scarf. They are looking at a notebook and a smartphone on the table. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch. The image is from the middle of a 2-minute window, received between 22:00 and 24:00.\"}, {\"text\": \"The women are preparing food on the table. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.\"}, {\"text\": \"Two women are standing in front of a table, preparing food. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.\"}, {\"text\": \"Two women are standing in front of a table, holding plastic bags. They are preparing food on the table. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.\"}, {\"text\": \"A woman is standing in front of a table, holding a plastic bag. Another woman is standing in front of her, also holding a plastic bag. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.\"}, {\"text\": \"A robot camera keyframe captures a scene in a kitchen. A woman is standing in front of a table, holding a plastic bag. Another woman is standing in front of her, also holding a plastic bag. The kitchen has a white countertop, a"
+        ],
+        "valid_json": true,
+        "edits": {
+          "text": "Two women are standing in front of a table, one wearing a beige hoodie and the other a white jacket with a black scarf. They are looking at a notebook and a smartphone on the table. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch. The image is from the middle of a 2-minute window, received between 22:00 and 24:00."
+        },
+        "problems": [],
+        "tokens_after": 482,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 482,
+    "n_lines": 6,
+    "secs": 10.78
+  },
+  {
+    "item_id": "E13",
+    "step": 13,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in front of a table, holding plastic bags. They are preparing food on the table. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.\", \"sources\": [\"E03\", \"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in front of a table, holding plastic bags. They are preparing food on the table. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.",
+              "sources": ["E03", "E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are standing in front of a table, holding plastic bags. They are preparing food on the table. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch."
+        ],
+        "tokens_after": 482,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in front of a table, holding plastic bags. They are preparing food on the table. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.\", \"sources\": [\"E03\", \"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in front of a table, holding plastic bags. They are preparing food on the table. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.",
+              "sources": ["E03", "E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are standing in front of a table, holding plastic bags. They are preparing food on the table. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch."
+        ],
+        "tokens_after": 482,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 482,
+    "n_lines": 6,
+    "secs": 5.39
+  },
+  {
+    "item_id": "E14",
+    "step": 14,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman is standing in front of a table, holding a plastic bag. Another woman is sitting at the table, writing on a piece of paper. There is a book, a pen, and a water bottle on the table. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch. The image is from the middle of a 2-minute window, received between 26:00 and 28:00.\"}, {\"text\": \"A woman is standing in front of a table, holding a plastic bag. Another woman is sitting at the table, writing on a piece of paper. There is a book, a pen, and a water bottle on the table. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.\"}, {\"text\": \"A woman is standing in front of a table, holding a plastic bag. Another woman is sitting at the table, writing on a piece of paper. There is a book, a pen, and a water bottle on the table. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.\"}, {\"text\": \"A woman is standing in front of a table, holding a plastic bag. Another woman is sitting at the table, writing on a piece of paper. There is a book, a pen, and a water bottle on the table. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.\"}, {\"text\": \"A white wall with a light source casting a shadow on it. No people or objects are visible.\""
+        ],
+        "valid_json": true,
+        "edits": {
+          "text": "A woman is standing in front of a table, holding a plastic bag. Another woman is sitting at the table, writing on a piece of paper. There is a book, a pen, and a water bottle on the table. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch. The image is from the middle of a 2-minute window, received between 26:00 and 28:00."
+        },
+        "problems": [],
+        "tokens_after": 482,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 482,
+    "n_lines": 6,
+    "secs": 10.78
+  },
+  {
+    "item_id": "E15",
+    "step": 15,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A green plastic bag with Chinese characters is placed on a white surface, which has a dark stain and a white ring. No people or objects are visible.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A green plastic bag with Chinese characters is placed on a white surface, which has a dark stain and a white ring. No people or objects are visible.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 537,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A green plastic bag with Chinese characters is placed on a white surface, possibly a table. There are stains on the surface, suggesting recent use.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A green plastic bag with Chinese characters is placed on a white surface, possibly a table. There are stains on the surface, suggesting recent use.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 535,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m1",
+        "text": "A robot camera keyframe captures a scene in a kitchen. A woman is standing in front of a table, holding a plastic bag. Another woman is standing in front of her, also holding a plastic bag. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch. The image is from the middle of a 2-minute window, received between 00:00 and 02:00.",
+        "sources": ["E01"]
+      }
+    ],
+    "tokens": 405,
+    "n_lines": 6,
+    "secs": 3.76
+  },
+  {
+    "item_id": "E16",
+    "step": 16,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in front of a kitchen counter, preparing food. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch. A person is reaching into a refrigerator, which contains two containers of yogurt and a box of cereal. The refrigerator is located in a kitchen with a white wall and a light source casting a shadow on it.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in front of a kitchen counter, preparing food. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch. A person is reaching into a refrigerator, which contains two containers of yogurt and a box of cereal. The refrigerator is located in a kitchen with a white wall and a light source casting a shadow on it.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 520,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in front of a kitchen counter, preparing food. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in front of a kitchen counter, preparing food. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 478,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 478,
+    "n_lines": 7,
+    "secs": 5.75
+  },
+  {
+    "item_id": "E17",
+    "step": 17,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in a kitchen, one is reaching for a cabinet, and the other is standing near a table. There is a white countertop, a red base, and a gray couch in the background. A trash can is on the floor and a backpack is on the couch. There is a light source casting a shadow on the wall.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in a kitchen, one is reaching for a cabinet, and the other is standing near a table. There is a white countertop, a red base, and a gray couch in the background. A trash can is on the floor and a backpack is on the couch. There is a light source casting a shadow on the wall.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 572,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in a kitchen, one reaching for a cabinet. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch. A green plastic bag with Chinese characters is placed on a white surface, possibly a table. There are stains on the surface, suggesting recent use.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in a kitchen, one reaching for a cabinet. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch. A green plastic bag with Chinese characters is placed on a white surface, possibly a table. There are stains on the surface, suggesting recent use.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 580,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m2",
+        "text": "A woman is standing in front of a table, holding a plastic bag. Another woman is standing in front of her, also holding a plastic bag. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.",
+        "sources": ["E02"]
+      }
+    ],
+    "tokens": 491,
+    "n_lines": 7,
+    "secs": 6.02
+  },
+  {
+    "item_id": "E18",
+    "step": 18,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person wearing black gloves is washing dishes in a stainless steel sink. There is a roll of paper towels, a knife, a green bottle, and a sponge on the countertop. The sink is located in a kitchen with a stainless steel backsplash.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person wearing black gloves is washing dishes in a stainless steel sink. There is a roll of paper towels, a knife, a green bottle, and a sponge on the countertop. The sink is located in a kitchen with a stainless steel backsplash.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 568,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person wearing black gloves is washing dishes in a stainless steel sink. There is a roll of paper towels, a knife, a bottle of green liquid, and a sponge on the countertop. The sink is located in a kitchen with a stainless steel backsplash.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person wearing black gloves is washing dishes in a stainless steel sink. There is a roll of paper towels, a knife, a bottle of green liquid, and a sponge on the countertop. The sink is located in a kitchen with a stainless steel backsplash.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 570,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m3",
+        "text": "Two women are standing in front of a table, holding plastic bags. They are preparing food on the table. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.",
+        "sources": ["E03"]
+      }
+    ],
+    "tokens": 489,
+    "n_lines": 7,
+    "secs": 4.89
+  },
+  {
+    "item_id": "E19",
+    "step": 19,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in a room, one holding a remote control and the other holding a phone. There is a table with a tissue box on it, a couch with a jacket and a chair with a red cushion. A basketball and a red decoration are hanging on the wall. There is a white shelf with a kettle and a cup on it. The room has a white floor and a green chair with a white cushion. The women are talking to each other.\", \"sources\": [\"E19\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in a room, one holding a remote control and the other holding a phone. There is a table with a tissue box on it, a couch with a jacket and a chair with a red cushion. A basketball and a red decoration are hanging on the wall. There is a white shelf with a kettle and a cup on it. The room has a white floor and a green chair with a white cushion. The women are talking to each other.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 608,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in a room with a white table, a brown couch, and a green chair. There is a tissue box on the table and a basketball on the wall. The room has a white wall and a red base.\", \"sources\": [\"E19\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in a room with a white table, a brown couch, and a green chair. There is a tissue box on the table and a basketball on the wall. The room has a white wall and a red base.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 561,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m4",
+        "text": "Two women are standing in front of a table, preparing food. The kitchen has a white countertop, a red base, and a gray couch in the background. There is a trash can on the floor and a backpack on the couch.",
+        "sources": ["E04"]
+      }
+    ],
+    "tokens": 489,
+    "n_lines": 7,
+    "secs": 5.8
+  }
+]

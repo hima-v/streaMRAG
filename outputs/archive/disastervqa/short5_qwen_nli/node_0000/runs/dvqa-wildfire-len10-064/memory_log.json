@@ -1,0 +1,734 @@
+[
+  {
+    "step": 1,
+    "item_id": "E01",
+    "n_lines": 5,
+    "tokens": 278,
+    "n_facts": 5,
+    "relations": {
+      "reinforce": 0,
+      "add": 4,
+      "state_change": 0,
+      "conflict": 1
+    },
+    "updates": [
+      {
+        "fact": "fire | status = burning",
+        "certain": true,
+        "relation": "add",
+        "entry": "m1",
+        "old": null
+      },
+      {
+        "fact": "trees | condition = burning",
+        "certain": true,
+        "relation": "add",
+        "entry": "m2",
+        "old": null
+      },
+      {
+        "fact": "people | activity = walking",
+        "certain": true,
+        "relation": "add",
+        "entry": "m3",
+        "old": null
+      },
+      {
+        "fact": "fire | location = ground",
+        "certain": true,
+        "relation": "add",
+        "entry": "m4",
+        "old": null
+      },
+      {
+        "fact": "fire | location = trees",
+        "certain": true,
+        "relation": "conflict",
+        "entry": "m5",
+        "old": "m4"
+      }
+    ],
+    "evicted": [],
+    "evicted_detail": [],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"fire\", \"attribute\": \"status\", \"value\": \"burning\", \"certain\": true}, {\"thing\": \"trees\", \"attribute\": \"condition\", \"value\": \"burning\", \"certain\": true}, {\"thing\": \"people\", \"attribute\": \"activity\", \"value\": \"walking\", \"certain\": true}, {\"thing\": \"fire\", \"attribute\": \"location\", \"value\": \"ground\", \"certain\": true}, {\"thing\": \"fire\", \"attribute\": \"location\", \"value\": \"trees\", \"certain\": true}, {\"thing\": \"fire\", \"attribute\": \"location\", \"value\": \"ground\", \"certain\": true}]}",
+    "secs": 4.27
+  },
+  {
+    "step": 2,
+    "item_id": "E02",
+    "n_lines": 7,
+    "tokens": 437,
+    "n_facts": 4,
+    "relations": {
+      "reinforce": 2,
+      "add": 2,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "fire | status = burning",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m1",
+        "old": "m1"
+      },
+      {
+        "fact": "trees | condition = burning",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m2",
+        "old": "m2"
+      },
+      {
+        "fact": "smoke | source = fire",
+        "certain": true,
+        "relation": "add",
+        "entry": "m6",
+        "old": null
+      },
+      {
+        "fact": "sky | condition = hazy",
+        "certain": true,
+        "relation": "add",
+        "entry": "m7",
+        "old": null
+      }
+    ],
+    "evicted": [],
+    "evicted_detail": [],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"fire\", \"attribute\": \"status\", \"value\": \"burning\", \"certain\": true}, {\"thing\": \"trees\", \"attribute\": \"condition\", \"value\": \"burning\", \"certain\": true}, {\"thing\": \"smoke\", \"attribute\": \"source\", \"value\": \"fire\", \"certain\": true}, {\"thing\": \"sky\", \"attribute\": \"condition\", \"value\": \"hazy\", \"certain\": true}, {\"thing\": \"trees\", \"attribute\": \"condition\", \"value\": \"burning\", \"certain\": true}, {\"thing\": \"fire\", \"attribute\": \"status\", \"value\": \"burning\", \"certain\": true}]}",
+    "secs": 4.31
+  },
+  {
+    "step": 3,
+    "item_id": "E03",
+    "n_lines": 7,
+    "tokens": 461,
+    "n_facts": 5,
+    "relations": {
+      "reinforce": 1,
+      "add": 4,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "scene | disaster type = fire",
+        "certain": true,
+        "relation": "add",
+        "entry": "m8",
+        "old": null
+      },
+      {
+        "fact": "trees | condition = burned",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m2",
+        "old": "m2"
+      },
+      {
+        "fact": "debris | condition = burned",
+        "certain": true,
+        "relation": "add",
+        "entry": "m9",
+        "old": null
+      },
+      {
+        "fact": "people | activity = searching",
+        "certain": true,
+        "relation": "add",
+        "entry": "m10",
+        "old": null
+      },
+      {
+        "fact": "smoke | condition = hazy",
+        "certain": true,
+        "relation": "add",
+        "entry": "m11",
+        "old": null
+      }
+    ],
+    "evicted": ["m3", "m6", "m7", "m8"],
+    "evicted_detail": [
+      {
+        "id": "m3",
+        "tier": 0,
+        "text": "people | activity = walking | since 2017-10-12 03:11 UTC"
+      },
+      {
+        "id": "m6",
+        "tier": 3,
+        "text": "smoke | source = fire | since 2017-10-12 03:14 UTC"
+      },
+      {
+        "id": "m7",
+        "tier": 3,
+        "text": "sky | condition = hazy | since 2017-10-12 03:14 UTC"
+      },
+      {
+        "id": "m8",
+        "tier": 3,
+        "text": "scene | disaster type = fire | since 2017-10-12 03:22 UTC"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"scene\", \"attribute\": \"disaster type\", \"value\": \"fire\", \"certain\": true}, {\"thing\": \"trees\", \"attribute\": \"condition\", \"value\": \"burned\", \"certain\": true}, {\"thing\": \"debris\", \"attribute\": \"condition\", \"value\": \"burned\", \"certain\": true}, {\"thing\": \"people\", \"attribute\": \"activity\", \"value\": \"searching\", \"certain\": true}, {\"thing\": \"trees\", \"attribute\": \"condition\", \"value\": \"burned\", \"certain\": true}, {\"thing\": \"smoke\", \"attribute\": \"condition\", \"value\": \"hazy\", \"certain\": true}]}",
+    "secs": 4.46
+  },
+  {
+    "step": 4,
+    "item_id": "E04",
+    "n_lines": 6,
+    "tokens": 507,
+    "n_facts": 4,
+    "relations": {
+      "reinforce": 4,
+      "add": 0,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "fire | status = burning",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m1",
+        "old": "m1"
+      },
+      {
+        "fact": "trees | condition = burning",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m2",
+        "old": "m2"
+      },
+      {
+        "fact": "fire | location = trees",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m5",
+        "old": "m5"
+      },
+      {
+        "fact": "fire | location = ground",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m4",
+        "old": "m4"
+      }
+    ],
+    "evicted": ["m9"],
+    "evicted_detail": [
+      {
+        "id": "m9",
+        "tier": 3,
+        "text": "debris | condition = burned | since 2017-10-12 03:22 UTC"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"fire\", \"attribute\": \"status\", \"value\": \"burning\", \"certain\": true}, {\"thing\": \"trees\", \"attribute\": \"condition\", \"value\": \"burning\", \"certain\": true}, {\"thing\": \"fire\", \"attribute\": \"location\", \"value\": \"trees\", \"certain\": true}, {\"thing\": \"fire\", \"attribute\": \"location\", \"value\": \"ground\", \"certain\": true}, {\"thing\": \"fire\", \"attribute\": \"location\", \"value\": \"trees\", \"certain\": true}, {\"thing\": \"fire\", \"attribute\": \"location\", \"value\": \"trees\", \"certain\": true}]}",
+    "secs": 3.88
+  },
+  {
+    "step": 5,
+    "item_id": "E05",
+    "n_lines": 5,
+    "tokens": 392,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 2,
+      "add": 2,
+      "state_change": 0,
+      "conflict": 2
+    },
+    "updates": [
+      {
+        "fact": "fire | status = burning",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m1",
+        "old": "m1"
+      },
+      {
+        "fact": "vehicle | type = truck",
+        "certain": true,
+        "relation": "add",
+        "entry": "m12",
+        "old": null
+      },
+      {
+        "fact": "light | type = headlights",
+        "certain": true,
+        "relation": "add",
+        "entry": "m13",
+        "old": null
+      },
+      {
+        "fact": "light | type = emergency lights",
+        "certain": true,
+        "relation": "conflict",
+        "entry": "m14",
+        "old": "m13"
+      },
+      {
+        "fact": "fire | location = mountain",
+        "certain": true,
+        "relation": "conflict",
+        "entry": "m15",
+        "old": "m4"
+      },
+      {
+        "fact": "fire | location = trees",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m5",
+        "old": "m5"
+      }
+    ],
+    "evicted": ["m10", "m11", "m12", "m2", "m1"],
+    "evicted_detail": [
+      {
+        "id": "m10",
+        "tier": 3,
+        "text": "people | activity = searching | since 2017-10-12 03:22 UTC"
+      },
+      {
+        "id": "m11",
+        "tier": 3,
+        "text": "smoke | condition = hazy | since 2017-10-12 03:22 UTC"
+      },
+      {
+        "id": "m12",
+        "tier": 3,
+        "text": "vehicle | type = truck | since 2017-10-17 16:04 UTC"
+      },
+      {
+        "id": "m2",
+        "tier": 4,
+        "text": "trees | condition = burning | since 2017-10-12 03:11 UTC | seen 4x"
+      },
+      {
+        "id": "m1",
+        "tier": 4,
+        "text": "fire | status = burning | since 2017-10-12 03:11 UTC | seen 4x"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"fire\", \"attribute\": \"status\", \"value\": \"burning\", \"certain\": true}, {\"thing\": \"vehicle\", \"attribute\": \"type\", \"value\": \"truck\", \"certain\": true}, {\"thing\": \"light\", \"attribute\": \"type\", \"value\": \"headlights\", \"certain\": true}, {\"thing\": \"light\", \"attribute\": \"type\", \"value\": \"emergency lights\", \"certain\": true}, {\"thing\": \"fire\", \"attribute\": \"location\", \"value\": \"mountain\", \"certain\": true}, {\"thing\": \"fire\", \"attribute\": \"location\", \"value\": \"trees\", \"certain\": true}]}",
+    "secs": 3.97
+  },
+  {
+    "step": 6,
+    "item_id": "E06",
+    "n_lines": 6,
+    "tokens": 457,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 2,
+      "add": 3,
+      "state_change": 0,
+      "conflict": 1
+    },
+    "updates": [
+      {
+        "fact": "fire | location = mountain",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m15",
+        "old": "m15"
+      },
+      {
+        "fact": "smoke | location = mountain",
+        "certain": true,
+        "relation": "add",
+        "entry": "m16",
+        "old": null
+      },
+      {
+        "fact": "trees | location = mountain",
+        "certain": true,
+        "relation": "add",
+        "entry": "m17",
+        "old": null
+      },
+      {
+        "fact": "building | location = foreground",
+        "certain": true,
+        "relation": "add",
+        "entry": "m18",
+        "old": null
+      },
+      {
+        "fact": "fire | location = trees",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m5",
+        "old": "m5"
+      },
+      {
+        "fact": "smoke | location = trees",
+        "certain": true,
+        "relation": "conflict",
+        "entry": "m19",
+        "old": "m16"
+      }
+    ],
+    "evicted": ["m17", "m18", "m4"],
+    "evicted_detail": [
+      {
+        "id": "m17",
+        "tier": 3,
+        "text": "trees | location = mountain | since 2017-10-18 07:23 UTC"
+      },
+      {
+        "id": "m18",
+        "tier": 3,
+        "text": "building | location = foreground | since 2017-10-18 07:23 UTC"
+      },
+      {
+        "id": "m4",
+        "tier": 5,
+        "text": "CONFLICT (with m5, m15): fire | location = ground | since 2017-10-12 03:11 UTC | seen 2x"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"fire\", \"attribute\": \"location\", \"value\": \"mountain\", \"certain\": true}, {\"thing\": \"smoke\", \"attribute\": \"location\", \"value\": \"mountain\", \"certain\": true}, {\"thing\": \"trees\", \"attribute\": \"location\", \"value\": \"mountain\", \"certain\": true}, {\"thing\": \"building\", \"attribute\": \"location\", \"value\": \"foreground\", \"certain\": true}, {\"thing\": \"fire\", \"attribute\": \"location\", \"value\": \"trees\", \"certain\": true}, {\"thing\": \"smoke\", \"attribute\": \"location\", \"value\": \"trees\", \"certain\": true}]}",
+    "secs": 4.33
+  },
+  {
+    "step": 7,
+    "item_id": "E07",
+    "n_lines": 8,
+    "tokens": 493,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 0,
+      "add": 6,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "road | condition = clear",
+        "certain": true,
+        "relation": "add",
+        "entry": "m20",
+        "old": null
+      },
+      {
+        "fact": "fire | status = burning",
+        "certain": true,
+        "relation": "add",
+        "entry": "m21",
+        "old": null
+      },
+      {
+        "fact": "smoke | color = black",
+        "certain": true,
+        "relation": "add",
+        "entry": "m22",
+        "old": null
+      },
+      {
+        "fact": "people | activity = watching",
+        "certain": true,
+        "relation": "add",
+        "entry": "m23",
+        "old": null
+      },
+      {
+        "fact": "vehicle | type = truck",
+        "certain": true,
+        "relation": "add",
+        "entry": "m24",
+        "old": null
+      },
+      {
+        "fact": "vehicle | condition = parked",
+        "certain": true,
+        "relation": "add",
+        "entry": "m25",
+        "old": null
+      }
+    ],
+    "evicted": ["m5", "m20", "m21", "m22"],
+    "evicted_detail": [
+      {
+        "id": "m5",
+        "tier": 1,
+        "text": "fire | location = trees | since 2017-10-12 03:11 UTC | seen 4x"
+      },
+      {
+        "id": "m20",
+        "tier": 3,
+        "text": "road | condition = clear | since 2017-10-18 20:21 UTC"
+      },
+      {
+        "id": "m21",
+        "tier": 3,
+        "text": "fire | status = burning | since 2017-10-18 20:21 UTC"
+      },
+      {
+        "id": "m22",
+        "tier": 3,
+        "text": "smoke | color = black | since 2017-10-18 20:21 UTC"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"road\", \"attribute\": \"condition\", \"value\": \"clear\", \"certain\": true}, {\"thing\": \"fire\", \"attribute\": \"status\", \"value\": \"burning\", \"certain\": true}, {\"thing\": \"smoke\", \"attribute\": \"color\", \"value\": \"black\", \"certain\": true}, {\"thing\": \"people\", \"attribute\": \"activity\", \"value\": \"watching\", \"certain\": true}, {\"thing\": \"vehicle\", \"attribute\": \"type\", \"value\": \"truck\", \"certain\": true}, {\"thing\": \"vehicle\", \"attribute\": \"condition\", \"value\": \"parked\", \"certain\": true}]}",
+    "secs": 4.27
+  },
+  {
+    "step": 8,
+    "item_id": "E08",
+    "n_lines": 8,
+    "tokens": 494,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 0,
+      "add": 5,
+      "state_change": 1,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "scene | disaster type = fire",
+        "certain": true,
+        "relation": "add",
+        "entry": "m26",
+        "old": null
+      },
+      {
+        "fact": "trees | condition = burning",
+        "certain": true,
+        "relation": "add",
+        "entry": "m27",
+        "old": null
+      },
+      {
+        "fact": "fire | condition = active",
+        "certain": true,
+        "relation": "add",
+        "entry": "m28",
+        "old": null
+      },
+      {
+        "fact": "water | condition = spraying",
+        "certain": true,
+        "relation": "add",
+        "entry": "m29",
+        "old": null
+      },
+      {
+        "fact": "people | activity = fighting fire",
+        "certain": true,
+        "relation": "state_change",
+        "entry": "m30",
+        "old": "m23"
+      },
+      {
+        "fact": "building | condition = threatened",
+        "certain": true,
+        "relation": "add",
+        "entry": "m31",
+        "old": null
+      }
+    ],
+    "evicted": ["m23", "m24", "m25", "m26", "m27", "m28"],
+    "evicted_detail": [
+      {
+        "id": "m23",
+        "tier": 2,
+        "text": "people | activity = watching | since 2017-10-18 20:21 UTC until 2017-10-19 07:36 UTC"
+      },
+      {
+        "id": "m24",
+        "tier": 3,
+        "text": "vehicle | type = truck | since 2017-10-18 20:21 UTC"
+      },
+      {
+        "id": "m25",
+        "tier": 3,
+        "text": "vehicle | condition = parked | since 2017-10-18 20:21 UTC"
+      },
+      {
+        "id": "m26",
+        "tier": 3,
+        "text": "scene | disaster type = fire | since 2017-10-19 07:36 UTC"
+      },
+      {
+        "id": "m27",
+        "tier": 3,
+        "text": "trees | condition = burning | since 2017-10-19 07:36 UTC"
+      },
+      {
+        "id": "m28",
+        "tier": 3,
+        "text": "fire | condition = active | since 2017-10-19 07:36 UTC"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"scene\", \"attribute\": \"disaster type\", \"value\": \"fire\", \"certain\": true}, {\"thing\": \"trees\", \"attribute\": \"condition\", \"value\": \"burning\", \"certain\": true}, {\"thing\": \"fire\", \"attribute\": \"condition\", \"value\": \"active\", \"certain\": true}, {\"thing\": \"water\", \"attribute\": \"condition\", \"value\": \"spraying\", \"certain\": true}, {\"thing\": \"people\", \"attribute\": \"activity\", \"value\": \"fighting fire\", \"certain\": true}, {\"thing\": \"building\", \"attribute\": \"condition\", \"value\": \"threatened\", \"certain\": true}]}",
+    "secs": 4.36
+  },
+  {
+    "step": 9,
+    "item_id": "E09",
+    "n_lines": 7,
+    "tokens": 461,
+    "n_facts": 4,
+    "relations": {
+      "reinforce": 0,
+      "add": 3,
+      "state_change": 0,
+      "conflict": 1
+    },
+    "updates": [
+      {
+        "fact": "fire | status = burning",
+        "certain": true,
+        "relation": "add",
+        "entry": "m32",
+        "old": null
+      },
+      {
+        "fact": "trees | condition = burning",
+        "certain": true,
+        "relation": "add",
+        "entry": "m33",
+        "old": null
+      },
+      {
+        "fact": "emergency vehicle | type = police car",
+        "certain": true,
+        "relation": "add",
+        "entry": "m34",
+        "old": null
+      },
+      {
+        "fact": "people | activity = watching",
+        "certain": true,
+        "relation": "conflict",
+        "entry": "m35",
+        "old": "m30"
+      }
+    ],
+    "evicted": ["m29", "m31", "m32", "m33", "m34"],
+    "evicted_detail": [
+      {
+        "id": "m29",
+        "tier": 3,
+        "text": "water | condition = spraying | since 2017-10-19 07:36 UTC"
+      },
+      {
+        "id": "m31",
+        "tier": 3,
+        "text": "building | condition = threatened | since 2017-10-19 07:36 UTC"
+      },
+      {
+        "id": "m32",
+        "tier": 3,
+        "text": "fire | status = burning | since 2017-10-19 07:36 UTC"
+      },
+      {
+        "id": "m33",
+        "tier": 3,
+        "text": "trees | condition = burning | since 2017-10-19 07:36 UTC"
+      },
+      {
+        "id": "m34",
+        "tier": 3,
+        "text": "emergency vehicle | type = police car | since 2017-10-19 07:36 UTC"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"fire\", \"attribute\": \"status\", \"value\": \"burning\", \"certain\": true}, {\"thing\": \"trees\", \"attribute\": \"condition\", \"value\": \"burning\", \"certain\": true}, {\"thing\": \"emergency vehicle\", \"attribute\": \"type\", \"value\": \"police car\", \"certain\": true}, {\"thing\": \"people\", \"attribute\": \"activity\", \"value\": \"watching\", \"certain\": true}, {\"thing\": \"trees\", \"attribute\": \"condition\", \"value\": \"burning\", \"certain\": true}, {\"thing\": \"fire\", \"attribute\": \"status\", \"value\": \"burning\", \"certain\": true}]}",
+    "secs": 4.37
+  },
+  {
+    "step": 10,
+    "item_id": "E10",
+    "n_lines": 7,
+    "tokens": 488,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 2,
+      "add": 4,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "fire | status = burning",
+        "certain": true,
+        "relation": "add",
+        "entry": "m36",
+        "old": null
+      },
+      {
+        "fact": "building | status = damaged",
+        "certain": true,
+        "relation": "add",
+        "entry": "m37",
+        "old": null
+      },
+      {
+        "fact": "emergency vehicle | type = fire truck",
+        "certain": true,
+        "relation": "add",
+        "entry": "m38",
+        "old": null
+      },
+      {
+        "fact": "people | activity = rescue",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m30",
+        "old": "m30"
+      },
+      {
+        "fact": "trees | status = burning",
+        "certain": true,
+        "relation": "add",
+        "entry": "m39",
+        "old": null
+      },
+      {
+        "fact": "fire | source = building",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m36",
+        "old": "m36"
+      }
+    ],
+    "evicted": ["m36", "m37", "m38", "m39"],
+    "evicted_detail": [
+      {
+        "id": "m36",
+        "tier": 3,
+        "text": "fire | status = burning | since 2017-10-20 11:11 UTC"
+      },
+      {
+        "id": "m37",
+        "tier": 3,
+        "text": "building | status = damaged | since 2017-10-20 11:11 UTC"
+      },
+      {
+        "id": "m38",
+        "tier": 3,
+        "text": "emergency vehicle | type = fire truck | since 2017-10-20 11:11 UTC"
+      },
+      {
+        "id": "m39",
+        "tier": 3,
+        "text": "trees | status = burning | since 2017-10-20 11:11 UTC"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"fire\", \"attribute\": \"status\", \"value\": \"burning\", \"certain\": true}, {\"thing\": \"building\", \"attribute\": \"status\", \"value\": \"damaged\", \"certain\": true}, {\"thing\": \"emergency vehicle\", \"attribute\": \"type\", \"value\": \"fire truck\", \"certain\": true}, {\"thing\": \"people\", \"attribute\": \"activity\", \"value\": \"rescue\", \"certain\": true}, {\"thing\": \"trees\", \"attribute\": \"status\", \"value\": \"burning\", \"certain\": true}, {\"thing\": \"fire\", \"attribute\": \"source\", \"value\": \"building\", \"certain\": true}]}",
+    "secs": 4.16
+  }
+]

@@ -1,0 +1,1376 @@
+[
+  {
+    "step": 1,
+    "item_id": "E01",
+    "n_lines": 5,
+    "tokens": 240,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 1,
+      "add": 5,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "bed | location = in the bedroom",
+        "certain": true,
+        "relation": "add",
+        "entry": "m1",
+        "old": null
+      },
+      {
+        "fact": "person | location = on the bed",
+        "certain": true,
+        "relation": "add",
+        "entry": "m2",
+        "old": null
+      },
+      {
+        "fact": "person | location = in the bedroom",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m2",
+        "old": "m2"
+      },
+      {
+        "fact": "phone | location = in the person s hand",
+        "certain": true,
+        "relation": "add",
+        "entry": "m3",
+        "old": null
+      },
+      {
+        "fact": "clothes | location = in the closet",
+        "certain": true,
+        "relation": "add",
+        "entry": "m4",
+        "old": null
+      },
+      {
+        "fact": "door | state = open",
+        "certain": true,
+        "relation": "add",
+        "entry": "m5",
+        "old": null
+      }
+    ],
+    "evicted": [],
+    "evicted_detail": [],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"bed\", \"attribute\": \"location\", \"value\": \"in the bedroom\", \"certain\": true}, {\"thing\": \"person\", \"attribute\": \"location\", \"value\": \"on the bed\", \"certain\": true}, {\"thing\": \"person\", \"attribute\": \"location\", \"value\": \"in the bedroom\", \"certain\": true}, {\"thing\": \"phone\", \"attribute\": \"location\", \"value\": \"in the person's hand\", \"certain\": true}, {\"thing\": \"clothes\", \"attribute\": \"location\", \"value\": \"in the closet\", \"certain\": true}, {\"thing\": \"door\", \"attribute\": \"state\", \"value\": \"open\", \"certain\": true}]}",
+    "secs": 5.67
+  },
+  {
+    "step": 2,
+    "item_id": "E02",
+    "n_lines": 9,
+    "tokens": 468,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 2,
+      "add": 3,
+      "state_change": 1,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "woman | location = standing",
+        "certain": true,
+        "relation": "add",
+        "entry": "m6",
+        "old": null
+      },
+      {
+        "fact": "man | location = sitting",
+        "certain": true,
+        "relation": "add",
+        "entry": "m7",
+        "old": null
+      },
+      {
+        "fact": "phone | location = woman s hand",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m3",
+        "old": "m3"
+      },
+      {
+        "fact": "phone | location = man s hand",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m3",
+        "old": "m3"
+      },
+      {
+        "fact": "bed | location = man",
+        "certain": true,
+        "relation": "state_change",
+        "entry": "m8",
+        "old": "m1"
+      },
+      {
+        "fact": "wardrobe | location = against the wall",
+        "certain": true,
+        "relation": "add",
+        "entry": "m9",
+        "old": null
+      }
+    ],
+    "evicted": [],
+    "evicted_detail": [],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"woman\", \"attribute\": \"location\", \"value\": \"standing\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"location\", \"value\": \"sitting\", \"certain\": true}, {\"thing\": \"phone\", \"attribute\": \"location\", \"value\": \"woman's hand\", \"certain\": true}, {\"thing\": \"phone\", \"attribute\": \"location\", \"value\": \"man's hand\", \"certain\": true}, {\"thing\": \"bed\", \"attribute\": \"location\", \"value\": \"man\", \"certain\": true}, {\"thing\": \"wardrobe\", \"attribute\": \"location\", \"value\": \"against the wall\", \"certain\": true}]}",
+    "secs": 4.39
+  },
+  {
+    "step": 3,
+    "item_id": "E03",
+    "n_lines": 9,
+    "tokens": 487,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 1,
+      "add": 4,
+      "state_change": 1,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "bed | location = in the bedroom",
+        "certain": true,
+        "relation": "add",
+        "entry": "m10",
+        "old": null
+      },
+      {
+        "fact": "person | location = on the bed",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m2",
+        "old": "m2"
+      },
+      {
+        "fact": "cabinet | location = in the bedroom",
+        "certain": true,
+        "relation": "add",
+        "entry": "m11",
+        "old": null
+      },
+      {
+        "fact": "table | location = in the bedroom",
+        "certain": true,
+        "relation": "add",
+        "entry": "m12",
+        "old": null
+      },
+      {
+        "fact": "book | location = on the table",
+        "certain": true,
+        "relation": "add",
+        "entry": "m13",
+        "old": null
+      },
+      {
+        "fact": "clothes | location = in the cabinet",
+        "certain": true,
+        "relation": "state_change",
+        "entry": "m14",
+        "old": "m4"
+      }
+    ],
+    "evicted": ["m8", "m1", "m4", "m5", "m6"],
+    "evicted_detail": [
+      {
+        "id": "m8",
+        "tier": 0,
+        "text": "bed | location = man | since 02:00-04:00 of the video"
+      },
+      {
+        "id": "m1",
+        "tier": 2,
+        "text": "bed | location = in the bedroom | since 00:00-02:00 of the video until 02:00-04:00 of the video"
+      },
+      {
+        "id": "m4",
+        "tier": 2,
+        "text": "clothes | location = in the closet | since 00:00-02:00 of the video until 04:00-06:00 of the video"
+      },
+      {
+        "id": "m5",
+        "tier": 3,
+        "text": "door | state = open | since 00:00-02:00 of the video"
+      },
+      {
+        "id": "m6",
+        "tier": 3,
+        "text": "woman | location = standing | since 02:00-04:00 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"bed\", \"attribute\": \"location\", \"value\": \"in the bedroom\", \"certain\": true}, {\"thing\": \"person\", \"attribute\": \"location\", \"value\": \"on the bed\", \"certain\": true}, {\"thing\": \"cabinet\", \"attribute\": \"location\", \"value\": \"in the bedroom\", \"certain\": true}, {\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the bedroom\", \"certain\": true}, {\"thing\": \"book\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"clothes\", \"attribute\": \"location\", \"value\": \"in the cabinet\", \"certain\": true}]}",
+    "secs": 4.59
+  },
+  {
+    "step": 4,
+    "item_id": "E04",
+    "n_lines": 7,
+    "tokens": 511,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 5,
+      "add": 1,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "woman | location = on the bed",
+        "certain": true,
+        "relation": "add",
+        "entry": "m15",
+        "old": null
+      },
+      {
+        "fact": "bed | location = in the bedroom",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m10",
+        "old": "m10"
+      },
+      {
+        "fact": "book | location = on the table",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m13",
+        "old": "m13"
+      },
+      {
+        "fact": "table | location = in the bedroom",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m12",
+        "old": "m12"
+      },
+      {
+        "fact": "cabinet | location = in the bedroom",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m11",
+        "old": "m11"
+      },
+      {
+        "fact": "clothes | location = in the cabinet",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m14",
+        "old": "m14"
+      }
+    ],
+    "evicted": ["m7", "m9", "m15"],
+    "evicted_detail": [
+      {
+        "id": "m7",
+        "tier": 3,
+        "text": "man | location = sitting | since 02:00-04:00 of the video"
+      },
+      {
+        "id": "m9",
+        "tier": 3,
+        "text": "wardrobe | location = against the wall | since 02:00-04:00 of the video"
+      },
+      {
+        "id": "m15",
+        "tier": 3,
+        "text": "woman | location = on the bed | since 06:00-08:00 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"woman\", \"attribute\": \"location\", \"value\": \"on the bed\", \"certain\": true}, {\"thing\": \"bed\", \"attribute\": \"location\", \"value\": \"in the bedroom\", \"certain\": true}, {\"thing\": \"book\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the bedroom\", \"certain\": true}, {\"thing\": \"cabinet\", \"attribute\": \"location\", \"value\": \"in the bedroom\", \"certain\": true}, {\"thing\": \"clothes\", \"attribute\": \"location\", \"value\": \"in the cabinet\", \"certain\": true}]}",
+    "secs": 4.46
+  },
+  {
+    "step": 5,
+    "item_id": "E05",
+    "n_lines": 6,
+    "tokens": 495,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 3,
+      "add": 2,
+      "state_change": 1,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "woman | location = on the bed",
+        "certain": true,
+        "relation": "add",
+        "entry": "m16",
+        "old": null
+      },
+      {
+        "fact": "book | location = on the bed",
+        "certain": true,
+        "relation": "state_change",
+        "entry": "m17",
+        "old": "m13"
+      },
+      {
+        "fact": "cabinet | location = in the room",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m11",
+        "old": "m11"
+      },
+      {
+        "fact": "bed | location = in the room",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m10",
+        "old": "m10"
+      },
+      {
+        "fact": "door | location = in the room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m18",
+        "old": null
+      },
+      {
+        "fact": "clothes | location = in the cabinet",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m14",
+        "old": "m14"
+      }
+    ],
+    "evicted": ["m13", "m16", "m17", "m18"],
+    "evicted_detail": [
+      {
+        "id": "m13",
+        "tier": 2,
+        "text": "book | location = on the table | since 04:00-06:00 of the video until 08:00-10:00 of the video | seen 2x"
+      },
+      {
+        "id": "m16",
+        "tier": 3,
+        "text": "woman | location = on the bed | since 08:00-10:00 of the video"
+      },
+      {
+        "id": "m17",
+        "tier": 3,
+        "text": "book | location = on the bed | since 08:00-10:00 of the video"
+      },
+      {
+        "id": "m18",
+        "tier": 3,
+        "text": "door | location = in the room | since 08:00-10:00 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"woman\", \"attribute\": \"location\", \"value\": \"on the bed\", \"certain\": true}, {\"thing\": \"book\", \"attribute\": \"location\", \"value\": \"on the bed\", \"certain\": true}, {\"thing\": \"cabinet\", \"attribute\": \"location\", \"value\": \"in the room\", \"certain\": true}, {\"thing\": \"bed\", \"attribute\": \"location\", \"value\": \"in the room\", \"certain\": true}, {\"thing\": \"door\", \"attribute\": \"location\", \"value\": \"in the room\", \"certain\": true}, {\"thing\": \"clothes\", \"attribute\": \"location\", \"value\": \"in the cabinet\", \"certain\": true}]}",
+    "secs": 4.44
+  },
+  {
+    "step": 6,
+    "item_id": "E06",
+    "n_lines": 5,
+    "tokens": 440,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 1,
+      "add": 5,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "laptop | location = on the bed",
+        "certain": true,
+        "relation": "add",
+        "entry": "m19",
+        "old": null
+      },
+      {
+        "fact": "gloved hands | location = on the laptop",
+        "certain": true,
+        "relation": "add",
+        "entry": "m20",
+        "old": null
+      },
+      {
+        "fact": "bed | location = in the bedroom",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m10",
+        "old": "m10"
+      },
+      {
+        "fact": "gloved hands | color = black",
+        "certain": true,
+        "relation": "add",
+        "entry": "m21",
+        "old": null
+      },
+      {
+        "fact": "laptop | brand = macbook pro",
+        "certain": true,
+        "relation": "add",
+        "entry": "m22",
+        "old": null
+      },
+      {
+        "fact": "gloved hands | action = typing",
+        "certain": true,
+        "relation": "add",
+        "entry": "m23",
+        "old": null
+      }
+    ],
+    "evicted": ["m19", "m20", "m21", "m22", "m23", "m3"],
+    "evicted_detail": [
+      {
+        "id": "m19",
+        "tier": 3,
+        "text": "laptop | location = on the bed | since 10:00-12:00 of the video"
+      },
+      {
+        "id": "m20",
+        "tier": 3,
+        "text": "gloved hands | location = on the laptop | since 10:00-12:00 of the video"
+      },
+      {
+        "id": "m21",
+        "tier": 3,
+        "text": "gloved hands | color = black | since 10:00-12:00 of the video"
+      },
+      {
+        "id": "m22",
+        "tier": 3,
+        "text": "laptop | brand = macbook pro | since 10:00-12:00 of the video"
+      },
+      {
+        "id": "m23",
+        "tier": 3,
+        "text": "gloved hands | action = typing | since 10:00-12:00 of the video"
+      },
+      {
+        "id": "m3",
+        "tier": 4,
+        "text": "phone | location = in the person s hand | since 00:00-02:00 of the video | seen 2x"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"laptop\", \"attribute\": \"location\", \"value\": \"on the bed\", \"certain\": true}, {\"thing\": \"gloved hands\", \"attribute\": \"location\", \"value\": \"on the laptop\", \"certain\": true}, {\"thing\": \"bed\", \"attribute\": \"location\", \"value\": \"in the bedroom\", \"certain\": true}, {\"thing\": \"gloved hands\", \"attribute\": \"color\", \"value\": \"black\", \"certain\": true}, {\"thing\": \"laptop\", \"attribute\": \"brand\", \"value\": \"MacBook Pro\", \"certain\": true}, {\"thing\": \"gloved hands\", \"attribute\": \"action\", \"value\": \"typing\", \"certain\": true}]}",
+    "secs": 4.57
+  },
+  {
+    "step": 7,
+    "item_id": "E07",
+    "n_lines": 6,
+    "tokens": 486,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 2,
+      "add": 3,
+      "state_change": 1,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "woman | location = standing in front of a wardrobe",
+        "certain": true,
+        "relation": "add",
+        "entry": "m24",
+        "old": null
+      },
+      {
+        "fact": "phone | location = in the woman s hand",
+        "certain": true,
+        "relation": "add",
+        "entry": "m25",
+        "old": null
+      },
+      {
+        "fact": "wardrobe | location = in the room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m26",
+        "old": null
+      },
+      {
+        "fact": "bed | location = in the room",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m10",
+        "old": "m10"
+      },
+      {
+        "fact": "clothes | location = on the bed",
+        "certain": true,
+        "relation": "state_change",
+        "entry": "m27",
+        "old": "m14"
+      },
+      {
+        "fact": "table | location = in the room",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m12",
+        "old": "m12"
+      }
+    ],
+    "evicted": ["m14", "m24", "m25"],
+    "evicted_detail": [
+      {
+        "id": "m14",
+        "tier": 2,
+        "text": "clothes | location = in the cabinet | since 04:00-06:00 of the video until 12:00-14:00 of the video | seen 3x"
+      },
+      {
+        "id": "m24",
+        "tier": 3,
+        "text": "woman | location = standing in front of a wardrobe | since 12:00-14:00 of the video"
+      },
+      {
+        "id": "m25",
+        "tier": 3,
+        "text": "phone | location = in the woman s hand | since 12:00-14:00 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"woman\", \"attribute\": \"location\", \"value\": \"standing in front of a wardrobe\", \"certain\": true}, {\"thing\": \"phone\", \"attribute\": \"location\", \"value\": \"in the woman's hand\", \"certain\": true}, {\"thing\": \"wardrobe\", \"attribute\": \"location\", \"value\": \"in the room\", \"certain\": true}, {\"thing\": \"bed\", \"attribute\": \"location\", \"value\": \"in the room\", \"certain\": true}, {\"thing\": \"clothes\", \"attribute\": \"location\", \"value\": \"on the bed\", \"certain\": true}, {\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the room\", \"certain\": true}]}",
+    "secs": 4.55
+  },
+  {
+    "step": 8,
+    "item_id": "E08",
+    "n_lines": 5,
+    "tokens": 481,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 3,
+      "add": 3,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "woman | location = in front of the wardrobe",
+        "certain": true,
+        "relation": "add",
+        "entry": "m28",
+        "old": null
+      },
+      {
+        "fact": "bed | location = in the room",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m10",
+        "old": "m10"
+      },
+      {
+        "fact": "clothes | location = on the bed",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m27",
+        "old": "m27"
+      },
+      {
+        "fact": "laptop | location = on the bed",
+        "certain": true,
+        "relation": "add",
+        "entry": "m29",
+        "old": null
+      },
+      {
+        "fact": "woman | action = standing",
+        "certain": true,
+        "relation": "add",
+        "entry": "m30",
+        "old": null
+      },
+      {
+        "fact": "wardrobe | location = in the room",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m26",
+        "old": "m26"
+      }
+    ],
+    "evicted": ["m28", "m29", "m30", "m2"],
+    "evicted_detail": [
+      {
+        "id": "m28",
+        "tier": 3,
+        "text": "woman | location = in front of the wardrobe | since 14:00-16:00 of the video"
+      },
+      {
+        "id": "m29",
+        "tier": 3,
+        "text": "laptop | location = on the bed | since 14:00-16:00 of the video"
+      },
+      {
+        "id": "m30",
+        "tier": 3,
+        "text": "woman | action = standing | since 14:00-16:00 of the video"
+      },
+      {
+        "id": "m2",
+        "tier": 4,
+        "text": "person | location = on the bed | since 00:00-02:00 of the video | seen 2x"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"woman\", \"attribute\": \"location\", \"value\": \"in front of the wardrobe\", \"certain\": true}, {\"thing\": \"bed\", \"attribute\": \"location\", \"value\": \"in the room\", \"certain\": true}, {\"thing\": \"clothes\", \"attribute\": \"location\", \"value\": \"on the bed\", \"certain\": true}, {\"thing\": \"laptop\", \"attribute\": \"location\", \"value\": \"on the bed\", \"certain\": true}, {\"thing\": \"woman\", \"attribute\": \"action\", \"value\": \"standing\", \"certain\": true}, {\"thing\": \"wardrobe\", \"attribute\": \"location\", \"value\": \"in the room\", \"certain\": true}]}",
+    "secs": 4.47
+  },
+  {
+    "step": 9,
+    "item_id": "E09",
+    "n_lines": 6,
+    "tokens": 488,
+    "n_facts": 4,
+    "relations": {
+      "reinforce": 0,
+      "add": 3,
+      "state_change": 1,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "person | location = in the bathroom",
+        "certain": true,
+        "relation": "add",
+        "entry": "m31",
+        "old": null
+      },
+      {
+        "fact": "cabinet | location = in the bathroom",
+        "certain": true,
+        "relation": "state_change",
+        "entry": "m32",
+        "old": "m11"
+      },
+      {
+        "fact": "sink | location = in the bathroom",
+        "certain": true,
+        "relation": "add",
+        "entry": "m33",
+        "old": null
+      },
+      {
+        "fact": "towel | location = hanging on the door",
+        "certain": true,
+        "relation": "add",
+        "entry": "m34",
+        "old": null
+      }
+    ],
+    "evicted": ["m11", "m31", "m32"],
+    "evicted_detail": [
+      {
+        "id": "m11",
+        "tier": 2,
+        "text": "cabinet | location = in the bedroom | since 04:00-06:00 of the video until 16:00-18:00 of the video | seen 3x"
+      },
+      {
+        "id": "m31",
+        "tier": 3,
+        "text": "person | location = in the bathroom | since 16:00-18:00 of the video"
+      },
+      {
+        "id": "m32",
+        "tier": 3,
+        "text": "cabinet | location = in the bathroom | since 16:00-18:00 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"person\", \"attribute\": \"location\", \"value\": \"in the bathroom\", \"certain\": true}, {\"thing\": \"cabinet\", \"attribute\": \"location\", \"value\": \"in the bathroom\", \"certain\": true}, {\"thing\": \"sink\", \"attribute\": \"location\", \"value\": \"in the bathroom\", \"certain\": true}, {\"thing\": \"towel\", \"attribute\": \"location\", \"value\": \"hanging on the door\", \"certain\": true}]}",
+    "secs": 3.15
+  },
+  {
+    "step": 10,
+    "item_id": "E10",
+    "n_lines": 6,
+    "tokens": 486,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 0,
+      "add": 6,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "person | location = in the hallway",
+        "certain": true,
+        "relation": "add",
+        "entry": "m35",
+        "old": null
+      },
+      {
+        "fact": "light fixture | location = hanging from the ceiling",
+        "certain": true,
+        "relation": "add",
+        "entry": "m36",
+        "old": null
+      },
+      {
+        "fact": "door | state = open",
+        "certain": true,
+        "relation": "add",
+        "entry": "m37",
+        "old": null
+      },
+      {
+        "fact": "floor | material = wood",
+        "certain": true,
+        "relation": "add",
+        "entry": "m38",
+        "old": null
+      },
+      {
+        "fact": "wall | color = white",
+        "certain": true,
+        "relation": "add",
+        "entry": "m39",
+        "old": null
+      },
+      {
+        "fact": "light switch | location = on the wall",
+        "certain": true,
+        "relation": "add",
+        "entry": "m40",
+        "old": null
+      }
+    ],
+    "evicted": ["m33", "m34", "m35", "m36", "m37", "m38"],
+    "evicted_detail": [
+      {
+        "id": "m33",
+        "tier": 3,
+        "text": "sink | location = in the bathroom | since 16:00-18:00 of the video"
+      },
+      {
+        "id": "m34",
+        "tier": 3,
+        "text": "towel | location = hanging on the door | since 16:00-18:00 of the video"
+      },
+      {
+        "id": "m35",
+        "tier": 3,
+        "text": "person | location = in the hallway | since 18:00-20:00 of the video"
+      },
+      {
+        "id": "m36",
+        "tier": 3,
+        "text": "light fixture | location = hanging from the ceiling | since 18:00-20:00 of the video"
+      },
+      {
+        "id": "m37",
+        "tier": 3,
+        "text": "door | state = open | since 18:00-20:00 of the video"
+      },
+      {
+        "id": "m38",
+        "tier": 3,
+        "text": "floor | material = wood | since 18:00-20:00 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"person\", \"attribute\": \"location\", \"value\": \"in the hallway\", \"certain\": true}, {\"thing\": \"light fixture\", \"attribute\": \"location\", \"value\": \"hanging from the ceiling\", \"certain\": true}, {\"thing\": \"door\", \"attribute\": \"state\", \"value\": \"open\", \"certain\": true}, {\"thing\": \"floor\", \"attribute\": \"material\", \"value\": \"wood\", \"certain\": true}, {\"thing\": \"wall\", \"attribute\": \"color\", \"value\": \"white\", \"certain\": true}, {\"thing\": \"light switch\", \"attribute\": \"location\", \"value\": \"on the wall\", \"certain\": true}]}",
+    "secs": 4.27
+  },
+  {
+    "step": 11,
+    "item_id": "E11",
+    "n_lines": 7,
+    "tokens": 512,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 1,
+      "add": 4,
+      "state_change": 1,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "door | state = open",
+        "certain": true,
+        "relation": "add",
+        "entry": "m41",
+        "old": null
+      },
+      {
+        "fact": "light | state = on",
+        "certain": true,
+        "relation": "add",
+        "entry": "m42",
+        "old": null
+      },
+      {
+        "fact": "cabinet | location = in the kitchen",
+        "certain": true,
+        "relation": "add",
+        "entry": "m43",
+        "old": null
+      },
+      {
+        "fact": "table | location = in the dining area",
+        "certain": true,
+        "relation": "state_change",
+        "entry": "m44",
+        "old": "m12"
+      },
+      {
+        "fact": "bed | location = in the bedroom",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m10",
+        "old": "m10"
+      },
+      {
+        "fact": "lamp | location = hanging from the ceiling",
+        "certain": true,
+        "relation": "add",
+        "entry": "m45",
+        "old": null
+      }
+    ],
+    "evicted": ["m12", "m39", "m40", "m41"],
+    "evicted_detail": [
+      {
+        "id": "m12",
+        "tier": 2,
+        "text": "table | location = in the bedroom | since 04:00-06:00 of the video until 20:00-22:00 of the video | seen 3x"
+      },
+      {
+        "id": "m39",
+        "tier": 3,
+        "text": "wall | color = white | since 18:00-20:00 of the video"
+      },
+      {
+        "id": "m40",
+        "tier": 3,
+        "text": "light switch | location = on the wall | since 18:00-20:00 of the video"
+      },
+      {
+        "id": "m41",
+        "tier": 3,
+        "text": "door | state = open | since 20:00-22:00 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"door\", \"attribute\": \"state\", \"value\": \"open\", \"certain\": true}, {\"thing\": \"light\", \"attribute\": \"state\", \"value\": \"on\", \"certain\": true}, {\"thing\": \"cabinet\", \"attribute\": \"location\", \"value\": \"in the kitchen\", \"certain\": true}, {\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the dining area\", \"certain\": true}, {\"thing\": \"bed\", \"attribute\": \"location\", \"value\": \"in the bedroom\", \"certain\": true}, {\"thing\": \"lamp\", \"attribute\": \"location\", \"value\": \"hanging from the ceiling\", \"certain\": true}]}",
+    "secs": 4.36
+  },
+  {
+    "step": 12,
+    "item_id": "E12",
+    "n_lines": 6,
+    "tokens": 463,
+    "n_facts": 2,
+    "relations": {
+      "reinforce": 0,
+      "add": 2,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "person | location = bathroom",
+        "certain": true,
+        "relation": "add",
+        "entry": "m46",
+        "old": null
+      },
+      {
+        "fact": "cup | location = on the kitchen counter",
+        "certain": true,
+        "relation": "add",
+        "entry": "m47",
+        "old": null
+      }
+    ],
+    "evicted": ["m42", "m43", "m44"],
+    "evicted_detail": [
+      {
+        "id": "m42",
+        "tier": 3,
+        "text": "light | state = on | since 20:00-22:00 of the video"
+      },
+      {
+        "id": "m43",
+        "tier": 3,
+        "text": "cabinet | location = in the kitchen | since 20:00-22:00 of the video"
+      },
+      {
+        "id": "m44",
+        "tier": 3,
+        "text": "table | location = in the dining area | since 20:00-22:00 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"person\", \"attribute\": \"location\", \"value\": \"bathroom\", \"certain\": true}, {\"thing\": \"cup\", \"attribute\": \"location\", \"value\": \"on the kitchen counter\", \"certain\": true}]}",
+    "secs": 1.74
+  },
+  {
+    "step": 13,
+    "item_id": "E13",
+    "n_lines": 6,
+    "tokens": 481,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 1,
+      "add": 4,
+      "state_change": 1,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "person | location = in the hallway",
+        "certain": true,
+        "relation": "state_change",
+        "entry": "m48",
+        "old": "m46"
+      },
+      {
+        "fact": "phone | location = in the hands of the person",
+        "certain": true,
+        "relation": "add",
+        "entry": "m49",
+        "old": null
+      },
+      {
+        "fact": "bag | location = in the hands of the person",
+        "certain": true,
+        "relation": "add",
+        "entry": "m50",
+        "old": null
+      },
+      {
+        "fact": "bed | location = in the bedroom",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m10",
+        "old": "m10"
+      },
+      {
+        "fact": "door | state = open",
+        "certain": true,
+        "relation": "add",
+        "entry": "m51",
+        "old": null
+      },
+      {
+        "fact": "light | state = on",
+        "certain": true,
+        "relation": "add",
+        "entry": "m52",
+        "old": null
+      }
+    ],
+    "evicted": ["m46", "m45", "m47", "m48", "m49"],
+    "evicted_detail": [
+      {
+        "id": "m46",
+        "tier": 2,
+        "text": "person | location = bathroom | since 22:00-24:00 of the video until 24:00-26:00 of the video"
+      },
+      {
+        "id": "m45",
+        "tier": 3,
+        "text": "lamp | location = hanging from the ceiling | since 20:00-22:00 of the video"
+      },
+      {
+        "id": "m47",
+        "tier": 3,
+        "text": "cup | location = on the kitchen counter | since 22:00-24:00 of the video"
+      },
+      {
+        "id": "m48",
+        "tier": 3,
+        "text": "person | location = in the hallway | since 24:00-26:00 of the video"
+      },
+      {
+        "id": "m49",
+        "tier": 3,
+        "text": "phone | location = in the hands of the person | since 24:00-26:00 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"person\", \"attribute\": \"location\", \"value\": \"in the hallway\", \"certain\": true}, {\"thing\": \"phone\", \"attribute\": \"location\", \"value\": \"in the hands of the person\", \"certain\": true}, {\"thing\": \"bag\", \"attribute\": \"location\", \"value\": \"in the hands of the person\", \"certain\": true}, {\"thing\": \"bed\", \"attribute\": \"location\", \"value\": \"in the bedroom\", \"certain\": true}, {\"thing\": \"door\", \"attribute\": \"state\", \"value\": \"open\", \"certain\": true}, {\"thing\": \"light\", \"attribute\": \"state\", \"value\": \"on\", \"certain\": true}]}",
+    "secs": 4.41
+  },
+  {
+    "step": 14,
+    "item_id": "E14",
+    "n_lines": 9,
+    "tokens": 501,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 1,
+      "add": 3,
+      "state_change": 1,
+      "conflict": 1
+    },
+    "updates": [
+      {
+        "fact": "laptop | location = on the bed",
+        "certain": true,
+        "relation": "add",
+        "entry": "m53",
+        "old": null
+      },
+      {
+        "fact": "person | wearing = gloves",
+        "certain": true,
+        "relation": "add",
+        "entry": "m54",
+        "old": null
+      },
+      {
+        "fact": "bed | on = laptop",
+        "certain": true,
+        "relation": "state_change",
+        "entry": "m55",
+        "old": "m10"
+      },
+      {
+        "fact": "bed | on = pillow",
+        "certain": true,
+        "relation": "conflict",
+        "entry": "m56",
+        "old": "m55"
+      },
+      {
+        "fact": "pillow | location = on the bed",
+        "certain": true,
+        "relation": "add",
+        "entry": "m57",
+        "old": null
+      },
+      {
+        "fact": "laptop | on = bed",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m53",
+        "old": "m53"
+      }
+    ],
+    "evicted": ["m10", "m50"],
+    "evicted_detail": [
+      {
+        "id": "m10",
+        "tier": 2,
+        "text": "bed | location = in the bedroom | since 04:00-06:00 of the video until 26:00-28:00 of the video | seen 8x"
+      },
+      {
+        "id": "m50",
+        "tier": 3,
+        "text": "bag | location = in the hands of the person | since 24:00-26:00 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"laptop\", \"attribute\": \"location\", \"value\": \"on the bed\", \"certain\": true}, {\"thing\": \"person\", \"attribute\": \"wearing\", \"value\": \"gloves\", \"certain\": true}, {\"thing\": \"bed\", \"attribute\": \"on\", \"value\": \"laptop\", \"certain\": true}, {\"thing\": \"bed\", \"attribute\": \"on\", \"value\": \"pillow\", \"certain\": true}, {\"thing\": \"pillow\", \"attribute\": \"location\", \"value\": \"on the bed\", \"certain\": true}, {\"thing\": \"laptop\", \"attribute\": \"on\", \"value\": \"bed\", \"certain\": true}]}",
+    "secs": 4.37
+  },
+  {
+    "step": 15,
+    "item_id": "E15",
+    "n_lines": 8,
+    "tokens": 474,
+    "n_facts": 3,
+    "relations": {
+      "reinforce": 0,
+      "add": 2,
+      "state_change": 0,
+      "conflict": 1
+    },
+    "updates": [
+      {
+        "fact": "cabinet | location = in the living room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m58",
+        "old": null
+      },
+      {
+        "fact": "bed | location = in the bedroom",
+        "certain": true,
+        "relation": "conflict",
+        "entry": "m59",
+        "old": "m55"
+      },
+      {
+        "fact": "tv | location = in the living room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m60",
+        "old": null
+      }
+    ],
+    "evicted": ["m51", "m52", "m53", "m54"],
+    "evicted_detail": [
+      {
+        "id": "m51",
+        "tier": 3,
+        "text": "door | state = open | since 24:00-26:00 of the video"
+      },
+      {
+        "id": "m52",
+        "tier": 3,
+        "text": "light | state = on | since 24:00-26:00 of the video"
+      },
+      {
+        "id": "m53",
+        "tier": 3,
+        "text": "laptop | location = on the bed | since 26:00-28:00 of the video"
+      },
+      {
+        "id": "m54",
+        "tier": 3,
+        "text": "person | wearing = gloves | since 26:00-28:00 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"cabinet\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}, {\"thing\": \"bed\", \"attribute\": \"location\", \"value\": \"in the bedroom\", \"certain\": true}, {\"thing\": \"tv\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}, {\"thing\": \"cabinet\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}, {\"thing\": \"cabinet\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}, {\"thing\": \"cabinet\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}]}",
+    "secs": 4.56
+  },
+  {
+    "step": 16,
+    "item_id": "E16",
+    "n_lines": 8,
+    "tokens": 475,
+    "n_facts": 1,
+    "relations": {
+      "reinforce": 0,
+      "add": 1,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "cup | location = on the kitchen counter",
+        "certain": true,
+        "relation": "add",
+        "entry": "m61",
+        "old": null
+      }
+    ],
+    "evicted": ["m57"],
+    "evicted_detail": [
+      {
+        "id": "m57",
+        "tier": 3,
+        "text": "pillow | location = on the bed | since 26:00-28:00 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"cup\", \"attribute\": \"location\", \"value\": \"on the kitchen counter\", \"certain\": true}]}",
+    "secs": 1.13
+  },
+  {
+    "step": 17,
+    "item_id": "E17",
+    "n_lines": 8,
+    "tokens": 499,
+    "n_facts": 1,
+    "relations": {
+      "reinforce": 1,
+      "add": 0,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "cup | location = on the kitchen counter",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m61",
+        "old": "m61"
+      }
+    ],
+    "evicted": [],
+    "evicted_detail": [],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"cup\", \"attribute\": \"location\", \"value\": \"on the kitchen counter\", \"certain\": true}]}",
+    "secs": 1.15
+  },
+  {
+    "step": 18,
+    "item_id": "E18",
+    "n_lines": 8,
+    "tokens": 493,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 0,
+      "add": 6,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "sink | location = in the kitchen",
+        "certain": true,
+        "relation": "add",
+        "entry": "m62",
+        "old": null
+      },
+      {
+        "fact": "water | location = in the sink",
+        "certain": true,
+        "relation": "add",
+        "entry": "m63",
+        "old": null
+      },
+      {
+        "fact": "sink | state = open",
+        "certain": true,
+        "relation": "add",
+        "entry": "m64",
+        "old": null
+      },
+      {
+        "fact": "water | state = running",
+        "certain": true,
+        "relation": "add",
+        "entry": "m65",
+        "old": null
+      },
+      {
+        "fact": "sink | material = metal",
+        "certain": true,
+        "relation": "add",
+        "entry": "m66",
+        "old": null
+      },
+      {
+        "fact": "sink | color = silver",
+        "certain": true,
+        "relation": "add",
+        "entry": "m67",
+        "old": null
+      }
+    ],
+    "evicted": ["m58", "m60", "m62", "m63", "m64", "m65"],
+    "evicted_detail": [
+      {
+        "id": "m58",
+        "tier": 3,
+        "text": "cabinet | location = in the living room | since 28:00-30:00 of the video"
+      },
+      {
+        "id": "m60",
+        "tier": 3,
+        "text": "tv | location = in the living room | since 28:00-30:00 of the video"
+      },
+      {
+        "id": "m62",
+        "tier": 3,
+        "text": "sink | location = in the kitchen | since 34:00-36:00 of the video"
+      },
+      {
+        "id": "m63",
+        "tier": 3,
+        "text": "water | location = in the sink | since 34:00-36:00 of the video"
+      },
+      {
+        "id": "m64",
+        "tier": 3,
+        "text": "sink | state = open | since 34:00-36:00 of the video"
+      },
+      {
+        "id": "m65",
+        "tier": 3,
+        "text": "water | state = running | since 34:00-36:00 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"sink\", \"attribute\": \"location\", \"value\": \"in the kitchen\", \"certain\": true}, {\"thing\": \"water\", \"attribute\": \"location\", \"value\": \"in the sink\", \"certain\": true}, {\"thing\": \"sink\", \"attribute\": \"state\", \"value\": \"open\", \"certain\": true}, {\"thing\": \"water\", \"attribute\": \"state\", \"value\": \"running\", \"certain\": true}, {\"thing\": \"sink\", \"attribute\": \"material\", \"value\": \"metal\", \"certain\": true}, {\"thing\": \"sink\", \"attribute\": \"color\", \"value\": \"silver\", \"certain\": true}]}",
+    "secs": 4.19
+  },
+  {
+    "step": 19,
+    "item_id": "E19",
+    "n_lines": 7,
+    "tokens": 473,
+    "n_facts": 5,
+    "relations": {
+      "reinforce": 1,
+      "add": 2,
+      "state_change": 1,
+      "conflict": 1
+    },
+    "updates": [
+      {
+        "fact": "bed | location = in the bedroom",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m59",
+        "old": "m59"
+      },
+      {
+        "fact": "laptop | location = on the bed",
+        "certain": true,
+        "relation": "add",
+        "entry": "m68",
+        "old": null
+      },
+      {
+        "fact": "phone | location = in the hands of the woman",
+        "certain": true,
+        "relation": "add",
+        "entry": "m69",
+        "old": null
+      },
+      {
+        "fact": "phone | location = in the hands of the man",
+        "certain": true,
+        "relation": "conflict",
+        "entry": "m70",
+        "old": "m69"
+      },
+      {
+        "fact": "cup | location = on the bed",
+        "certain": true,
+        "relation": "state_change",
+        "entry": "m71",
+        "old": "m61"
+      }
+    ],
+    "evicted": ["m61", "m66", "m67", "m68", "m71"],
+    "evicted_detail": [
+      {
+        "id": "m61",
+        "tier": 2,
+        "text": "cup | location = on the kitchen counter | since 30:00-32:00 of the video until 36:00-37:14 of the video | seen 2x"
+      },
+      {
+        "id": "m66",
+        "tier": 3,
+        "text": "sink | material = metal | since 34:00-36:00 of the video"
+      },
+      {
+        "id": "m67",
+        "tier": 3,
+        "text": "sink | color = silver | since 34:00-36:00 of the video"
+      },
+      {
+        "id": "m68",
+        "tier": 3,
+        "text": "laptop | location = on the bed | since 36:00-37:14 of the video"
+      },
+      {
+        "id": "m71",
+        "tier": 3,
+        "text": "cup | location = on the bed | since 36:00-37:14 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"bed\", \"attribute\": \"location\", \"value\": \"in the bedroom\", \"certain\": true}, {\"thing\": \"laptop\", \"attribute\": \"location\", \"value\": \"on the bed\", \"certain\": true}, {\"thing\": \"phone\", \"attribute\": \"location\", \"value\": \"in the hands of the woman\", \"certain\": true}, {\"thing\": \"phone\", \"attribute\": \"location\", \"value\": \"in the hands of the man\", \"certain\": true}, {\"thing\": \"cup\", \"attribute\": \"location\", \"value\": \"on the bed\", \"certain\": true}, {\"thing\": \"bed\", \"attribute\": \"location\", \"value\": \"in the bedroom\", \"certain\": true}]}",
+    "secs": 4.55
+  }
+]

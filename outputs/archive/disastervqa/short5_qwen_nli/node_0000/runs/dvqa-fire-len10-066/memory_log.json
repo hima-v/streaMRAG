@@ -1,0 +1,755 @@
+[
+  {
+    "step": 1,
+    "item_id": "E01",
+    "n_lines": 6,
+    "tokens": 353,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 0,
+      "add": 4,
+      "state_change": 0,
+      "conflict": 2
+    },
+    "updates": [
+      {
+        "fact": "building | damage = collapsed",
+        "certain": true,
+        "relation": "add",
+        "entry": "m1",
+        "old": null
+      },
+      {
+        "fact": "emergency vehicle | type = fire truck",
+        "certain": true,
+        "relation": "add",
+        "entry": "m2",
+        "old": null
+      },
+      {
+        "fact": "people | occupation = firefighter",
+        "certain": true,
+        "relation": "add",
+        "entry": "m3",
+        "old": null
+      },
+      {
+        "fact": "emergency vehicle | type = ambulance",
+        "certain": true,
+        "relation": "conflict",
+        "entry": "m4",
+        "old": "m2"
+      },
+      {
+        "fact": "people | occupation = paramedic",
+        "certain": true,
+        "relation": "conflict",
+        "entry": "m5",
+        "old": "m3"
+      },
+      {
+        "fact": "building | damage = burning",
+        "certain": true,
+        "relation": "add",
+        "entry": "m6",
+        "old": null
+      }
+    ],
+    "evicted": [],
+    "evicted_detail": [],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"building\", \"attribute\": \"damage\", \"value\": \"collapsed\", \"certain\": true}, {\"thing\": \"emergency vehicle\", \"attribute\": \"type\", \"value\": \"fire truck\", \"certain\": true}, {\"thing\": \"people\", \"attribute\": \"occupation\", \"value\": \"firefighter\", \"certain\": true}, {\"thing\": \"emergency vehicle\", \"attribute\": \"type\", \"value\": \"ambulance\", \"certain\": true}, {\"thing\": \"people\", \"attribute\": \"occupation\", \"value\": \"paramedic\", \"certain\": true}, {\"thing\": \"building\", \"attribute\": \"damage\", \"value\": \"burning\", \"certain\": true}]}",
+    "secs": 4.37
+  },
+  {
+    "step": 2,
+    "item_id": "E02",
+    "n_lines": 8,
+    "tokens": 488,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 2,
+      "add": 4,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "fire | status = burning",
+        "certain": true,
+        "relation": "add",
+        "entry": "m7",
+        "old": null
+      },
+      {
+        "fact": "emergency vehicle | type = fire truck",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m2",
+        "old": "m2"
+      },
+      {
+        "fact": "power lines | condition = intact",
+        "certain": true,
+        "relation": "add",
+        "entry": "m8",
+        "old": null
+      },
+      {
+        "fact": "trees | condition = undamaged",
+        "certain": true,
+        "relation": "add",
+        "entry": "m9",
+        "old": null
+      },
+      {
+        "fact": "fire | source = building",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m7",
+        "old": "m7"
+      },
+      {
+        "fact": "smoke | type = black",
+        "certain": true,
+        "relation": "add",
+        "entry": "m10",
+        "old": null
+      }
+    ],
+    "evicted": ["m1", "m6"],
+    "evicted_detail": [
+      {
+        "id": "m1",
+        "tier": 0,
+        "text": "building | damage = collapsed | since 2017-02-25 03:14 UTC"
+      },
+      {
+        "id": "m6",
+        "tier": 3,
+        "text": "building | damage = burning | since 2017-02-25 03:14 UTC"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"fire\", \"attribute\": \"status\", \"value\": \"burning\", \"certain\": true}, {\"thing\": \"emergency vehicle\", \"attribute\": \"type\", \"value\": \"fire truck\", \"certain\": true}, {\"thing\": \"power lines\", \"attribute\": \"condition\", \"value\": \"intact\", \"certain\": true}, {\"thing\": \"trees\", \"attribute\": \"condition\", \"value\": \"undamaged\", \"certain\": true}, {\"thing\": \"fire\", \"attribute\": \"source\", \"value\": \"building\", \"certain\": true}, {\"thing\": \"smoke\", \"attribute\": \"type\", \"value\": \"black\", \"certain\": true}]}",
+    "secs": 4.36
+  },
+  {
+    "step": 3,
+    "item_id": "E03",
+    "n_lines": 7,
+    "tokens": 471,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 1,
+      "add": 2,
+      "state_change": 0,
+      "conflict": 3
+    },
+    "updates": [
+      {
+        "fact": "fire | status = burning",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m7",
+        "old": "m7"
+      },
+      {
+        "fact": "vehicle | type = car",
+        "certain": true,
+        "relation": "add",
+        "entry": "m11",
+        "old": null
+      },
+      {
+        "fact": "vehicle | type = truck",
+        "certain": true,
+        "relation": "conflict",
+        "entry": "m12",
+        "old": "m11"
+      },
+      {
+        "fact": "debris | type = brick",
+        "certain": true,
+        "relation": "add",
+        "entry": "m13",
+        "old": null
+      },
+      {
+        "fact": "debris | type = metal",
+        "certain": true,
+        "relation": "conflict",
+        "entry": "m14",
+        "old": "m13"
+      },
+      {
+        "fact": "debris | type = paper",
+        "certain": true,
+        "relation": "conflict",
+        "entry": "m15",
+        "old": "m13"
+      }
+    ],
+    "evicted": ["m8", "m9", "m10", "m7", "m3", "m5"],
+    "evicted_detail": [
+      {
+        "id": "m8",
+        "tier": 3,
+        "text": "power lines | condition = intact | since 2017-05-13 19:00 UTC"
+      },
+      {
+        "id": "m9",
+        "tier": 3,
+        "text": "trees | condition = undamaged | since 2017-05-13 19:00 UTC"
+      },
+      {
+        "id": "m10",
+        "tier": 3,
+        "text": "smoke | type = black | since 2017-05-13 19:00 UTC"
+      },
+      {
+        "id": "m7",
+        "tier": 4,
+        "text": "fire | status = burning | since 2017-05-13 19:00 UTC | seen 2x"
+      },
+      {
+        "id": "m3",
+        "tier": 5,
+        "text": "CONFLICT (with m5): people | occupation = firefighter | since 2017-02-25 03:14 UTC"
+      },
+      {
+        "id": "m5",
+        "tier": 3,
+        "text": "people | occupation = paramedic | since 2017-02-25 03:14 UTC"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"fire\", \"attribute\": \"status\", \"value\": \"burning\", \"certain\": true}, {\"thing\": \"vehicle\", \"attribute\": \"type\", \"value\": \"car\", \"certain\": true}, {\"thing\": \"vehicle\", \"attribute\": \"type\", \"value\": \"truck\", \"certain\": true}, {\"thing\": \"debris\", \"attribute\": \"type\", \"value\": \"brick\", \"certain\": true}, {\"thing\": \"debris\", \"attribute\": \"type\", \"value\": \"metal\", \"certain\": true}, {\"thing\": \"debris\", \"attribute\": \"type\", \"value\": \"paper\", \"certain\": true}]}",
+    "secs": 4.13
+  },
+  {
+    "step": 4,
+    "item_id": "E04",
+    "n_lines": 7,
+    "tokens": 471,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 2,
+      "add": 4,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "fire | location = building",
+        "certain": true,
+        "relation": "add",
+        "entry": "m16",
+        "old": null
+      },
+      {
+        "fact": "fire | status = burning",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m16",
+        "old": "m16"
+      },
+      {
+        "fact": "fire | type = building",
+        "certain": true,
+        "relation": "add",
+        "entry": "m17",
+        "old": null
+      },
+      {
+        "fact": "fire | damage = structural",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m16",
+        "old": "m16"
+      },
+      {
+        "fact": "fire | cause = unknown",
+        "certain": false,
+        "relation": "add",
+        "entry": "m18",
+        "old": null
+      },
+      {
+        "fact": "fire | severity = major",
+        "certain": true,
+        "relation": "add",
+        "entry": "m19",
+        "old": null
+      }
+    ],
+    "evicted": ["m16", "m17", "m18", "m19"],
+    "evicted_detail": [
+      {
+        "id": "m16",
+        "tier": 3,
+        "text": "fire | location = building | since 2017-06-25 00:20 UTC"
+      },
+      {
+        "id": "m17",
+        "tier": 3,
+        "text": "fire | type = building | since 2017-06-25 00:20 UTC"
+      },
+      {
+        "id": "m18",
+        "tier": 3,
+        "text": "fire | cause = unknown | since 2017-06-25 00:20 UTC | uncertain"
+      },
+      {
+        "id": "m19",
+        "tier": 3,
+        "text": "fire | severity = major | since 2017-06-25 00:20 UTC"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"fire\", \"attribute\": \"location\", \"value\": \"building\", \"certain\": true}, {\"thing\": \"fire\", \"attribute\": \"status\", \"value\": \"burning\", \"certain\": true}, {\"thing\": \"fire\", \"attribute\": \"type\", \"value\": \"building\", \"certain\": true}, {\"thing\": \"fire\", \"attribute\": \"damage\", \"value\": \"structural\", \"certain\": true}, {\"thing\": \"fire\", \"attribute\": \"cause\", \"value\": \"unknown\", \"certain\": false}, {\"thing\": \"fire\", \"attribute\": \"severity\", \"value\": \"major\", \"certain\": true}]}",
+    "secs": 4.27
+  },
+  {
+    "step": 5,
+    "item_id": "E05",
+    "n_lines": 7,
+    "tokens": 471,
+    "n_facts": 3,
+    "relations": {
+      "reinforce": 0,
+      "add": 3,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "building | damage = burning",
+        "certain": true,
+        "relation": "add",
+        "entry": "m20",
+        "old": null
+      },
+      {
+        "fact": "fire | location = building",
+        "certain": true,
+        "relation": "add",
+        "entry": "m21",
+        "old": null
+      },
+      {
+        "fact": "smoke | source = building",
+        "certain": true,
+        "relation": "add",
+        "entry": "m22",
+        "old": null
+      }
+    ],
+    "evicted": ["m20", "m21", "m22"],
+    "evicted_detail": [
+      {
+        "id": "m20",
+        "tier": 3,
+        "text": "building | damage = burning | since 2017-06-25 21:15 UTC"
+      },
+      {
+        "id": "m21",
+        "tier": 3,
+        "text": "fire | location = building | since 2017-06-25 21:15 UTC"
+      },
+      {
+        "id": "m22",
+        "tier": 3,
+        "text": "smoke | source = building | since 2017-06-25 21:15 UTC"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"building\", \"attribute\": \"damage\", \"value\": \"burning\", \"certain\": true}, {\"thing\": \"fire\", \"attribute\": \"location\", \"value\": \"building\", \"certain\": true}, {\"thing\": \"smoke\", \"attribute\": \"source\", \"value\": \"building\", \"certain\": true}]}",
+    "secs": 2.15
+  },
+  {
+    "step": 6,
+    "item_id": "E06",
+    "n_lines": 7,
+    "tokens": 498,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 1,
+      "add": 5,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "building | damage = burning",
+        "certain": true,
+        "relation": "add",
+        "entry": "m23",
+        "old": null
+      },
+      {
+        "fact": "vehicle | type = car",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m11",
+        "old": "m11"
+      },
+      {
+        "fact": "fire | location = building",
+        "certain": true,
+        "relation": "add",
+        "entry": "m24",
+        "old": null
+      },
+      {
+        "fact": "smoke | color = black",
+        "certain": true,
+        "relation": "add",
+        "entry": "m25",
+        "old": null
+      },
+      {
+        "fact": "text | content = oaklandfirelive",
+        "certain": true,
+        "relation": "add",
+        "entry": "m26",
+        "old": null
+      },
+      {
+        "fact": "fire | type = building fire",
+        "certain": true,
+        "relation": "add",
+        "entry": "m27",
+        "old": null
+      }
+    ],
+    "evicted": ["m23", "m24", "m25", "m26", "m27"],
+    "evicted_detail": [
+      {
+        "id": "m23",
+        "tier": 3,
+        "text": "building | damage = burning | since 2017-07-21 00:43 UTC"
+      },
+      {
+        "id": "m24",
+        "tier": 3,
+        "text": "fire | location = building | since 2017-07-21 00:43 UTC"
+      },
+      {
+        "id": "m25",
+        "tier": 3,
+        "text": "smoke | color = black | since 2017-07-21 00:43 UTC"
+      },
+      {
+        "id": "m26",
+        "tier": 3,
+        "text": "text | content = oaklandfirelive | since 2017-07-21 00:43 UTC"
+      },
+      {
+        "id": "m27",
+        "tier": 3,
+        "text": "fire | type = building fire | since 2017-07-21 00:43 UTC"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"building\", \"attribute\": \"damage\", \"value\": \"burning\", \"certain\": true}, {\"thing\": \"vehicle\", \"attribute\": \"type\", \"value\": \"car\", \"certain\": true}, {\"thing\": \"fire\", \"attribute\": \"location\", \"value\": \"building\", \"certain\": true}, {\"thing\": \"smoke\", \"attribute\": \"color\", \"value\": \"black\", \"certain\": true}, {\"thing\": \"text\", \"attribute\": \"content\", \"value\": \"@oaklandfirelive\", \"certain\": true}, {\"thing\": \"fire\", \"attribute\": \"type\", \"value\": \"building fire\", \"certain\": true}]}",
+    "secs": 4.4
+  },
+  {
+    "step": 7,
+    "item_id": "E07",
+    "n_lines": 7,
+    "tokens": 498,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 1,
+      "add": 5,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "building | condition = burning",
+        "certain": true,
+        "relation": "add",
+        "entry": "m28",
+        "old": null
+      },
+      {
+        "fact": "fire | status = active",
+        "certain": true,
+        "relation": "add",
+        "entry": "m29",
+        "old": null
+      },
+      {
+        "fact": "smoke | color = black",
+        "certain": true,
+        "relation": "add",
+        "entry": "m30",
+        "old": null
+      },
+      {
+        "fact": "fire | source = building",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m29",
+        "old": "m29"
+      },
+      {
+        "fact": "fire | type = structure",
+        "certain": true,
+        "relation": "add",
+        "entry": "m31",
+        "old": null
+      },
+      {
+        "fact": "fire | damage = structural",
+        "certain": true,
+        "relation": "add",
+        "entry": "m32",
+        "old": null
+      }
+    ],
+    "evicted": ["m28", "m29", "m30", "m31", "m32"],
+    "evicted_detail": [
+      {
+        "id": "m28",
+        "tier": 3,
+        "text": "building | condition = burning | since 2017-08-23 00:46 UTC"
+      },
+      {
+        "id": "m29",
+        "tier": 3,
+        "text": "fire | status = active | since 2017-08-23 00:46 UTC"
+      },
+      {
+        "id": "m30",
+        "tier": 3,
+        "text": "smoke | color = black | since 2017-08-23 00:46 UTC"
+      },
+      {
+        "id": "m31",
+        "tier": 3,
+        "text": "fire | type = structure | since 2017-08-23 00:46 UTC"
+      },
+      {
+        "id": "m32",
+        "tier": 3,
+        "text": "fire | damage = structural | since 2017-08-23 00:46 UTC"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"building\", \"attribute\": \"condition\", \"value\": \"burning\", \"certain\": true}, {\"thing\": \"fire\", \"attribute\": \"status\", \"value\": \"active\", \"certain\": true}, {\"thing\": \"smoke\", \"attribute\": \"color\", \"value\": \"black\", \"certain\": true}, {\"thing\": \"fire\", \"attribute\": \"source\", \"value\": \"building\", \"certain\": true}, {\"thing\": \"fire\", \"attribute\": \"type\", \"value\": \"structure\", \"certain\": true}, {\"thing\": \"fire\", \"attribute\": \"damage\", \"value\": \"structural\", \"certain\": true}]}",
+    "secs": 4.25
+  },
+  {
+    "step": 8,
+    "item_id": "E08",
+    "n_lines": 7,
+    "tokens": 498,
+    "n_facts": 1,
+    "relations": {
+      "reinforce": 0,
+      "add": 1,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "road | condition = flooded",
+        "certain": true,
+        "relation": "add",
+        "entry": "m33",
+        "old": null
+      }
+    ],
+    "evicted": ["m33"],
+    "evicted_detail": [
+      {
+        "id": "m33",
+        "tier": 3,
+        "text": "road | condition = flooded | since 2017-08-28 10:43 UTC"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"road\", \"attribute\": \"condition\", \"value\": \"flooded\", \"certain\": true}]}",
+    "secs": 0.94
+  },
+  {
+    "step": 9,
+    "item_id": "E09",
+    "n_lines": 7,
+    "tokens": 472,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 1,
+      "add": 4,
+      "state_change": 0,
+      "conflict": 1
+    },
+    "updates": [
+      {
+        "fact": "fire | location = industrial area",
+        "certain": true,
+        "relation": "add",
+        "entry": "m34",
+        "old": null
+      },
+      {
+        "fact": "smoke | emission = black",
+        "certain": true,
+        "relation": "add",
+        "entry": "m35",
+        "old": null
+      },
+      {
+        "fact": "fire | burning = building",
+        "certain": true,
+        "relation": "add",
+        "entry": "m36",
+        "old": null
+      },
+      {
+        "fact": "fire | burning = structure",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m36",
+        "old": "m36"
+      },
+      {
+        "fact": "fire | burning = pipes",
+        "certain": true,
+        "relation": "add",
+        "entry": "m37",
+        "old": null
+      },
+      {
+        "fact": "fire | burning = wires",
+        "certain": true,
+        "relation": "conflict",
+        "entry": "m38",
+        "old": "m37"
+      }
+    ],
+    "evicted": ["m36", "m34", "m35", "m4", "m2"],
+    "evicted_detail": [
+      {
+        "id": "m36",
+        "tier": 0,
+        "text": "fire | burning = building | since 2017-09-06 09:22 UTC"
+      },
+      {
+        "id": "m34",
+        "tier": 3,
+        "text": "fire | location = industrial area | since 2017-09-06 09:22 UTC"
+      },
+      {
+        "id": "m35",
+        "tier": 3,
+        "text": "smoke | emission = black | since 2017-09-06 09:22 UTC"
+      },
+      {
+        "id": "m4",
+        "tier": 5,
+        "text": "CONFLICT (with m2): emergency vehicle | type = ambulance | since 2017-02-25 03:14 UTC"
+      },
+      {
+        "id": "m2",
+        "tier": 4,
+        "text": "emergency vehicle | type = fire truck | since 2017-02-25 03:14 UTC | seen 2x"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"fire\", \"attribute\": \"location\", \"value\": \"industrial area\", \"certain\": true}, {\"thing\": \"smoke\", \"attribute\": \"emission\", \"value\": \"black\", \"certain\": true}, {\"thing\": \"fire\", \"attribute\": \"burning\", \"value\": \"building\", \"certain\": true}, {\"thing\": \"fire\", \"attribute\": \"burning\", \"value\": \"structure\", \"certain\": true}, {\"thing\": \"fire\", \"attribute\": \"burning\", \"value\": \"pipes\", \"certain\": true}, {\"thing\": \"fire\", \"attribute\": \"burning\", \"value\": \"wires\", \"certain\": true}]}",
+    "secs": 4.09
+  },
+  {
+    "step": 10,
+    "item_id": "E10",
+    "n_lines": 7,
+    "tokens": 499,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 1,
+      "add": 5,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "fire | status = burning",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m37",
+        "old": "m37"
+      },
+      {
+        "fact": "smoke | type = black",
+        "certain": true,
+        "relation": "add",
+        "entry": "m39",
+        "old": null
+      },
+      {
+        "fact": "building | condition = damaged",
+        "certain": true,
+        "relation": "add",
+        "entry": "m40",
+        "old": null
+      },
+      {
+        "fact": "emergency vehicle | type = fire truck",
+        "certain": true,
+        "relation": "add",
+        "entry": "m41",
+        "old": null
+      },
+      {
+        "fact": "rescue workers | activity = responding",
+        "certain": true,
+        "relation": "add",
+        "entry": "m42",
+        "old": null
+      },
+      {
+        "fact": "area | type = industrial",
+        "certain": true,
+        "relation": "add",
+        "entry": "m43",
+        "old": null
+      }
+    ],
+    "evicted": ["m39", "m40", "m41", "m42", "m43"],
+    "evicted_detail": [
+      {
+        "id": "m39",
+        "tier": 3,
+        "text": "smoke | type = black | since 2017-09-08 03:41 UTC"
+      },
+      {
+        "id": "m40",
+        "tier": 3,
+        "text": "building | condition = damaged | since 2017-09-08 03:41 UTC"
+      },
+      {
+        "id": "m41",
+        "tier": 3,
+        "text": "emergency vehicle | type = fire truck | since 2017-09-08 03:41 UTC"
+      },
+      {
+        "id": "m42",
+        "tier": 3,
+        "text": "rescue workers | activity = responding | since 2017-09-08 03:41 UTC"
+      },
+      {
+        "id": "m43",
+        "tier": 3,
+        "text": "area | type = industrial | since 2017-09-08 03:41 UTC"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"fire\", \"attribute\": \"status\", \"value\": \"burning\", \"certain\": true}, {\"thing\": \"smoke\", \"attribute\": \"type\", \"value\": \"black\", \"certain\": true}, {\"thing\": \"building\", \"attribute\": \"condition\", \"value\": \"damaged\", \"certain\": true}, {\"thing\": \"emergency vehicle\", \"attribute\": \"type\", \"value\": \"fire truck\", \"certain\": true}, {\"thing\": \"rescue workers\", \"attribute\": \"activity\", \"value\": \"responding\", \"certain\": true}, {\"thing\": \"area\", \"attribute\": \"type\", \"value\": \"industrial\", \"certain\": true}]}",
+    "secs": 4.37
+  }
+]

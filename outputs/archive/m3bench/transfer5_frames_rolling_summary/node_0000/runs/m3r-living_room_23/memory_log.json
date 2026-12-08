@@ -1,0 +1,782 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room, watching TV. The room has a large TV, a chandelier, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room, watching TV. The room has a large TV, a chandelier, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 74,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 74,
+    "n_lines": 1,
+    "secs": 2.27
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room, looking at a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room, looking at a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 148,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 148,
+    "n_lines": 2,
+    "secs": 2.28
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 222,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 222,
+    "n_lines": 3,
+    "secs": 2.35
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside."
+        ],
+        "tokens_after": 222,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside."
+        ],
+        "tokens_after": 222,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 222,
+    "n_lines": 3,
+    "secs": 4.72
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside."
+        ],
+        "tokens_after": 222,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside."
+        ],
+        "tokens_after": 222,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 222,
+    "n_lines": 3,
+    "secs": 4.71
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside."
+        ],
+        "tokens_after": 222,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside."
+        ],
+        "tokens_after": 222,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 222,
+    "n_lines": 3,
+    "secs": 4.72
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside."
+        ],
+        "tokens_after": 222,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside."
+        ],
+        "tokens_after": 222,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 222,
+    "n_lines": 3,
+    "secs": 4.73
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside."
+        ],
+        "tokens_after": 222,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside."
+        ],
+        "tokens_after": 222,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 222,
+    "n_lines": 3,
+    "secs": 4.73
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room, looking at a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room, looking at a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room, looking at a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside."
+        ],
+        "tokens_after": 222,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room, looking at a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room, looking at a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room, looking at a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside."
+        ],
+        "tokens_after": 222,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 222,
+    "n_lines": 3,
+    "secs": 4.72
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside."
+        ],
+        "tokens_after": 222,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside."
+        ],
+        "tokens_after": 222,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 222,
+    "n_lines": 3,
+    "secs": 4.73
+  },
+  {
+    "item_id": "E11",
+    "step": 11,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside."
+        ],
+        "tokens_after": 222,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside."
+        ],
+        "tokens_after": 222,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 222,
+    "n_lines": 3,
+    "secs": 4.72
+  },
+  {
+    "item_id": "E12",
+    "step": 12,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside."
+        ],
+        "tokens_after": 222,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside."
+        ],
+        "tokens_after": 222,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 222,
+    "n_lines": 3,
+    "secs": 4.73
+  },
+  {
+    "item_id": "E13",
+    "step": 13,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside."
+        ],
+        "tokens_after": 222,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside."
+        ],
+        "tokens_after": 222,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 222,
+    "n_lines": 3,
+    "secs": 4.73
+  },
+  {
+    "item_id": "E14",
+    "step": 14,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside."
+        ],
+        "tokens_after": 222,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room, working on a laptop. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside."
+        ],
+        "tokens_after": 222,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 222,
+    "n_lines": 3,
+    "secs": 4.72
+  },
+  {
+    "item_id": "E15",
+    "step": 15,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are cleaning the living room. One is holding a broom, and the other is rolling a vacuum cleaner. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are cleaning the living room. One is holding a broom, and the other is rolling a vacuum cleaner. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 303,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 303,
+    "n_lines": 4,
+    "secs": 2.55
+  },
+  {
+    "item_id": "E16",
+    "step": 16,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are arranging a black bag on a coffee table in the living room. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are arranging a black bag on a coffee table in the living room. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 376,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 376,
+    "n_lines": 5,
+    "secs": 2.4
+  },
+  {
+    "item_id": "E17",
+    "step": 17,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room, watching TV. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room, watching TV. The room has a large TV, blue curtains, and a door leading to a patio. There is a red lantern hanging on the wall and a red umbrella outside.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 448,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 448,
+    "n_lines": 6,
+    "secs": 2.35
+  }
+]

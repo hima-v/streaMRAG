@@ -1,0 +1,343 @@
+[
+  {
+    "step": 1,
+    "item_id": "E01",
+    "n_lines": 1,
+    "tokens": 52,
+    "n_facts": 1,
+    "relations": {
+      "reinforce": 0,
+      "add": 1,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "road | condition = flooded",
+        "certain": true,
+        "relation": "add",
+        "entry": "m1",
+        "old": null
+      }
+    ],
+    "evicted": [],
+    "evicted_detail": [],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"road\", \"attribute\": \"condition\", \"value\": \"flooded\", \"certain\": true}]}",
+    "secs": 1.22
+  },
+  {
+    "step": 2,
+    "item_id": "E02",
+    "n_lines": 1,
+    "tokens": 79,
+    "n_facts": 1,
+    "relations": {
+      "reinforce": 1,
+      "add": 0,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "road | condition = flooded",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m1",
+        "old": "m1"
+      }
+    ],
+    "evicted": [],
+    "evicted_detail": [],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"road\", \"attribute\": \"condition\", \"value\": \"flooded\", \"certain\": true}]}",
+    "secs": 1.24
+  },
+  {
+    "step": 3,
+    "item_id": "E03",
+    "n_lines": 1,
+    "tokens": 101,
+    "n_facts": 1,
+    "relations": {
+      "reinforce": 1,
+      "add": 0,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "road | condition = flooded",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m1",
+        "old": "m1"
+      }
+    ],
+    "evicted": [],
+    "evicted_detail": [],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"road\", \"attribute\": \"condition\", \"value\": \"flooded\", \"certain\": true}]}",
+    "secs": 1.08
+  },
+  {
+    "step": 4,
+    "item_id": "E04",
+    "n_lines": 1,
+    "tokens": 123,
+    "n_facts": 1,
+    "relations": {
+      "reinforce": 1,
+      "add": 0,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "road | condition = flooded",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m1",
+        "old": "m1"
+      }
+    ],
+    "evicted": [],
+    "evicted_detail": [],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"road\", \"attribute\": \"condition\", \"value\": \"flooded\", \"certain\": true}]}",
+    "secs": 1.13
+  },
+  {
+    "step": 5,
+    "item_id": "E05",
+    "n_lines": 4,
+    "tokens": 280,
+    "n_facts": 3,
+    "relations": {
+      "reinforce": 0,
+      "add": 3,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "water | condition = flooded",
+        "certain": true,
+        "relation": "add",
+        "entry": "m2",
+        "old": null
+      },
+      {
+        "fact": "people | activity = rescue",
+        "certain": true,
+        "relation": "add",
+        "entry": "m3",
+        "old": null
+      },
+      {
+        "fact": "rescue workers | activity = rescue",
+        "certain": true,
+        "relation": "add",
+        "entry": "m4",
+        "old": null
+      }
+    ],
+    "evicted": [],
+    "evicted_detail": [],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"water\", \"attribute\": \"condition\", \"value\": \"flooded\", \"certain\": true}, {\"thing\": \"people\", \"attribute\": \"activity\", \"value\": \"rescue\", \"certain\": true}, {\"thing\": \"rescue workers\", \"attribute\": \"activity\", \"value\": \"rescue\", \"certain\": true}]}",
+    "secs": 2.5
+  },
+  {
+    "step": 6,
+    "item_id": "E06",
+    "n_lines": 4,
+    "tokens": 302,
+    "n_facts": 1,
+    "relations": {
+      "reinforce": 1,
+      "add": 0,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "road | condition = flooded",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m1",
+        "old": "m1"
+      }
+    ],
+    "evicted": [],
+    "evicted_detail": [],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"road\", \"attribute\": \"condition\", \"value\": \"flooded\", \"certain\": true}]}",
+    "secs": 0.99
+  },
+  {
+    "step": 7,
+    "item_id": "E07",
+    "n_lines": 6,
+    "tokens": 466,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 1,
+      "add": 3,
+      "state_change": 0,
+      "conflict": 2
+    },
+    "updates": [
+      {
+        "fact": "scene | disaster type = flood",
+        "certain": true,
+        "relation": "add",
+        "entry": "m5",
+        "old": null
+      },
+      {
+        "fact": "people | activity = rescue",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m3",
+        "old": "m3"
+      },
+      {
+        "fact": "vehicle | type = boat",
+        "certain": true,
+        "relation": "add",
+        "entry": "m6",
+        "old": null
+      },
+      {
+        "fact": "people | clothing = military uniform",
+        "certain": true,
+        "relation": "add",
+        "entry": "m7",
+        "old": null
+      },
+      {
+        "fact": "people | clothing = life jacket",
+        "certain": true,
+        "relation": "conflict",
+        "entry": "m8",
+        "old": "m7"
+      },
+      {
+        "fact": "people | clothing = headscarf",
+        "certain": true,
+        "relation": "conflict",
+        "entry": "m9",
+        "old": "m8"
+      }
+    ],
+    "evicted": ["m2", "m4", "m5"],
+    "evicted_detail": [
+      {
+        "id": "m2",
+        "tier": 3,
+        "text": "water | condition = flooded | since 2015-12-03 17:45 UTC"
+      },
+      {
+        "id": "m4",
+        "tier": 3,
+        "text": "rescue workers | activity = rescue | since 2015-12-03 17:45 UTC"
+      },
+      {
+        "id": "m5",
+        "tier": 3,
+        "text": "scene | disaster type = flood | since 2015-12-04 04:24 UTC"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"scene\", \"attribute\": \"disaster type\", \"value\": \"flood\", \"certain\": true}, {\"thing\": \"people\", \"attribute\": \"activity\", \"value\": \"rescue\", \"certain\": true}, {\"thing\": \"vehicle\", \"attribute\": \"type\", \"value\": \"boat\", \"certain\": true}, {\"thing\": \"people\", \"attribute\": \"clothing\", \"value\": \"military uniform\", \"certain\": true}, {\"thing\": \"people\", \"attribute\": \"clothing\", \"value\": \"life jacket\", \"certain\": true}, {\"thing\": \"people\", \"attribute\": \"clothing\", \"value\": \"headscarf\", \"certain\": true}]}",
+    "secs": 4.3
+  },
+  {
+    "step": 8,
+    "item_id": "E08",
+    "n_lines": 6,
+    "tokens": 488,
+    "n_facts": 1,
+    "relations": {
+      "reinforce": 1,
+      "add": 0,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "road | condition = flooded",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m1",
+        "old": "m1"
+      }
+    ],
+    "evicted": [],
+    "evicted_detail": [],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"road\", \"attribute\": \"condition\", \"value\": \"flooded\", \"certain\": true}]}",
+    "secs": 1.23
+  },
+  {
+    "step": 9,
+    "item_id": "E09",
+    "n_lines": 6,
+    "tokens": 510,
+    "n_facts": 1,
+    "relations": {
+      "reinforce": 1,
+      "add": 0,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "road | condition = flooded",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m1",
+        "old": "m1"
+      }
+    ],
+    "evicted": [],
+    "evicted_detail": [],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"road\", \"attribute\": \"condition\", \"value\": \"flooded\", \"certain\": true}]}",
+    "secs": 1.01
+  },
+  {
+    "step": 10,
+    "item_id": "E10",
+    "n_lines": 5,
+    "tokens": 480,
+    "n_facts": 1,
+    "relations": {
+      "reinforce": 1,
+      "add": 0,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "road | condition = flooded",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m1",
+        "old": "m1"
+      }
+    ],
+    "evicted": ["m6"],
+    "evicted_detail": [
+      {
+        "id": "m6",
+        "tier": 3,
+        "text": "vehicle | type = boat | since 2015-12-04 04:24 UTC"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"road\", \"attribute\": \"condition\", \"value\": \"flooded\", \"certain\": true}]}",
+    "secs": 0.96
+  }
+]

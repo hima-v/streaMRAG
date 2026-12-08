@@ -1,0 +1,900 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting on a bed, one holding a phone and the other holding a book. The room has a wooden wardrobe, a clock, and a door. There is a table with a box and a cup on it.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting on a bed, one holding a phone and the other holding a book. The room has a wooden wardrobe, a clock, and a door. There is a table with a box and a cup on it.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 72,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 72,
+    "n_lines": 1,
+    "secs": 3.79
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a black jacket is holding a phone and a tablet, standing next to a woman in a white hoodie who is sitting on a bed and holding a phone. They are in a bedroom with a wooden wardrobe, a clock, and a door. There is a table with a box and a cup on it.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a black jacket is holding a phone and a tablet, standing next to a woman in a white hoodie who is sitting on a bed and holding a phone. They are in a bedroom with a wooden wardrobe, a clock, and a door. There is a table with a box and a cup on it.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 163,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 163,
+    "n_lines": 2,
+    "secs": 2.61
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white hoodie is sitting on a bed, holding a phone and a book. Another woman in a black jacket is standing next to her, holding a tablet. They are in a bedroom with a wooden wardrobe, a clock, and a door. There is a table with a box and a cup on it.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white hoodie is sitting on a bed, holding a phone and a book. Another woman in a black jacket is standing next to her, holding a tablet. They are in a bedroom with a wooden wardrobe, a clock, and a door. There is a table with a box and a cup on it.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 255,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 255,
+    "n_lines": 3,
+    "secs": 2.69
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white hoodie is sitting on a bed, holding a phone and a book. Another woman in a black jacket is standing next to her, holding a tablet. They are in a bedroom with a wooden wardrobe, a clock, and a door. There is a table with a box and a cup on it.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white hoodie is sitting on a bed, holding a phone and a book. Another woman in a black jacket is standing next to her, holding a tablet. They are in a bedroom with a wooden wardrobe, a clock, and a door. There is a table with a box and a cup on it.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman in a white hoodie is sitting on a bed, holding a phone and a book. Another woman in a black jacket is standing next to her, holding a tablet. They are in a bedroom with a wooden wardrobe, a clock, and a door. There is a table with a box and a cup on it."
+        ],
+        "tokens_after": 255,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white hoodie is sitting on a bed, holding a phone and a book. Another woman in a black jacket is standing next to her, holding a tablet. They are in a bedroom with a wooden wardrobe, a clock, and a door. There is a table with a box and a cup on it.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white hoodie is sitting on a bed, holding a phone and a book. Another woman in a black jacket is standing next to her, holding a tablet. They are in a bedroom with a wooden wardrobe, a clock, and a door. There is a table with a box and a cup on it.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman in a white hoodie is sitting on a bed, holding a phone and a book. Another woman in a black jacket is standing next to her, holding a tablet. They are in a bedroom with a wooden wardrobe, a clock, and a door. There is a table with a box and a cup on it."
+        ],
+        "tokens_after": 255,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 255,
+    "n_lines": 3,
+    "secs": 5.47
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white hoodie is sitting on a bed, holding a book and a tablet. Another woman in a black jacket is standing next to her, holding a tablet. They are in a bedroom with a wooden wardrobe, a clock, and a door. There is a table with a box and a cup on it.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white hoodie is sitting on a bed, holding a book and a tablet. Another woman in a black jacket is standing next to her, holding a tablet. They are in a bedroom with a wooden wardrobe, a clock, and a door. There is a table with a box and a cup on it.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 347,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 347,
+    "n_lines": 4,
+    "secs": 2.73
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person wearing black gloves is typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a Chinese message.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person wearing black gloves is typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a Chinese message.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 398,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 398,
+    "n_lines": 5,
+    "secs": 1.79
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white hoodie is standing in a bedroom, holding a phone and a tablet. She is next to a person wearing black gloves typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a Chinese message. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white hoodie is standing in a bedroom, holding a phone and a tablet. She is next to a person wearing black gloves typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a Chinese message. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 503,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 503,
+    "n_lines": 6,
+    "secs": 3.12
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white hoodie is standing in a bedroom, holding a phone and a tablet. She is next to a person wearing black gloves typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a Chinese message. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white hoodie is standing in a bedroom, holding a phone and a tablet. She is next to a person wearing black gloves typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a Chinese message. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman in a white hoodie is standing in a bedroom, holding a phone and a tablet. She is next to a person wearing black gloves typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a Chinese message. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it."
+        ],
+        "tokens_after": 503,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white hoodie is standing in a bedroom, holding a phone and a tablet. She is next to a person wearing black gloves typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a Chinese message. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white hoodie is standing in a bedroom, holding a phone and a tablet. She is next to a person wearing black gloves typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a Chinese message. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman in a white hoodie is standing in a bedroom, holding a phone and a tablet. She is next to a person wearing black gloves typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a Chinese message. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it."
+        ],
+        "tokens_after": 503,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 503,
+    "n_lines": 6,
+    "secs": 6.36
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person wearing black gloves is typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a Chinese message.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person wearing black gloves is typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a Chinese message.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A person wearing black gloves is typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a Chinese message."
+        ],
+        "tokens_after": 503,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person wearing black gloves is typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a Chinese message.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person wearing black gloves is typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a Chinese message.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A person wearing black gloves is typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a Chinese message."
+        ],
+        "tokens_after": 503,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 503,
+    "n_lines": 6,
+    "secs": 3.73
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white hoodie is standing in a bedroom, holding a phone and a tablet. She is next to a person wearing black gloves typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a Chinese message. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white hoodie is standing in a bedroom, holding a phone and a tablet. She is next to a person wearing black gloves typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a Chinese message. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman in a white hoodie is standing in a bedroom, holding a phone and a tablet. She is next to a person wearing black gloves typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a Chinese message. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it."
+        ],
+        "tokens_after": 503,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white hoodie is standing in a bedroom, holding a phone and a tablet. She is next to a person wearing black gloves typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a Chinese message. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white hoodie is standing in a bedroom, holding a phone and a tablet. She is next to a person wearing black gloves typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a Chinese message. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman in a white hoodie is standing in a bedroom, holding a phone and a tablet. She is next to a person wearing black gloves typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a Chinese message. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it."
+        ],
+        "tokens_after": 503,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 503,
+    "n_lines": 6,
+    "secs": 6.37
+  },
+  {
+    "item_id": "E11",
+    "step": 11,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white hoodie is standing in a bedroom, holding a phone and a tablet. She is next to a person wearing black gloves typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a Chinese message. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white hoodie is standing in a bedroom, holding a phone and a tablet. She is next to a person wearing black gloves typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a Chinese message. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman in a white hoodie is standing in a bedroom, holding a phone and a tablet. She is next to a person wearing black gloves typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a Chinese message. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it."
+        ],
+        "tokens_after": 503,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white hoodie is standing in a bedroom, holding a phone and a tablet. She is next to a person wearing black gloves typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a Chinese message. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white hoodie is standing in a bedroom, holding a phone and a tablet. She is next to a person wearing black gloves typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a Chinese message. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman in a white hoodie is standing in a bedroom, holding a phone and a tablet. She is next to a person wearing black gloves typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a Chinese message. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it."
+        ],
+        "tokens_after": 503,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 503,
+    "n_lines": 6,
+    "secs": 6.38
+  },
+  {
+    "item_id": "E12",
+    "step": 12,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white hoodie is standing in a bathroom, holding a phone and a tablet. She is next to a person wearing black gloves typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a Chinese message. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white hoodie is standing in a bathroom, holding a phone and a tablet. She is next to a person wearing black gloves typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a Chinese message. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 608,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person wearing a black jacket is standing in a bathroom, holding a phone and a tablet. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person wearing a black jacket is standing in a bathroom, holding a phone and a tablet. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 577,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m1",
+        "text": "Two people are sitting on a bed, one holding a phone and the other holding a book. The room has a wooden wardrobe, a clock, and a door. There is a table with a box and a cup on it.",
+        "sources": ["E01"]
+      }
+    ],
+    "tokens": 505,
+    "n_lines": 6,
+    "secs": 5.6
+  },
+  {
+    "item_id": "E13",
+    "step": 13,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a black jacket is standing in a bedroom, holding a phone and a tablet. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a black jacket is standing in a bedroom, holding a phone and a tablet. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 579,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a black jacket is standing in a bedroom, holding a phone and a tablet. She is next to a person wearing black gloves typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a Chinese message. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a black jacket is standing in a bedroom, holding a phone and a tablet. She is next to a person wearing black gloves typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a Chinese message. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 609,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m2",
+        "text": "A woman in a black jacket is holding a phone and a tablet, standing next to a woman in a white hoodie who is sitting on a bed and holding a phone. They are in a bedroom with a wooden wardrobe, a clock, and a door. There is a table with a box and a cup on it.",
+        "sources": ["E02"]
+      },
+      {
+        "id": "m3",
+        "text": "A woman in a white hoodie is sitting on a bed, holding a phone and a book. Another woman in a black jacket is standing next to her, holding a tablet. They are in a bedroom with a wooden wardrobe, a clock, and a door. There is a table with a box and a cup on it.",
+        "sources": ["E03"]
+      }
+    ],
+    "tokens": 426,
+    "n_lines": 5,
+    "secs": 5.61
+  },
+  {
+    "item_id": "E14",
+    "step": 14,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person wearing black gloves is typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a blank page with '404 Not Found' message.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person wearing black gloves is typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a blank page with '404 Not Found' message.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 486,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 486,
+    "n_lines": 6,
+    "secs": 2.05
+  },
+  {
+    "item_id": "E15",
+    "step": 15,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person wearing a black jacket is standing in a living room, holding a phone and a tablet. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it. The TV is on, showing a blue screen with a message.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person wearing a black jacket is standing in a living room, holding a phone and a tablet. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it. The TV is on, showing a blue screen with a message.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 575,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person wearing a black jacket is standing in a living room, holding a phone and a tablet. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person wearing a black jacket is standing in a living room, holding a phone and a tablet. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 562,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m4",
+        "text": "A woman in a white hoodie is sitting on a bed, holding a book and a tablet. Another woman in a black jacket is standing next to her, holding a tablet. They are in a bedroom with a wooden wardrobe, a clock, and a door. There is a table with a box and a cup on it.",
+        "sources": ["E05"]
+      }
+    ],
+    "tokens": 470,
+    "n_lines": 6,
+    "secs": 5.18
+  },
+  {
+    "item_id": "E16",
+    "step": 16,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person wearing black gloves is standing in a kitchen, holding a glass of water. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person wearing black gloves is standing in a kitchen, holding a glass of water. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 543,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person wearing black gloves is standing in a kitchen, holding a glass. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person wearing black gloves is standing in a kitchen, holding a glass. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 541,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m5",
+        "text": "A person wearing black gloves is typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a Chinese message.",
+        "sources": ["E06"]
+      }
+    ],
+    "tokens": 490,
+    "n_lines": 6,
+    "secs": 4.62
+  },
+  {
+    "item_id": "E17",
+    "step": 17,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A kitchen scene with a coffee machine, a frying pan with a box on it, and a wall with a sign. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A kitchen scene with a coffee machine, a frying pan with a box on it, and a wall with a sign. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 571,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A kitchen scene with a coffee machine, a frying pan with a box of milk, and a wall with a sign in Chinese. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A kitchen scene with a coffee machine, a frying pan with a box of milk, and a wall with a sign in Chinese. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 573,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m6",
+        "text": "A woman in a white hoodie is standing in a bedroom, holding a phone and a tablet. She is next to a person wearing black gloves typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a Chinese message. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it.",
+        "sources": ["E07"]
+      }
+    ],
+    "tokens": 468,
+    "n_lines": 6,
+    "secs": 5.1
+  },
+  {
+    "item_id": "E18",
+    "step": 18,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person wearing black gloves is washing a yellow sponge in a kitchen sink under a running water faucet. There is a steel wool on the countertop and a blue bottle on the wall. The text on the wall is in Chinese.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person wearing black gloves is washing a yellow sponge in a kitchen sink under a running water faucet. There is a steel wool on the countertop and a blue bottle on the wall. The text on the wall is in Chinese.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 541,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person wearing black gloves is washing a yellow sponge in a kitchen sink under a running faucet. There is a steel wool on the countertop and a blue bottle on the sink. The wall has a sign in Chinese.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person wearing black gloves is washing a yellow sponge in a kitchen sink under a running faucet. There is a steel wool on the countertop and a blue bottle on the sink. The wall has a sign in Chinese.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 539,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m7",
+        "text": "A person wearing a black jacket is standing in a bathroom, holding a phone and a tablet. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it.",
+        "sources": ["E12"]
+      }
+    ],
+    "tokens": 465,
+    "n_lines": 6,
+    "secs": 4.63
+  },
+  {
+    "item_id": "E19",
+    "step": 19,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman and a man are sitting on a bed in a bedroom, both holding a phone and a tablet. They are looking at the screens. There is a laptop on the bed, a box, and a cup on the table. The room has red curtains, a wooden wardrobe, a clock, and a door. The wall has a sign in Chinese.\", \"sources\": [\"E19\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman and a man are sitting on a bed in a bedroom, both holding a phone and a tablet. They are looking at the screens. There is a laptop on the bed, a box, and a cup on the table. The room has red curtains, a wooden wardrobe, a clock, and a door. The wall has a sign in Chinese.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 564,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman and a man are sitting on a bed in a bedroom, both holding phones and a tablet. They are looking at the screens. There is a laptop on the bed, a box, a cup, and a table with a box and a cup on it. The room has red curtains, a wooden wardrobe, a clock, and a door. The wall has a sign in Chinese.\", \"sources\": [\"E19\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman and a man are sitting on a bed in a bedroom, both holding phones and a tablet. They are looking at the screens. There is a laptop on the bed, a box, a cup, and a table with a box and a cup on it. The room has red curtains, a wooden wardrobe, a clock, and a door. The wall has a sign in Chinese.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 571,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m8",
+        "text": "A woman in a black jacket is standing in a bedroom, holding a phone and a tablet. She is next to a person wearing black gloves typing on a laptop keyboard, which is placed on a bed. The laptop screen shows a Chinese message. There is a wooden wardrobe, a clock, and a door in the room. There is a table with a box and a cup on it.",
+        "sources": ["E13"]
+      }
+    ],
+    "tokens": 467,
+    "n_lines": 6,
+    "secs": 6.2
+  }
+]

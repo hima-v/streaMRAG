@@ -1,0 +1,412 @@
+[
+  {
+    "step": 1,
+    "tokens": 353,
+    "lines": [
+      {
+        "id": "m1",
+        "text": "building | damage = collapsed | since 2017-02-25 03:14 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m2",
+        "text": "CONFLICT (with m4): emergency vehicle | type = fire truck | since 2017-02-25 03:14 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m3",
+        "text": "CONFLICT (with m5): people | occupation = firefighter | since 2017-02-25 03:14 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m4",
+        "text": "CONFLICT (with m2): emergency vehicle | type = ambulance | since 2017-02-25 03:14 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m5",
+        "text": "CONFLICT (with m3): people | occupation = paramedic | since 2017-02-25 03:14 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m6",
+        "text": "building | damage = burning | since 2017-02-25 03:14 UTC",
+        "sources": ["E01"]
+      }
+    ]
+  },
+  {
+    "step": 2,
+    "tokens": 488,
+    "lines": [
+      {
+        "id": "m2",
+        "text": "CONFLICT (with m4): emergency vehicle | type = fire truck | since 2017-02-25 03:14 UTC | seen 2x",
+        "sources": ["E01", "E02"]
+      },
+      {
+        "id": "m3",
+        "text": "CONFLICT (with m5): people | occupation = firefighter | since 2017-02-25 03:14 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m4",
+        "text": "CONFLICT (with m2): emergency vehicle | type = ambulance | since 2017-02-25 03:14 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m5",
+        "text": "CONFLICT (with m3): people | occupation = paramedic | since 2017-02-25 03:14 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m7",
+        "text": "fire | status = burning | since 2017-05-13 19:00 UTC",
+        "sources": ["E02"]
+      },
+      {
+        "id": "m8",
+        "text": "power lines | condition = intact | since 2017-05-13 19:00 UTC",
+        "sources": ["E02"]
+      },
+      {
+        "id": "m9",
+        "text": "trees | condition = undamaged | since 2017-05-13 19:00 UTC",
+        "sources": ["E02"]
+      },
+      {
+        "id": "m10",
+        "text": "smoke | type = black | since 2017-05-13 19:00 UTC",
+        "sources": ["E02"]
+      }
+    ]
+  },
+  {
+    "step": 3,
+    "tokens": 471,
+    "lines": [
+      {
+        "id": "m2",
+        "text": "CONFLICT (with m4): emergency vehicle | type = fire truck | since 2017-02-25 03:14 UTC | seen 2x",
+        "sources": ["E01", "E02"]
+      },
+      {
+        "id": "m4",
+        "text": "CONFLICT (with m2): emergency vehicle | type = ambulance | since 2017-02-25 03:14 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m11",
+        "text": "CONFLICT (with m12): vehicle | type = car | since 2017-06-01 13:57 UTC",
+        "sources": ["E03"]
+      },
+      {
+        "id": "m12",
+        "text": "CONFLICT (with m11): vehicle | type = truck | since 2017-06-01 13:57 UTC",
+        "sources": ["E03"]
+      },
+      {
+        "id": "m13",
+        "text": "CONFLICT (with m14, m15): debris | type = brick | since 2017-06-01 13:57 UTC",
+        "sources": ["E03"]
+      },
+      {
+        "id": "m14",
+        "text": "CONFLICT (with m13): debris | type = metal | since 2017-06-01 13:57 UTC",
+        "sources": ["E03"]
+      },
+      {
+        "id": "m15",
+        "text": "CONFLICT (with m13): debris | type = paper | since 2017-06-01 13:57 UTC",
+        "sources": ["E03"]
+      }
+    ]
+  },
+  {
+    "step": 4,
+    "tokens": 471,
+    "lines": [
+      {
+        "id": "m2",
+        "text": "CONFLICT (with m4): emergency vehicle | type = fire truck | since 2017-02-25 03:14 UTC | seen 2x",
+        "sources": ["E01", "E02"]
+      },
+      {
+        "id": "m4",
+        "text": "CONFLICT (with m2): emergency vehicle | type = ambulance | since 2017-02-25 03:14 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m11",
+        "text": "CONFLICT (with m12): vehicle | type = car | since 2017-06-01 13:57 UTC",
+        "sources": ["E03"]
+      },
+      {
+        "id": "m12",
+        "text": "CONFLICT (with m11): vehicle | type = truck | since 2017-06-01 13:57 UTC",
+        "sources": ["E03"]
+      },
+      {
+        "id": "m13",
+        "text": "CONFLICT (with m14, m15): debris | type = brick | since 2017-06-01 13:57 UTC",
+        "sources": ["E03"]
+      },
+      {
+        "id": "m14",
+        "text": "CONFLICT (with m13): debris | type = metal | since 2017-06-01 13:57 UTC",
+        "sources": ["E03"]
+      },
+      {
+        "id": "m15",
+        "text": "CONFLICT (with m13): debris | type = paper | since 2017-06-01 13:57 UTC",
+        "sources": ["E03"]
+      }
+    ]
+  },
+  {
+    "step": 5,
+    "tokens": 471,
+    "lines": [
+      {
+        "id": "m2",
+        "text": "CONFLICT (with m4): emergency vehicle | type = fire truck | since 2017-02-25 03:14 UTC | seen 2x",
+        "sources": ["E01", "E02"]
+      },
+      {
+        "id": "m4",
+        "text": "CONFLICT (with m2): emergency vehicle | type = ambulance | since 2017-02-25 03:14 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m11",
+        "text": "CONFLICT (with m12): vehicle | type = car | since 2017-06-01 13:57 UTC",
+        "sources": ["E03"]
+      },
+      {
+        "id": "m12",
+        "text": "CONFLICT (with m11): vehicle | type = truck | since 2017-06-01 13:57 UTC",
+        "sources": ["E03"]
+      },
+      {
+        "id": "m13",
+        "text": "CONFLICT (with m14, m15): debris | type = brick | since 2017-06-01 13:57 UTC",
+        "sources": ["E03"]
+      },
+      {
+        "id": "m14",
+        "text": "CONFLICT (with m13): debris | type = metal | since 2017-06-01 13:57 UTC",
+        "sources": ["E03"]
+      },
+      {
+        "id": "m15",
+        "text": "CONFLICT (with m13): debris | type = paper | since 2017-06-01 13:57 UTC",
+        "sources": ["E03"]
+      }
+    ]
+  },
+  {
+    "step": 6,
+    "tokens": 498,
+    "lines": [
+      {
+        "id": "m2",
+        "text": "CONFLICT (with m4): emergency vehicle | type = fire truck | since 2017-02-25 03:14 UTC | seen 2x",
+        "sources": ["E01", "E02"]
+      },
+      {
+        "id": "m4",
+        "text": "CONFLICT (with m2): emergency vehicle | type = ambulance | since 2017-02-25 03:14 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m11",
+        "text": "CONFLICT (with m12): vehicle | type = car | since 2017-06-01 13:57 UTC | seen 2x",
+        "sources": ["E03", "E06"]
+      },
+      {
+        "id": "m12",
+        "text": "CONFLICT (with m11): vehicle | type = truck | since 2017-06-01 13:57 UTC",
+        "sources": ["E03"]
+      },
+      {
+        "id": "m13",
+        "text": "CONFLICT (with m14, m15): debris | type = brick | since 2017-06-01 13:57 UTC",
+        "sources": ["E03"]
+      },
+      {
+        "id": "m14",
+        "text": "CONFLICT (with m13): debris | type = metal | since 2017-06-01 13:57 UTC",
+        "sources": ["E03"]
+      },
+      {
+        "id": "m15",
+        "text": "CONFLICT (with m13): debris | type = paper | since 2017-06-01 13:57 UTC",
+        "sources": ["E03"]
+      }
+    ]
+  },
+  {
+    "step": 7,
+    "tokens": 498,
+    "lines": [
+      {
+        "id": "m2",
+        "text": "CONFLICT (with m4): emergency vehicle | type = fire truck | since 2017-02-25 03:14 UTC | seen 2x",
+        "sources": ["E01", "E02"]
+      },
+      {
+        "id": "m4",
+        "text": "CONFLICT (with m2): emergency vehicle | type = ambulance | since 2017-02-25 03:14 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m11",
+        "text": "CONFLICT (with m12): vehicle | type = car | since 2017-06-01 13:57 UTC | seen 2x",
+        "sources": ["E03", "E06"]
+      },
+      {
+        "id": "m12",
+        "text": "CONFLICT (with m11): vehicle | type = truck | since 2017-06-01 13:57 UTC",
+        "sources": ["E03"]
+      },
+      {
+        "id": "m13",
+        "text": "CONFLICT (with m14, m15): debris | type = brick | since 2017-06-01 13:57 UTC",
+        "sources": ["E03"]
+      },
+      {
+        "id": "m14",
+        "text": "CONFLICT (with m13): debris | type = metal | since 2017-06-01 13:57 UTC",
+        "sources": ["E03"]
+      },
+      {
+        "id": "m15",
+        "text": "CONFLICT (with m13): debris | type = paper | since 2017-06-01 13:57 UTC",
+        "sources": ["E03"]
+      }
+    ]
+  },
+  {
+    "step": 8,
+    "tokens": 498,
+    "lines": [
+      {
+        "id": "m2",
+        "text": "CONFLICT (with m4): emergency vehicle | type = fire truck | since 2017-02-25 03:14 UTC | seen 2x",
+        "sources": ["E01", "E02"]
+      },
+      {
+        "id": "m4",
+        "text": "CONFLICT (with m2): emergency vehicle | type = ambulance | since 2017-02-25 03:14 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m11",
+        "text": "CONFLICT (with m12): vehicle | type = car | since 2017-06-01 13:57 UTC | seen 2x",
+        "sources": ["E03", "E06"]
+      },
+      {
+        "id": "m12",
+        "text": "CONFLICT (with m11): vehicle | type = truck | since 2017-06-01 13:57 UTC",
+        "sources": ["E03"]
+      },
+      {
+        "id": "m13",
+        "text": "CONFLICT (with m14, m15): debris | type = brick | since 2017-06-01 13:57 UTC",
+        "sources": ["E03"]
+      },
+      {
+        "id": "m14",
+        "text": "CONFLICT (with m13): debris | type = metal | since 2017-06-01 13:57 UTC",
+        "sources": ["E03"]
+      },
+      {
+        "id": "m15",
+        "text": "CONFLICT (with m13): debris | type = paper | since 2017-06-01 13:57 UTC",
+        "sources": ["E03"]
+      }
+    ]
+  },
+  {
+    "step": 9,
+    "tokens": 472,
+    "lines": [
+      {
+        "id": "m11",
+        "text": "CONFLICT (with m12): vehicle | type = car | since 2017-06-01 13:57 UTC | seen 2x",
+        "sources": ["E03", "E06"]
+      },
+      {
+        "id": "m12",
+        "text": "CONFLICT (with m11): vehicle | type = truck | since 2017-06-01 13:57 UTC",
+        "sources": ["E03"]
+      },
+      {
+        "id": "m13",
+        "text": "CONFLICT (with m14, m15): debris | type = brick | since 2017-06-01 13:57 UTC",
+        "sources": ["E03"]
+      },
+      {
+        "id": "m14",
+        "text": "CONFLICT (with m13): debris | type = metal | since 2017-06-01 13:57 UTC",
+        "sources": ["E03"]
+      },
+      {
+        "id": "m15",
+        "text": "CONFLICT (with m13): debris | type = paper | since 2017-06-01 13:57 UTC",
+        "sources": ["E03"]
+      },
+      {
+        "id": "m37",
+        "text": "CONFLICT (with m38): fire | burning = pipes | since 2017-09-06 09:22 UTC",
+        "sources": ["E09"]
+      },
+      {
+        "id": "m38",
+        "text": "CONFLICT (with m37): fire | burning = wires | since 2017-09-06 09:22 UTC",
+        "sources": ["E09"]
+      }
+    ]
+  },
+  {
+    "step": 10,
+    "tokens": 499,
+    "lines": [
+      {
+        "id": "m11",
+        "text": "CONFLICT (with m12): vehicle | type = car | since 2017-06-01 13:57 UTC | seen 2x",
+        "sources": ["E03", "E06"]
+      },
+      {
+        "id": "m12",
+        "text": "CONFLICT (with m11): vehicle | type = truck | since 2017-06-01 13:57 UTC",
+        "sources": ["E03"]
+      },
+      {
+        "id": "m13",
+        "text": "CONFLICT (with m14, m15): debris | type = brick | since 2017-06-01 13:57 UTC",
+        "sources": ["E03"]
+      },
+      {
+        "id": "m14",
+        "text": "CONFLICT (with m13): debris | type = metal | since 2017-06-01 13:57 UTC",
+        "sources": ["E03"]
+      },
+      {
+        "id": "m15",
+        "text": "CONFLICT (with m13): debris | type = paper | since 2017-06-01 13:57 UTC",
+        "sources": ["E03"]
+      },
+      {
+        "id": "m37",
+        "text": "CONFLICT (with m38): fire | burning = pipes | since 2017-09-06 09:22 UTC | seen 2x",
+        "sources": ["E09", "E10"]
+      },
+      {
+        "id": "m38",
+        "text": "CONFLICT (with m37): fire | burning = wires | since 2017-09-06 09:22 UTC",
+        "sources": ["E09"]
+      }
+    ]
+  }
+]

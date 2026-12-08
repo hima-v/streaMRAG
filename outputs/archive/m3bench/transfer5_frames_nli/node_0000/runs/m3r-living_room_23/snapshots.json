@@ -1,0 +1,559 @@
+[
+  {
+    "step": 1,
+    "tokens": 93,
+    "lines": [
+      {
+        "id": "m1",
+        "text": "couch | location = living room | since 00:00-02:00 of the video",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m2",
+        "text": "person | location = couch | since 00:00-02:00 of the video",
+        "sources": ["E01"]
+      }
+    ]
+  },
+  {
+    "step": 2,
+    "tokens": 344,
+    "lines": [
+      {
+        "id": "m1",
+        "text": "couch | location = living room | since 00:00-02:00 of the video | seen 2x",
+        "sources": ["E01", "E02"]
+      },
+      {
+        "id": "m2",
+        "text": "CONFLICT (with m6): person | location = couch | since 00:00-02:00 of the video | seen 2x",
+        "sources": ["E01", "E02"]
+      },
+      {
+        "id": "m3",
+        "text": "table | location = living room | since 02:00-04:00 of the video",
+        "sources": ["E02"]
+      },
+      {
+        "id": "m4",
+        "text": "cushion | location = couch | since 02:00-04:00 of the video",
+        "sources": ["E02"]
+      },
+      {
+        "id": "m5",
+        "text": "pillow | location = couch | since 02:00-04:00 of the video",
+        "sources": ["E02"]
+      },
+      {
+        "id": "m6",
+        "text": "CONFLICT (with m2): person | location = table | since 02:00-04:00 of the video",
+        "sources": ["E02"]
+      }
+    ]
+  },
+  {
+    "step": 3,
+    "tokens": 481,
+    "lines": [
+      {
+        "id": "m1",
+        "text": "couch | location = living room | since 00:00-02:00 of the video | seen 3x",
+        "sources": ["E01", "E02", "E03"]
+      },
+      {
+        "id": "m2",
+        "text": "CONFLICT (with m6): person | location = couch | since 00:00-02:00 of the video | seen 2x",
+        "sources": ["E01", "E02"]
+      },
+      {
+        "id": "m3",
+        "text": "table | location = living room | since 02:00-04:00 of the video | seen 2x",
+        "sources": ["E02", "E03"]
+      },
+      {
+        "id": "m4",
+        "text": "cushion | location = couch | since 02:00-04:00 of the video",
+        "sources": ["E02"]
+      },
+      {
+        "id": "m5",
+        "text": "pillow | location = couch | since 02:00-04:00 of the video",
+        "sources": ["E02"]
+      },
+      {
+        "id": "m6",
+        "text": "CONFLICT (with m2): person | location = table | since 02:00-04:00 of the video",
+        "sources": ["E02"]
+      },
+      {
+        "id": "m7",
+        "text": "cabinet | location = living room | since 04:00-06:00 of the video",
+        "sources": ["E03"]
+      },
+      {
+        "id": "m8",
+        "text": "tv | location = living room | since 04:00-06:00 of the video",
+        "sources": ["E03"]
+      }
+    ]
+  },
+  {
+    "step": 4,
+    "tokens": 483,
+    "lines": [
+      {
+        "id": "m1",
+        "text": "couch | location = living room | since 00:00-02:00 of the video | seen 4x",
+        "sources": ["E01", "E02", "E03", "E04"]
+      },
+      {
+        "id": "m2",
+        "text": "CONFLICT (with m6): person | location = couch | since 00:00-02:00 of the video | seen 3x",
+        "sources": ["E01", "E02", "E04"]
+      },
+      {
+        "id": "m3",
+        "text": "table | location = living room | since 02:00-04:00 of the video | seen 3x",
+        "sources": ["E02", "E03", "E04"]
+      },
+      {
+        "id": "m6",
+        "text": "CONFLICT (with m2, m9): person | location = table | since 02:00-04:00 of the video",
+        "sources": ["E02"]
+      },
+      {
+        "id": "m7",
+        "text": "cabinet | location = living room | since 04:00-06:00 of the video | seen 2x",
+        "sources": ["E03", "E04"]
+      },
+      {
+        "id": "m9",
+        "text": "CONFLICT (with m6): person | location = on the floor | since 06:00-08:00 of the video",
+        "sources": ["E04"]
+      }
+    ]
+  },
+  {
+    "step": 5,
+    "tokens": 450,
+    "lines": [
+      {
+        "id": "m1",
+        "text": "couch | location = living room | since 00:00-02:00 of the video | seen 5x",
+        "sources": ["E01", "E02", "E03", "E04", "E05"]
+      },
+      {
+        "id": "m2",
+        "text": "CONFLICT (with m6): person | location = couch | since 00:00-02:00 of the video | seen 3x",
+        "sources": ["E01", "E02", "E04"]
+      },
+      {
+        "id": "m3",
+        "text": "table | location = living room | since 02:00-04:00 of the video | seen 4x",
+        "sources": ["E02", "E03", "E04", "E05"]
+      },
+      {
+        "id": "m6",
+        "text": "CONFLICT (with m2, m9): person | location = table | since 02:00-04:00 of the video",
+        "sources": ["E02"]
+      },
+      {
+        "id": "m9",
+        "text": "CONFLICT (with m6): person | location = on the floor | since 06:00-08:00 of the video",
+        "sources": ["E04"]
+      }
+    ]
+  },
+  {
+    "step": 6,
+    "tokens": 488,
+    "lines": [
+      {
+        "id": "m1",
+        "text": "couch | location = living room | since 00:00-02:00 of the video | seen 6x",
+        "sources": ["E01", "E02", "E03", "E04", "E05", "E06"]
+      },
+      {
+        "id": "m2",
+        "text": "CONFLICT (with m6): person | location = couch | since 00:00-02:00 of the video | seen 4x",
+        "sources": ["E01", "E02", "E04", "E06"]
+      },
+      {
+        "id": "m3",
+        "text": "table | location = living room | since 02:00-04:00 of the video | seen 4x",
+        "sources": ["E02", "E03", "E04", "E05"]
+      },
+      {
+        "id": "m6",
+        "text": "CONFLICT (with m2, m9): person | location = table | since 02:00-04:00 of the video",
+        "sources": ["E02"]
+      },
+      {
+        "id": "m9",
+        "text": "CONFLICT (with m6): person | location = on the floor | since 06:00-08:00 of the video",
+        "sources": ["E04"]
+      }
+    ]
+  },
+  {
+    "step": 7,
+    "tokens": 459,
+    "lines": [
+      {
+        "id": "m1",
+        "text": "couch | location = living room | since 00:00-02:00 of the video | seen 7x",
+        "sources": ["E01", "E02", "E03", "E04", "E05", "E06", "E07"]
+      },
+      {
+        "id": "m2",
+        "text": "CONFLICT (with m6): person | location = couch | since 00:00-02:00 of the video | seen 4x",
+        "sources": ["E01", "E02", "E04", "E06"]
+      },
+      {
+        "id": "m6",
+        "text": "CONFLICT (with m2, m9, m13): person | location = table | since 02:00-04:00 of the video",
+        "sources": ["E02"]
+      },
+      {
+        "id": "m9",
+        "text": "CONFLICT (with m6): person | location = on the floor | since 06:00-08:00 of the video",
+        "sources": ["E04"]
+      },
+      {
+        "id": "m13",
+        "text": "CONFLICT (with m6): person | location = living room | since 12:00-14:00 of the video",
+        "sources": ["E07"]
+      }
+    ]
+  },
+  {
+    "step": 8,
+    "tokens": 478,
+    "lines": [
+      {
+        "id": "m1",
+        "text": "couch | location = living room | since 00:00-02:00 of the video | seen 8x",
+        "sources": ["E01", "E02", "E03", "E04", "E05", "E06", "E07", "E08"]
+      },
+      {
+        "id": "m2",
+        "text": "CONFLICT (with m6): person | location = couch | since 00:00-02:00 of the video | seen 4x",
+        "sources": ["E01", "E02", "E04", "E06"]
+      },
+      {
+        "id": "m6",
+        "text": "CONFLICT (with m2, m9, m13): person | location = table | since 02:00-04:00 of the video",
+        "sources": ["E02"]
+      },
+      {
+        "id": "m9",
+        "text": "CONFLICT (with m6): person | location = on the floor | since 06:00-08:00 of the video",
+        "sources": ["E04"]
+      },
+      {
+        "id": "m13",
+        "text": "CONFLICT (with m6): person | location = living room | since 12:00-14:00 of the video",
+        "sources": ["E07"]
+      }
+    ]
+  },
+  {
+    "step": 9,
+    "tokens": 497,
+    "lines": [
+      {
+        "id": "m1",
+        "text": "couch | location = living room | since 00:00-02:00 of the video | seen 9x",
+        "sources": ["E01", "E02", "E03", "E04", "E05", "E06", "E07", "E08", "E09"]
+      },
+      {
+        "id": "m2",
+        "text": "CONFLICT (with m6): person | location = couch | since 00:00-02:00 of the video | seen 4x",
+        "sources": ["E01", "E02", "E04", "E06"]
+      },
+      {
+        "id": "m6",
+        "text": "CONFLICT (with m2, m9, m13): person | location = table | since 02:00-04:00 of the video",
+        "sources": ["E02"]
+      },
+      {
+        "id": "m9",
+        "text": "CONFLICT (with m6): person | location = on the floor | since 06:00-08:00 of the video",
+        "sources": ["E04"]
+      },
+      {
+        "id": "m13",
+        "text": "CONFLICT (with m6): person | location = living room | since 12:00-14:00 of the video",
+        "sources": ["E07"]
+      }
+    ]
+  },
+  {
+    "step": 10,
+    "tokens": 317,
+    "lines": [
+      {
+        "id": "m2",
+        "text": "CONFLICT (with m6): person | location = couch | since 00:00-02:00 of the video | seen 4x",
+        "sources": ["E01", "E02", "E04", "E06"]
+      },
+      {
+        "id": "m6",
+        "text": "CONFLICT (with m2, m9, m13): person | location = table | since 02:00-04:00 of the video",
+        "sources": ["E02"]
+      },
+      {
+        "id": "m9",
+        "text": "CONFLICT (with m6): person | location = on the floor | since 06:00-08:00 of the video",
+        "sources": ["E04"]
+      },
+      {
+        "id": "m13",
+        "text": "CONFLICT (with m6): person | location = living room | since 12:00-14:00 of the video | seen 2x",
+        "sources": ["E07", "E10"]
+      }
+    ]
+  },
+  {
+    "step": 11,
+    "tokens": 467,
+    "lines": [
+      {
+        "id": "m2",
+        "text": "CONFLICT (with m6): person | location = couch | since 00:00-02:00 of the video | seen 4x",
+        "sources": ["E01", "E02", "E04", "E06"]
+      },
+      {
+        "id": "m6",
+        "text": "CONFLICT (with m2, m9, m13): person | location = table | since 02:00-04:00 of the video",
+        "sources": ["E02"]
+      },
+      {
+        "id": "m9",
+        "text": "CONFLICT (with m6): person | location = on the floor | since 06:00-08:00 of the video",
+        "sources": ["E04"]
+      },
+      {
+        "id": "m13",
+        "text": "CONFLICT (with m6): person | location = living room | since 12:00-14:00 of the video | seen 2x",
+        "sources": ["E07", "E10"]
+      },
+      {
+        "id": "m34",
+        "text": "cabinet | location = in the living room | since 20:00-22:00 of the video",
+        "sources": ["E11"]
+      },
+      {
+        "id": "m35",
+        "text": "tv | location = in the living room | since 20:00-22:00 of the video",
+        "sources": ["E11"]
+      },
+      {
+        "id": "m36",
+        "text": "sofa | location = in the living room | since 20:00-22:00 of the video",
+        "sources": ["E11"]
+      }
+    ]
+  },
+  {
+    "step": 12,
+    "tokens": 484,
+    "lines": [
+      {
+        "id": "m2",
+        "text": "CONFLICT (with m6): person | location = couch | since 00:00-02:00 of the video | seen 5x",
+        "sources": ["E01", "E02", "E04", "E06", "E12"]
+      },
+      {
+        "id": "m6",
+        "text": "CONFLICT (with m2, m9, m13): person | location = table | since 02:00-04:00 of the video",
+        "sources": ["E02"]
+      },
+      {
+        "id": "m9",
+        "text": "CONFLICT (with m6): person | location = on the floor | since 06:00-08:00 of the video",
+        "sources": ["E04"]
+      },
+      {
+        "id": "m13",
+        "text": "CONFLICT (with m6): person | location = living room | since 12:00-14:00 of the video | seen 2x",
+        "sources": ["E07", "E10"]
+      },
+      {
+        "id": "m34",
+        "text": "cabinet | location = in the living room | since 20:00-22:00 of the video | seen 2x",
+        "sources": ["E11", "E12"]
+      },
+      {
+        "id": "m35",
+        "text": "tv | location = in the living room | since 20:00-22:00 of the video | seen 2x",
+        "sources": ["E11", "E12"]
+      }
+    ]
+  },
+  {
+    "step": 13,
+    "tokens": 448,
+    "lines": [
+      {
+        "id": "m2",
+        "text": "CONFLICT (with m6): person | location = couch | since 00:00-02:00 of the video | seen 6x",
+        "sources": ["E01", "E02", "E04", "E06", "E12", "E13"]
+      },
+      {
+        "id": "m6",
+        "text": "CONFLICT (with m2, m9, m13): person | location = table | since 02:00-04:00 of the video",
+        "sources": ["E02"]
+      },
+      {
+        "id": "m9",
+        "text": "CONFLICT (with m6): person | location = on the floor | since 06:00-08:00 of the video",
+        "sources": ["E04"]
+      },
+      {
+        "id": "m13",
+        "text": "CONFLICT (with m6): person | location = living room | since 12:00-14:00 of the video | seen 2x",
+        "sources": ["E07", "E10"]
+      },
+      {
+        "id": "m34",
+        "text": "cabinet | location = in the living room | since 20:00-22:00 of the video | seen 3x",
+        "sources": ["E11", "E12", "E13"]
+      }
+    ]
+  },
+  {
+    "step": 14,
+    "tokens": 498,
+    "lines": [
+      {
+        "id": "m2",
+        "text": "CONFLICT (with m6): person | location = couch | since 00:00-02:00 of the video | seen 6x",
+        "sources": ["E01", "E02", "E04", "E06", "E12", "E13"]
+      },
+      {
+        "id": "m6",
+        "text": "CONFLICT (with m2, m9, m13): person | location = table | since 02:00-04:00 of the video",
+        "sources": ["E02"]
+      },
+      {
+        "id": "m9",
+        "text": "CONFLICT (with m6): person | location = on the floor | since 06:00-08:00 of the video",
+        "sources": ["E04"]
+      },
+      {
+        "id": "m13",
+        "text": "CONFLICT (with m6): person | location = living room | since 12:00-14:00 of the video | seen 2x",
+        "sources": ["E07", "E10"]
+      },
+      {
+        "id": "m34",
+        "text": "cabinet | location = in the living room | since 20:00-22:00 of the video | seen 3x",
+        "sources": ["E11", "E12", "E13"]
+      },
+      {
+        "id": "m44",
+        "text": "cup | location = on the kitchen counter | since 26:00-28:00 of the video",
+        "sources": ["E14"]
+      }
+    ]
+  },
+  {
+    "step": 15,
+    "tokens": 498,
+    "lines": [
+      {
+        "id": "m2",
+        "text": "CONFLICT (with m6): person | location = couch | since 00:00-02:00 of the video | seen 6x",
+        "sources": ["E01", "E02", "E04", "E06", "E12", "E13"]
+      },
+      {
+        "id": "m6",
+        "text": "CONFLICT (with m2, m9, m13): person | location = table | since 02:00-04:00 of the video",
+        "sources": ["E02"]
+      },
+      {
+        "id": "m9",
+        "text": "CONFLICT (with m6): person | location = on the floor | since 06:00-08:00 of the video",
+        "sources": ["E04"]
+      },
+      {
+        "id": "m13",
+        "text": "CONFLICT (with m6): person | location = living room | since 12:00-14:00 of the video | seen 2x",
+        "sources": ["E07", "E10"]
+      },
+      {
+        "id": "m34",
+        "text": "cabinet | location = in the living room | since 20:00-22:00 of the video | seen 3x",
+        "sources": ["E11", "E12", "E13"]
+      },
+      {
+        "id": "m44",
+        "text": "cup | location = on the kitchen counter | since 26:00-28:00 of the video",
+        "sources": ["E14"]
+      }
+    ]
+  },
+  {
+    "step": 16,
+    "tokens": 486,
+    "lines": [
+      {
+        "id": "m2",
+        "text": "CONFLICT (with m6): person | location = couch | since 00:00-02:00 of the video | seen 6x",
+        "sources": ["E01", "E02", "E04", "E06", "E12", "E13"]
+      },
+      {
+        "id": "m6",
+        "text": "CONFLICT (with m2, m9, m13): person | location = table | since 02:00-04:00 of the video",
+        "sources": ["E02"]
+      },
+      {
+        "id": "m9",
+        "text": "CONFLICT (with m6): person | location = on the floor | since 06:00-08:00 of the video",
+        "sources": ["E04"]
+      },
+      {
+        "id": "m13",
+        "text": "CONFLICT (with m6): person | location = living room | since 12:00-14:00 of the video | seen 3x",
+        "sources": ["E07", "E10", "E16"]
+      },
+      {
+        "id": "m34",
+        "text": "cabinet | location = in the living room | since 20:00-22:00 of the video | seen 4x",
+        "sources": ["E11", "E12", "E13", "E16"]
+      }
+    ]
+  },
+  {
+    "step": 17,
+    "tokens": 486,
+    "lines": [
+      {
+        "id": "m2",
+        "text": "CONFLICT (with m6): person | location = couch | since 00:00-02:00 of the video | seen 6x",
+        "sources": ["E01", "E02", "E04", "E06", "E12", "E13"]
+      },
+      {
+        "id": "m6",
+        "text": "CONFLICT (with m2, m9, m13): person | location = table | since 02:00-04:00 of the video",
+        "sources": ["E02"]
+      },
+      {
+        "id": "m9",
+        "text": "CONFLICT (with m6): person | location = on the floor | since 06:00-08:00 of the video",
+        "sources": ["E04"]
+      },
+      {
+        "id": "m13",
+        "text": "CONFLICT (with m6): person | location = living room | since 12:00-14:00 of the video | seen 3x",
+        "sources": ["E07", "E10", "E16"]
+      },
+      {
+        "id": "m34",
+        "text": "cabinet | location = in the living room | since 20:00-22:00 of the video | seen 4x",
+        "sources": ["E11", "E12", "E13", "E16"]
+      }
+    ]
+  }
+]

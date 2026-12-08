@@ -1,0 +1,1610 @@
+[
+  {
+    "step": 1,
+    "item_id": "E01",
+    "n_lines": 6,
+    "tokens": 287,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 0,
+      "add": 6,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "table | location = in the living room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m1",
+        "old": null
+      },
+      {
+        "fact": "laptop | location = on the table",
+        "certain": true,
+        "relation": "add",
+        "entry": "m2",
+        "old": null
+      },
+      {
+        "fact": "man | location = at the table",
+        "certain": true,
+        "relation": "add",
+        "entry": "m3",
+        "old": null
+      },
+      {
+        "fact": "man | activity = working on the laptop",
+        "certain": true,
+        "relation": "add",
+        "entry": "m4",
+        "old": null
+      },
+      {
+        "fact": "man | clothing = black shirt",
+        "certain": true,
+        "relation": "add",
+        "entry": "m5",
+        "old": null
+      },
+      {
+        "fact": "man | accessory = glasses",
+        "certain": true,
+        "relation": "add",
+        "entry": "m6",
+        "old": null
+      }
+    ],
+    "evicted": [],
+    "evicted_detail": [],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}, {\"thing\": \"laptop\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"location\", \"value\": \"at the table\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"activity\", \"value\": \"working on the laptop\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"clothing\", \"value\": \"black shirt\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"accessory\", \"value\": \"glasses\", \"certain\": true}]}",
+    "secs": 4.49
+  },
+  {
+    "step": 2,
+    "item_id": "E02",
+    "n_lines": 10,
+    "tokens": 480,
+    "n_facts": 4,
+    "relations": {
+      "reinforce": 0,
+      "add": 4,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "fridge | location = in the kitchen",
+        "certain": true,
+        "relation": "add",
+        "entry": "m7",
+        "old": null
+      },
+      {
+        "fact": "cabinet | location = in the kitchen",
+        "certain": true,
+        "relation": "add",
+        "entry": "m8",
+        "old": null
+      },
+      {
+        "fact": "sink | location = in the kitchen",
+        "certain": true,
+        "relation": "add",
+        "entry": "m9",
+        "old": null
+      },
+      {
+        "fact": "counter | location = in the kitchen",
+        "certain": true,
+        "relation": "add",
+        "entry": "m10",
+        "old": null
+      }
+    ],
+    "evicted": [],
+    "evicted_detail": [],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"fridge\", \"attribute\": \"location\", \"value\": \"in the kitchen\", \"certain\": true}, {\"thing\": \"cabinet\", \"attribute\": \"location\", \"value\": \"in the kitchen\", \"certain\": true}, {\"thing\": \"sink\", \"attribute\": \"location\", \"value\": \"in the kitchen\", \"certain\": true}, {\"thing\": \"counter\", \"attribute\": \"location\", \"value\": \"in the kitchen\", \"certain\": true}, {\"thing\": \"cabinet\", \"attribute\": \"location\", \"value\": \"in the kitchen\", \"certain\": true}, {\"thing\": \"fridge\", \"attribute\": \"location\", \"value\": \"in the kitchen\", \"certain\": true}]}",
+    "secs": 4.45
+  },
+  {
+    "step": 3,
+    "item_id": "E03",
+    "n_lines": 9,
+    "tokens": 489,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 2,
+      "add": 4,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "table | location = in the living room",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m1",
+        "old": "m1"
+      },
+      {
+        "fact": "laptop | location = on the table",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m2",
+        "old": "m2"
+      },
+      {
+        "fact": "book | location = on the table",
+        "certain": true,
+        "relation": "add",
+        "entry": "m11",
+        "old": null
+      },
+      {
+        "fact": "man | location = in the living room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m12",
+        "old": null
+      },
+      {
+        "fact": "woman | location = in the living room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m13",
+        "old": null
+      },
+      {
+        "fact": "chair | location = in the living room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m14",
+        "old": null
+      }
+    ],
+    "evicted": ["m3", "m4", "m5", "m6", "m7"],
+    "evicted_detail": [
+      {
+        "id": "m3",
+        "tier": 0,
+        "text": "man | location = at the table | since 00:00-02:00 of the video"
+      },
+      {
+        "id": "m4",
+        "tier": 3,
+        "text": "man | activity = working on the laptop | since 00:00-02:00 of the video"
+      },
+      {
+        "id": "m5",
+        "tier": 3,
+        "text": "man | clothing = black shirt | since 00:00-02:00 of the video"
+      },
+      {
+        "id": "m6",
+        "tier": 3,
+        "text": "man | accessory = glasses | since 00:00-02:00 of the video"
+      },
+      {
+        "id": "m7",
+        "tier": 3,
+        "text": "fridge | location = in the kitchen | since 02:00-04:00 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}, {\"thing\": \"laptop\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"book\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}, {\"thing\": \"woman\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}, {\"thing\": \"chair\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}]}",
+    "secs": 4.54
+  },
+  {
+    "step": 4,
+    "item_id": "E04",
+    "n_lines": 8,
+    "tokens": 477,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 2,
+      "add": 4,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "table | location = in the living room",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m1",
+        "old": "m1"
+      },
+      {
+        "fact": "laptop | location = on the table",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m2",
+        "old": "m2"
+      },
+      {
+        "fact": "man | location = at the table",
+        "certain": true,
+        "relation": "add",
+        "entry": "m15",
+        "old": null
+      },
+      {
+        "fact": "man | activity = working on the laptop",
+        "certain": true,
+        "relation": "add",
+        "entry": "m16",
+        "old": null
+      },
+      {
+        "fact": "man | clothing = white shirt",
+        "certain": true,
+        "relation": "add",
+        "entry": "m17",
+        "old": null
+      },
+      {
+        "fact": "man | accessory = glasses",
+        "certain": true,
+        "relation": "add",
+        "entry": "m18",
+        "old": null
+      }
+    ],
+    "evicted": ["m12", "m8", "m9", "m10", "m11"],
+    "evicted_detail": [
+      {
+        "id": "m12",
+        "tier": 0,
+        "text": "man | location = in the living room | since 04:00-06:00 of the video"
+      },
+      {
+        "id": "m8",
+        "tier": 3,
+        "text": "cabinet | location = in the kitchen | since 02:00-04:00 of the video"
+      },
+      {
+        "id": "m9",
+        "tier": 3,
+        "text": "sink | location = in the kitchen | since 02:00-04:00 of the video"
+      },
+      {
+        "id": "m10",
+        "tier": 3,
+        "text": "counter | location = in the kitchen | since 02:00-04:00 of the video"
+      },
+      {
+        "id": "m11",
+        "tier": 3,
+        "text": "book | location = on the table | since 04:00-06:00 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}, {\"thing\": \"laptop\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"location\", \"value\": \"at the table\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"activity\", \"value\": \"working on the laptop\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"clothing\", \"value\": \"white shirt\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"accessory\", \"value\": \"glasses\", \"certain\": true}]}",
+    "secs": 4.55
+  },
+  {
+    "step": 5,
+    "item_id": "E05",
+    "n_lines": 6,
+    "tokens": 487,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 5,
+      "add": 0,
+      "state_change": 1,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "table | location = in the living room",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m1",
+        "old": "m1"
+      },
+      {
+        "fact": "laptop | location = on the table",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m2",
+        "old": "m2"
+      },
+      {
+        "fact": "man | location = at the table",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m15",
+        "old": "m15"
+      },
+      {
+        "fact": "man | activity = working on the laptop",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m16",
+        "old": "m16"
+      },
+      {
+        "fact": "man | clothing = black shirt",
+        "certain": true,
+        "relation": "state_change",
+        "entry": "m19",
+        "old": "m17"
+      },
+      {
+        "fact": "man | accessory = glasses",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m18",
+        "old": "m18"
+      }
+    ],
+    "evicted": ["m17", "m13", "m14"],
+    "evicted_detail": [
+      {
+        "id": "m17",
+        "tier": 2,
+        "text": "man | clothing = white shirt | since 06:00-08:00 of the video until 08:00-10:00 of the video"
+      },
+      {
+        "id": "m13",
+        "tier": 3,
+        "text": "woman | location = in the living room | since 04:00-06:00 of the video"
+      },
+      {
+        "id": "m14",
+        "tier": 3,
+        "text": "chair | location = in the living room | since 04:00-06:00 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}, {\"thing\": \"laptop\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"location\", \"value\": \"at the table\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"activity\", \"value\": \"working on the laptop\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"clothing\", \"value\": \"black shirt\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"accessory\", \"value\": \"glasses\", \"certain\": true}]}",
+    "secs": 4.54
+  },
+  {
+    "step": 6,
+    "item_id": "E06",
+    "n_lines": 5,
+    "tokens": 496,
+    "n_facts": 4,
+    "relations": {
+      "reinforce": 3,
+      "add": 1,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "man | location = at the table",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m15",
+        "old": "m15"
+      },
+      {
+        "fact": "laptop | location = on the table",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m2",
+        "old": "m2"
+      },
+      {
+        "fact": "table | location = in the room",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m1",
+        "old": "m1"
+      },
+      {
+        "fact": "tablecloth | location = on the table",
+        "certain": true,
+        "relation": "add",
+        "entry": "m20",
+        "old": null
+      }
+    ],
+    "evicted": ["m19", "m20"],
+    "evicted_detail": [
+      {
+        "id": "m19",
+        "tier": 3,
+        "text": "man | clothing = black shirt | since 08:00-10:00 of the video"
+      },
+      {
+        "id": "m20",
+        "tier": 3,
+        "text": "tablecloth | location = on the table | since 10:00-12:00 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"man\", \"attribute\": \"location\", \"value\": \"at the table\", \"certain\": true}, {\"thing\": \"laptop\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the room\", \"certain\": true}, {\"thing\": \"tablecloth\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"location\", \"value\": \"at the table\", \"certain\": true}, {\"thing\": \"laptop\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}]}",
+    "secs": 4.49
+  },
+  {
+    "step": 7,
+    "item_id": "E07",
+    "n_lines": 4,
+    "tokens": 479,
+    "n_facts": 3,
+    "relations": {
+      "reinforce": 3,
+      "add": 0,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "man | location = at the table",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m15",
+        "old": "m15"
+      },
+      {
+        "fact": "laptop | location = on the table",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m2",
+        "old": "m2"
+      },
+      {
+        "fact": "table | location = in the room",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m1",
+        "old": "m1"
+      }
+    ],
+    "evicted": ["m16"],
+    "evicted_detail": [
+      {
+        "id": "m16",
+        "tier": 4,
+        "text": "man | activity = working on the laptop | since 06:00-08:00 of the video | seen 2x"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"man\", \"attribute\": \"location\", \"value\": \"at the table\", \"certain\": true}, {\"thing\": \"laptop\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the room\", \"certain\": true}, {\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the room\", \"certain\": true}, {\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the room\", \"certain\": true}, {\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the room\", \"certain\": true}]}",
+    "secs": 4.43
+  },
+  {
+    "step": 8,
+    "item_id": "E08",
+    "n_lines": 3,
+    "tokens": 465,
+    "n_facts": 4,
+    "relations": {
+      "reinforce": 3,
+      "add": 1,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "man | location = at the table",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m15",
+        "old": "m15"
+      },
+      {
+        "fact": "laptop | location = on the table",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m2",
+        "old": "m2"
+      },
+      {
+        "fact": "table | location = in the room",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m1",
+        "old": "m1"
+      },
+      {
+        "fact": "tablecloth | location = on the table",
+        "certain": true,
+        "relation": "add",
+        "entry": "m21",
+        "old": null
+      }
+    ],
+    "evicted": ["m21", "m18"],
+    "evicted_detail": [
+      {
+        "id": "m21",
+        "tier": 3,
+        "text": "tablecloth | location = on the table | since 14:00-16:00 of the video"
+      },
+      {
+        "id": "m18",
+        "tier": 4,
+        "text": "man | accessory = glasses | since 06:00-08:00 of the video | seen 2x"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"man\", \"attribute\": \"location\", \"value\": \"at the table\", \"certain\": true}, {\"thing\": \"laptop\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the room\", \"certain\": true}, {\"thing\": \"tablecloth\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"location\", \"value\": \"at the table\", \"certain\": true}, {\"thing\": \"laptop\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}]}",
+    "secs": 4.48
+  },
+  {
+    "step": 9,
+    "item_id": "E09",
+    "n_lines": 2,
+    "tokens": 373,
+    "n_facts": 4,
+    "relations": {
+      "reinforce": 3,
+      "add": 1,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "man | location = standing at the table",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m15",
+        "old": "m15"
+      },
+      {
+        "fact": "laptop | location = on the table",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m2",
+        "old": "m2"
+      },
+      {
+        "fact": "table | location = in the room",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m1",
+        "old": "m1"
+      },
+      {
+        "fact": "tablecloth | location = on the table",
+        "certain": true,
+        "relation": "add",
+        "entry": "m22",
+        "old": null
+      }
+    ],
+    "evicted": ["m22", "m15"],
+    "evicted_detail": [
+      {
+        "id": "m22",
+        "tier": 3,
+        "text": "tablecloth | location = on the table | since 16:00-18:00 of the video"
+      },
+      {
+        "id": "m15",
+        "tier": 4,
+        "text": "man | location = at the table | since 06:00-08:00 of the video | seen 6x"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"man\", \"attribute\": \"location\", \"value\": \"standing at the table\", \"certain\": true}, {\"thing\": \"laptop\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the room\", \"certain\": true}, {\"thing\": \"tablecloth\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"location\", \"value\": \"standing at the table\", \"certain\": true}, {\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the room\", \"certain\": true}]}",
+    "secs": 4.51
+  },
+  {
+    "step": 10,
+    "item_id": "E10",
+    "n_lines": 4,
+    "tokens": 506,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 2,
+      "add": 4,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "table | location = in the living room",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m1",
+        "old": "m1"
+      },
+      {
+        "fact": "laptop | location = on the table",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m2",
+        "old": "m2"
+      },
+      {
+        "fact": "book | location = on the table",
+        "certain": true,
+        "relation": "add",
+        "entry": "m23",
+        "old": null
+      },
+      {
+        "fact": "man | location = in the living room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m24",
+        "old": null
+      },
+      {
+        "fact": "man | activity = reading",
+        "certain": true,
+        "relation": "add",
+        "entry": "m25",
+        "old": null
+      },
+      {
+        "fact": "man | clothing = black shirt",
+        "certain": true,
+        "relation": "add",
+        "entry": "m26",
+        "old": null
+      }
+    ],
+    "evicted": ["m23", "m24"],
+    "evicted_detail": [
+      {
+        "id": "m23",
+        "tier": 3,
+        "text": "book | location = on the table | since 18:00-20:00 of the video"
+      },
+      {
+        "id": "m24",
+        "tier": 3,
+        "text": "man | location = in the living room | since 18:00-20:00 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}, {\"thing\": \"laptop\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"book\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"activity\", \"value\": \"reading\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"clothing\", \"value\": \"black shirt\", \"certain\": true}]}",
+    "secs": 4.46
+  },
+  {
+    "step": 11,
+    "item_id": "E11",
+    "n_lines": 3,
+    "tokens": 364,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 3,
+      "add": 2,
+      "state_change": 0,
+      "conflict": 1
+    },
+    "updates": [
+      {
+        "fact": "table | location = in the room",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m1",
+        "old": "m1"
+      },
+      {
+        "fact": "laptop | location = on the table",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m2",
+        "old": "m2"
+      },
+      {
+        "fact": "man | location = in the room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m27",
+        "old": null
+      },
+      {
+        "fact": "book | location = on the table",
+        "certain": true,
+        "relation": "add",
+        "entry": "m28",
+        "old": null
+      },
+      {
+        "fact": "man | activity = reading",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m25",
+        "old": "m25"
+      },
+      {
+        "fact": "man | activity = using laptop",
+        "certain": true,
+        "relation": "conflict",
+        "entry": "m29",
+        "old": "m25"
+      }
+    ],
+    "evicted": ["m26", "m27", "m28", "m1"],
+    "evicted_detail": [
+      {
+        "id": "m26",
+        "tier": 3,
+        "text": "man | clothing = black shirt | since 18:00-20:00 of the video"
+      },
+      {
+        "id": "m27",
+        "tier": 3,
+        "text": "man | location = in the room | since 20:00-22:00 of the video"
+      },
+      {
+        "id": "m28",
+        "tier": 3,
+        "text": "book | location = on the table | since 20:00-22:00 of the video"
+      },
+      {
+        "id": "m1",
+        "tier": 4,
+        "text": "table | location = in the living room | since 00:00-02:00 of the video | seen 10x"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the room\", \"certain\": true}, {\"thing\": \"laptop\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"location\", \"value\": \"in the room\", \"certain\": true}, {\"thing\": \"book\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"activity\", \"value\": \"reading\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"activity\", \"value\": \"using laptop\", \"certain\": true}]}",
+    "secs": 4.4
+  },
+  {
+    "step": 12,
+    "item_id": "E12",
+    "n_lines": 5,
+    "tokens": 508,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 2,
+      "add": 4,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "table | location = in the living room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m30",
+        "old": null
+      },
+      {
+        "fact": "man | location = at the table",
+        "certain": true,
+        "relation": "add",
+        "entry": "m31",
+        "old": null
+      },
+      {
+        "fact": "laptop | location = on the table",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m2",
+        "old": "m2"
+      },
+      {
+        "fact": "man | activity = using the laptop",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m29",
+        "old": "m29"
+      },
+      {
+        "fact": "tablecloth | location = on the table",
+        "certain": true,
+        "relation": "add",
+        "entry": "m32",
+        "old": null
+      },
+      {
+        "fact": "picture frame | location = on the wall",
+        "certain": true,
+        "relation": "add",
+        "entry": "m33",
+        "old": null
+      }
+    ],
+    "evicted": ["m30", "m31"],
+    "evicted_detail": [
+      {
+        "id": "m30",
+        "tier": 3,
+        "text": "table | location = in the living room | since 22:00-24:00 of the video"
+      },
+      {
+        "id": "m31",
+        "tier": 3,
+        "text": "man | location = at the table | since 22:00-24:00 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"location\", \"value\": \"at the table\", \"certain\": true}, {\"thing\": \"laptop\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"activity\", \"value\": \"using the laptop\", \"certain\": true}, {\"thing\": \"tablecloth\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"picture frame\", \"attribute\": \"location\", \"value\": \"on the wall\", \"certain\": true}]}",
+    "secs": 4.51
+  },
+  {
+    "step": 13,
+    "item_id": "E13",
+    "n_lines": 4,
+    "tokens": 283,
+    "n_facts": 5,
+    "relations": {
+      "reinforce": 2,
+      "add": 2,
+      "state_change": 0,
+      "conflict": 1
+    },
+    "updates": [
+      {
+        "fact": "man | location = standing at the table",
+        "certain": true,
+        "relation": "add",
+        "entry": "m34",
+        "old": null
+      },
+      {
+        "fact": "laptop | location = on the table",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m2",
+        "old": "m2"
+      },
+      {
+        "fact": "table | location = in the room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m35",
+        "old": null
+      },
+      {
+        "fact": "tablecloth | location = on the table",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m32",
+        "old": "m32"
+      },
+      {
+        "fact": "man | location = sitting at the table",
+        "certain": true,
+        "relation": "conflict",
+        "entry": "m36",
+        "old": "m34"
+      }
+    ],
+    "evicted": ["m33", "m35", "m32", "m2"],
+    "evicted_detail": [
+      {
+        "id": "m33",
+        "tier": 3,
+        "text": "picture frame | location = on the wall | since 22:00-24:00 of the video"
+      },
+      {
+        "id": "m35",
+        "tier": 3,
+        "text": "table | location = in the room | since 24:00-26:00 of the video"
+      },
+      {
+        "id": "m32",
+        "tier": 4,
+        "text": "tablecloth | location = on the table | since 22:00-24:00 of the video | seen 2x"
+      },
+      {
+        "id": "m2",
+        "tier": 4,
+        "text": "laptop | location = on the table | since 00:00-02:00 of the video | seen 12x"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"man\", \"attribute\": \"location\", \"value\": \"standing at the table\", \"certain\": true}, {\"thing\": \"laptop\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the room\", \"certain\": true}, {\"thing\": \"tablecloth\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"location\", \"value\": \"sitting at the table\", \"certain\": true}, {\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the room\", \"certain\": true}]}",
+    "secs": 4.56
+  },
+  {
+    "step": 14,
+    "item_id": "E14",
+    "n_lines": 7,
+    "tokens": 466,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 1,
+      "add": 4,
+      "state_change": 0,
+      "conflict": 1
+    },
+    "updates": [
+      {
+        "fact": "table | location = in the living room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m37",
+        "old": null
+      },
+      {
+        "fact": "laptop | location = on the table",
+        "certain": true,
+        "relation": "add",
+        "entry": "m38",
+        "old": null
+      },
+      {
+        "fact": "man | location = in the living room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m39",
+        "old": null
+      },
+      {
+        "fact": "man | activity = using laptop",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m29",
+        "old": "m29"
+      },
+      {
+        "fact": "table | color = green",
+        "certain": true,
+        "relation": "add",
+        "entry": "m40",
+        "old": null
+      },
+      {
+        "fact": "table | color = orange",
+        "certain": true,
+        "relation": "conflict",
+        "entry": "m41",
+        "old": "m40"
+      }
+    ],
+    "evicted": ["m37", "m38"],
+    "evicted_detail": [
+      {
+        "id": "m37",
+        "tier": 3,
+        "text": "table | location = in the living room | since 26:00-28:00 of the video"
+      },
+      {
+        "id": "m38",
+        "tier": 3,
+        "text": "laptop | location = on the table | since 26:00-28:00 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}, {\"thing\": \"laptop\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"activity\", \"value\": \"using laptop\", \"certain\": true}, {\"thing\": \"table\", \"attribute\": \"color\", \"value\": \"green\", \"certain\": true}, {\"thing\": \"table\", \"attribute\": \"color\", \"value\": \"orange\", \"certain\": true}]}",
+    "secs": 4.38
+  },
+  {
+    "step": 15,
+    "item_id": "E15",
+    "n_lines": 7,
+    "tokens": 509,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 2,
+      "add": 4,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "table | location = in the living room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m42",
+        "old": null
+      },
+      {
+        "fact": "laptop | location = on the table",
+        "certain": true,
+        "relation": "add",
+        "entry": "m43",
+        "old": null
+      },
+      {
+        "fact": "man | location = in the living room",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m39",
+        "old": "m39"
+      },
+      {
+        "fact": "man | activity = using laptop",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m29",
+        "old": "m29"
+      },
+      {
+        "fact": "man | clothing = white shirt",
+        "certain": true,
+        "relation": "add",
+        "entry": "m44",
+        "old": null
+      },
+      {
+        "fact": "man | accessory = glasses",
+        "certain": true,
+        "relation": "add",
+        "entry": "m45",
+        "old": null
+      }
+    ],
+    "evicted": ["m42", "m43", "m44", "m45"],
+    "evicted_detail": [
+      {
+        "id": "m42",
+        "tier": 3,
+        "text": "table | location = in the living room | since 28:00-30:00 of the video"
+      },
+      {
+        "id": "m43",
+        "tier": 3,
+        "text": "laptop | location = on the table | since 28:00-30:00 of the video"
+      },
+      {
+        "id": "m44",
+        "tier": 3,
+        "text": "man | clothing = white shirt | since 28:00-30:00 of the video"
+      },
+      {
+        "id": "m45",
+        "tier": 3,
+        "text": "man | accessory = glasses | since 28:00-30:00 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}, {\"thing\": \"laptop\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"activity\", \"value\": \"using laptop\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"clothing\", \"value\": \"white shirt\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"accessory\", \"value\": \"glasses\", \"certain\": true}]}",
+    "secs": 4.52
+  },
+  {
+    "step": 16,
+    "item_id": "E16",
+    "n_lines": 7,
+    "tokens": 509,
+    "n_facts": 5,
+    "relations": {
+      "reinforce": 0,
+      "add": 5,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "shelf | location = in the room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m46",
+        "old": null
+      },
+      {
+        "fact": "book | location = on the shelf",
+        "certain": true,
+        "relation": "add",
+        "entry": "m47",
+        "old": null
+      },
+      {
+        "fact": "pen | location = on the shelf",
+        "certain": true,
+        "relation": "add",
+        "entry": "m48",
+        "old": null
+      },
+      {
+        "fact": "paper | location = on the shelf",
+        "certain": true,
+        "relation": "add",
+        "entry": "m49",
+        "old": null
+      },
+      {
+        "fact": "glove | location = on the shelf",
+        "certain": true,
+        "relation": "add",
+        "entry": "m50",
+        "old": null
+      }
+    ],
+    "evicted": ["m46", "m47", "m48", "m49", "m50"],
+    "evicted_detail": [
+      {
+        "id": "m46",
+        "tier": 3,
+        "text": "shelf | location = in the room | since 30:00-32:00 of the video"
+      },
+      {
+        "id": "m47",
+        "tier": 3,
+        "text": "book | location = on the shelf | since 30:00-32:00 of the video"
+      },
+      {
+        "id": "m48",
+        "tier": 3,
+        "text": "pen | location = on the shelf | since 30:00-32:00 of the video"
+      },
+      {
+        "id": "m49",
+        "tier": 3,
+        "text": "paper | location = on the shelf | since 30:00-32:00 of the video"
+      },
+      {
+        "id": "m50",
+        "tier": 3,
+        "text": "glove | location = on the shelf | since 30:00-32:00 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"shelf\", \"attribute\": \"location\", \"value\": \"in the room\", \"certain\": true}, {\"thing\": \"book\", \"attribute\": \"location\", \"value\": \"on the shelf\", \"certain\": true}, {\"thing\": \"pen\", \"attribute\": \"location\", \"value\": \"on the shelf\", \"certain\": true}, {\"thing\": \"paper\", \"attribute\": \"location\", \"value\": \"on the shelf\", \"certain\": true}, {\"thing\": \"glove\", \"attribute\": \"location\", \"value\": \"on the shelf\", \"certain\": true}, {\"thing\": \"glove\", \"attribute\": \"location\", \"value\": \"on the shelf\", \"certain\": true}]}",
+    "secs": 4.39
+  },
+  {
+    "step": 17,
+    "item_id": "E17",
+    "n_lines": 7,
+    "tokens": 508,
+    "n_facts": 3,
+    "relations": {
+      "reinforce": 1,
+      "add": 2,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "man | location = at the table",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m36",
+        "old": "m36"
+      },
+      {
+        "fact": "laptop | location = on the table",
+        "certain": true,
+        "relation": "add",
+        "entry": "m51",
+        "old": null
+      },
+      {
+        "fact": "table | location = in the room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m52",
+        "old": null
+      }
+    ],
+    "evicted": ["m39", "m51"],
+    "evicted_detail": [
+      {
+        "id": "m39",
+        "tier": 1,
+        "text": "man | location = in the living room | since 26:00-28:00 of the video | seen 2x"
+      },
+      {
+        "id": "m51",
+        "tier": 3,
+        "text": "laptop | location = on the table | since 32:00-34:00 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"man\", \"attribute\": \"location\", \"value\": \"at the table\", \"certain\": true}, {\"thing\": \"laptop\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the room\", \"certain\": true}, {\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the room\", \"certain\": true}, {\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the room\", \"certain\": true}, {\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the room\", \"certain\": true}]}",
+    "secs": 4.41
+  },
+  {
+    "step": 18,
+    "item_id": "E18",
+    "n_lines": 6,
+    "tokens": 459,
+    "n_facts": 4,
+    "relations": {
+      "reinforce": 1,
+      "add": 3,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "table | location = in the living room",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m52",
+        "old": "m52"
+      },
+      {
+        "fact": "laptop | location = on the table",
+        "certain": true,
+        "relation": "add",
+        "entry": "m53",
+        "old": null
+      },
+      {
+        "fact": "man | location = in the living room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m54",
+        "old": null
+      },
+      {
+        "fact": "book | location = on the table",
+        "certain": true,
+        "relation": "add",
+        "entry": "m55",
+        "old": null
+      }
+    ],
+    "evicted": ["m53", "m54", "m55", "m52"],
+    "evicted_detail": [
+      {
+        "id": "m53",
+        "tier": 3,
+        "text": "laptop | location = on the table | since 34:00-36:00 of the video"
+      },
+      {
+        "id": "m54",
+        "tier": 3,
+        "text": "man | location = in the living room | since 34:00-36:00 of the video"
+      },
+      {
+        "id": "m55",
+        "tier": 3,
+        "text": "book | location = on the table | since 34:00-36:00 of the video"
+      },
+      {
+        "id": "m52",
+        "tier": 4,
+        "text": "table | location = in the room | since 32:00-34:00 of the video | seen 2x"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}, {\"thing\": \"laptop\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}, {\"thing\": \"book\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}]}",
+    "secs": 4.52
+  },
+  {
+    "step": 19,
+    "item_id": "E19",
+    "n_lines": 6,
+    "tokens": 478,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 1,
+      "add": 5,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "table | location = in the living room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m56",
+        "old": null
+      },
+      {
+        "fact": "laptop | location = on the table",
+        "certain": true,
+        "relation": "add",
+        "entry": "m57",
+        "old": null
+      },
+      {
+        "fact": "man | location = in the living room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m58",
+        "old": null
+      },
+      {
+        "fact": "man | activity = using laptop",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m29",
+        "old": "m29"
+      },
+      {
+        "fact": "man | clothing = white shirt",
+        "certain": true,
+        "relation": "add",
+        "entry": "m59",
+        "old": null
+      },
+      {
+        "fact": "man | accessory = glasses",
+        "certain": true,
+        "relation": "add",
+        "entry": "m60",
+        "old": null
+      }
+    ],
+    "evicted": ["m56", "m57", "m58", "m59", "m60"],
+    "evicted_detail": [
+      {
+        "id": "m56",
+        "tier": 3,
+        "text": "table | location = in the living room | since 36:00-38:00 of the video"
+      },
+      {
+        "id": "m57",
+        "tier": 3,
+        "text": "laptop | location = on the table | since 36:00-38:00 of the video"
+      },
+      {
+        "id": "m58",
+        "tier": 3,
+        "text": "man | location = in the living room | since 36:00-38:00 of the video"
+      },
+      {
+        "id": "m59",
+        "tier": 3,
+        "text": "man | clothing = white shirt | since 36:00-38:00 of the video"
+      },
+      {
+        "id": "m60",
+        "tier": 3,
+        "text": "man | accessory = glasses | since 36:00-38:00 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}, {\"thing\": \"laptop\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"activity\", \"value\": \"using laptop\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"clothing\", \"value\": \"white shirt\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"accessory\", \"value\": \"glasses\", \"certain\": true}]}",
+    "secs": 4.51
+  },
+  {
+    "step": 20,
+    "item_id": "E20",
+    "n_lines": 6,
+    "tokens": 502,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 1,
+      "add": 5,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "table | location = in the living room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m61",
+        "old": null
+      },
+      {
+        "fact": "laptop | location = on the table",
+        "certain": true,
+        "relation": "add",
+        "entry": "m62",
+        "old": null
+      },
+      {
+        "fact": "man | location = in the living room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m63",
+        "old": null
+      },
+      {
+        "fact": "woman | location = in the living room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m64",
+        "old": null
+      },
+      {
+        "fact": "book | location = on the table",
+        "certain": true,
+        "relation": "add",
+        "entry": "m65",
+        "old": null
+      },
+      {
+        "fact": "table | color = green",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m40",
+        "old": "m40"
+      }
+    ],
+    "evicted": ["m61", "m62", "m63", "m64", "m65"],
+    "evicted_detail": [
+      {
+        "id": "m61",
+        "tier": 3,
+        "text": "table | location = in the living room | since 38:00-40:00 of the video"
+      },
+      {
+        "id": "m62",
+        "tier": 3,
+        "text": "laptop | location = on the table | since 38:00-40:00 of the video"
+      },
+      {
+        "id": "m63",
+        "tier": 3,
+        "text": "man | location = in the living room | since 38:00-40:00 of the video"
+      },
+      {
+        "id": "m64",
+        "tier": 3,
+        "text": "woman | location = in the living room | since 38:00-40:00 of the video"
+      },
+      {
+        "id": "m65",
+        "tier": 3,
+        "text": "book | location = on the table | since 38:00-40:00 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}, {\"thing\": \"laptop\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}, {\"thing\": \"woman\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}, {\"thing\": \"book\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"table\", \"attribute\": \"color\", \"value\": \"green\", \"certain\": true}]}",
+    "secs": 4.46
+  },
+  {
+    "step": 21,
+    "item_id": "E21",
+    "n_lines": 5,
+    "tokens": 430,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 1,
+      "add": 5,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "table | location = in the living room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m66",
+        "old": null
+      },
+      {
+        "fact": "laptop | location = on the table",
+        "certain": true,
+        "relation": "add",
+        "entry": "m67",
+        "old": null
+      },
+      {
+        "fact": "man | location = in the living room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m68",
+        "old": null
+      },
+      {
+        "fact": "man | activity = using laptop",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m29",
+        "old": "m29"
+      },
+      {
+        "fact": "tablecloth | location = on the table",
+        "certain": true,
+        "relation": "add",
+        "entry": "m69",
+        "old": null
+      },
+      {
+        "fact": "curtain | location = on the window",
+        "certain": true,
+        "relation": "add",
+        "entry": "m70",
+        "old": null
+      }
+    ],
+    "evicted": ["m66", "m67", "m68", "m69", "m70", "m25"],
+    "evicted_detail": [
+      {
+        "id": "m66",
+        "tier": 3,
+        "text": "table | location = in the living room | since 40:00-42:00 of the video"
+      },
+      {
+        "id": "m67",
+        "tier": 3,
+        "text": "laptop | location = on the table | since 40:00-42:00 of the video"
+      },
+      {
+        "id": "m68",
+        "tier": 3,
+        "text": "man | location = in the living room | since 40:00-42:00 of the video"
+      },
+      {
+        "id": "m69",
+        "tier": 3,
+        "text": "tablecloth | location = on the table | since 40:00-42:00 of the video"
+      },
+      {
+        "id": "m70",
+        "tier": 3,
+        "text": "curtain | location = on the window | since 40:00-42:00 of the video"
+      },
+      {
+        "id": "m25",
+        "tier": 5,
+        "text": "CONFLICT (with m29): man | activity = reading | since 18:00-20:00 of the video | seen 2x"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}, {\"thing\": \"laptop\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"activity\", \"value\": \"using laptop\", \"certain\": true}, {\"thing\": \"tablecloth\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"curtain\", \"attribute\": \"location\", \"value\": \"on the window\", \"certain\": true}]}",
+    "secs": 4.52
+  },
+  {
+    "step": 22,
+    "item_id": "E22",
+    "n_lines": 6,
+    "tokens": 480,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 0,
+      "add": 6,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "table | location = in the living room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m71",
+        "old": null
+      },
+      {
+        "fact": "laptop | location = on the table",
+        "certain": true,
+        "relation": "add",
+        "entry": "m72",
+        "old": null
+      },
+      {
+        "fact": "printer | location = on the table",
+        "certain": true,
+        "relation": "add",
+        "entry": "m73",
+        "old": null
+      },
+      {
+        "fact": "chair | location = in the living room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m74",
+        "old": null
+      },
+      {
+        "fact": "trash can | location = in the living room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m75",
+        "old": null
+      },
+      {
+        "fact": "picture frame | location = on the wall",
+        "certain": true,
+        "relation": "add",
+        "entry": "m76",
+        "old": null
+      }
+    ],
+    "evicted": ["m71", "m72", "m73", "m74", "m75"],
+    "evicted_detail": [
+      {
+        "id": "m71",
+        "tier": 3,
+        "text": "table | location = in the living room | since 42:00-43:19 of the video"
+      },
+      {
+        "id": "m72",
+        "tier": 3,
+        "text": "laptop | location = on the table | since 42:00-43:19 of the video"
+      },
+      {
+        "id": "m73",
+        "tier": 3,
+        "text": "printer | location = on the table | since 42:00-43:19 of the video"
+      },
+      {
+        "id": "m74",
+        "tier": 3,
+        "text": "chair | location = in the living room | since 42:00-43:19 of the video"
+      },
+      {
+        "id": "m75",
+        "tier": 3,
+        "text": "trash can | location = in the living room | since 42:00-43:19 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}, {\"thing\": \"laptop\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"printer\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"chair\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}, {\"thing\": \"trash can\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}, {\"thing\": \"picture frame\", \"attribute\": \"location\", \"value\": \"on the wall\", \"certain\": true}]}",
+    "secs": 4.53
+  }
+]
