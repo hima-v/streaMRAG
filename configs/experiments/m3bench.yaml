@@ -16,7 +16,8 @@ dataset: m3bench
 default_experiment: transfer5
 
 defaults:
-  profile: minimal_v2             # fixed Qwen memory prompt (image after NEW ITEM); Nemotron/vLLM drop the marker
+  profile: minimal_v3             # two-stage memory agent: perceive the item alone, then edit memory by the strategy;
+                                 # archives before it used minimal_v2 (single call, image after NEW ITEM)
   memory_agent: qwen2-vl-7b      # same memory agent the DisasterVQA strategies were evolved with (transfer)
   reject_duplicates: true        # reject duplicate memory lines, retry once (fix-qwen-copy)
   budget: 512
@@ -47,8 +48,8 @@ experiments:
   transfer5_qwen_memory_frames:
     memory_agent: qwen2-vl-7b
     modality: frames
-  transfer5_frames_v3:           # frames only, two-stage memory agent (profile minimal_v3): perceive each keyframe
-    modality: frames             # alone, then a text-only call applies the strategy (add / update / delete)
+  transfer5_frames_v3:           # now identical to transfer5_frames (minimal_v3 is the default); kept for old commands
+    modality: frames
     profile: minimal_v3
   transfer5_fifo:                # FIFO baseline on the same streams
     memory_method: fifo

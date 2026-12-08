@@ -1,6 +1,7 @@
 """Two-stage memory agent (profile minimal_v3): perceive the item alone, then edit memory from text."""
 import json
 
+import pytest
 from PIL import Image
 
 from scripts import run_experiment as runner
@@ -144,11 +145,38 @@ def test_run_memory_pass_forwards_perception_frame(tmp_path):
     assert logged[0]["perception"]["observation"] == "A bedroom."
 
 
-def test_m3bench_experiment_uses_minimal_v3():
+def setup_for(dataset, experiment, **overrides):
     from types import SimpleNamespace
     args = {k: None for k in runner.OVERRIDABLE}
-    args.update(dataset="m3bench", config=None, experiment="transfer5_frames_v3", iterations=None,
+    args.update(dataset=dataset, config=None, experiment=experiment, iterations=None,
                 memory_method=None, eviction_policy=None, reject_duplicates=None)
-    setup = runner.load_setup(SimpleNamespace(**args))
-    assert setup["profile"] == "minimal_v3"
-    assert setup["modality"] == "frames"
+    args.update(overrides)
+    return runner.load_setup(SimpleNamespace(**args))
+
+
+@pytest.mark.parametrize("dataset, experiment", [
+    ("m3bench", "transfer5_frames"),
+    ("m3bench", "transfer5_frames_v3"),
+    ("m3bench", "transfer5"),
+    ("m3bench", "transfer5_qwen_memory_frames"),
+    ("disastervqa", "short5"),
+    ("disastervqa", "short5_qwen_population"),
+    ("disastervqa", "short5_qwen_source_aware"),
+    ("disastervqa", "short5_qwen_nli_prompt"),
+])
+def test_minimal_v3_is_the_default_profile(dataset, experiment):
+    assert setup_for(dataset, experiment)["profile"] == "minimal_v3"
+
+
+@pytest.mark.parametrize("experiment, profile", [
+    ("short5_qwen_memory", "minimal"),           # duplicate-memory ablation: profiles stay pinned
+    ("short5_qwen_image_fix", "minimal_v2"),
+    ("short5_qwen_dedup", "minimal"),
+    ("short5_qwen_combined_fix", "minimal_v2"),
+])
+def test_ablation_profiles_stay_pinned(experiment, profile):
+    assert setup_for("disastervqa", experiment)["profile"] == profile
+
+
+def test_cli_profile_still_overrides_the_default():
+    assert setup_for("disastervqa", "short5_qwen_population", profile="minimal_v2")["profile"] == "minimal_v2"

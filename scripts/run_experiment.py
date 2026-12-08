@@ -17,7 +17,8 @@ Each dataset has its own setups file, configs/experiments/<dataset>.yaml, with n
   python scripts/run_experiment.py --dataset disastervqa --archive run3 --iterations 5
 
 One iteration adds and scores exactly one node:
-  - empty archive: create the root node from the profile's seeds (default profile: minimal)
+  - empty archive: create the root node from the profile's seeds (default profile: the experiment config's,
+    minimal_v3; archives created before profiles were stored fall back to minimal)
   - otherwise:     parent = best-scoring node; the meta agent (Nemotron, following the parent's
                    meta harness) reads ONLY the parent's strategy, harness and evaluation log and
                    writes a new meta harness H', then, following H', a new memory strategy S' from

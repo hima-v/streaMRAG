@@ -21,7 +21,8 @@ dataset: disastervqa
 default_experiment: short5
 
 defaults:                        # shared by every experiment below; an experiment may override any key
-  profile: minimal               # minimal seed strategy + minimal meta harness (Hyperagents-style start)
+  profile: minimal_v3            # minimal seeds + two-stage memory agent (perceive the item alone, then edit memory by
+                                 # the strategy); older archives: minimal (single call), minimal_v2 (image after NEW ITEM)
   budget: 512                    # memory budget (tokens)
   memory_strategy: dynamic       # ablation switch: fixed | dynamic
   meta_harness: dynamic          # ablation switch: fixed | dynamic
@@ -58,6 +59,7 @@ experiments:
     stream_length: 10
     n_streams: 5
     memory_agent: qwen2-vl-7b
+    profile: minimal             # pinned: control of the duplicate-memory ablation below (qwen_run1)
   short5_qwen_fifo:
     stream_length: 10
     n_streams: 5
@@ -71,7 +73,6 @@ experiments:
     n_streams: 5
     memory_agent: qwen2-vl-7b
     memory_method: agent
-    profile: minimal_v2          # fixed Qwen memory prompt (image after NEW ITEM), from fix-qwen-copy
     reject_duplicates: true      # reject duplicate memory lines, retry once (fix-qwen-copy)
     parent_selection: score_child_prop
   short5_qwen_source_aware:
@@ -79,13 +80,12 @@ experiments:
     n_streams: 5
     memory_agent: qwen2-vl-7b
     memory_method: agent
-    profile: minimal_v2          # fixed Qwen memory prompt (image after NEW ITEM), from fix-qwen-copy
     reject_duplicates: true      # reject duplicate memory lines, retry once (fix-qwen-copy)
     parent_selection: best
     eviction_policy: source_aware
 
 
-  # Qwen duplicate-memory ablation experiments.
+  # Qwen duplicate-memory ablation experiments (profiles pinned: they compare minimal and minimal_v2).
   short5_qwen_image_fix:
     stream_length: 10
     n_streams: 5
@@ -127,7 +127,6 @@ experiments:
     n_streams: 5
     memory_agent: qwen2-vl-7b
     memory_method: agent
-    profile: minimal_v2          # fixed Qwen memory prompt (image after NEW ITEM), from fix-qwen-copy
     reject_duplicates: true      # reject duplicate memory lines, retry once (fix-qwen-copy)
     memory_strategy: fixed
     meta_harness: fixed
@@ -138,7 +137,6 @@ experiments:
     n_streams: 5
     memory_agent: qwen2-vl-7b
     memory_method: agent
-    profile: minimal_v2          # fixed Qwen memory prompt (image after NEW ITEM), from fix-qwen-copy
     reject_duplicates: true      # reject duplicate memory lines, retry once (fix-qwen-copy)
     memory_strategy: fixed
     meta_harness: fixed
@@ -149,7 +147,6 @@ experiments:
     n_streams: 5
     memory_agent: qwen2-vl-7b
     memory_method: agent
-    profile: minimal_v2          # fixed Qwen memory prompt (image after NEW ITEM), from fix-qwen-copy
     reject_duplicates: true      # reject duplicate memory lines, retry once (fix-qwen-copy)
     memory_strategy: fixed
     meta_harness: fixed
