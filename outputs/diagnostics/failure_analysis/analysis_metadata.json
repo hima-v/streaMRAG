@@ -1,0 +1,242 @@
+{
+  "archive_root": "C:\\Users\\Ketki\\streaMRAG\\outputs\\archive",
+  "archives": [
+    "disastervqa/dvqa_transfer_m3_1",
+    "disastervqa/fifo_baseline",
+    "disastervqa/qwen_population",
+    "disastervqa/qwen_population_v2",
+    "disastervqa/qwen_run1",
+    "disastervqa/qwen_source_aware",
+    "disastervqa/run3",
+    "disastervqa/short5_qwen_entity_index",
+    "disastervqa/short5_qwen_fifo",
+    "disastervqa/short5_qwen_nli",
+    "disastervqa/short5_qwen_nli_prompt",
+    "disastervqa/short5_qwen_rolling_summary",
+    "m3bench/m3_evolution",
+    "m3bench/m3_transfer_dvqa_1",
+    "m3bench/transfer5_frames_entity_index",
+    "m3bench/transfer5_frames_fifo",
+    "m3bench/transfer5_frames_nli",
+    "m3bench/transfer5_frames_nli_prompt",
+    "m3bench/transfer5_frames_rolling_summary"
+  ],
+  "node_statuses": {
+    "scored": 116,
+    "incomplete": 1
+  },
+  "scored_evaluations": 3525,
+  "duplicate_payload_groups": [
+    [
+      "disastervqa/short5_qwen_fifo/0",
+      "disastervqa/fifo_baseline/0"
+    ],
+    [
+      "disastervqa/qwen_population/0",
+      "disastervqa/qwen_run1/0",
+      "disastervqa/qwen_source_aware/0"
+    ],
+    [
+      "disastervqa/qwen_population/1",
+      "disastervqa/qwen_run1/1",
+      "disastervqa/qwen_source_aware/1"
+    ],
+    [
+      "disastervqa/qwen_population/3",
+      "disastervqa/qwen_run1/3",
+      "disastervqa/qwen_source_aware/3"
+    ],
+    [
+      "disastervqa/qwen_population/4",
+      "disastervqa/qwen_run1/4",
+      "disastervqa/qwen_source_aware/4"
+    ],
+    [
+      "disastervqa/qwen_population/9",
+      "disastervqa/qwen_run1/9",
+      "disastervqa/qwen_source_aware/9"
+    ],
+    [
+      "disastervqa/qwen_run1/2",
+      "disastervqa/qwen_source_aware/2"
+    ],
+    [
+      "disastervqa/qwen_run1/5",
+      "disastervqa/qwen_source_aware/5"
+    ],
+    [
+      "disastervqa/qwen_run1/6",
+      "disastervqa/qwen_source_aware/6"
+    ],
+    [
+      "disastervqa/qwen_run1/7",
+      "disastervqa/qwen_source_aware/7"
+    ],
+    [
+      "disastervqa/qwen_run1/8",
+      "disastervqa/qwen_source_aware/8"
+    ],
+    [
+      "disastervqa/qwen_run1/10",
+      "disastervqa/qwen_source_aware/10"
+    ],
+    [
+      "disastervqa/qwen_run1/11",
+      "disastervqa/qwen_source_aware/11"
+    ],
+    [
+      "disastervqa/qwen_run1/12",
+      "disastervqa/qwen_source_aware/12"
+    ],
+    [
+      "disastervqa/qwen_run1/13",
+      "disastervqa/qwen_source_aware/13"
+    ],
+    [
+      "disastervqa/qwen_run1/14",
+      "disastervqa/qwen_source_aware/14"
+    ],
+    [
+      "disastervqa/qwen_run1/15",
+      "disastervqa/qwen_source_aware/15"
+    ],
+    [
+      "disastervqa/qwen_run1/16",
+      "disastervqa/qwen_source_aware/16"
+    ],
+    [
+      "disastervqa/qwen_run1/17",
+      "disastervqa/qwen_source_aware/17"
+    ],
+    [
+      "disastervqa/qwen_run1/18",
+      "disastervqa/qwen_source_aware/18"
+    ],
+    [
+      "disastervqa/qwen_run1/19",
+      "disastervqa/qwen_source_aware/19"
+    ]
+  ],
+  "near_duplicate_threshold": 0.65,
+  "fixed_baseline_archives": {
+    "disastervqa": [
+      "short5_qwen_entity_index",
+      "short5_qwen_fifo",
+      "short5_qwen_nli",
+      "short5_qwen_nli_prompt",
+      "short5_qwen_rolling_summary"
+    ],
+    "m3bench": [
+      "transfer5_frames_entity_index",
+      "transfer5_frames_fifo",
+      "transfer5_frames_nli",
+      "transfer5_frames_nli_prompt",
+      "transfer5_frames_rolling_summary"
+    ]
+  },
+  "acceptance_checks": [
+    {
+      "name": "DisasterVQA pooled ESQA",
+      "observed": [
+        36.5,
+        125
+      ],
+      "expected": [
+        36.5,
+        125
+      ],
+      "status": "pass",
+      "missing_archives": []
+    },
+    {
+      "name": "M3 pooled ESQA",
+      "observed": [
+        52.5,
+        250
+      ],
+      "expected": [
+        52.5,
+        250
+      ],
+      "status": "pass",
+      "missing_archives": []
+    },
+    {
+      "name": "M3 answerable-only ESQA",
+      "observed": [
+        27.5,
+        225
+      ],
+      "expected": [
+        27.5,
+        225
+      ],
+      "status": "pass",
+      "missing_archives": []
+    },
+    {
+      "name": "DisasterVQA answerable abstentions",
+      "observed": [
+        22,
+        125
+      ],
+      "expected": [
+        22,
+        125
+      ],
+      "status": "pass",
+      "missing_archives": []
+    },
+    {
+      "name": "M3 answerable abstentions",
+      "observed": [
+        171,
+        225
+      ],
+      "expected": [
+        171,
+        225
+      ],
+      "status": "pass",
+      "missing_archives": []
+    },
+    {
+      "name": "M3 annotated source coverage",
+      "observed": [
+        61,
+        120
+      ],
+      "expected": [
+        61,
+        120
+      ],
+      "status": "pass",
+      "missing_archives": []
+    },
+    {
+      "name": "M3 retained-source abstentions",
+      "observed": [
+        33,
+        61
+      ],
+      "expected": [
+        33,
+        61
+      ],
+      "status": "pass",
+      "missing_archives": []
+    }
+  ],
+  "metadata_issue_nodes": 0,
+  "ESQA": "Mean of stream means for nodes; pooled question credit divided by question count for aggregates.",
+  "evidence": "Source ID coverage only. Never observed includes same-step omission or eviction.",
+  "duplicates": "Canonical SHA-256 of saved answers, judgments and snapshots, excluding timings. Known legacy aliases are excluded from the fixed-baseline manifest.",
+  "proposed_edits": "Count edit entries from the last valid proposal per step; counts do not imply execution.",
+  "attempts": "Answerable, non-abstained records, including malformed outputs.",
+  "metadata_join": "Archive question table ordered by ask step for M3 and report order for DisasterVQA. Cross-checked against per-run evaluation tables when available.",
+  "plot_status": "created_svg_fallback",
+  "plots": [
+    "fixed_baseline_comparison.svg"
+  ],
+  "score_mismatches": []
+}
