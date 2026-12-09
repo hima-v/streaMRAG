@@ -1,0 +1,36 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Metric & DisasterVQA & M3-Bench \\
+\midrule
+Overall ESQA & 36.5/125 & 52.5/250 \\
+Answerable ESQA & 36.5/125 & 27.5/225 \\
+Answerable abstention & 22/125 & 171/225 \\
+Full correct if attempted & 60/103 & 14/54 \\
+Partial if attempted & 5/103 & 27/54 \\
+\bottomrule
+\end{tabular}
+\caption{Fixed baselines pooled across five methods per dataset. ESQA is score credit over evaluations. Other rows are counts over eligible evaluations. Correctness precedes citation and evidence checks.}
+\label{tab:srfa-baselines}
+\end{table}
+
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Source history & DisasterVQA & M3-Bench \\
+\midrule
+Present at ask & 75/125 & 61/120 \\
+Present earlier, lost at ask & 25/125 & 41/120 \\
+Never observed & 25/125 & 18/120 \\
+Abstained with ID present & 12/75 & 33/61 \\
+\bottomrule
+\end{tabular}
+\caption{Source-ID coverage in saved snapshots. The M3-Bench cohort covers annotated generated answerable questions. The last row is conditioned on having a source ID present.}
+\label{tab:srfa-sources}
+\end{table}

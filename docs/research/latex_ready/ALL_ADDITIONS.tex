@@ -1,0 +1,116 @@
+% Integration file. Copy blocks separately. Select one Failure Analysis version.
+% PREAMBLE: add only missing packages.
+% Add only missing packages in the preamble.
+\usepackage{booktabs}
+\usepackage{graphicx}
+
+% TARGET: 01 abstract. See OVERLEAF_INTEGRATION_GUIDE.md for the insertion point.
+Across five fixed memory baselines, pooled ESQA was 29.2\% on DisasterVQA and 21.0\% on frames-only M3-Bench. On answerable questions the scores were 29.2\% and 12.2\%, respectively. M3-Bench abstained on 171 of 225 answerable evaluations. Among 61 annotated evaluations with a supporting source ID in memory, 33 still abstained, motivating separate checks of source coverage and answer-bearing detail.
+
+% TARGET: 02 introduction. See OVERLEAF_INTEGRATION_GUIDE.md for the insertion point.
+We contribute a reproducible retrospective analysis of streaMRAG failures. It reconstructs scores from archived judgments, distinguishes abstention from errors among attempted answers, and traces annotated source IDs through memory. Comparing sampled frames with saved notes reveals cases where the relevant source survives but the answer-bearing detail is omitted.
+
+% TARGET: 03 experimental setup. See OVERLEAF_INTEGRATION_GUIDE.md for the insertion point.
+We audited 19 saved archives containing 116 scored nodes and 3,525 question evaluations on CPU. One incomplete node was excluded. We joined answers, judgments, and snapshots by run, stream, question ID, and answer step. Reconstructed node ESQA, the mean of stream-level means, matched every saved node score. For the fixed baselines we pool question credit across five methods per dataset. Answerable-only ESQA excludes abstention controls. Conditional correctness uses attempted answerable evaluations and precedes citation and evidence checks. Runs used a 512-token memory budget. The diagnostic uses saved artifacts without model inference, and evaluations of the same question across methods or nodes are dependent.
+
+% TARGET: 04 results. See OVERLEAF_INTEGRATION_GUIDE.md for the insertion point.
+Table~\ref{tab:srfa-baselines} reports the fixed-baseline comparison. Pooled ESQA was 29.2\% on DisasterVQA and 21.0\% on M3-Bench. Excluding controls lowered M3-Bench to 12.2\%. M3-Bench scored lower in four of five method pairs. NLI memory was the exception, scoring 0.19 on M3-Bench and 0.16 on DisasterVQA under their respective configurations. Both saved ten-node V2 in-domain runs improved by 0.04 from root to best, from 0.15 to 0.19 on M3-Bench and from 0.36 to 0.40 on DisasterVQA.
+
+% TARGET: 05 failure analysis compact. See OVERLEAF_INTEGRATION_GUIDE.md for the insertion point.
+\subsection{Failure analysis}
+\paragraph{Answerable abstention.}
+M3-Bench abstained on 171/225 answerable evaluations (76.0\%), compared with 22/125 (17.6\%) on DisasterVQA. This was the largest component of the observed score gap. Across five fixed M3-Bench baselines, 26/45 answerable questions received zero credit under every method.
+
+\paragraph{Evidence in memory.}
+Of 120 annotated generated-question evaluations on M3-Bench, 61 retained a supporting source ID at the answer snapshot, and 33 of those 61 still abstained. In an office example, the two sampled frames show an orange container first on a table and later in a person's hands. FIFO and rolling summary retained both IDs, but the associated notes omitted the change in position.
+
+% TARGET: 05 failure analysis extended. See OVERLEAF_INTEGRATION_GUIDE.md for the insertion point.
+\subsection{Failure analysis}
+\paragraph{Abstention and attempted answers.}
+Figure~\ref{fig:srfa-baselines} compares ESQA and answerable abstention. M3-Bench abstained on 171/225 answerable evaluations (76.0\%), versus 22/125 (17.6\%) on DisasterVQA. Full correctness among attempts was 14/54 (25.9\%) and 60/103 (58.3\%), respectively, before citation and evidence checks. Across the five fixed M3-Bench baselines, 26/45 answerable questions received zero credit under every method. Originals scored 6/105 (5.7\%), while answerable generated questions scored 21.5/120 (17.9\%).
+
+\paragraph{Source history and semantic detail.}
+Table~\ref{tab:srfa-sources} and Figure~\ref{fig:srfa-sources} summarize source histories. Of 120 annotated generated-question evaluations, 61 retained a source ID at ask time, 41 lost an ID seen earlier, and 18 never showed one in a saved snapshot. Among the 61 with at least one ID present, 33 still abstained. A never-observed source could have been omitted, rejected, or removed before a snapshot was saved.
+
+\paragraph{Representative failures.}
+In \texttt{office\_01\_G03}, the annotated frames show the orange container on a table and later in a person's hands. FIFO and rolling summary retained both IDs, but their notes omitted the position change, and all five baselines abstained. In \texttt{living\_room\_23\_G04}, the black ring is visible in the annotated frame. FIFO had a note citing that frame and lost the source before answering. This history cannot establish whether the lost note described the ring.
+
+% TARGET: 06 discussion. See OVERLEAF_INTEGRATION_GUIDE.md for the insertion point.
+Answerable abstention accounted for the largest observed difference. Eviction and note-level omission explain specific cases. Fixed-baseline logs recorded eviction on 161/415 M3-Bench steps (38.8\%) and 76/250 DisasterVQA steps (30.4\%). At a word-set Jaccard threshold of 0.65 for nonidentical notes, 814/3,587 M3-Bench pairs (22.7\%) and 293/2,463 DisasterVQA pairs (11.9\%) were near-duplicates. These associations do not establish a causal effect on ESQA.
+
+Across 830 M3-Bench V2 evolution steps, the last valid proposals contained 827 additions, one update, and zero deletes. This limited use of edits is consistent with the one-note prompt. Meta-agent feedback includes question outcomes and final memory, with limited source histories and ask-time notes for diagnosing omission and loss. The best saved M3-Bench evolutionary node scored 0.19, below its fixed FIFO baseline at 0.23.
+
+% TARGET: 07 limitations. See OVERLEAF_INTEGRATION_GUIDE.md for the insertion point.
+The datasets differ in question format, stream length, modality, and grading rules. The archived M3-Bench runs are frames-only and include one dialogue-only original scored as answerable. Selecting the snapshot after the containing window exposed a post-ask frame for six M3-Bench questions. The score effect is unknown. Original M3-Bench questions generally lack item-level evidence labels, and visual review covered three local videos. Source IDs measure provenance and lexical similarity approximates repetition. V1--V2 comparisons change wording, structure, and memory-editing instructions along with image-marker placement, so they cannot isolate image placement. The analyzed archive snapshot contained no completed V3 run.
+
+% TARGET: 08 future work. See OVERLEAF_INTEGRATION_GUIDE.md for the insertion point.
+Compare standard and evidence-aware feedback on matched stream content, questions, modality, memory budget, judge, and seeds. The proposed feedback would show annotated source histories, relevant ask-time notes, citation status, and uncertainty when labels are unavailable. Manual review can trace details from the frame through V3's caption, editing, retention, and answer. Separate ablations should test semantic consolidation, image placement, and a strict ask-time evidence cutoff. The current archives do not establish a benefit from V3 or enriched feedback.
+
+% TARGET: 09 conclusion. See OVERLEAF_INTEGRATION_GUIDE.md for the insertion point.
+The retrospective audit identifies answerable abstention as the largest observed contributor to the M3-Bench score gap. Frame-to-note inspection shows that relevant source IDs can survive even when the required detail is missing. These findings motivate controlled studies of semantic retention, temporal grounding, and evidence-aware evolutionary feedback.
+
+% TARGET: 10 appendix. See OVERLEAF_INTEGRATION_GUIDE.md for the insertion point.
+\section{Additional diagnostic cases}
+\label{sec:srfa-appendix}
+\paragraph{Color description.}
+For \texttt{office\_01\_G01}, evolution node 0 stored and answered ``green,'' while the gold was yellow. The jacket can appear yellow-green, so this case illustrates how visual description and gold wording can diverge.
+
+\paragraph{Uncertain visual grounding.}
+For \texttt{study\_18\_Q07}, a curation preview differs from the sampled frame in the same window. Inspection did not establish the printing paper's shelf tier with confidence. All five fixed baselines abstained. The original question has no item-level evidence annotation.
+
+\paragraph{Alternative evidence.}
+For \texttt{study\_18\_G06}, rolling summary correctly answered that the laptop was open while citing items outside the annotated set. Equivalent evidence in other frames and broad citation validation are both possible explanations.
+
+\paragraph{Additional checks.}
+M3-Bench correctly abstained on 25/25 controls. Five of 54 M3-Bench attempts failed citation validation, and all five answers were already wrong. DisasterVQA failed citation validation on 53/103 attempts. These checks precede the final outcome label. The only incomplete node was \texttt{qwen\_population\_v2} node 10.
+
+% FLOATS: table 1 in Results. Table 2 and figures in extended Failure Analysis.
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Metric & DisasterVQA & M3-Bench \\
+\midrule
+Overall ESQA & 36.5/125 & 52.5/250 \\
+Answerable ESQA & 36.5/125 & 27.5/225 \\
+Answerable abstention & 22/125 & 171/225 \\
+Full correct if attempted & 60/103 & 14/54 \\
+Partial if attempted & 5/103 & 27/54 \\
+\bottomrule
+\end{tabular}
+\caption{Fixed baselines pooled across five methods per dataset. ESQA is score credit over evaluations. Other rows are counts over eligible evaluations. Correctness precedes citation and evidence checks.}
+\label{tab:srfa-baselines}
+\end{table}
+
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Source history & DisasterVQA & M3-Bench \\
+\midrule
+Present at ask & 75/125 & 61/120 \\
+Present earlier, lost at ask & 25/125 & 41/120 \\
+Never observed & 25/125 & 18/120 \\
+Abstained with ID present & 12/75 & 33/61 \\
+\bottomrule
+\end{tabular}
+\caption{Source-ID coverage in saved snapshots. The M3-Bench cohort covers annotated generated answerable questions. The last row is conditioned on having a source ID present.}
+\label{tab:srfa-sources}
+\end{table}
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fixed_baseline_comparison.pdf}
+\caption{Pooled ESQA, answerable-only ESQA, and answerable abstention across five fixed methods per dataset. The answerable-only quantities exclude M3-Bench abstention controls.}
+\label{fig:srfa-baselines}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{source_coverage.pdf}
+\caption{Annotated source-ID coverage at question time. Segment labels count evaluations. The M3-Bench cohort covers annotated generated answerable questions. Source coverage measures provenance in saved notes.}
+\label{fig:srfa-sources}
+\end{figure}

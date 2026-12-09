@@ -1,0 +1,9 @@
+\subsection{Failure analysis}
+\paragraph{Abstention and attempted answers.}
+Figure~\ref{fig:srfa-baselines} compares ESQA and answerable abstention. M3-Bench abstained on 171/225 answerable evaluations (76.0\%), versus 22/125 (17.6\%) on DisasterVQA. Full correctness among attempts was 14/54 (25.9\%) and 60/103 (58.3\%), respectively, before citation and evidence checks. Across the five fixed M3-Bench baselines, 26/45 answerable questions received zero credit under every method. Originals scored 6/105 (5.7\%), while answerable generated questions scored 21.5/120 (17.9\%).
+
+\paragraph{Source history and semantic detail.}
+Table~\ref{tab:srfa-sources} and Figure~\ref{fig:srfa-sources} summarize source histories. Of 120 annotated generated-question evaluations, 61 retained a source ID at ask time, 41 lost an ID seen earlier, and 18 never showed one in a saved snapshot. Among the 61 with at least one ID present, 33 still abstained. A never-observed source could have been omitted, rejected, or removed before a snapshot was saved.
+
+\paragraph{Representative failures.}
+In \texttt{office\_01\_G03}, the annotated frames show the orange container on a table and later in a person's hands. FIFO and rolling summary retained both IDs, but their notes omitted the position change, and all five baselines abstained. In \texttt{living\_room\_23\_G04}, the black ring is visible in the annotated frame. FIFO had a note citing that frame and lost the source before answering. This history cannot establish whether the lost note described the ring.

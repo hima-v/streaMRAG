@@ -1,0 +1,13 @@
+\section{Additional diagnostic cases}
+\label{sec:srfa-appendix}
+\paragraph{Color description.}
+For \texttt{office\_01\_G01}, evolution node 0 stored and answered ``green,'' while the gold was yellow. The jacket can appear yellow-green, so this case illustrates how visual description and gold wording can diverge.
+
+\paragraph{Uncertain visual grounding.}
+For \texttt{study\_18\_Q07}, a curation preview differs from the sampled frame in the same window. Inspection did not establish the printing paper's shelf tier with confidence. All five fixed baselines abstained. The original question has no item-level evidence annotation.
+
+\paragraph{Alternative evidence.}
+For \texttt{study\_18\_G06}, rolling summary correctly answered that the laptop was open while citing items outside the annotated set. Equivalent evidence in other frames and broad citation validation are both possible explanations.
+
+\paragraph{Additional checks.}
+M3-Bench correctly abstained on 25/25 controls. Five of 54 M3-Bench attempts failed citation validation, and all five answers were already wrong. DisasterVQA failed citation validation on 53/103 attempts. These checks precede the final outcome label. The only incomplete node was \texttt{qwen\_population\_v2} node 10.
