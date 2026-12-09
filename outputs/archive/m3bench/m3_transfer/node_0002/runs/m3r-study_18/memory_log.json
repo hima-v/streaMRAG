@@ -1,0 +1,1146 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe was posted between 00:00 and 02:00 of the video.\", \"sources\": [\"E01\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera keyframe was posted between 00:00 and 02:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe was posted between 00:00 and 02:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera keyframe was posted between 00:00 and 02:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": []
+        },
+        "problems": ["update of unknown line m1"],
+        "tokens_after": 49,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 49,
+    "n_lines": 1,
+    "secs": 2.9
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe was posted between 02:00 and 04:00 of the video.\", \"sources\": [\"E02\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera keyframe was posted between 00:00 and 02:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe was posted between 02:00 and 04:00 of the video.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera keyframe was posted between 00:00 and 02:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 98,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 98,
+    "n_lines": 2,
+    "secs": 2.99
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe was posted between 04:00 and 06:00 of the video.\", \"sources\": [\"E03\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera keyframe was posted between 00:00 and 02:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe was posted between 04:00 and 06:00 of the video.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera keyframe was posted between 00:00 and 02:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [],
+        "tokens_after": 98,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 98,
+    "n_lines": 2,
+    "secs": 2.92
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe was posted between 06:00 and 08:00 of the video.\", \"sources\": [\"E04\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera keyframe was posted between 00:00 and 02:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": [\"m3\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe was posted between 06:00 and 08:00 of the video.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera keyframe was posted between 00:00 and 02:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m3"]
+        },
+        "problems": [],
+        "tokens_after": 98,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 98,
+    "n_lines": 2,
+    "secs": 2.94
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe was posted between 08:00 and 10:00 of the video.\", \"sources\": [\"E05\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera keyframe was posted between 00:00 and 02:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe was posted between 08:00 and 10:00 of the video.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera keyframe was posted between 00:00 and 02:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 147,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 147,
+    "n_lines": 3,
+    "secs": 2.98
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe was posted between 10:00 and 12:00 of the video.\", \"sources\": [\"E06\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera keyframe was posted between 00:00 and 02:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe was posted between 10:00 and 12:00 of the video.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera keyframe was posted between 00:00 and 02:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 196,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 196,
+    "n_lines": 4,
+    "secs": 3.23
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe was posted between 12:00 and 14:00 of the video.\", \"sources\": [\"E07\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera keyframe was posted between 00:00 and 02:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe was posted between 12:00 and 14:00 of the video.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera keyframe was posted between 00:00 and 02:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 245,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 245,
+    "n_lines": 5,
+    "secs": 3.13
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe was posted between 14:00 and 16:00 of the video.\", \"sources\": [\"E08\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera keyframe was posted between 00:00 and 02:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe was posted between 14:00 and 16:00 of the video.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera keyframe was posted between 00:00 and 02:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 294,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 294,
+    "n_lines": 6,
+    "secs": 3.11
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe was posted between 16:00 and 18:00 of the video.\", \"sources\": [\"E09\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera keyframe was posted between 00:00 and 02:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe was posted between 16:00 and 18:00 of the video.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera keyframe was posted between 00:00 and 02:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 343,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 343,
+    "n_lines": 7,
+    "secs": 3.24
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe was posted between 18:00 and 20:00 of the video.\", \"sources\": [\"E10\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera keyframe was posted between 00:00 and 02:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe was posted between 18:00 and 20:00 of the video.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera keyframe was posted between 00:00 and 02:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 393,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 393,
+    "n_lines": 8,
+    "secs": 3.16
+  },
+  {
+    "item_id": "E11",
+    "step": 11,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe was posted between 20:00 and 22:00 of the video.\", \"sources\": [\"E11\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera keyframe was posted between 00:00 and 02:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe was posted between 20:00 and 22:00 of the video.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera keyframe was posted between 00:00 and 02:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 443,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 443,
+    "n_lines": 9,
+    "secs": 3.1
+  },
+  {
+    "item_id": "E12",
+    "step": 12,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe was posted between 22:00 and 24:00 of the video.\", \"sources\": [\"E12\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera keyframe was posted between 00:00 and 02:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe was posted between 22:00 and 24:00 of the video.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera keyframe was posted between 00:00 and 02:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 493,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 493,
+    "n_lines": 10,
+    "secs": 3.26
+  },
+  {
+    "item_id": "E13",
+    "step": 13,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe was posted between 24:00 and 26:00 of the video.\", \"sources\": [\"E13\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera keyframe was posted between 00:00 and 02:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe was posted between 24:00 and 26:00 of the video.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera keyframe was posted between 00:00 and 02:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 543,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe was posted between 24:00 and 26:00 of the video.\", \"sources\": [\"E13\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera keyframe was posted between 00:00 and 02:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe was posted between 24:00 and 26:00 of the video.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera keyframe was posted between 00:00 and 02:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 543,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m1",
+        "text": "A robot camera keyframe was posted between 00:00 and 02:00 of the video.",
+        "sources": ["E01"]
+      }
+    ],
+    "tokens": 494,
+    "n_lines": 10,
+    "secs": 6.18
+  },
+  {
+    "item_id": "E14",
+    "step": 14,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe was posted between 26:00 and 28:00 of the video.\", \"sources\": [\"E14\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera keyframe was posted between 06:00 and 08:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe was posted between 26:00 and 28:00 of the video.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera keyframe was posted between 06:00 and 08:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2", "update of unknown line m1"],
+        "tokens_after": 544,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe was posted between 26:00 and 28:00 of the video.\", \"sources\": [\"E14\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera keyframe was posted between 06:00 and 08:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe was posted between 26:00 and 28:00 of the video.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera keyframe was posted between 06:00 and 08:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2", "update of unknown line m1"],
+        "tokens_after": 544,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m4",
+        "text": "A robot camera keyframe was posted between 06:00 and 08:00 of the video.",
+        "sources": ["E04"]
+      }
+    ],
+    "tokens": 495,
+    "n_lines": 10,
+    "secs": 6.18
+  },
+  {
+    "item_id": "E15",
+    "step": 15,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe was posted between 28:00 and 30:00 of the video.\", \"sources\": [\"E15\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera keyframe was posted between 08:00 and 10:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe was posted between 28:00 and 30:00 of the video.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera keyframe was posted between 08:00 and 10:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2", "update of unknown line m1"],
+        "tokens_after": 545,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe was posted between 28:00 and 30:00 of the video.\", \"sources\": [\"E15\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera keyframe was posted between 08:00 and 10:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe was posted between 28:00 and 30:00 of the video.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera keyframe was posted between 08:00 and 10:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2", "update of unknown line m1"],
+        "tokens_after": 545,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m5",
+        "text": "A robot camera keyframe was posted between 08:00 and 10:00 of the video.",
+        "sources": ["E05"]
+      }
+    ],
+    "tokens": 496,
+    "n_lines": 10,
+    "secs": 6.15
+  },
+  {
+    "item_id": "E16",
+    "step": 16,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe was posted between 30:00 and 32:00 of the video.\", \"sources\": [\"E16\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera keyframe was posted between 10:00 and 12:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe was posted between 30:00 and 32:00 of the video.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera keyframe was posted between 10:00 and 12:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2", "update of unknown line m1"],
+        "tokens_after": 546,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe was posted between 30:00 and 32:00 of the video.\", \"sources\": [\"E16\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera keyframe was posted between 10:00 and 12:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe was posted between 30:00 and 32:00 of the video.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera keyframe was posted between 10:00 and 12:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2", "update of unknown line m1"],
+        "tokens_after": 546,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m6",
+        "text": "A robot camera keyframe was posted between 10:00 and 12:00 of the video.",
+        "sources": ["E06"]
+      }
+    ],
+    "tokens": 497,
+    "n_lines": 10,
+    "secs": 6.16
+  },
+  {
+    "item_id": "E17",
+    "step": 17,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe was posted between 32:00 and 34:00 of the video.\", \"sources\": [\"E17\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera keyframe was posted between 12:00 and 14:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe was posted between 32:00 and 34:00 of the video.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera keyframe was posted between 12:00 and 14:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2", "update of unknown line m1"],
+        "tokens_after": 547,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe was posted between 32:00 and 34:00 of the video.\", \"sources\": [\"E17\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera keyframe was posted between 12:00 and 14:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe was posted between 32:00 and 34:00 of the video.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera keyframe was posted between 12:00 and 14:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2", "update of unknown line m1"],
+        "tokens_after": 547,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m7",
+        "text": "A robot camera keyframe was posted between 12:00 and 14:00 of the video.",
+        "sources": ["E07"]
+      }
+    ],
+    "tokens": 498,
+    "n_lines": 10,
+    "secs": 6.36
+  },
+  {
+    "item_id": "E18",
+    "step": 18,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe was posted between 34:00 and 36:00 of the video.\", \"sources\": [\"E18\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera keyframe was posted between 14:00 and 16:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe was posted between 34:00 and 36:00 of the video.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera keyframe was posted between 14:00 and 16:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2", "update of unknown line m1"],
+        "tokens_after": 548,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe was posted between 34:00 and 36:00 of the video.\", \"sources\": [\"E18\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera keyframe was posted between 14:00 and 16:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe was posted between 34:00 and 36:00 of the video.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera keyframe was posted between 14:00 and 16:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2", "update of unknown line m1"],
+        "tokens_after": 548,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m8",
+        "text": "A robot camera keyframe was posted between 14:00 and 16:00 of the video.",
+        "sources": ["E08"]
+      }
+    ],
+    "tokens": 499,
+    "n_lines": 10,
+    "secs": 6.56
+  },
+  {
+    "item_id": "E19",
+    "step": 19,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe was posted between 36:00 and 38:00 of the video.\", \"sources\": [\"E19\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera keyframe was posted between 16:00 and 18:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe was posted between 36:00 and 38:00 of the video.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera keyframe was posted between 16:00 and 18:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2", "update of unknown line m1"],
+        "tokens_after": 549,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe was posted between 36:00 and 38:00 of the video.\", \"sources\": [\"E19\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera keyframe was posted between 16:00 and 18:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe was posted between 36:00 and 38:00 of the video.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera keyframe was posted between 16:00 and 18:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2", "update of unknown line m1"],
+        "tokens_after": 549,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m9",
+        "text": "A robot camera keyframe was posted between 16:00 and 18:00 of the video.",
+        "sources": ["E09"]
+      }
+    ],
+    "tokens": 500,
+    "n_lines": 10,
+    "secs": 6.5
+  },
+  {
+    "item_id": "E20",
+    "step": 20,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe was posted between 38:00 and 40:00 of the video.\", \"sources\": [\"E20\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera keyframe was posted between 18:00 and 20:00 of the video.\", \"sources\": [\"E10\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe was posted between 38:00 and 40:00 of the video.",
+              "sources": ["E20"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera keyframe was posted between 18:00 and 20:00 of the video.",
+              "sources": ["E10"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2", "update of unknown line m1"],
+        "tokens_after": 550,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe was posted between 38:00 and 40:00 of the video.\", \"sources\": [\"E20\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera keyframe was posted between 18:00 and 20:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe was posted between 38:00 and 40:00 of the video.",
+              "sources": ["E20"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera keyframe was posted between 18:00 and 20:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2", "update of unknown line m1"],
+        "tokens_after": 550,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m10",
+        "text": "A robot camera keyframe was posted between 18:00 and 20:00 of the video.",
+        "sources": ["E10"]
+      }
+    ],
+    "tokens": 500,
+    "n_lines": 10,
+    "secs": 6.36
+  },
+  {
+    "item_id": "E21",
+    "step": 21,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe was posted between 40:00 and 42:00 of the video.\", \"sources\": [\"E21\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera keyframe was posted between 20:00 and 22:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe was posted between 40:00 and 42:00 of the video.",
+              "sources": ["E21"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera keyframe was posted between 20:00 and 22:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2", "update of unknown line m1"],
+        "tokens_after": 550,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe was posted between 40:00 and 42:00 of the video.\", \"sources\": [\"E21\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera keyframe was posted between 20:00 and 22:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe was posted between 40:00 and 42:00 of the video.",
+              "sources": ["E21"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera keyframe was posted between 20:00 and 22:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2", "update of unknown line m1"],
+        "tokens_after": 550,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m11",
+        "text": "A robot camera keyframe was posted between 20:00 and 22:00 of the video.",
+        "sources": ["E11"]
+      }
+    ],
+    "tokens": 500,
+    "n_lines": 10,
+    "secs": 6.22
+  },
+  {
+    "item_id": "E22",
+    "step": 22,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe was posted between 42:00 and 43:19 of the video.\", \"sources\": [\"E22\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera keyframe was posted between 22:00 and 24:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe was posted between 42:00 and 43:19 of the video.",
+              "sources": ["E22"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera keyframe was posted between 22:00 and 24:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2", "update of unknown line m1"],
+        "tokens_after": 550,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe was posted between 42:00 and 43:19 of the video.\", \"sources\": [\"E22\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera keyframe was posted between 22:00 and 24:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe was posted between 42:00 and 43:19 of the video.",
+              "sources": ["E22"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera keyframe was posted between 22:00 and 24:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2", "update of unknown line m1"],
+        "tokens_after": 550,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m12",
+        "text": "A robot camera keyframe was posted between 22:00 and 24:00 of the video.",
+        "sources": ["E12"]
+      }
+    ],
+    "tokens": 500,
+    "n_lines": 10,
+    "secs": 6.46
+  }
+]

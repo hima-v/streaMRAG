@@ -1,0 +1,15 @@
+<strategy>
+Update memory with new items while enforcing strict retention criteria. For each new item, evaluate against existing memories using semantic similarity thresholds (>0.7 retained only if newer items show lower relevance confidence). Implement LRU eviction policy prioritizing high-confidence content based on historical query patterns. Validate new additions: reject descriptions lacking spatial/temporal specificity (e.g., "burning trees" becomes "burning oak trees along Highway 12 at sunset"). Apply temporal decay weighting via exponential smoothing (λ=0.9 per week) adjusted by relevance persistence metrics. Maintain auxiliary statistics tracking question correlation rates for topic clusters.
+</strategy>
+
+<rationale>
+Current strategy focuses on proactive memory management rather than reactive eviction. By validating incoming data quality first ("fell tree" → rejected vs "fallen palm tree between coordinates"), we reduce noise early. Temporal decay parameters should correlate with observed question half-life periods across topics (e.g., earthquake debris lasts longer post-event than hurricane debris). Semantic similarity checks prevent redundant storage - e.g., three nearly identical fire truck scenes would compress to one representative entry. Metrics tracking helps identify underrepresented disaster types requiring better preservation.
+</rationale>
+
+<changes>
+1. Added pre-storage validation filter rejecting generic descriptors
+2. Implemented dynamic semantic similarity thresholding during updates
+3. Introduced topic-specific temporal decay weights (default λ=0.9 weekly)
+4. Added metadata collection for question alignment analysis
+5. Modified LRU to consider both recency AND predictive relevance scores
+</changes>

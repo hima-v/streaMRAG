@@ -1,0 +1,32 @@
+<harness>
+**Memory Strategy:**
+Implement a triage system for memory retention using weighted criteria: Criticality Score (0–1) = urgency + specificity of detail × recency decay factor. Prioritize entries with:  
+1. Actionable data (e.g., hazards, obstructions) → high score  
+2. Quantitative specifics (counts, measurements) → moderate score  
+3. Descriptive/contextual details (aesthetics, vague observations) → zero score  
+
+**Dynamic Scoring Formula:**  
+Score = (Criticality × 0.6) + (Specificity × 0.3) + (Recency Decay × 0.1)  
+Where Recency Decay = e^(-λ*t), λ=0.05/day, t=hours since observation.  
+
+**Token Optimization Rules:**  
+- Replace full sentences with structured templates:  
+  *"[Source X]: {object} {state}" → "[X]: {obj} {stat}"*  
+- Aggregate similar events under single tokens:  
+  *"multiple fires reported"* vs. repeated descriptions.  
+
+**Eviction Protocol:**  
+During overflow (>512 tokens):  
+1. Evict lowest-scored entries first  
+2. Retain >10% buffer capacity for urgent updates  
+3. Delete conflicting/contradicted citations immediately  
+
+**Validation Metrics:**  
+Track:  
+- Token Efficiency Ratio: (Tokens Saved)/(Total Tokens)  
+- Evidence Recall Rate: % queries answered correctly with available evidence  
+- False Negative Rate: % critical info missing despite presence in original data  
+</harness>
+
+<rationale>  
+This revision introduces quantitative prioritization rules to replace subjective judgments, enabling systematic resource allocation. The scoring formula balances three dimensions: criticality ensures hazard-related data persists, specificity targets precise details (vs. aesthetics), and exponential recency decay adapts to temporal relevance patterns observed in disasters. Structured summarization reduces token bloat while maintaining query utility – e.g., transforming "A house with blue shutters was destroyed by floodwaters" into "{house} destroyed". Buffer preservation prevents catastrophic forgetting during sudden influxes of urgent data. Metrics align with the META HARNESS requirements but add diagnostic granularity (e.g., distinguishing false negatives from general inefficiency). Testing against provided streams would reveal whether earthquake/wildfire-specific challenges require parameter adjustments.</rationale>

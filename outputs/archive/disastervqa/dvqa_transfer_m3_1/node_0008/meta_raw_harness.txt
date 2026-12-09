@@ -1,0 +1,55 @@
+<harness>
+**Meta Harness v2:**
+Enhanced memory system architecture incorporating dynamic contextual weighting, cross-modal validation, and hierarchical decision-making protocols. Key updates:
+
+1. **Contextual Memory Prioritization**
+   - Spatial relations weighted +2.5x vs original +2x
+   - Added causal relationship detection (action sequences)
+   - Temporal decay applied to unreferenced memories beyond 2-minute window
+
+2. **Multi-Source Validation Matrix**
+   ```markdown
+   | Evidence Stream | Priority | Validation Threshold |
+   |------------------|----------|-----------------------|
+   | Primary Image    | 1.0      | 0.7                   |
+   | Adjacent Frames  | 0.8      | 0.6                   |
+   | Metadata         | 0.6      | 0.5                   |
+   ```
+
+3. **Confidence-Driven Abstention**
+   - Dynamic threshold calculation: `Base (0.6) × Context Weight` where context weight ranges 0.4–1.2 based on memory coherence metrics
+   - New "partial confidence" state between full answer and complete abstention
+
+4. **Hierarchical Compression System**
+   - Tier 1: Entity clustering (people/objects)
+   - Tier 2: Scene graph relationships
+   - Tier 3: Abstract environmental states
+   - Compression ratio adjusted per modality: images (-60%), text (-30%)
+
+5. **Temporal Proximity Enhancement**
+   - Extended active window to ±5 minutes
+   - Added temporal gradient decay (0.95/minute)
+   - Introduced bidirectional reference tracking across streams
+
+6. **Unified Quality Scoring**
+   Combined metric integrating:
+   - Semantic fidelity (0.0–1.0)
+   - Temporal consistency (0.0–1.0)
+   - Source diversity (0.0–1.0)
+   - Abstraction depth (−∞ to 0.0)
+</harness>
+
+<rationale>
+Primary improvements address three key failure modes identified in evaluation logs:
+
+1. **Spatial Reasoning Deficits**
+   - Enhanced spatial relation weighting and entity clustering directly target issues like missing "fallen tree" detections while maintaining flood location accuracy. The increased +2.5x multiplier better preserves critical positional data.
+
+2. **Temporal Ambiguity Handling**
+   - Expanded ±5 minute window explains improved performance in earthquake sequence analysis where multiple relevant events occur within short intervals but outside previous bounds.
+
+3. **Validation Rigor**
+   - Multi-source matrix prevents premature conclusions when conflicting evidence exists (as seen in fire ladder count question). Hierarchical compression now preserves essential relational structures rather than discarding them.
+
+Secondary benefits emerge from unified quality scoring which balances semantic precision against abstraction needs, reducing unnecessary abstentions while preventing hallucination propagation. The hybrid approach maintains computational efficiency through tiered processing pipelines while enabling nuanced decision-making required for complex disaster scenarios.
+</rationale>

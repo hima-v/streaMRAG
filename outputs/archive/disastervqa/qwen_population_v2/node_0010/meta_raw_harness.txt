@@ -1,0 +1,16 @@
+<harness>
+"Optimize memory storage by strictly enforcing multi-modal preference (prioritize images/videos with identifiable landmarks/objects) and actionable summarization (numerical counts, categorical labels). Structure entries as `mX [source]: [Key detail];` with strict token caps (<512 total). Update logic: 1) Remove duplicates via semantic similarity checks (e.g., Jaccard index on keywords); 2) Evict lowest-value entries first, defined as: a) Non-disaster-specific descriptors (e.g., 'crowds' → replace with 'brick debris'), b) Text-only records when richer media exists, c) Older timestamps. Prioritize contextual relevance during eviction: 1) Structural integrity changes (collapses/fires), 2) Infrastructure impacts (railways, roads), 3) Rescue operations. Pre-commit validation ensures template compliance, keyword uniqueness, and explicit inclusion of numerical/actionable details."
+</harness>
+<rationale>
+**Modifications:**
+1. **Structural Precision**: Removed redundant phrasing ("multi-modal evidence") while retaining core requirements (identifiable objects/media + numerical/actionable details).
+2. **Eviction Logic Clarity**: Explicitly ordered eviction tiers (structural > infrastructure > rescue) instead of bullet points, ensuring unambiguous prioritization.
+3. **Token Efficiency**: Condensed "Update logic" into concise clauses without losing critical constraints (duplicates, value-based eviction, validation steps).
+
+**Rationale for Changes:**
+- Original instruction had minor redundancy (e.g., "actionable summarization" repeated unnecessarily). Streamlined to emphasize key priorities.
+- Reordered eviction criteria to align with real-world urgency (immediate structural threats first).
+- Simplified token cap enforcement by removing non-critical adjectives like "strict," which implied rigidity rather than adding functional value.
+- Maintained technical rigor (semantic similarity, keyword uniqueness) but expressed more succinctly to stay within word limits.
+
+This revision tightens the framework’s operational clarity while preserving its computational intent, reducing ambiguity in implementation.

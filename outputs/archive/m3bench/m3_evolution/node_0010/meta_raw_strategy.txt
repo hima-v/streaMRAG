@@ -1,0 +1,18 @@
+<strategy>
+Dynamic token allocation prioritizes semantic density: spatial relationships ("on hanger"), object-action pairs ("espresso machine on counter"), and contextual anchors receive weighted retention. Hybrid LRU/content-filter eviction removes low-score fragments first, but high-coherence content persists until capacity exhaustion. Three-tier compression merges duplicate spatial layouts (Tier 1), consolidates object lists (Tier 2), and strips non-critical adjectives (Tier 3). Cross-stream validation requires ≥2 frame confirmations for shared-space queries. Citations mandate exact temporal alignment (absolute/relative timestamps). Recent events (>±3 min) double retrieval weights. Fallback logging tracks eviction causes for adaptive tuning. Confidence thresholds (≥0.6) enable abstentions for unsupported claims.
+</strategy>
+
+<rationale>
+This strategy enhances factual recall by emphasizing semantically rich details through explicit scoring weights (×2 for spatial specifics, ×1.5 for object-actions). Hybrid eviction balances recency and significance, while tiered compression optimizes token efficiency without losing critical context. Cross-stream validation reduces ambiguity resolution errors, and temporal anchoring prioritizes temporally relevant data. Logging enables continuous improvement through failure mode analysis. Strict timestamp enforcement ensures traceability, while confidence thresholds prevent hallucinated responses.
+</rationale>
+
+<changes>
+1. Replaced static token limits with weighted semantic importance scoring for memory retention priorities  
+2. Added three-tier content compression system targeting spatial/object redundancy reduction  
+3. Implemented dual-eviction strategy (LRU + coherence-based filtering) for smarter deletions  
+4. Introduced cross-stream validation requiring minimum corroboration for location-based answers  
+5. Enhanced citation requirements with mandatory timestamp alignment rules  
+6. Added temporal weighting favoring recent events within ±3 minute windows  
+7. Created confidence score thresholding system with automated abstention triggers  
+8. Developed fallback logging infrastructure tracking eviction decision rationales
+</changes>

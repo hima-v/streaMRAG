@@ -1,0 +1,515 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Fire emergency involving a multi-story building with firefighters and emergency medical personnel present. Fire trucks and ladders set up around the building. Firefighters wearing yellow and orange safety gear. Multiple ladders extending from trucks to the building. American flag and '1 Hour Parking' sign visible. Scene illuminated by emergency vehicle lights and surrounding area.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Fire emergency involving a multi-story building with firefighters and emergency medical personnel present. Fire trucks and ladders set up around the building. Firefighters wearing yellow and orange safety gear. Multiple ladders extending from trucks to the building. American flag and '1 Hour Parking' sign visible. Scene illuminated by emergency vehicle lights and surrounding area.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 98,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a nighttime scene of a fire emergency involving a multi-story building. Several firefighters and emergency medical personnel are present, with fire trucks and ladders set up around the building. The firefighters are wearing yellow and orange safety gear, and there are multiple ladders extending from the trucks to the building. An American flag is visible, and there is a sign indicating \"1 Hour Parking.\" The scene is illuminated by the lights from the emergency vehicles and the surrounding area.",
+      "secs": 2.81
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 98,
+    "n_lines": 1,
+    "secs": 5.27
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Fire emergency involving a multi-story building with firefighters and emergency medical personnel present. Fire trucks and ladders set up around the building. Firefighters wearing yellow and orange safety gear. Multiple ladders extending from trucks to the building. American flag and '1 Hour Parking' sign visible. Scene illuminated by emergency vehicle lights and surrounding area.\", \"sources\": [\"E01\"]}], \"update\": [{\"id\": \"E01\", \"text\": \"Fire emergency involving a multi-story building with firefighters and emergency medical personnel present. Fire trucks and ladders set up around the building. Firefighters wearing yellow and orange safety gear. Multiple ladders extending from trucks to the building. American flag and '1 Hour Parking' sign visible. Scene illuminated by emergency vehicle lights and surrounding area.\", \"sources\": [\"E01\", \"E02\"]}], \"delete\": [\"E02\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Fire emergency involving a multi-story building with firefighters and emergency medical personnel present. Fire trucks and ladders set up around the building. Firefighters wearing yellow and orange safety gear. Multiple ladders extending from trucks to the building. American flag and '1 Hour Parking' sign visible. Scene illuminated by emergency vehicle lights and surrounding area.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [
+            {
+              "id": "E01",
+              "text": "Fire emergency involving a multi-story building with firefighters and emergency medical personnel present. Fire trucks and ladders set up around the building. Firefighters wearing yellow and orange safety gear. Multiple ladders extending from trucks to the building. American flag and '1 Hour Parking' sign visible. Scene illuminated by emergency vehicle lights and surrounding area.",
+              "sources": ["E01", "E02"]
+            }
+          ],
+          "delete": ["E02"]
+        },
+        "problems": [
+          "delete of unknown line E02",
+          "update of unknown line E01",
+          "duplicate add rejected: Fire emergency involving a multi-story building with firefighters and emergency medical personnel present. Fire trucks and ladders set up around the building. Firefighters wearing yellow and orange safety gear. Multiple ladders extending from trucks to the building. American flag and '1 Hour Parking' sign visible. Scene illuminated by emergency vehicle lights and surrounding area."
+        ],
+        "tokens_after": 98,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Fire burning in the background, thick smoke and bright flames.\", \"sources\": [\"E02\"]}, {\"text\": \"Several vehicles, including a fire engine, a pickup truck, and a car, parked in the foreground.\", \"sources\": [\"E02\"]}, {\"text\": \"Fire engine has the text 'SACRAMENTO' on it.\", \"sources\": [\"E02\"]}, {\"text\": \"Scene appears to be taking place during the evening or night, as the sky is dark and the fire is illuminated by the moon.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Fire burning in the background, thick smoke and bright flames.",
+              "sources": ["E02"]
+            },
+            {
+              "text": "Several vehicles, including a fire engine, a pickup truck, and a car, parked in the foreground.",
+              "sources": ["E02"]
+            },
+            {
+              "text": "Fire engine has the text 'SACRAMENTO' on it.",
+              "sources": ["E02"]
+            },
+            {
+              "text": "Scene appears to be taking place during the evening or night, as the sky is dark and the fire is illuminated by the moon.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 280,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a firefighter standing on top of a fire engine, with a large fire burning in the background. The fire is producing thick smoke and bright flames. There are several vehicles, including a fire engine, a pickup truck, and a car, parked in the foreground. The scene appears to be taking place during the evening or night, as the sky is dark and the fire is illuminated by the moon. The fire engine has the text \"SACRAMENTO\" on",
+      "secs": 2.79
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "tokens": 280,
+    "n_lines": 5,
+    "secs": 11.3
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Large, burning vehicle surrounded by debris, including broken concrete, metal, and pieces of wood.\", \"sources\": [\"E03\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Fire emergency involving a multi-story building with firefighters and emergency medical personnel present. Fire trucks and ladders set up around the building. Firefighters wearing yellow and orange safety gear. Multiple ladders extending from trucks to the building. American flag and '1 Hour Parking' sign visible. Scene illuminated by emergency vehicle lights and surrounding area.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\", \"m3\", \"m4\", \"m5\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Large, burning vehicle surrounded by debris, including broken concrete, metal, and pieces of wood.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Fire emergency involving a multi-story building with firefighters and emergency medical personnel present. Fire trucks and ladders set up around the building. Firefighters wearing yellow and orange safety gear. Multiple ladders extending from trucks to the building. American flag and '1 Hour Parking' sign visible. Scene illuminated by emergency vehicle lights and surrounding area.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2", "m3", "m4", "m5"]
+        },
+        "problems": [],
+        "tokens_after": 144,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a scene of destruction and chaos, likely the aftermath of an explosion or fire. There is a large, burning vehicle surrounded by debris, including broken concrete, metal, and pieces of wood. Smoke is rising from the fire, and there are several vehicles, including a white van and a red car, parked or abandoned nearby. The area appears to be an urban setting with buildings and a fence in the background. The sky is clear, and the overall color palette is",
+      "secs": 2.6
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 144,
+    "n_lines": 2,
+    "secs": 6.45
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Fire emergency involving a multi-story building with firefighters and emergency medical personnel present. Fire trucks and ladders set up around the building. Firefighters wearing yellow and orange safety gear. Multiple ladders extending from trucks to the building. American flag and '1 Hour Parking' sign visible. Scene illuminated by emergency vehicle lights and surrounding area.\", \"sources\": [\"E01\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Fire emergency involving a multi-story building with firefighters and emergency medical personnel present. Fire trucks and ladders set up around the building. Firefighters wearing yellow and orange safety gear. Multiple ladders extending from trucks to the building. American flag and '1 Hour Parking' sign visible. Scene illuminated by emergency vehicle lights and surrounding area.\", \"sources\": [\"E01\", \"E04\"]}], \"delete\": [\"m6\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Fire emergency involving a multi-story building with firefighters and emergency medical personnel present. Fire trucks and ladders set up around the building. Firefighters wearing yellow and orange safety gear. Multiple ladders extending from trucks to the building. American flag and '1 Hour Parking' sign visible. Scene illuminated by emergency vehicle lights and surrounding area.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Fire emergency involving a multi-story building with firefighters and emergency medical personnel present. Fire trucks and ladders set up around the building. Firefighters wearing yellow and orange safety gear. Multiple ladders extending from trucks to the building. American flag and '1 Hour Parking' sign visible. Scene illuminated by emergency vehicle lights and surrounding area.",
+              "sources": ["E01", "E04"]
+            }
+          ],
+          "delete": ["m6"]
+        },
+        "problems": [
+          "duplicate add rejected: Fire emergency involving a multi-story building with firefighters and emergency medical personnel present. Fire trucks and ladders set up around the building. Firefighters wearing yellow and orange safety gear. Multiple ladders extending from trucks to the building. American flag and '1 Hour Parking' sign visible. Scene illuminated by emergency vehicle lights and surrounding area."
+        ],
+        "tokens_after": 120,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Fire emergency involving a multi-story building with firefighters and emergency medical personnel present.\", \"sources\": [\"E04\"]}, {\"text\": \"Fire trucks and ladders set up around the building.\", \"sources\": [\"E04\"]}, {\"text\": \"Firefighters wearing yellow and orange safety gear.\", \"sources\": [\"E04\"]}, {\"text\": \"Multiple ladders extending from trucks to the building.\", \"sources\": [\"E04\"]}, {\"text\": \"American flag and '1 Hour Parking' sign visible.\", \"sources\": [\"E04\"]}, {\"text\": \"Scene illuminated by emergency vehicle lights and surrounding area.\", \"sources\": [\"E04\"]}, {\"text\": \"Fire truck from the Oakland Fire Department is parked on the street.\", \"sources\": [\"E04\"]}, {\"text\": \"Flames visible in the background, indicating a building on fire.\", \"sources\": [\"E04\"]}, {\"text\": \"Several firefighters are present, wearing protective gear and standing near the fire truck.\", \"sources\": [\"E04\"]}, {\"text\": \"Building in the background has signs for 'EZ Pay' and 'MetroPOS', and there is a sign for 'Check Cashing' visible.\", \"sources\": [\"E04\"]}, {\"text\": \"Scene illuminated by the fire and the lights on the fire truck.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Fire emergency involving a multi-story building with firefighters and emergency medical personnel present.",
+              "sources": ["E04"]
+            },
+            {
+              "text": "Fire trucks and ladders set up around the building.",
+              "sources": ["E04"]
+            },
+            {
+              "text": "Firefighters wearing yellow and orange safety gear.",
+              "sources": ["E04"]
+            },
+            {
+              "text": "Multiple ladders extending from trucks to the building.",
+              "sources": ["E04"]
+            },
+            {
+              "text": "American flag and '1 Hour Parking' sign visible.",
+              "sources": ["E04"]
+            },
+            {
+              "text": "Scene illuminated by emergency vehicle lights and surrounding area.",
+              "sources": ["E04"]
+            },
+            {
+              "text": "Fire truck from the Oakland Fire Department is parked on the street.",
+              "sources": ["E04"]
+            },
+            {
+              "text": "Flames visible in the background, indicating a building on fire.",
+              "sources": ["E04"]
+            },
+            {
+              "text": "Several firefighters are present, wearing protective gear and standing near the fire truck.",
+              "sources": ["E04"]
+            },
+            {
+              "text": "Building in the background has signs for 'EZ Pay' and 'MetroPOS', and there is a sign for 'Check Cashing' visible.",
+              "sources": ["E04"]
+            },
+            {
+              "text": "Scene illuminated by the fire and the lights on the fire truck.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 605,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a scene of a fire emergency at night. A fire truck from the Oakland Fire Department is parked on the street, with flames visible in the background, indicating a building on fire. Several firefighters are present, wearing protective gear and standing near the fire truck. The building in the background has signs for \"EZ Pay\" and \"MetroPOS,\" and there is a sign for \"Check Cashing\" visible. The scene is illuminated by the fire and the lights on the",
+      "secs": 2.79
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m1",
+        "text": "Fire emergency involving a multi-story building with firefighters and emergency medical personnel present. Fire trucks and ladders set up around the building. Firefighters wearing yellow and orange safety gear. Multiple ladders extending from trucks to the building. American flag and '1 Hour Parking' sign visible. Scene illuminated by emergency vehicle lights and surrounding area.",
+        "sources": ["E01"]
+      }
+    ],
+    "tokens": 507,
+    "n_lines": 12,
+    "secs": 15.46
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Smoke coming from one of the buildings, indicating a possible fire or other emergency.\", \"sources\": [\"E05\"]}], \"update\": [{\"id\": \"m14\", \"text\": \"Flames visible in the background, indicating a building on fire.\", \"sources\": [\"E04\"]}], \"delete\": [\"m15\", \"m16\", \"m17\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Smoke coming from one of the buildings, indicating a possible fire or other emergency.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m14",
+              "text": "Flames visible in the background, indicating a building on fire.",
+              "sources": ["E04"]
+            }
+          ],
+          "delete": ["m15", "m16", "m17"]
+        },
+        "problems": [],
+        "tokens_after": 407,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "Item E05 shows a social media photo of a cityscape with two tall buildings. The buildings are made of brick and have multiple windows. There is smoke coming from one of the buildings, indicating a possible fire or other emergency. The sky is visible in the background, and the lighting suggests it is either dawn or dusk. The photo is taken from a low angle, looking up at the buildings. There is no readable text in the image.",
+      "secs": 2.42
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 407,
+    "n_lines": 10,
+    "secs": 4.95
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Large, burning vehicle surrounded by debris, including broken concrete, metal, and pieces of wood.\", \"sources\": [\"E03\"]}, {\"text\": \"Fire emergency involving a multi-story building with firefighters and emergency medical personnel present.\", \"sources\": [\"E04\"]}, {\"text\": \"Fire trucks and ladders set up around the building.\", \"sources\": [\"E04\"]}, {\"text\": \"Firefighters wearing yellow and orange safety gear.\", \"sources\": [\"E04\"]}, {\"text\": \"Multiple ladders extending from trucks to the building.\", \"sources\": [\"E04\"]}, {\"text\": \"American flag and '1 Hour Parking' sign visible.\", \"sources\": [\"E04\"]}, {\"text\": \"Scene illuminated by emergency vehicle lights and surrounding area.\", \"sources\": [\"E04\"]}, {\"text\": \"Fire truck from the Oakland Fire Department is parked on the street.\", \"sources\": [\"E04\"]}, {\"text\": \"Flames visible in the background, indicating a building on fire.\", \"sources\": [\"E04\"]}, {\"text\": \"Smoke coming from one of the buildings, indicating a possible fire or other emergency.\", \"sources\": [\"E05\"]}], \"update\": [{\"id\": \"E06\", \"text\": \"The image shows a two-story building with flames and black smoke coming from the second floor windows. The fire is intense, with bright orange flames and thick black smoke. The building is next to a garage with three closed garage doors and a blue car parked in front. The sky is clear, and there is another house visible in the background. The text '@oaklandfirelive' is visible in the top left corner of the image.\", \"sources\": [\"E06\"]}], \"delete\": [\"E03\", \"E04\", \"E05\", \"E07\", \"E08\","
+        ],
+        "valid_json": true,
+        "edits": {
+          "text": "Large, burning vehicle surrounded by debris, including broken concrete, metal, and pieces of wood.",
+          "sources": ["E03"]
+        },
+        "problems": [],
+        "tokens_after": 407,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a two-story building with flames and black smoke coming from the second floor windows. The fire is intense, with bright orange flames and thick black smoke. The building is next to a garage with three closed garage doors and a blue car parked in front. The sky is clear, and there is another house visible in the background. The text \"@oaklandfirelive\" is visible in the top left corner of the image.",
+      "secs": 2.64
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 407,
+    "n_lines": 10,
+    "secs": 13.11
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Large, burning vehicle surrounded by debris, including broken concrete, metal, and pieces of wood.\", \"sources\": [\"E03\"]}, {\"text\": \"Fire emergency involving a multi-story building with firefighters and emergency medical personnel present.\", \"sources\": [\"E04\"]}, {\"text\": \"Fire trucks and ladders set up around the building.\", \"sources\": [\"E04\"]}, {\"text\": \"Firefighters wearing yellow and orange safety gear.\", \"sources\": [\"E04\"]}, {\"text\": \"Multiple ladders extending from trucks to the building.\", \"sources\": [\"E04\"]}, {\"text\": \"American flag and '1 Hour Parking' sign visible.\", \"sources\": [\"E04\"]}, {\"text\": \"Scene illuminated by emergency vehicle lights and surrounding area.\", \"sources\": [\"E04\"]}, {\"text\": \"Fire truck from the Oakland Fire Department is parked on the street.\", \"sources\": [\"E04\"]}, {\"text\": \"Flames visible in the background, indicating a building on fire.\", \"sources\": [\"E04\"]}, {\"text\": \"Smoke coming from one of the buildings, indicating a possible fire or other emergency.\", \"sources\": [\"E05\"]}], \"update\": [{\"id\": \"E03\", \"text\": \"Large, burning vehicle surrounded by debris, including broken concrete, metal, and pieces of wood.\", \"sources\": [\"E03\"]}, {\"id\": \"E04\", \"text\": \"Fire emergency involving a multi-story building with firefighters and emergency medical personnel present.\", \"sources\": [\"E04\"]}, {\"id\": \"E04\", \"text\": \"Fire trucks and ladders set up around the building.\", \"sources\": [\"E04\"]}, {\"id\": \"E04\", \"text\": \"Firefighters wearing yellow and orange safety gear.\", \"sources\": [\"E04\"]"
+        ],
+        "valid_json": true,
+        "edits": {
+          "text": "Large, burning vehicle surrounded by debris, including broken concrete, metal, and pieces of wood.",
+          "sources": ["E03"]
+        },
+        "problems": [],
+        "tokens_after": 407,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a building on fire with thick black smoke and flames billowing from the windows and roof. The building is a two-story brick structure with a metal staircase leading to the second floor. There is a black house with boarded-up windows next to the burning building. The scene is cordoned off with yellow tape, and there are fire hoses visible in the foreground. The sky is overcast, and the area appears to be a residential neighborhood.",
+      "secs": 2.66
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 407,
+    "n_lines": 10,
+    "secs": 13.15
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Military personnel in uniform, including soldiers and possibly police officers, are present.\", \"sources\": [\"E08\"]}, {\"text\": \"Damaged buildings and a burning vehicle indicate a recent explosion or attack.\", \"sources\": [\"E08\"]}, {\"text\": \"The street is lined with parked cars, and the atmosphere is chaotic and tense.\", \"sources\": [\"E08\"]}, {\"text\": \"The scene is set in a city environment with a mix of modern and older vehicles.\", \"sources\": [\"E08\"]}], \"update\": [{\"id\": \"m14\", \"text\": \"Flames visible in the background, indicating a building on fire.\", \"sources\": [\"E04\"]}], \"delete\": [\"m18\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Military personnel in uniform, including soldiers and possibly police officers, are present.",
+              "sources": ["E08"]
+            },
+            {
+              "text": "Damaged buildings and a burning vehicle indicate a recent explosion or attack.",
+              "sources": ["E08"]
+            },
+            {
+              "text": "The street is lined with parked cars, and the atmosphere is chaotic and tense.",
+              "sources": ["E08"]
+            },
+            {
+              "text": "The scene is set in a city environment with a mix of modern and older vehicles.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m14",
+              "text": "Flames visible in the background, indicating a building on fire.",
+              "sources": ["E04"]
+            }
+          ],
+          "delete": ["m18"]
+        },
+        "problems": [],
+        "tokens_after": 537,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Military personnel in uniform, including soldiers and possibly police officers, are standing in a street filled with debris and smoke.\", \"sources\": [\"E08\"]}], \"update\": [{\"id\": \"m14\", \"text\": \"Flames visible in the background, indicating a building on fire.\", \"sources\": [\"E08\"]}], \"delete\": [\"m6\", \"m7\", \"m8\", \"m9\", \"m10\", \"m11\", \"m12\", \"m13\", \"m14\", \"m18\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Military personnel in uniform, including soldiers and possibly police officers, are standing in a street filled with debris and smoke.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m14",
+              "text": "Flames visible in the background, indicating a building on fire.",
+              "sources": ["E08"]
+            }
+          ],
+          "delete": ["m6", "m7", "m8", "m9", "m10", "m11", "m12", "m13", "m14", "m18"]
+        },
+        "problems": ["update of unknown line m14"],
+        "tokens_after": 51,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a scene of a military operation or conflict. There are several military personnel in uniform, including soldiers and possibly police officers, standing in a street filled with debris and smoke. The background features damaged buildings and a burning vehicle, indicating a recent explosion or attack. The street is lined with parked cars, and the overall atmosphere appears chaotic and tense. The scene is set in a city environment, with a mix of modern and older vehicles.",
+      "secs": 2.34
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 51,
+    "n_lines": 1,
+    "secs": 10.21
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Large fire burning at an industrial facility. Flames visible, black smoke rising.\", \"sources\": [\"E09\"]}], \"update\": [{\"id\": \"m19\", \"text\": \"Military personnel in uniform, including soldiers and possibly police officers, are standing in a street filled with debris and smoke. Large fire burning at an industrial facility. Flames visible, black smoke rising.\", \"sources\": [\"E09\", \"m19\"]}], \"delete\": [\"E09\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Large fire burning at an industrial facility. Flames visible, black smoke rising.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m19",
+              "text": "Military personnel in uniform, including soldiers and possibly police officers, are standing in a street filled with debris and smoke. Large fire burning at an industrial facility. Flames visible, black smoke rising.",
+              "sources": ["E09", "m19"]
+            }
+          ],
+          "delete": ["E09"]
+        },
+        "problems": ["delete of unknown line E09", "update m19: undelivered sources dropped"],
+        "tokens_after": 131,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a large fire burning at an industrial facility. Flames are visible, and there is a significant amount of black smoke rising into the air. The facility includes various industrial structures, such as buildings and pipes. The fire is located near a forested area, and there are power lines and poles visible in the foreground. The sky is dark, suggesting it might be evening or night. There is no readable text in the image.",
+      "secs": 2.29
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 131,
+    "n_lines": 2,
+    "secs": 5.14
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Large fire burning at an industrial facility. Flames are intense and black smoke is billowing into the sky.\", \"sources\": [\"E10\"]}]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Large fire burning at an industrial facility. Flames are intense and black smoke is billowing into the sky.",
+              "sources": ["E10"]
+            }
+          ]
+        },
+        "problems": [],
+        "tokens_after": 180,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a large fire burning at an industrial facility. Flames are intense and black smoke is billowing into the sky. The fire is located near several buildings, including a white warehouse-like structure and smaller, rectangular buildings. The area appears to be an industrial or manufacturing site, with a mix of concrete and metal structures. The sky is overcast, and the overall scene is dark due to the smoke and fire. There is no readable text in the image.",
+      "secs": 2.76
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 180,
+    "n_lines": 3,
+    "secs": 3.91
+  }
+]

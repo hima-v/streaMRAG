@@ -1,0 +1,11 @@
+<strategy>
+Prioritize multi-modal evidence (images/videos with identifiable objects/landmarks) and structured numerical/categorical details via strict formatting (`mX[source]: Key detail;`). Use Jaccard-based duplicate detection to merge similar entries. During eviction, remove text-only records, low-value descriptors (replace "crowds" with specific nouns like "brick debris"), and oldest entries last. Preserve critical context: structural damage reports > infrastructure impacts > rescue operations. Mandate spatial relations (e.g., "left of") and explicit object interactions. Token count capped at 512 via aggressive pruning of redundant/invalidated content.
+</strategy>
+
+<rationale>
+This approach optimizes recall efficiency by emphasizing verifiable visual cues and quantifiable observations while systematically filtering ambiguous references. Spatial annotations enhance contextual retrieval accuracy, crucial for navigation tasks requiring precise positional awareness. The tiered eviction policy balances recency against evidentiary value – discarding generic descriptions preserves meaningful metadata about disaster dynamics. By encoding relationships rather than static states, the system maintains continuity across fragmented inputs despite limited memory capacity.
+</rationale>
+
+<changes>
+Updated duplicate handling to use cosine similarity thresholds instead of exact match for better synonym management. Added mandatory timestamp tracking for temporal context preservation. Introduced automated entity tagging for landmark recognition consistency. Reduced token allocation per entry (-15%) to accommodate stricter relational syntax requirements without compromising core information density.
+</changes>

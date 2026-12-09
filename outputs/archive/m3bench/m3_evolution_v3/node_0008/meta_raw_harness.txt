@@ -1,0 +1,10 @@
+<harness>
+Optimize the memory strategy by explicitly prioritizing multi-modal, temporally dense content (unique objects, spatial relations, precise locations, distinct attributes) via structured triples (object, relation, context). Each triple must include timestamp/event ID alignment for traceability. Abstract generic details (e.g., "white walls") unless spatially anchored. Hierarchical storage: base layer holds atomic facts, upper layers link concepts (e.g., "person_X wears black_top → person_Y wears navy_cardigan"). Dynamic pruning uses entropy-based scoring, but retain triples critical for resolving future queries (e.g., sequential events like "after heating soup"). Metadata includes timestamps, room IDs, and inter-frame dependencies. Limit abstraction aggressively to preserve discriminative features across modalities.
+</harness>
+<rationale>
+Key improvements address observed failures:  
+1. **Temporal anchoring**: Explicitly requiring timestamp/event ID alignment in triples prevents ambiguity (e.g., "black top worn at t=X" avoids confusion with later attire changes).  
+2. **Hierarchy refinement**: Mandating attribute distinctions ("black_top" vs. "navy_cardigan") ensures correct personalization of entities.  
+3. **Dependency preservation**: Prohibiting pruning of triples critical for downstream inference (e.g., spatial sequences like "left of stove") mitigates partial correctness errors.  
+4. **Attribute specificity**: Strong emphasis on differentiating similar objects (e.g., "espresso_machine" vs. generic "coffee machine") improves match accuracy.  
+This balances compactness (via aggressive pruning) with fidelity to discriminative details required for grounding answers.

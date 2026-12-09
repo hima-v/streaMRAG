@@ -1,0 +1,16 @@
+<strategy>
+Dynamic token allocation prioritizes semantically dense fragments containing spatial relations ("on hanger"), object-action pairs ("espresso machine on counter"), and environmental landmarks through weighted scoring (×1.5–×2 multipliers). Hybrid eviction combines LRU timelines with content preservation: high-semantic-density fragments override older entries until hitting 512-token caps. Three-tier compression merges duplicate spatial contexts (tier 1), collapses object lists (tier 2), then removes non-essential descriptors (tier 3). Answers require temporal anchors (±3 min) weighted double and minimum 0.6 coherence scores – abstaining if citations conflict temporally/spatially. Cross-scene queries validate answers across overlapping streams (≥2 confirmations required). Fallback logging tracks evictions (LRU/coherence/tokens) for audit trails.
+</strategy>
+
+<rationale>
+Current systems discard detail-heavy fragments crucial for navigation and object tracking. This strategy preserves spatial precision (via penalty-weighted abstractions) and enables multi-scene reasoning through compressed yet specific representations. Temporal anchoring resolves sequence ambiguities, while dual-layer eviction maintains utility under tight budgets. Logging enables iterative optimization of retention policies.
+</rationale>
+
+<changes>
+1. Replaced static size limits with semantic-weighted allocation using spatial/object interaction scores
+2. Added three-tier content compression preserving only essential details
+3. Implemented temporal weighting (+2x recency bias)
+4. Introduced cross-stream validation (≥2 confirmation requirement)
+5. Enhanced fallback logging with eviction reason tracking
+6. Strengthened coherence evaluation via ground-truth comparison penalties
+</changes>

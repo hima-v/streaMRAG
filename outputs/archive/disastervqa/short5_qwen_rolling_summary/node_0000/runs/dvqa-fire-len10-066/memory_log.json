@@ -1,0 +1,427 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large fire scene with multiple fire trucks and firefighters. The building is on fire, and there are ladders and a crane involved in the rescue operation. The scene is at night, and there is an American flag visible. The text on the sign reads '12477'.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large fire scene with multiple fire trucks and firefighters. The building is on fire, and there are ladders and a crane involved in the rescue operation. The scene is at night, and there is an American flag visible. The text on the sign reads '12477'.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 87,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 87,
+    "n_lines": 1,
+    "secs": 2.6
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A firefighter is standing on top of a fire truck, observing the large fire scene. The fire is burning a building, and there are multiple fire trucks and a crane involved in the rescue operation. The scene is at night, and there is an American flag visible. The text on the sign reads '12477'.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A firefighter is standing on top of a fire truck, observing the large fire scene. The fire is burning a building, and there are multiple fire trucks and a crane involved in the rescue operation. The scene is at night, and there is an American flag visible. The text on the sign reads '12477'.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 181,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 181,
+    "n_lines": 2,
+    "secs": 2.83
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large explosion scene with a burning vehicle, debris, and smoke. There are cars and a truck in the background, and the text on the sign reads '12477'.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large explosion scene with a burning vehicle, debris, and smoke. There are cars and a truck in the background, and the text on the sign reads '12477'.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 246,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 246,
+    "n_lines": 3,
+    "secs": 1.97
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large fire scene with multiple fire trucks and firefighters. The building is on fire, and there are ladders and a crane involved in the rescue operation. The scene is at night, and there is an American flag visible. The text on the sign reads '12477'.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large fire scene with multiple fire trucks and firefighters. The building is on fire, and there are ladders and a crane involved in the rescue operation. The scene is at night, and there is an American flag visible. The text on the sign reads '12477'.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A large fire scene with multiple fire trucks and firefighters. The building is on fire, and there are ladders and a crane involved in the rescue operation. The scene is at night, and there is an American flag visible. The text on the sign reads '12477'."
+        ],
+        "tokens_after": 246,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large fire scene with multiple fire trucks and firefighters. The building is on fire, and there are ladders and a crane involved in the rescue operation. The scene is at night, and there is an American flag visible. The text on the sign reads '12477'.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large fire scene with multiple fire trucks and firefighters. The building is on fire, and there are ladders and a crane involved in the rescue operation. The scene is at night, and there is an American flag visible. The text on the sign reads '12477'.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A large fire scene with multiple fire trucks and firefighters. The building is on fire, and there are ladders and a crane involved in the rescue operation. The scene is at night, and there is an American flag visible. The text on the sign reads '12477'."
+        ],
+        "tokens_after": 246,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 246,
+    "n_lines": 3,
+    "secs": 5.36
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large fire scene with multiple fire trucks and firefighters. The building is on fire, and there are ladders and a crane involved in the rescue operation. The scene is at night, and there is an American flag visible. The text on the sign reads '12477'.\", \"sources\": [\"E01\", \"E02\", \"E03\", \"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large fire scene with multiple fire trucks and firefighters. The building is on fire, and there are ladders and a crane involved in the rescue operation. The scene is at night, and there is an American flag visible. The text on the sign reads '12477'.",
+              "sources": ["E01", "E02", "E03", "E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A large fire scene with multiple fire trucks and firefighters. The building is on fire, and there are ladders and a crane involved in the rescue operation. The scene is at night, and there is an American flag visible. The text on the sign reads '12477'."
+        ],
+        "tokens_after": 246,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large fire scene with multiple fire trucks and firefighters. The building is on fire, and there are ladders and a crane involved in the rescue operation. The scene is at night, and there is an American flag visible. The text on the sign reads '12477'.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large fire scene with multiple fire trucks and firefighters. The building is on fire, and there are ladders and a crane involved in the rescue operation. The scene is at night, and there is an American flag visible. The text on the sign reads '12477'.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A large fire scene with multiple fire trucks and firefighters. The building is on fire, and there are ladders and a crane involved in the rescue operation. The scene is at night, and there is an American flag visible. The text on the sign reads '12477'."
+        ],
+        "tokens_after": 246,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 246,
+    "n_lines": 3,
+    "secs": 5.25
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large fire scene with a burning building, black smoke, and a blue car parked in front of a garage. The text '@oaklandfirelive' is visible in the image.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large fire scene with a burning building, black smoke, and a blue car parked in front of a garage. The text '@oaklandfirelive' is visible in the image.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 310,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 310,
+    "n_lines": 4,
+    "secs": 2.16
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large fire scene with a burning building, black smoke, and a blue car parked in front of a garage. The text '@oaklandfirelive' is visible in the image.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large fire scene with a burning building, black smoke, and a blue car parked in front of a garage. The text '@oaklandfirelive' is visible in the image.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A large fire scene with a burning building, black smoke, and a blue car parked in front of a garage. The text '@oaklandfirelive' is visible in the image."
+        ],
+        "tokens_after": 310,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large fire scene with a burning building, black smoke, and a blue car parked in front of a garage. The text '@oaklandfirelive' is visible in the image.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large fire scene with a burning building, black smoke, and a blue car parked in front of a garage. The text '@oaklandfirelive' is visible in the image.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A large fire scene with a burning building, black smoke, and a blue car parked in front of a garage. The text '@oaklandfirelive' is visible in the image."
+        ],
+        "tokens_after": 310,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 310,
+    "n_lines": 4,
+    "secs": 4.34
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large explosion scene with a burning vehicle, debris, and smoke. There are cars and a truck in the background, and the text on the sign reads '12477'.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large explosion scene with a burning vehicle, debris, and smoke. There are cars and a truck in the background, and the text on the sign reads '12477'.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A large explosion scene with a burning vehicle, debris, and smoke. There are cars and a truck in the background, and the text on the sign reads '12477'."
+        ],
+        "tokens_after": 310,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large explosion scene with a burning vehicle, debris, and smoke. There are cars and a truck in the background, and the text on the sign reads '12477'.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large explosion scene with a burning vehicle, debris, and smoke. There are cars and a truck in the background, and the text on the sign reads '12477'.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A large explosion scene with a burning vehicle, debris, and smoke. There are cars and a truck in the background, and the text on the sign reads '12477'."
+        ],
+        "tokens_after": 310,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 310,
+    "n_lines": 4,
+    "secs": 3.83
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large fire scene with a burning building and black smoke. The fire is at an industrial facility with pipes and structures visible. The text '@oaklandfirelive' is visible in the image.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large fire scene with a burning building and black smoke. The fire is at an industrial facility with pipes and structures visible. The text '@oaklandfirelive' is visible in the image.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 376,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 376,
+    "n_lines": 5,
+    "secs": 1.93
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large fire scene with a burning building and black smoke. The fire is at an industrial facility with pipes and structures visible. The text '@oaklandfirelive' is visible in the image.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large fire scene with a burning building and black smoke. The fire is at an industrial facility with pipes and structures visible. The text '@oaklandfirelive' is visible in the image.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A large fire scene with a burning building and black smoke. The fire is at an industrial facility with pipes and structures visible. The text '@oaklandfirelive' is visible in the image."
+        ],
+        "tokens_after": 376,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large fire scene with a burning building and black smoke. The fire is at an industrial facility with pipes and structures visible. The text '@oaklandfirelive' is visible in the image.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large fire scene with a burning building and black smoke. The fire is at an industrial facility with pipes and structures visible. The text '@oaklandfirelive' is visible in the image.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A large fire scene with a burning building and black smoke. The fire is at an industrial facility with pipes and structures visible. The text '@oaklandfirelive' is visible in the image."
+        ],
+        "tokens_after": 376,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 376,
+    "n_lines": 5,
+    "secs": 4.47
+  }
+]

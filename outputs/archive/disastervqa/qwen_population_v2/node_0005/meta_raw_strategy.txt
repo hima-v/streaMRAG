@@ -1,0 +1,11 @@
+<strategy>
+Prioritizes multi-modal evidence with identifiable landmarks and actionable numerical/categorical details using `mX [source]: [Key detail]` formatting under 512 tokens. Implements duplicate removal via semantic similarity (Jaccard index on keywords), eviction based on relevance tiers (structural collapses > infrastructure impacts > rescue ops), and preemptive replacement of generic descriptions with specific terms (e.g., “crowd”→“brick debris”). Ensures precision by rejecting vague labels (“destroyed”) and validating citation consistency before commits.
+</strategy>
+
+<rationale>
+Balances memorability efficiency with critical disaster context retention. Multi-modal focus improves visual grounding while structured outputs enable rapid factual retrieval. Tiered eviction preserves high-stakes operational data during overflow scenarios common in disaster documentation workflows where space constraints are unavoidable.
+</rationale>
+
+<changes>
+Adjusted eviction hierarchy emphasis (structural changes prioritized above other categories per original spec) and clarified actionable detail requirements (explicit numerical/actionable mandates added). Removed redundant example phrasing while preserving core technical constraints.
+</changes>

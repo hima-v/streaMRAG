@@ -1,0 +1,257 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The image shows a small office or workspace with three people. One person is sitting at a desk with a laptop, another is standing near a shelf, and the third is sitting at a desk with a computer. The room contains various office items such as desks, chairs, shelves, and a water cooler. There are also some personal items like a coffee cup and a bowl on the desks. The walls have some decorations and a whiteboard. The overall color scheme is neutral with wooden tones.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The image shows a small office or workspace with three people. One person is sitting at a desk with a laptop, another is standing near a shelf, and the third is sitting at a desk with a computer. The room contains various office items such as desks, chairs, shelves, and a water cooler. There are also some personal items like a coffee cup and a bowl on the desks. The walls have some decorations and a whiteboard. The overall color scheme is neutral with wooden tones.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 124,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a small office or workspace with three people. One person is sitting at a desk with a laptop, another is standing near a shelf, and the third is sitting at a desk with a computer. The room contains various office items such as desks, chairs, shelves, and a water cooler. There are also some personal items like a coffee cup and a bowl on the desks. The walls have some decorations and a whiteboard. The overall color scheme is neutral with wooden",
+      "secs": 2.67
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 124,
+    "n_lines": 1,
+    "secs": 5.83
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The image shows a small office space with two individuals working at desks. The room has wooden furniture, including bookshelves and desks. On the desks, there are computers, papers, and various office supplies. There is a water bottle on the floor near the desk on the right. The walls are adorned with posters and a whiteboard. The room appears to be well-organized and functional.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The image shows a small office space with two individuals working at desks. The room has wooden furniture, including bookshelves and desks. On the desks, there are computers, papers, and various office supplies. There is a water bottle on the floor near the desk on the right. The walls are adorned with posters and a whiteboard. The room appears to be well-organized and functional.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 231,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a small office space with two individuals working at desks. The room has wooden furniture, including bookshelves and desks. On the desks, there are computers, papers, and various office supplies. There is a water bottle on the floor near the desk on the right. The walls are adorned with posters and a whiteboard. The room appears to be well-organized and functional.",
+      "secs": 2.28
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 231,
+    "n_lines": 2,
+    "secs": 5.04
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The image shows a small office or workspace with two desks. On the left desk, there is a laptop, a printer, and various office supplies. On the right desk, there is a computer monitor, a printer, and some office supplies. There are two people in the room, one standing and one sitting at the desks. The room has wooden furniture, including bookshelves and cabinets. There are also some personal items on the desks, such as a water bottle and a\", \"sources\": [\"E03\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"The image shows a small office or workspace with three people. One person is sitting at a desk with a laptop, another is standing near a shelf, and the third is sitting at a desk with a computer. The room contains various office items such as desks, chairs, shelves, and a water cooler. There are also some personal items like a coffee cup and a bowl on the desks. The walls have some decorations and a whiteboard. The overall color scheme is neutral with wooden tones.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The image shows a small office or workspace with two desks. On the left desk, there is a laptop, a printer, and various office supplies. On the right desk, there is a computer monitor, a printer, and some office supplies. There are two people in the room, one standing and one sitting at the desks. The room has wooden furniture, including bookshelves and cabinets. There are also some personal items on the desks, such as a water bottle and a",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "The image shows a small office or workspace with three people. One person is sitting at a desk with a laptop, another is standing near a shelf, and the third is sitting at a desk with a computer. The room contains various office items such as desks, chairs, shelves, and a water cooler. There are also some personal items like a coffee cup and a bowl on the desks. The walls have some decorations and a whiteboard. The overall color scheme is neutral with wooden tones.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [],
+        "tokens_after": 247,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a small office or workspace with two desks. On the left desk, there is a laptop, a printer, and various office supplies. On the right desk, there is a computer monitor, a printer, and some office supplies. There are two people in the room, one standing and one sitting at the desks. The room has wooden furniture, including bookshelves and cabinets. There are also some personal items on the desks, such as a water bottle and a",
+      "secs": 2.67
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 247,
+    "n_lines": 2,
+    "secs": 8.87
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The image shows a small office or workspace with three people. One person is sitting at a desk with a laptop and a monitor, another is standing near a cabinet, and the third is standing near a desk with a computer monitor. The room is furnished with wooden furniture, including desks, cabinets, and shelves. There are various items on the desks, such as papers, a water bottle, and a stack of books. The walls are decorated with posters and a whiteboard.\", \"sources\": [\"E04\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"The image shows a small office or workspace with three people. One person is sitting at a desk with a laptop and a monitor, another is standing near a cabinet, and the third is standing near a desk with a computer monitor. The room is furnished with wooden furniture, including desks, cabinets, and shelves. There are various items on the desks, such as papers, a water bottle, and a stack of books. The walls are decorated with posters and a whiteboard.\", \"sources\": [\"E04\"]}], \"delete\": [\"m3\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The image shows a small office or workspace with three people. One person is sitting at a desk with a laptop and a monitor, another is standing near a cabinet, and the third is standing near a desk with a computer monitor. The room is furnished with wooden furniture, including desks, cabinets, and shelves. There are various items on the desks, such as papers, a water bottle, and a stack of books. The walls are decorated with posters and a whiteboard.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "The image shows a small office or workspace with three people. One person is sitting at a desk with a laptop and a monitor, another is standing near a cabinet, and the third is standing near a desk with a computer monitor. The room is furnished with wooden furniture, including desks, cabinets, and shelves. There are various items on the desks, such as papers, a water bottle, and a stack of books. The walls are decorated with posters and a whiteboard.",
+              "sources": ["E04"]
+            }
+          ],
+          "delete": ["m3"]
+        },
+        "problems": [
+          "duplicate add rejected: The image shows a small office or workspace with three people. One person is sitting at a desk with a laptop and a monitor, another is standing near a cabinet, and the third is standing near a desk with a computer monitor. The room is furnished with wooden furniture, including desks, cabinets, and shelves. There are various items on the desks, such as papers, a water bottle, and a stack of books. The walls are decorated with posters and a whiteboard."
+        ],
+        "tokens_after": 140,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The image shows a small office or workspace with three people. One person is sitting at a desk with a laptop and a monitor, another is standing near a cabinet, and the third is standing near a desk with a computer monitor.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The image shows a small office or workspace with three people. One person is sitting at a desk with a laptop and a monitor, another is standing near a cabinet, and the third is standing near a desk with a computer monitor.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 317,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a small office or workspace with three people. One person is sitting at a desk with a laptop and a monitor, another is standing near a cabinet, and the third is standing near a desk with a computer monitor. The room is furnished with wooden furniture, including desks, cabinets, and shelves. There are various items on the desks, such as papers, a water bottle, and a stack of books. The walls are decorated with posters and a whiteboard. The",
+      "secs": 2.67
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "tokens": 317,
+    "n_lines": 3,
+    "secs": 10.75
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person is sitting at the left desk, working on a laptop.\", \"sources\": [\"E05\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"The image shows a small office or workspace with two desks. On the left desk, there is a laptop, a monitor, and some papers. A person is sitting at this desk, working on the laptop.\", \"sources\": [\"E05\"]}], \"delete\": [\"m3\", \"m4\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person is sitting at the left desk, working on a laptop.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "The image shows a small office or workspace with two desks. On the left desk, there is a laptop, a monitor, and some papers. A person is sitting at this desk, working on the laptop.",
+              "sources": ["E05"]
+            }
+          ],
+          "delete": ["m3", "m4"]
+        },
+        "problems": [],
+        "tokens_after": 124,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a small office or workspace with two desks. On the left desk, there is a laptop, a monitor, and some papers. A person is sitting at this desk, working on the laptop. On the right desk, there is another monitor, a keyboard, and some papers. A person is standing at this desk, holding a cup. The room has a wooden cabinet with glass doors in the background, which contains various items. There is a water bottle on the",
+      "secs": 2.67
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 124,
+    "n_lines": 2,
+    "secs": 5.56
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person is standing near a desk with a computer monitor.\", \"sources\": [\"E06\"]}], \"update\": [{\"id\": \"m5\", \"text\": \"A person is sitting at the left desk, working on a laptop.\", \"sources\": [\"E05\"]}], \"delete\": [\"m1\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person is standing near a desk with a computer monitor.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m5",
+              "text": "A person is sitting at the left desk, working on a laptop.",
+              "sources": ["E05"]
+            }
+          ],
+          "delete": ["m1"]
+        },
+        "problems": [],
+        "tokens_after": 74,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a small office or workspace with two individuals. One person is sitting at a desk with a laptop, while the other is standing near a desk with a computer monitor. The room contains various office supplies, including a large water bottle on the floor, a desk with a computer setup, and a bookshelf filled with books and other items. The walls are adorned with notes and a pegboard, and there is a whiteboard on the right side of the room. The",
+      "secs": 2.67
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 74,
+    "n_lines": 2,
+    "secs": 4.65
+  }
+]

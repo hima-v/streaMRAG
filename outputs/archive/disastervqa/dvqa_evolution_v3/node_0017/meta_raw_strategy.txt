@@ -1,0 +1,16 @@
+<strategy>
+Prioritize retaining actionable disaster-related evidence (hazards, obstructions) using exponential recency decay-weighted scoring. Apply:  
+1. Structured compression ([ID]: {object}:{state}) to reduce verbosity  
+2. Event aggregation (e.g., repeated fires→{fires:high})  
+3. Temporal decay (λ=0.05/hour) to deprioritize older non-critical details  
+4. Buffer preservation (10%) for urgent updates during 512-token overflow  
+Discard purely descriptive/aesthetic content. Maintain validity via citation checks and conflict resolution.  
+</strategy>
+
+<rationale>
+This strategy optimizes memory efficiency while preserving mission-critical situational awareness. Weighted scoring ensures rapid access to time-sensitive operational details (e.g., road blockages), while template-based storage reduces redundant descriptions. Aggregating recurring events prevents fragmentation. The dual validation metrics ensure reliability without sacrificing precision, crucial for real-time decision-making scenarios.
+</rationale>
+
+<changes>
+Revised deletion protocol to explicitly prioritize conflict removal before buffer utilization. Added explicit emphasis on disaster-specific hazard categorization. Clarified aggregation scope to focus on identical event types rather than generic groupings. Strengthened temporal decay parameters relative to implementation notes.
+</changes>

@@ -1,0 +1,15 @@
+<strategy>
+Prioritize retaining spatially explicit visual details (e.g., "submerged vehicles under bridge XYZ") over generic descriptors. Encode timestamped sequences via post times and infer temporal order implicitly. Store spatial hierarchies (e.g., "power poles downed above highway Z") and disaster-specific attributes (e.g., "brick debris" vs. "concrete rubble"). Delete identical claims verbatim; retain updated versions with conflict markers. Cap disaster-type memories at 2 per category. Merge quantitative updates into consolidated entries (e.g., "X fallen trees" instead of repeated mentions). Omit non-visual metadata (platform tags) unless provenance-critical. Overwrite outdated entries with higher-resolution observations. Token limit: 50 per entry, 512 total. Validate uniqueness pre-storage using exact semantic matching.
+</strategy>
+
+<rationale>
+The strategy enforces precision by focusing on discriminative features crucial for QA accuracy (e.g., distinguishing "partially/flood-blocked roads"). Structured encoding enables efficient recall of relational data needed for spatial reasoning tasks. Hard deletion prevents redundancy-induced dilution, while slot limits force prioritization. Temporal coherence emerges naturally from chronological logging without explicit ordering mechanisms. Overwriting ensures latest accurate data persists. Token constraints prevent overflow-related omissions common in earlier implementations.
+</rationale>
+
+<changes>
+1. Added explicit directive to encode spatial hierarchies ("power poles downed above highway Z") for improved spatial reasoning support
+2. Specified handling of conflict resolution via "conflict markers" rather than silent overwrites
+3. Clarified disaster categorization granularity (explicit mention of "disaster-type")
+4. Emphasized quantitative consolidation ("X fallen trees") versus previous vague merging examples
+5. Explicitly tied platform tag retention solely to provenance verification needs
+6. Strengthened duplication detection by requiring exact semantic matching beyond surface-level similarity

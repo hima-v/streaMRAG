@@ -1,0 +1,342 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Flooded vehicles in a forested area with muddy water. Several RVs are submerged, and one appears to be collapsed.\", \"sources\": [\"E01\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"...\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Flooded vehicles in a forested area with muddy water. Several RVs are submerged, and one appears to be collapsed.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "...",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2", "update of unknown line m1"],
+        "tokens_after": 53
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 53,
+    "n_lines": 1,
+    "secs": 2.34
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A flooded street with muddy water and submerged vehicles. Several cars are stuck in the water.\", \"sources\": [\"E02\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Flooded vehicles in a forested area with muddy water. Several RVs are submerged, and one appears to be collapsed.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A flooded street with muddy water and submerged vehicles. Several cars are stuck in the water.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Flooded vehicles in a forested area with muddy water. Several RVs are submerged, and one appears to be collapsed.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 99
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 99,
+    "n_lines": 2,
+    "secs": 2.77
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A flooded street with muddy water and submerged vehicles. Several cars are stuck in the water.\", \"sources\": [\"E03\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Flooded vehicles in a forested area with muddy water. Several RVs are submerged, and one appears to be collapsed.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A flooded street with muddy water and submerged vehicles. Several cars are stuck in the water.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Flooded vehicles in a forested area with muddy water. Several RVs are submerged, and one appears to be collapsed.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [],
+        "tokens_after": 99
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 99,
+    "n_lines": 2,
+    "secs": 2.61
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A flooded street with muddy water and submerged vehicles. Several cars are stuck in the water.\", \"sources\": [\"E04\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Flooded vehicles in a forested area with muddy water. Several RVs are submerged, and one appears to be collapsed.\", \"sources\": [\"E01\"]}], \"delete\": [\"m3\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A flooded street with muddy water and submerged vehicles. Several cars are stuck in the water.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Flooded vehicles in a forested area with muddy water. Several RVs are submerged, and one appears to be collapsed.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m3"]
+        },
+        "problems": [],
+        "tokens_after": 99
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 99,
+    "n_lines": 2,
+    "secs": 2.66
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A man is swimming in muddy water, holding onto a rope.\", \"sources\": [\"E05\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Flooded vehicles in a forested area with muddy water. Several RVs are submerged, and one appears to be collapsed.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A man is swimming in muddy water, holding onto a rope.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Flooded vehicles in a forested area with muddy water. Several RVs are submerged, and one appears to be collapsed.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 140
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 140,
+    "n_lines": 3,
+    "secs": 2.66
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo shows a flooded street with muddy water and submerged vehicles.\", \"sources\": [\"E06\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Flooded vehicles in a forested area with muddy water. Several RVs are submerged, and one appears to be collapsed.\", \"sources\": [\"E01\"]}], \"delete\": [\"m4\", \"m5\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo shows a flooded street with muddy water and submerged vehicles.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Flooded vehicles in a forested area with muddy water. Several RVs are submerged, and one appears to be collapsed.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m4", "m5"]
+        },
+        "problems": [],
+        "tokens_after": 96
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 96,
+    "n_lines": 2,
+    "secs": 2.55
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo shows a flooded street with muddy water and submerged vehicles.\", \"sources\": [\"E07\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Flooded vehicles in a forested area with muddy water. Several RVs are submerged, and one appears to be collapsed.\", \"sources\": [\"E01\"]}], \"delete\": [\"m6\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo shows a flooded street with muddy water and submerged vehicles.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Flooded vehicles in a forested area with muddy water. Several RVs are submerged, and one appears to be collapsed.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m6"]
+        },
+        "problems": [],
+        "tokens_after": 96
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 96,
+    "n_lines": 2,
+    "secs": 2.34
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo shows a flooded street with muddy water and submerged vehicles.\", \"sources\": [\"E08\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Flooded vehicles in a forested area with muddy water. Several RVs are submerged, and one appears to be collapsed.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo shows a flooded street with muddy water and submerged vehicles.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Flooded vehicles in a forested area with muddy water. Several RVs are submerged, and one appears to be collapsed.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 139
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 139,
+    "n_lines": 3,
+    "secs": 2.72
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo shows a flooded street with muddy water and submerged vehicles.\", \"sources\": [\"E09\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Flooded vehicles in a forested area with muddy water. Several RVs are submerged, and one appears to be collapsed.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo shows a flooded street with muddy water and submerged vehicles.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Flooded vehicles in a forested area with muddy water. Several RVs are submerged, and one appears to be collapsed.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 182
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 182,
+    "n_lines": 4,
+    "secs": 2.48
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo shows a flooded street with muddy water and submerged vehicles.\", \"sources\": [\"E10\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Flooded vehicles in a forested area with muddy water. Several RVs are submerged, and one appears to be collapsed.\", \"sources\": [\"E01\"]}], \"delete\": [\"m7\", \"m8\", \"m9\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo shows a flooded street with muddy water and submerged vehicles.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Flooded vehicles in a forested area with muddy water. Several RVs are submerged, and one appears to be collapsed.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m7", "m8", "m9"]
+        },
+        "problems": [],
+        "tokens_after": 97
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 97,
+    "n_lines": 2,
+    "secs": 2.64
+  }
+]

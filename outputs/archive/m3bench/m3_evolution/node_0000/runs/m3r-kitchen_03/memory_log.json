@@ -1,0 +1,902 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 78,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 78,
+    "n_lines": 1,
+    "secs": 2.35
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white jacket is standing next to a table with a plastic bag on it. There is another woman standing next to her, also in a white jacket. A backpack is on the couch in the background. The scene is in a kitchen with a trash can on the floor in the foreground.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white jacket is standing next to a table with a plastic bag on it. There is another woman standing next to her, also in a white jacket. A backpack is on the couch in the background. The scene is in a kitchen with a trash can on the floor in the foreground.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 163,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 163,
+    "n_lines": 2,
+    "secs": 2.57
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white jacket is standing next to a table with a plastic bag on it. Another woman is standing next to her, also in a white jacket. A backpack is on the couch in the background. The scene is in a kitchen with a trash can on the floor in the foreground.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white jacket is standing next to a table with a plastic bag on it. Another woman is standing next to her, also in a white jacket. A backpack is on the couch in the background. The scene is in a kitchen with a trash can on the floor in the foreground.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 247,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 247,
+    "n_lines": 3,
+    "secs": 2.87
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white jacket is standing in a kitchen, cutting meat on a cutting board. There is a sink and a trash can in the background. The scene is in a kitchen with a trash can on the floor in the foreground.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white jacket is standing in a kitchen, cutting meat on a cutting board. There is a sink and a trash can in the background. The scene is in a kitchen with a trash can on the floor in the foreground.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 319,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 319,
+    "n_lines": 4,
+    "secs": 2.43
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white jacket is standing in a kitchen, cutting meat on a cutting board. There is a sink and a trash can in the background. The scene is in a kitchen with a trash can on the floor in the foreground.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white jacket is standing in a kitchen, cutting meat on a cutting board. There is a sink and a trash can in the background. The scene is in a kitchen with a trash can on the floor in the foreground.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman in a white jacket is standing in a kitchen, cutting meat on a cutting board. There is a sink and a trash can in the background. The scene is in a kitchen with a trash can on the floor in the foreground."
+        ],
+        "tokens_after": 319,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white jacket is standing in a kitchen, cutting meat on a cutting board. There is a sink and a trash can in the background.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white jacket is standing in a kitchen, cutting meat on a cutting board. There is a sink and a trash can in the background.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 374,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "tokens": 374,
+    "n_lines": 5,
+    "secs": 4.34
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white jacket with blue text on the back is standing in a kitchen. There is a red wall and a trash can in the background. Another woman is standing next to her, also in a white jacket.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white jacket with blue text on the back is standing in a kitchen. There is a red wall and a trash can in the background. Another woman is standing next to her, also in a white jacket.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 443,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 443,
+    "n_lines": 6,
+    "secs": 2.32
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white jacket is standing in a kitchen. There is a red wall and a trash can in the background.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white jacket is standing in a kitchen. There is a red wall and a trash can in the background.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 492,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 492,
+    "n_lines": 7,
+    "secs": 1.92
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 574,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 574,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m1",
+        "text": "A woman is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground.",
+        "sources": ["E01"]
+      }
+    ],
+    "tokens": 496,
+    "n_lines": 7,
+    "secs": 5.63
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground."
+        ],
+        "tokens_after": 496,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground."
+        ],
+        "tokens_after": 496,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 496,
+    "n_lines": 7,
+    "secs": 5.47
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground."
+        ],
+        "tokens_after": 496,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground."
+        ],
+        "tokens_after": 496,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 496,
+    "n_lines": 7,
+    "secs": 5.44
+  },
+  {
+    "item_id": "E11",
+    "step": 11,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white jacket is standing next to a table with a plastic bag on it. Another woman is standing next to her, also in a white jacket. A backpack is on the couch in the background. The scene is in a kitchen with a trash can on the floor in the foreground.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white jacket is standing next to a table with a plastic bag on it. Another woman is standing next to her, also in a white jacket. A backpack is on the couch in the background. The scene is in a kitchen with a trash can on the floor in the foreground.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman in a white jacket is standing next to a table with a plastic bag on it. Another woman is standing next to her, also in a white jacket. A backpack is on the couch in the background. The scene is in a kitchen with a trash can on the floor in the foreground."
+        ],
+        "tokens_after": 496,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white jacket is standing next to a table with a plastic bag on it. Another woman is standing next to her, also in a white jacket. A backpack is on the couch in the background. The scene is in a kitchen with a trash can on the floor in the foreground.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white jacket is standing next to a table with a plastic bag on it. Another woman is standing next to her, also in a white jacket. A backpack is on the couch in the background. The scene is in a kitchen with a trash can on the floor in the foreground.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman in a white jacket is standing next to a table with a plastic bag on it. Another woman is standing next to her, also in a white jacket. A backpack is on the couch in the background. The scene is in a kitchen with a trash can on the floor in the foreground."
+        ],
+        "tokens_after": 496,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 496,
+    "n_lines": 7,
+    "secs": 5.6
+  },
+  {
+    "item_id": "E12",
+    "step": 12,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white jacket is standing next to a table with a plastic bag on it. There is another woman standing next to her, also in a white jacket. A backpack is on the couch in the background. The scene is in a kitchen with a trash can on the floor in the foreground.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white jacket is standing next to a table with a plastic bag on it. There is another woman standing next to her, also in a white jacket. A backpack is on the couch in the background. The scene is in a kitchen with a trash can on the floor in the foreground.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman in a white jacket is standing next to a table with a plastic bag on it. There is another woman standing next to her, also in a white jacket. A backpack is on the couch in the background. The scene is in a kitchen with a trash can on the floor in the foreground."
+        ],
+        "tokens_after": 496,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white jacket is standing next to a table with a plastic bag on it. Another woman is standing next to her, also in a white jacket. A backpack is on the couch in the background. The scene is in a kitchen with a trash can on the floor in the foreground.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white jacket is standing next to a table with a plastic bag on it. Another woman is standing next to her, also in a white jacket. A backpack is on the couch in the background. The scene is in a kitchen with a trash can on the floor in the foreground.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman in a white jacket is standing next to a table with a plastic bag on it. Another woman is standing next to her, also in a white jacket. A backpack is on the couch in the background. The scene is in a kitchen with a trash can on the floor in the foreground."
+        ],
+        "tokens_after": 496,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 496,
+    "n_lines": 7,
+    "secs": 5.75
+  },
+  {
+    "item_id": "E13",
+    "step": 13,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground."
+        ],
+        "tokens_after": 496,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground."
+        ],
+        "tokens_after": 496,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 496,
+    "n_lines": 7,
+    "secs": 5.78
+  },
+  {
+    "item_id": "E14",
+    "step": 14,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white jacket is standing next to a table with a plastic bag on it. There is another woman sitting at the table, writing on a piece of paper. A backpack is on the couch in the background. The scene is in a kitchen with a trash can on the floor in the foreground.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white jacket is standing next to a table with a plastic bag on it. There is another woman sitting at the table, writing on a piece of paper. A backpack is on the couch in the background. The scene is in a kitchen with a trash can on the floor in the foreground.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 582,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground."
+        ],
+        "tokens_after": 496,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "tokens": 496,
+    "n_lines": 7,
+    "secs": 5.87
+  },
+  {
+    "item_id": "E15",
+    "step": 15,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground."
+        ],
+        "tokens_after": 496,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A plastic bag is on the floor in the foreground of the video.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A plastic bag is on the floor in the foreground of the video.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 534,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m2",
+        "text": "A woman in a white jacket is standing next to a table with a plastic bag on it. There is another woman standing next to her, also in a white jacket. A backpack is on the couch in the background. The scene is in a kitchen with a trash can on the floor in the foreground.",
+        "sources": ["E02"]
+      }
+    ],
+    "tokens": 449,
+    "n_lines": 7,
+    "secs": 4.39
+  },
+  {
+    "item_id": "E16",
+    "step": 16,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white jacket with blue text on the back is standing in a kitchen. There is a red wall and a trash can in the background. Another woman is standing next to her, also in a white jacket.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white jacket with blue text on the back is standing in a kitchen. There is a red wall and a trash can in the background. Another woman is standing next to her, also in a white jacket.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman in a white jacket with blue text on the back is standing in a kitchen. There is a red wall and a trash can in the background. Another woman is standing next to her, also in a white jacket."
+        ],
+        "tokens_after": 449,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white jacket with blue text on the back is standing in a kitchen. There is a red wall and a trash can in the background. Another woman is standing next to her, also in a white jacket.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white jacket with blue text on the back is standing in a kitchen. There is a red wall and a trash can in the background. Another woman is standing next to her, also in a white jacket.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman in a white jacket with blue text on the back is standing in a kitchen. There is a red wall and a trash can in the background. Another woman is standing next to her, also in a white jacket."
+        ],
+        "tokens_after": 449,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 449,
+    "n_lines": 7,
+    "secs": 4.85
+  },
+  {
+    "item_id": "E17",
+    "step": 17,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground."
+        ],
+        "tokens_after": 449,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground."
+        ],
+        "tokens_after": 449,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 449,
+    "n_lines": 7,
+    "secs": 5.77
+  },
+  {
+    "item_id": "E18",
+    "step": 18,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white jacket is standing in a kitchen, cutting meat on a cutting board. There is a sink and a trash can in the background. The scene is in a kitchen with a trash can on the floor in the foreground.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white jacket is standing in a kitchen, cutting meat on a cutting board. There is a sink and a trash can in the background. The scene is in a kitchen with a trash can on the floor in the foreground.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman in a white jacket is standing in a kitchen, cutting meat on a cutting board. There is a sink and a trash can in the background. The scene is in a kitchen with a trash can on the floor in the foreground."
+        ],
+        "tokens_after": 449,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white jacket is standing in a kitchen, washing dishes in a sink. There is a roll of paper towels, a bottle of green liquid, and a sponge on the counter. The scene is in a kitchen with a sink in the foreground.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white jacket is standing in a kitchen, washing dishes in a sink. There is a roll of paper towels, a bottle of green liquid, and a sponge on the counter. The scene is in a kitchen with a sink in the foreground.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 527,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m3",
+        "text": "A woman in a white jacket is standing next to a table with a plastic bag on it. Another woman is standing next to her, also in a white jacket. A backpack is on the couch in the background. The scene is in a kitchen with a trash can on the floor in the foreground.",
+        "sources": ["E03"]
+      }
+    ],
+    "tokens": 443,
+    "n_lines": 7,
+    "secs": 5.12
+  },
+  {
+    "item_id": "E19",
+    "step": 19,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground."
+        ],
+        "tokens_after": 443,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman in a white jacket is standing in a kitchen, holding a plastic bag. There is a table with a bag on it, and a couch in the background. The woman is wearing a white jacket and has long hair. There is a trash can on the floor in the foreground."
+        ],
+        "tokens_after": 443,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 443,
+    "n_lines": 7,
+    "secs": 5.5
+  }
+]

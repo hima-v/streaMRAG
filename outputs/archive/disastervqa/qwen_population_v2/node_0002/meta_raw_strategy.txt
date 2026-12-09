@@ -1,0 +1,19 @@
+<strategy>  
+Strictly prioritize multi-modal evidence (images/videos with identifiable landmarks/objects) and actionable summaries (numerical counts, categorical labels) using `mX [source]: [Key detail]` format. Enforce <512 tokens via:  
+1) **Duplicate removal**: Semantic similarity checks (Jaccard index on keywords) to avoid redundancy.  
+2) **Eviction logic**: Replace non-disaster-specific descriptors (e.g., "crowds" → "brick debris"), retain structural/critical infrastructure data, and drop older/contextually lower-priority entries.  
+3) **Precision mandates**: Reject vague terms ("destroyed" → "roof caved in"); ensure citations align with stored memory.  
+Pre-commit validation enforces template compliance and keyword uniqueness.  
+</strategy>  
+
+<rationale>  
+The strategy optimizes recall of verifiable, actionable disaster intelligence by favoring sensory-rich inputs (landmarks, object counts) over abstract descriptions. Token constraints force conciseness, ensuring critical details (structural collapses, evacuation sites) dominate memory. Duplicate elimination reduces noise, while eviction rules protect contextually vital information despite limited capacity. Validation steps minimize errors by enforcing specificity and citation accuracy, directly addressing failure modes observed in prior evaluations (e.g., missing evidence citations). This balances efficiency with precision, critical for downstream QA tasks reliant on curated multimodal summaries.  
+</rationale>  
+
+<changes>  
+1) Added explicit enforcement of `<512 tokens` constraint via pre-commit validation.  
+2) Strengthened duplicate detection criteria (semantic similarity thresholds).  
+3) Clarified eviction tier priorities (structural > infrastructure > rescue ops).  
+4) Revised examples to eliminate ambiguity (e.g., "flooded area" → specific landmark references).  
+5) Integrated stricter keyword uniqueness checks to prevent paraphrased redundancies.  
+</changes>

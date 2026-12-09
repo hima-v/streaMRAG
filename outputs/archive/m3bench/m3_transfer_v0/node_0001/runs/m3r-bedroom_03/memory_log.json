@@ -1,0 +1,910 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting on a bed in a bedroom. One person is holding a phone and the other is holding a book. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting on a bed in a bedroom. One person is holding a phone and the other is holding a book. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 78,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 78,
+    "n_lines": 1,
+    "secs": 2.55
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a bedroom. One person is holding a phone and the other is holding a book. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is closed in the background.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a bedroom. One person is holding a phone and the other is holding a book. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is closed in the background.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 153,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 153,
+    "n_lines": 2,
+    "secs": 2.46
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 231,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 231,
+    "n_lines": 3,
+    "secs": 2.49
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background."
+        ],
+        "tokens_after": 231,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background."
+        ],
+        "tokens_after": 231,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 231,
+    "n_lines": 3,
+    "secs": 5.06
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background."
+        ],
+        "tokens_after": 231,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background."
+        ],
+        "tokens_after": 231,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 231,
+    "n_lines": 3,
+    "secs": 5.12
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting on a bed in a bedroom. One person is wearing black gloves and typing on a laptop. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting on a bed in a bedroom. One person is wearing black gloves and typing on a laptop. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 307,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 307,
+    "n_lines": 4,
+    "secs": 2.58
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a bedroom. One person is holding a phone and the other is holding a book. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is closed in the background.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a bedroom. One person is holding a phone and the other is holding a book. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is closed in the background.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are standing in a bedroom. One person is holding a phone and the other is holding a book. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is closed in the background."
+        ],
+        "tokens_after": 307,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a bedroom. One person is holding a phone and the other is holding a book. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is closed in the background.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a bedroom. One person is holding a phone and the other is holding a book. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is closed in the background.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are standing in a bedroom. One person is holding a phone and the other is holding a book. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is closed in the background."
+        ],
+        "tokens_after": 307,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 307,
+    "n_lines": 4,
+    "secs": 5.17
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a bedroom. One person is holding a phone and the other is holding a book. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a bedroom. One person is holding a phone and the other is holding a book. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 382,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 382,
+    "n_lines": 5,
+    "secs": 2.48
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in a bedroom, capturing a view of a person sitting on a bed. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in a bedroom, capturing a view of a person sitting on a bed. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 455,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 455,
+    "n_lines": 6,
+    "secs": 2.6
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in a bedroom, capturing a view of a person sitting on a bed. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in a bedroom, capturing a view of a person sitting on a bed. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in a bedroom, capturing a view of a person sitting on a bed. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background."
+        ],
+        "tokens_after": 455,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in a bedroom, capturing a view of a person sitting on a bed. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in a bedroom, capturing a view of a person sitting on a bed. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in a bedroom, capturing a view of a person sitting on a bed. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background."
+        ],
+        "tokens_after": 455,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 455,
+    "n_lines": 6,
+    "secs": 5.15
+  },
+  {
+    "item_id": "E11",
+    "step": 11,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in a bedroom, capturing a view of a person sitting on a bed. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in a bedroom, capturing a view of a person sitting on a bed. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in a bedroom, capturing a view of a person sitting on a bed. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background."
+        ],
+        "tokens_after": 455,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in a bedroom, capturing a view of a person sitting on a bed. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in a bedroom, capturing a view of a person sitting on a bed. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in a bedroom, capturing a view of a person sitting on a bed. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background."
+        ],
+        "tokens_after": 455,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 455,
+    "n_lines": 6,
+    "secs": 5.35
+  },
+  {
+    "item_id": "E12",
+    "step": 12,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in a bedroom, capturing a view of a person sitting on a bed. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in a bedroom, capturing a view of a person sitting on a bed. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in a bedroom, capturing a view of a person sitting on a bed. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background."
+        ],
+        "tokens_after": 455,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in a bedroom, capturing a view of a person sitting on a bed. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in a bedroom, capturing a view of a person sitting on a bed. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in a bedroom, capturing a view of a person sitting on a bed. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background."
+        ],
+        "tokens_after": 455,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 455,
+    "n_lines": 6,
+    "secs": 5.24
+  },
+  {
+    "item_id": "E13",
+    "step": 13,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a bedroom. One person is holding a phone and the other is holding a bag. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a bedroom. One person is holding a phone and the other is holding a bag. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 530,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a bedroom. One person is holding a phone and the other is holding a bag. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a bedroom. One person is holding a phone and the other is holding a bag. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 530,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m1",
+        "text": "Two individuals are sitting on a bed in a bedroom. One person is holding a phone and the other is holding a book. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.",
+        "sources": ["E01"]
+      }
+    ],
+    "tokens": 452,
+    "n_lines": 6,
+    "secs": 5.25
+  },
+  {
+    "item_id": "E14",
+    "step": 14,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a bedroom. One person is holding a phone and the other is holding a bag. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a bedroom. One person is holding a phone and the other is holding a bag. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are standing in a bedroom. One person is holding a phone and the other is holding a bag. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background."
+        ],
+        "tokens_after": 452,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a bedroom. One person is holding a phone and the other is holding a bag. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a bedroom. One person is holding a phone and the other is holding a bag. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are standing in a bedroom. One person is holding a phone and the other is holding a bag. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background."
+        ],
+        "tokens_after": 452,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 452,
+    "n_lines": 6,
+    "secs": 5.42
+  },
+  {
+    "item_id": "E15",
+    "step": 15,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in a bedroom, capturing a view of a person sitting on a bed. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in a bedroom, capturing a view of a person sitting on a bed. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in a bedroom, capturing a view of a person sitting on a bed. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background."
+        ],
+        "tokens_after": 452,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a bedroom. One person is holding a phone and the other is holding a bag. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a bedroom. One person is holding a phone and the other is holding a bag. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are standing in a bedroom. One person is holding a phone and the other is holding a bag. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background."
+        ],
+        "tokens_after": 452,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 452,
+    "n_lines": 6,
+    "secs": 5.18
+  },
+  {
+    "item_id": "E16",
+    "step": 16,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person wearing black gloves is holding a glass in a kitchen. The kitchen has a white countertop with a red stripe, a blue and white sign, and a wall socket. The person is wearing a gray sweater with a blue wristband.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person wearing black gloves is holding a glass in a kitchen. The kitchen has a white countertop with a red stripe, a blue and white sign, and a wall socket. The person is wearing a gray sweater with a blue wristband.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 525,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person wearing black gloves is holding a glass in a kitchen. The kitchen has a white countertop with a red stripe, a blue and white sign, and a wall socket. The person is wearing a gray sweater with a blue wristband.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person wearing black gloves is holding a glass in a kitchen. The kitchen has a white countertop with a red stripe, a blue and white sign, and a wall socket. The person is wearing a gray sweater with a blue wristband.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 525,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m2",
+        "text": "Two individuals are standing in a bedroom. One person is holding a phone and the other is holding a book. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is closed in the background.",
+        "sources": ["E02"]
+      }
+    ],
+    "tokens": 450,
+    "n_lines": 6,
+    "secs": 5.29
+  },
+  {
+    "item_id": "E17",
+    "step": 17,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in a kitchen, capturing a view of a person holding a glass. The kitchen has a white countertop with a red stripe, a blue and white sign, and a wall socket. The person is wearing a gray sweater with a blue wristband.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in a kitchen, capturing a view of a person holding a glass. The kitchen has a white countertop with a red stripe, a blue and white sign, and a wall socket. The person is wearing a gray sweater with a blue wristband.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 529,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in a kitchen, capturing a view of a person holding a glass on a stove. The kitchen has a white countertop with a red stripe, a blue and white sign, and a wall socket. The person is wearing a gray sweater with a blue wristband.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in a kitchen, capturing a view of a person holding a glass on a stove. The kitchen has a white countertop with a red stripe, a blue and white sign, and a wall socket. The person is wearing a gray sweater with a blue wristband.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 532,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m3",
+        "text": "Two individuals are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.",
+        "sources": ["E03"]
+      }
+    ],
+    "tokens": 454,
+    "n_lines": 6,
+    "secs": 5.73
+  },
+  {
+    "item_id": "E18",
+    "step": 18,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person wearing black gloves is washing a yellow sponge in a kitchen sink. A steel wool is placed on the countertop next to a water bottle. The kitchen has a white countertop with a red stripe, a blue and white sign, and a wall socket. The person is wearing a gray sweater with a blue wristband.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person wearing black gloves is washing a yellow sponge in a kitchen sink. A steel wool is placed on the countertop next to a water bottle. The kitchen has a white countertop with a red stripe, a blue and white sign, and a wall socket. The person is wearing a gray sweater with a blue wristband.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 545,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person wearing black gloves is washing a yellow sponge in a kitchen sink. A steel wool is placed on the countertop next to a water bottle. The kitchen has a white countertop with a red stripe, a blue and white sign, and a wall socket.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person wearing black gloves is washing a yellow sponge in a kitchen sink. A steel wool is placed on the countertop next to a water bottle. The kitchen has a white countertop with a red stripe, a blue and white sign, and a wall socket.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 532,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m4",
+        "text": "Two individuals are sitting on a bed in a bedroom. One person is wearing black gloves and typing on a laptop. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.",
+        "sources": ["E06"]
+      }
+    ],
+    "tokens": 456,
+    "n_lines": 6,
+    "secs": 5.78
+  },
+  {
+    "item_id": "E19",
+    "step": 19,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting on a bed in a bedroom. One person is holding a phone and the other is holding a glass of milk. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.\", \"sources\": [\"E19\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting on a bed in a bedroom. One person is holding a phone and the other is holding a glass of milk. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 537,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E19: Two individuals are sitting on a bed in a bedroom. One person is holding a phone and the other is holding a glass. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.\", \"sources\": [\"E19\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E19: Two individuals are sitting on a bed in a bedroom. One person is holding a phone and the other is holding a glass. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 539,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m5",
+        "text": "Two individuals are standing in a bedroom. One person is holding a phone and the other is holding a book. The room has a wooden wardrobe, a clock, and a table with books and a cup. The door is open in the background.",
+        "sources": ["E08"]
+      }
+    ],
+    "tokens": 464,
+    "n_lines": 6,
+    "secs": 5.81
+  }
+]

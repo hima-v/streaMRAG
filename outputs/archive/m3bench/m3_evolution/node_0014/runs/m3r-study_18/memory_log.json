@@ -1,0 +1,1122 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 88,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 88,
+    "n_lines": 1,
+    "secs": 2.61
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in the middle of the room, capturing the scene. The room has a white floor, a green chair, a white refrigerator, and a black TV on a stand. There is a trash can on the floor and a wall socket visible. The robot camera is likely recording the activities in this room.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing the scene. The room has a white floor, a green chair, a white refrigerator, and a black TV on a stand. There is a trash can on the floor and a wall socket visible. The robot camera is likely recording the activities in this room.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 177,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 177,
+    "n_lines": 2,
+    "secs": 2.71
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E01\"]}, {\"text\": \"A robot camera is positioned in the middle of the room, capturing the scene. The room has a white floor, a green chair, a white refrigerator, and a black TV on a stand. There is a trash can on the floor and a wall socket visible. The robot camera is likely recording the activities in this room.\", \"sources\": [\"E02\"]}, {\"text\": \"Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E01"]
+            },
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing the scene. The room has a white floor, a green chair, a white refrigerator, and a black TV on a stand. There is a trash can on the floor and a wall socket visible. The robot camera is likely recording the activities in this room.",
+              "sources": ["E02"]
+            },
+            {
+              "text": "Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.",
+          "duplicate add rejected: A robot camera is positioned in the middle of the room, capturing the scene. The room has a white floor, a green chair, a white refrigerator, and a black TV on a stand. There is a trash can on the floor and a wall socket visible. The robot camera is likely recording the activities in this room.",
+          "duplicate add rejected: Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 177,
+        "duplicates_rejected": 3
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in the middle of the room, capturing the scene. The room has a white floor, a green chair, a white refrigerator, and a black TV on a stand. There is a trash can on the floor and a wall socket visible. The robot camera is likely recording the activities in this room.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing the scene. The room has a white floor, a green chair, a white refrigerator, and a black TV on a stand. There is a trash can on the floor and a wall socket visible. The robot camera is likely recording the activities in this room.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in the middle of the room, capturing the scene. The room has a white floor, a green chair, a white refrigerator, and a black TV on a stand. There is a trash can on the floor and a wall socket visible. The robot camera is likely recording the activities in this room."
+        ],
+        "tokens_after": 177,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 4,
+    "tokens": 177,
+    "n_lines": 2,
+    "secs": 9.41
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 177,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 177,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 177,
+    "n_lines": 2,
+    "secs": 5.41
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E01\"]}, {\"text\": \"A robot camera is positioned in the middle of the room, capturing the scene. The room has a white floor, a green chair, a white refrigerator, and a black TV on a stand. There is a trash can on the floor and a wall socket visible. The robot camera is likely recording the activities in this room.\", \"sources\": [\"E02\"]}, {\"text\": \"Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E01"]
+            },
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing the scene. The room has a white floor, a green chair, a white refrigerator, and a black TV on a stand. There is a trash can on the floor and a wall socket visible. The robot camera is likely recording the activities in this room.",
+              "sources": ["E02"]
+            },
+            {
+              "text": "Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.",
+          "duplicate add rejected: A robot camera is positioned in the middle of the room, capturing the scene. The room has a white floor, a green chair, a white refrigerator, and a black TV on a stand. There is a trash can on the floor and a wall socket visible. The robot camera is likely recording the activities in this room.",
+          "duplicate add rejected: Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 177,
+        "duplicates_rejected": 3
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 177,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 4,
+    "tokens": 177,
+    "n_lines": 2,
+    "secs": 9.37
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E01\"]}, {\"text\": \"A robot camera is positioned in the middle of the room, capturing the scene. The room has a white floor, a green chair, a white refrigerator, and a black TV on a stand. There is a trash can on the floor and a wall socket visible. The robot camera is likely recording the activities in this room.\", \"sources\": [\"E02\"]}, {\"text\": \"The image shows two individuals seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E01"]
+            },
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing the scene. The room has a white floor, a green chair, a white refrigerator, and a black TV on a stand. There is a trash can on the floor and a wall socket visible. The robot camera is likely recording the activities in this room.",
+              "sources": ["E02"]
+            },
+            {
+              "text": "The image shows two individuals seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.",
+          "duplicate add rejected: A robot camera is positioned in the middle of the room, capturing the scene. The room has a white floor, a green chair, a white refrigerator, and a black TV on a stand. There is a trash can on the floor and a wall socket visible. The robot camera is likely recording the activities in this room."
+        ],
+        "tokens_after": 267,
+        "duplicates_rejected": 2
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 177,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 3,
+    "tokens": 177,
+    "n_lines": 2,
+    "secs": 9.45
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E01\"]}, {\"text\": \"A robot camera is positioned in the middle of the room, capturing the scene. The room has a white floor, a green chair, a white refrigerator, and a black TV on a stand. There is a trash can on the floor and a wall socket visible. The robot camera is likely recording the activities in this room.\", \"sources\": [\"E02\"]}, {\"text\": \"The image shows two individuals seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E01"]
+            },
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing the scene. The room has a white floor, a green chair, a white refrigerator, and a black TV on a stand. There is a trash can on the floor and a wall socket visible. The robot camera is likely recording the activities in this room.",
+              "sources": ["E02"]
+            },
+            {
+              "text": "The image shows two individuals seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.",
+          "duplicate add rejected: A robot camera is positioned in the middle of the room, capturing the scene. The room has a white floor, a green chair, a white refrigerator, and a black TV on a stand. There is a trash can on the floor and a wall socket visible. The robot camera is likely recording the activities in this room."
+        ],
+        "tokens_after": 267,
+        "duplicates_rejected": 2
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 177,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 3,
+    "tokens": 177,
+    "n_lines": 2,
+    "secs": 9.46
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E01\"]}, {\"text\": \"A robot camera is positioned in the middle of the room, capturing the scene. The room has a white floor, a green chair, a white refrigerator, and a black TV on a stand. There is a trash can on the floor and a wall socket visible. The robot camera is likely recording the activities in this room.\", \"sources\": [\"E02\"]}, {\"text\": \"The image shows two individuals seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E01"]
+            },
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing the scene. The room has a white floor, a green chair, a white refrigerator, and a black TV on a stand. There is a trash can on the floor and a wall socket visible. The robot camera is likely recording the activities in this room.",
+              "sources": ["E02"]
+            },
+            {
+              "text": "The image shows two individuals seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.",
+          "duplicate add rejected: A robot camera is positioned in the middle of the room, capturing the scene. The room has a white floor, a green chair, a white refrigerator, and a black TV on a stand. There is a trash can on the floor and a wall socket visible. The robot camera is likely recording the activities in this room."
+        ],
+        "tokens_after": 267,
+        "duplicates_rejected": 2
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 177,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 3,
+    "tokens": 177,
+    "n_lines": 2,
+    "secs": 9.48
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 251,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 251,
+    "n_lines": 3,
+    "secs": 2.36
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 325,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 325,
+    "n_lines": 4,
+    "secs": 2.38
+  },
+  {
+    "item_id": "E11",
+    "step": 11,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a trash can under the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 325,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a trash can under the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 325,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 325,
+    "n_lines": 4,
+    "secs": 4.82
+  },
+  {
+    "item_id": "E12",
+    "step": 12,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a trash can under the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 325,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a trash can under the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 325,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 325,
+    "n_lines": 4,
+    "secs": 4.83
+  },
+  {
+    "item_id": "E13",
+    "step": 13,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are standing at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a trash can under the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 325,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are standing at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a trash can under the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 325,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 325,
+    "n_lines": 4,
+    "secs": 4.81
+  },
+  {
+    "item_id": "E14",
+    "step": 14,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 325,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 325,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 325,
+    "n_lines": 4,
+    "secs": 5.55
+  },
+  {
+    "item_id": "E15",
+    "step": 15,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 325,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 325,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 325,
+    "n_lines": 4,
+    "secs": 5.56
+  },
+  {
+    "item_id": "E16",
+    "step": 16,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person is wearing black gloves and is interacting with a metal shelf. There are papers and a pen on the shelf. The background shows a wall with a light switch.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person is wearing black gloves and is interacting with a metal shelf. There are papers and a pen on the shelf. The background shows a wall with a light switch.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 383,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 383,
+    "n_lines": 5,
+    "secs": 2.02
+  },
+  {
+    "item_id": "E17",
+    "step": 17,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 383,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 383,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 383,
+    "n_lines": 5,
+    "secs": 5.62
+  },
+  {
+    "item_id": "E18",
+    "step": 18,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are standing at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a trash can under the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 383,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person is wearing black gloves and is interacting with a metal shelf. There are papers and a pen on the shelf. The background shows a wall with a light switch.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person is wearing black gloves and is interacting with a metal shelf. There are papers and a pen on the shelf. The background shows a wall with a light switch.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A person is wearing black gloves and is interacting with a metal shelf. There are papers and a pen on the shelf. The background shows a wall with a light switch."
+        ],
+        "tokens_after": 383,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 383,
+    "n_lines": 5,
+    "secs": 4.48
+  },
+  {
+    "item_id": "E19",
+    "step": 19,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E19\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 383,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E19\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 383,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 383,
+    "n_lines": 5,
+    "secs": 5.61
+  },
+  {
+    "item_id": "E20",
+    "step": 20,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E20\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E20"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 383,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E20\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E20"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 383,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 383,
+    "n_lines": 5,
+    "secs": 5.62
+  },
+  {
+    "item_id": "E21",
+    "step": 21,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E21\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E21"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 383,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E21\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E21"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are seated at a table with a laptop and printer. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left, and a trash can under the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 383,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 383,
+    "n_lines": 5,
+    "secs": 5.61
+  },
+  {
+    "item_id": "E22",
+    "step": 22,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in the middle of the room, capturing the scene. The room has a white floor, a green chair, a white refrigerator, and a black TV on a stand. There is a trash can on the floor and a wall socket visible. The robot camera is likely recording the activities in this room.\", \"sources\": [\"E22\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing the scene. The room has a white floor, a green chair, a white refrigerator, and a black TV on a stand. There is a trash can on the floor and a wall socket visible. The robot camera is likely recording the activities in this room.",
+              "sources": ["E22"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in the middle of the room, capturing the scene. The room has a white floor, a green chair, a white refrigerator, and a black TV on a stand. There is a trash can on the floor and a wall socket visible. The robot camera is likely recording the activities in this room."
+        ],
+        "tokens_after": 383,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in the middle of the room, capturing the scene. The room has a white floor, a green chair, a white refrigerator, and a black TV on a stand. There is a trash can on the floor and a wall socket visible. The robot camera is likely recording the activities in this room.\", \"sources\": [\"E22\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing the scene. The room has a white floor, a green chair, a white refrigerator, and a black TV on a stand. There is a trash can on the floor and a wall socket visible. The robot camera is likely recording the activities in this room.",
+              "sources": ["E22"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in the middle of the room, capturing the scene. The room has a white floor, a green chair, a white refrigerator, and a black TV on a stand. There is a trash can on the floor and a wall socket visible. The robot camera is likely recording the activities in this room."
+        ],
+        "tokens_after": 383,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 383,
+    "n_lines": 5,
+    "secs": 5.72
+  }
+]

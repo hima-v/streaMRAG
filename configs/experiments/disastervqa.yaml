@@ -1,0 +1,172 @@
+# Experiment setups for the self-improving memory agent on DisasterVQA (codebase_plan.md §11).
+#
+#   python scripts/run_experiment.py --dataset disastervqa --experiment short5 --archive run3
+#
+# Every dataset has its own file configs/experiments/<dataset>.yaml with the same experiment names
+# (short5, long5, ...), so the same setup can be run on another domain with --dataset <name>.
+#
+# Streams are built once beforehand (non-overlapping, timestamped photos only, all disaster types):
+#   python scripts/build_streams.py disastervqa --length 10    # 70 short streams, 5 questions each (350)
+#   python scripts/build_streams.py disastervqa --length 20    # 34 long streams, 10 questions each (340)
+# The selected streams and all settings are stored in the archive when it is created; continuing an
+# archive reuses them. Any key can also be overridden on the command line (see --help).
+#
+# Streams of another archive (new archives only):
+#   --streams-from run3              use exactly run3's evaluation streams (also its stream length)
+#   --exclude-streams-from run3      choose streams that run3 did not use (any number of archives)
+# Models: an experiment may set memory_agent / meta_agent / answering_agent / evaluator (names from
+# configs/models.yaml); unset roles come from configs/eval.yaml `roles`.
+
+dataset: disastervqa
+default_experiment: short5
+
+defaults:                        # shared by every experiment below; an experiment may override any key
+  profile: minimal_v3            # minimal seeds + two-stage memory agent (perceive the item alone, then edit memory by
+                                 # the strategy); older archives: minimal (single call), minimal_v2 (image after NEW ITEM)
+  budget: 512                    # memory budget (tokens)
+  memory_strategy: dynamic       # ablation switch: fixed | dynamic
+  meta_harness: dynamic          # ablation switch: fixed | dynamic
+  parent_selection: best         # best | score_child_prop
+  iterations: 3                  # nodes added per run_experiment call
+  stream_selection: stratified   # stratified (round-robin over disaster types) | random | list (use `streams`)
+  selection_seed: 0
+  streams: []                    # explicit stream ids, used when stream_selection: list
+  streams_from: null             # archive name: reuse its evaluation streams exactly
+  exclude_streams_from: []       # archive names: never choose their streams
+
+experiments:
+  short5:                        # first test: 5 short streams = 25 questions per node
+    stream_length: 10
+    n_streams: 5
+  short_all:                     # all 70 short streams = 350 questions per node
+    stream_length: 10
+    n_streams: all
+  long5:                         # 5 long streams = 50 questions per node
+    stream_length: 20
+    n_streams: 5
+  long_all:                      # all 34 long streams = 340 questions per node
+    stream_length: 20
+    n_streams: all
+  short5_fixed_meta:             # ablation: meta harness never changes
+    stream_length: 10
+    n_streams: 5
+    meta_harness: fixed
+  short5_fixed_strategy:         # ablation: memory strategy never changes (only the harness evolves)
+    stream_length: 10
+    n_streams: 5
+    memory_strategy: fixed
+  short5_qwen_memory:            # as short5, but Qwen2-VL-7B is the memory agent (meta agent stays Nemotron)
+    stream_length: 10
+    n_streams: 5
+    memory_agent: qwen2-vl-7b
+    profile: minimal             # pinned: control of the duplicate-memory ablation below (qwen_run1)
+  short5_qwen_fifo:
+    stream_length: 10
+    n_streams: 5
+    memory_agent: qwen2-vl-7b
+    memory_method: fifo
+    memory_strategy: fixed
+    meta_harness: fixed
+    iterations: 1
+  short5_qwen_population:
+    stream_length: 10
+    n_streams: 5
+    memory_agent: qwen2-vl-7b
+    memory_method: agent
+    reject_duplicates: true      # reject duplicate memory lines, retry once (fix-qwen-copy)
+    parent_selection: score_child_prop
+  short5_qwen_source_aware:
+    stream_length: 10
+    n_streams: 5
+    memory_agent: qwen2-vl-7b
+    memory_method: agent
+    reject_duplicates: true      # reject duplicate memory lines, retry once (fix-qwen-copy)
+    parent_selection: best
+    eviction_policy: source_aware
+
+
+  # Qwen duplicate-memory ablation experiments (profiles pinned: they compare minimal and minimal_v2).
+  short5_qwen_image_fix:
+    stream_length: 10
+    n_streams: 5
+    memory_agent: qwen2-vl-7b
+    memory_method: agent
+    profile: minimal_v2
+    parent_selection: best
+    eviction_policy: oldest
+    reject_duplicates: false
+    streams_from: qwen_run1
+
+  short5_qwen_dedup:
+    stream_length: 10
+    n_streams: 5
+    memory_agent: qwen2-vl-7b
+    memory_method: agent
+    profile: minimal
+    parent_selection: best
+    eviction_policy: oldest
+    reject_duplicates: true
+    streams_from: qwen_run1
+
+  short5_qwen_combined_fix:
+    stream_length: 10
+    n_streams: 5
+    memory_agent: qwen2-vl-7b
+    memory_method: agent
+    profile: minimal_v2
+    parent_selection: best
+    eviction_policy: oldest
+    reject_duplicates: true
+    streams_from: qwen_run1
+
+  # ---- fixed-strategy baselines (prompt only): the memory agent follows one hand-written strategy, nothing evolves.
+  # Same memory-agent harness, budget fallback and streams as the evolving archives, so scores are directly comparable.
+  #   python scripts/run_experiment.py --dataset disastervqa --experiment short5_qwen_nli_prompt --archive nli_prompt --streams-from qwen_run1
+  short5_qwen_nli_prompt:        # NLI-guided updates (reinforce / new / state change / conflict), done by the memory agent itself
+    stream_length: 10
+    n_streams: 5
+    memory_agent: qwen2-vl-7b
+    memory_method: agent
+    reject_duplicates: true      # reject duplicate memory lines, retry once (fix-qwen-copy)
+    memory_strategy: fixed
+    meta_harness: fixed
+    seed_strategy: strategies/seeds/nli_prompt.md
+    iterations: 1
+  short5_qwen_entity_index:      # one line per tracked thing with its latest state; evict least recently seen
+    stream_length: 10
+    n_streams: 5
+    memory_agent: qwen2-vl-7b
+    memory_method: agent
+    reject_duplicates: true      # reject duplicate memory lines, retry once (fix-qwen-copy)
+    memory_strategy: fixed
+    meta_harness: fixed
+    seed_strategy: strategies/seeds/entity_index.md
+    iterations: 1
+  short5_qwen_rolling_summary:   # one summary line + per-item lines; merge oldest items into the summary when full
+    stream_length: 10
+    n_streams: 5
+    memory_agent: qwen2-vl-7b
+    memory_method: agent
+    reject_duplicates: true      # reject duplicate memory lines, retry once (fix-qwen-copy)
+    memory_strategy: fixed
+    meta_harness: fixed
+    seed_strategy: strategies/seeds/rolling_summary.md
+    iterations: 1
+
+  # ---- NLI-guided temporal memory (proposal Phase 1) as a code baseline: src/streamrag/baselines/nli_memory.py
+  # The memory VLM lists (thing, attribute, value) facts per photo; an NLI cross-encoder + time gate labels each fact
+  # reinforce / add / state change / conflict; eviction protects current states, history and conflicts.
+  #   python scripts/run_experiment.py --dataset disastervqa --experiment short5_qwen_nli --archive nli_baseline --streams-from qwen_run1
+  short5_qwen_nli:
+    stream_length: 10
+    n_streams: 5
+    memory_agent: qwen2-vl-7b
+    memory_method: nli
+    memory_strategy: fixed
+    meta_harness: fixed
+    iterations: 1
+    nli:
+      model: nli-deberta-large   # configs/models.yaml (0.8 GB, shares the GPU with the memory VLM)
+      tau_seconds: 1800          # contradiction >= 30 min after the old fact was last seen -> state change, else conflict
+      threshold: 0.5             # NLI probability needed for entailment / contradiction
+      max_facts: 6               # facts per photo

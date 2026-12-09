@@ -1,0 +1,11 @@
+<strategy>
+Retain multimodal entries with landmark-object pairs (e.g., "bicycle on wall," "coffee machine") and quantifiable details (e.g., "white countertop," "red backpack"). Prioritize disaster/rescue contexts and infrastructure impacts via hierarchical eviction (structural collapses > infrastructure failures > routine actions). Format: `mX[source]: concise detail`. Merge duplicates via Jaccard similarity (>0.8) focusing on overlapping objects/spatial relations. Replace vague terms ("crowd") with concrete nouns ("brick debris"). Prune text-only entries, outdated timestamps, and low-value descriptors first. Validate spatial/object interactions ("on top of," "holding") before committing. Maintain ≤512 tokens via aggressive aggregation of repetitive/missing-context records.
+</strategy>
+
+<rationale>
+This approach maximizes recall reliability by anchoring memories in verifiable sensory inputs (visual landmarks + measurable attributes). By deprioritizing abstract/numerical data lacking direct environmental ties, we reduce hallucination risks while preserving actionability. Spatial/object constraints ensure contextual coherence, enabling precise answers to queries about locations/states. Hierarchical eviction aligns with human memory biases toward survival-critical information, while token limits enforce computational efficiency.
+</rationale>
+
+<changes>
+Adjusted priority tiers to emphasize infrastructure events matching dataset emphasis. Strengthened Jaccard thresholds for duplicate merging based on observed performance gaps. Added explicit validation steps for positional relationships following repeated abstentions due to ambiguous spatial references.
+</changes>

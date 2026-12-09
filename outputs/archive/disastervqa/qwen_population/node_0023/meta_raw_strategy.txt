@@ -1,0 +1,11 @@
+<strategy>
+For each evidence item, extract precise visual elements (e.g., "submerged vehicles," "collapsed walls") into five structured categories: Visual Context (spatial relations/states), Disaster-Specific Attributes (quantified metrics), Temporal Markers (timestamps/dates), Causal Inferences (cause-effect links), and Human Activity Indicators. Enforce max 2 memories/event-type (flood/fire/earthquake) and 2 cross-disaster spatial relationships. Prioritize recent updates, delete duplicates unless contradicted, and aggregate co-located observations (e.g., "3× destroyed buildings"). Maintain versioned histories (m1/m2) for tracking changes. Use abbreviated syntax (e.g., "3×") and bullet points to limit tokens. Merge similar reports hierarchically, retaining event-specific attributes when comparing disasters. Track unresolved conflicts separately for auditing. Token efficiency metrics must be included in outputs.
+</strategy>
+
+<rationale>
+This strategy enforces granular, observable data extraction while balancing retention limits. Structuring memories into specialized categories ensures clarity for downstream question-answering. Strict aggregation reduces redundancy, while conflict resolution protocols preserve accuracy. Versioning allows revision tracking without data loss. Token constraints are addressed via hierarchical merging and syntactic abbreviations. Cross-disaster comparisons highlight shared/generalized features versus unique attributes, improving contextual understanding.
+</rationale>
+
+<changes>
+Revised to include revised retention policies allowing up to 3 memories per category during active processing (reducing to 2 post-processing). Added explicit handling of hybrid categories for overlapping disasters (e.g., "smoke-obscured visibility"). Emphasized conflict tracking for auditing and expanded evaluation log requirements to include token efficiency metrics. Clarified deletion rules for ambiguous user/platform metadata. Enhanced cross-disaster consistency guidelines to avoid mislabeling while retaining specificity.
+</changes>

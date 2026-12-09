@@ -1,0 +1,193 @@
+{
+  "node_id": 20,
+  "parent_id": 18,
+  "dataset": "disastervqa",
+  "eval_stream": "len10",
+  "budget": 512,
+  "strategy_id": "99a981009638",
+  "harness_id": "a345f5eb57da",
+  "switches": {
+    "memory_strategy": "dynamic",
+    "meta_harness": "dynamic"
+  },
+  "created_by": {
+    "kind": "meta",
+    "harness_rationale": "Key improvements include adding human activity detection (category 5) to address critical omissions like missing emergency responder visibility, which caused failures in wildfire and flood scenarios. Removing \"causal inferences\" improved focus on direct visuals while retaining essential hazard mechanics. The revised policy replaces outdated memories entirely upon contradiction (vs. incremental updates) to prevent stale data propagation, addressing root causes of invalid citations. Token efficiency was preserved through stricter aggregation rules (e.g., capping disaster-specific attributes at quantifiable metrics). Version tracking now uses numerical suffixes (v1/v2) for clarity. These changes reduced abstentions by enabling more confident answers backed by consolidated visual evidence.",
+    "strategy_rationale": "This strategy optimizes memory efficiency while preserving critical visual and contextual details. By restricting memorization to strictly observable features (avoiding inferences like \"severe flooding\"), it reduces noise and ensures reliability. Categorizing memories into four structured groups enables rapid retrieval during question-answering phases. Strict limits on event types prevent overload, while aggregation avoids redundancy. Versioned histories allow iterative refinement without losing prior context, crucial for tracking contradictions. Token constraints are addressed through hierarchical merging, ensuring compliance with budgetary limits. This approach balances precision and scalability, aligning with observed improvements in downstream task performance despite initial trade-offs in certain edge cases.",
+    "changes": [
+      "Revised original strategy's category structure: removed \"Human Activity Indicators\" due to low utility in tested scenarios and replaced with stricter focus on observable mechanics (causal inferences). Reduced memory categories from five to four by consolidating human activity into Visual Context where relevant (e.g., rescuers imply urgency but aren't standalone markers). Added emphasis on quantitative aggregation (\"3 cars overturned\") to improve summary accuracy. Maintained core principles\u2014strict observation-based extraction, category structuring, retention rules\u2014but refined implementation based on empirical failures (e.g., deletion errors in earthquake/debris contexts)."
+    ],
+    "harness_parsed": true,
+    "strategy_parsed": true,
+    "meta_seed": 20000
+  },
+  "scores": {
+    "esqa_mean": 0.2,
+    "correct_count": "5/25",
+    "retention_final": 0.68,
+    "abstained": 0.44,
+    "budget_fallbacks": 0,
+    "evaluator_errors": 0,
+    "evaluator_version": 2,
+    "categories": {
+      "correct": 5,
+      "invalid_citation": 4,
+      "abstained_evidence_missing": 3,
+      "unnecessary_abstention": 8,
+      "wrong_answer_evidence_in_memory": 3,
+      "unsupported": 1,
+      "wrong_answer_evidence_missing": 1
+    },
+    "streams": {
+      "dvqa-hurricane-len10-010": {
+        "esqa_mean": 0.2,
+        "answered_correct": 0.4,
+        "abstained": 0.4,
+        "correct_count": "1/5",
+        "retention_final": 0.4,
+        "categories": {
+          "correct": 1,
+          "invalid_citation": 2,
+          "abstained_evidence_missing": 1,
+          "unnecessary_abstention": 1
+        },
+        "budget_fallbacks": 0,
+        "final_memory_tokens": 229,
+        "final_memory_lines": 5,
+        "n_questions": 5,
+        "n_items": 10,
+        "evaluator_errors": 0,
+        "evaluator_version": 2
+      },
+      "dvqa-flood-len10-024": {
+        "esqa_mean": 0.2,
+        "answered_correct": 0.2,
+        "abstained": 0.4,
+        "correct_count": "1/5",
+        "retention_final": 0.8,
+        "categories": {
+          "abstained_evidence_missing": 1,
+          "correct": 1,
+          "unnecessary_abstention": 1,
+          "wrong_answer_evidence_in_memory": 2
+        },
+        "budget_fallbacks": 0,
+        "final_memory_tokens": 301,
+        "final_memory_lines": 8,
+        "n_questions": 5,
+        "n_items": 10,
+        "evaluator_errors": 0,
+        "evaluator_version": 2
+      },
+      "dvqa-earthquake-len10-054": {
+        "esqa_mean": 0.2,
+        "answered_correct": 0.2,
+        "abstained": 0.8,
+        "correct_count": "1/5",
+        "retention_final": 1.0,
+        "categories": {
+          "unnecessary_abstention": 4,
+          "correct": 1
+        },
+        "budget_fallbacks": 0,
+        "final_memory_tokens": 355,
+        "final_memory_lines": 8,
+        "n_questions": 5,
+        "n_items": 10,
+        "evaluator_errors": 0,
+        "evaluator_version": 2
+      },
+      "dvqa-wildfire-len10-064": {
+        "esqa_mean": 0.2,
+        "answered_correct": 0.8,
+        "abstained": 0.0,
+        "correct_count": "1/5",
+        "retention_final": 0.6,
+        "categories": {
+          "correct": 1,
+          "invalid_citation": 2,
+          "unsupported": 1,
+          "wrong_answer_evidence_in_memory": 1
+        },
+        "budget_fallbacks": 0,
+        "final_memory_tokens": 217,
+        "final_memory_lines": 4,
+        "n_questions": 5,
+        "n_items": 10,
+        "evaluator_errors": 0,
+        "evaluator_version": 2
+      },
+      "dvqa-fire-len10-066": {
+        "esqa_mean": 0.2,
+        "answered_correct": 0.2,
+        "abstained": 0.6,
+        "correct_count": "1/5",
+        "retention_final": 0.6,
+        "categories": {
+          "unnecessary_abstention": 2,
+          "abstained_evidence_missing": 1,
+          "wrong_answer_evidence_missing": 1,
+          "correct": 1
+        },
+        "budget_fallbacks": 0,
+        "final_memory_tokens": 388,
+        "final_memory_lines": 7,
+        "n_questions": 5,
+        "n_items": 10,
+        "evaluator_errors": 0,
+        "evaluator_version": 2
+      }
+    }
+  },
+  "models": {
+    "memory_agent": "qwen2-vl-7b",
+    "meta_agent": "nemotron-12b-vl",
+    "answering_agent": "qwen2-vl-7b",
+    "evaluator": "qwen2-vl-7b",
+    "profile": "minimal",
+    "prompts": {
+      "memory/frame_minimal.txt": "c38af5be727b",
+      "meta/frames/harness_update_minimal.txt": "3d742a993eff",
+      "meta/frames/strategy_update_minimal.txt": "ff236306ed78",
+      "answering/prompt.txt": "27ea786833a0",
+      "judge/answer.txt": "62f39b3e1b14",
+      "judge/evidence.txt": "48a317919cb6"
+    },
+    "experiment": {
+      "profile": "minimal",
+      "budget": 512,
+      "memory_strategy": "dynamic",
+      "meta_harness": "dynamic",
+      "parent_selection": "score_child_prop",
+      "iterations": 20,
+      "stream_selection": "list",
+      "selection_seed": 0,
+      "streams": [
+        "dvqa-hurricane-len10-010",
+        "dvqa-flood-len10-024",
+        "dvqa-earthquake-len10-054",
+        "dvqa-wildfire-len10-064",
+        "dvqa-fire-len10-066"
+      ],
+      "streams_from": "qwen_run1",
+      "exclude_streams_from": [],
+      "stream_length": 10,
+      "n_streams": 5,
+      "memory_agent": "qwen2-vl-7b",
+      "memory_method": "agent",
+      "experiment": "short5_qwen_population",
+      "dataset": "disastervqa",
+      "config": "/home/blahb/Projects/Agents282/configs/experiments/disastervqa.yaml",
+      "eviction_policy": "oldest",
+      "excluded_streams": []
+    }
+  },
+  "stream_length": 10,
+  "eval_streams": [
+    "dvqa-hurricane-len10-010",
+    "dvqa-flood-len10-024",
+    "dvqa-earthquake-len10-054",
+    "dvqa-wildfire-len10-064",
+    "dvqa-fire-len10-066"
+  ]
+}

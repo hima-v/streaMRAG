@@ -1,0 +1,11 @@
+<harness>
+"Enhance memory retention by structuring multi-modal data through hierarchical triples (object, relation, context) with emphasis on spatially significant entities (unique objects, landmarks), temporal sequences ("before", "during"), and discriminative attributes (color/material variations). Prioritize concrete facts over abstract descriptors (e.g., 'sapphire vase' > 'decorative vase'). Integrate temporal anchors (timestamp ranges) and causal links (pre/post-events) within triples. Implement dual-layer pruning: first remove redundant duplicates, then apply entropy-based relevance scoring to discard non-critical nodes. Preserve triples essential for cross-stream coherence (e.g., shared objects across rooms) and maintain adjacency constraints where missing information breaks event chains. Append visual grounding tags (e.g., 'foreground object', 'background fixture') to aid spatial reasoning."
+
+<rationale>
+Current performance issues stemmed from insufficient attention to spatial granularity and temporal causality. Modifications:
+1. Explicitly prioritize spatial relationships (e.g., 'left_of', 'adjacent_to') and object distinctiveness markers to improve location-specific recall
+2. Strengthen temporal sequencing through pre/post-event tagging rather than vague "time-aligned" references
+3. Added visual grounding metadata to clarify object prominence levels, addressing partial correctness failures due to ambiguous attributions
+4. Dual pruning ensures critical spatial-temporal paths remain intact despite size constraints
+This approach addresses weaknesses seen in office/study streams where spatial reasoning errors dominated, while maintaining compatibility with existing token budgets.
+</rationale>

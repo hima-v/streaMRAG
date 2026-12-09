@@ -1,0 +1,902 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting on a bed in a bedroom. One person is holding a phone and the other is holding a book. There is a wooden wardrobe, a clock, and a table with books and a cup in the background. The room has a wooden floor and a door in the background.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting on a bed in a bedroom. One person is holding a phone and the other is holding a book. There is a wooden wardrobe, a clock, and a table with books and a cup in the background. The room has a wooden floor and a door in the background.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 85,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 85,
+    "n_lines": 1,
+    "secs": 2.57
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are standing in a bedroom. One person is holding a phone and a wallet, while the other is holding a phone. There is a wooden wardrobe, a clock, and a table with books and a cup in the background. The room has a wooden floor and a door in the background.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are standing in a bedroom. One person is holding a phone and a wallet, while the other is holding a phone. There is a wooden wardrobe, a clock, and a table with books and a cup in the background. The room has a wooden floor and a door in the background.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 171,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 171,
+    "n_lines": 2,
+    "secs": 2.56
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. There is a wooden wardrobe, a clock, and a table with books and a cup in the background. The room has a wooden floor and a door in the background.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. There is a wooden wardrobe, a clock, and a table with books and a cup in the background. The room has a wooden floor and a door in the background.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 256,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 256,
+    "n_lines": 3,
+    "secs": 2.57
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. There is a wooden wardrobe, a clock, and a table with books and a cup in the background. The room has a wooden floor and a door in the background.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. There is a wooden wardrobe, a clock, and a table with books and a cup in the background. The room has a wooden floor and a door in the background.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. There is a wooden wardrobe, a clock, and a table with books and a cup in the background. The room has a wooden floor and a door in the background."
+        ],
+        "tokens_after": 256,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. There is a wooden wardrobe, a clock, and a table with books and a cup in the background. The room has a wooden floor and a door in the background.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. There is a wooden wardrobe, a clock, and a table with books and a cup in the background. The room has a wooden floor and a door in the background.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. There is a wooden wardrobe, a clock, and a table with books and a cup in the background. The room has a wooden floor and a door in the background."
+        ],
+        "tokens_after": 256,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 256,
+    "n_lines": 3,
+    "secs": 5.21
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. There is a wooden wardrobe, a clock, and a table with books and a cup in the background. The room has a wooden floor and a door in the background.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. There is a wooden wardrobe, a clock, and a table with books and a cup in the background. The room has a wooden floor and a door in the background.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. There is a wooden wardrobe, a clock, and a table with books and a cup in the background. The room has a wooden floor and a door in the background."
+        ],
+        "tokens_after": 256,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. There is a wooden wardrobe, a clock, and a table with books and a cup in the background. The room has a wooden floor and a door in the background.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. There is a wooden wardrobe, a clock, and a table with books and a cup in the background. The room has a wooden floor and a door in the background.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. There is a wooden wardrobe, a clock, and a table with books and a cup in the background. The room has a wooden floor and a door in the background."
+        ],
+        "tokens_after": 256,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 256,
+    "n_lines": 3,
+    "secs": 5.21
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two hands wearing black gloves are typing on a MacBook Pro keyboard. The laptop screen shows a Chinese error message. The background is a bed with a checkered blanket.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two hands wearing black gloves are typing on a MacBook Pro keyboard. The laptop screen shows a Chinese error message. The background is a bed with a checkered blanket.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 314,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 314,
+    "n_lines": 4,
+    "secs": 1.93
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman is standing in a bedroom, holding a phone. There is a wooden wardrobe, a clock, and a table with books and a cup in the background. The room has a wooden floor and a door in the background.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman is standing in a bedroom, holding a phone. There is a wooden wardrobe, a clock, and a table with books and a cup in the background. The room has a wooden floor and a door in the background.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 386,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 386,
+    "n_lines": 5,
+    "secs": 2.29
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman is standing in a bedroom, holding a phone. There is a wooden wardrobe, a clock, and a table with books and a cup in the background. The room has a wooden floor and a door in the background.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman is standing in a bedroom, holding a phone. There is a wooden wardrobe, a clock, and a table with books and a cup in the background. The room has a wooden floor and a door in the background.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman is standing in a bedroom, holding a phone. There is a wooden wardrobe, a clock, and a table with books and a cup in the background. The room has a wooden floor and a door in the background."
+        ],
+        "tokens_after": 386,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman is standing in a bedroom, holding a phone. There is a wooden wardrobe, a clock, and a table with books and a cup in the background. The room has a wooden floor and a door in the background.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman is standing in a bedroom, holding a phone. There is a wooden wardrobe, a clock, and a table with books and a cup in the background. The room has a wooden floor and a door in the background.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman is standing in a bedroom, holding a phone. There is a wooden wardrobe, a clock, and a table with books and a cup in the background. The room has a wooden floor and a door in the background."
+        ],
+        "tokens_after": 386,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 386,
+    "n_lines": 5,
+    "secs": 4.63
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in a bedroom, capturing a scene with a wooden door and a curtain. The robot is holding a black object, possibly a tool or a device. The room has a wooden floor and a door in the background.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in a bedroom, capturing a scene with a wooden door and a curtain. The robot is holding a black object, possibly a tool or a device. The room has a wooden floor and a door in the background.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 458,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 458,
+    "n_lines": 6,
+    "secs": 2.35
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in a bedroom, capturing a scene with a wooden door and a curtain. The robot is holding a black object, possibly a tool or a device. The room has a wooden floor and a door in the background.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in a bedroom, capturing a scene with a wooden door and a curtain. The robot is holding a black object, possibly a tool or a device. The room has a wooden floor and a door in the background.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in a bedroom, capturing a scene with a wooden door and a curtain. The robot is holding a black object, possibly a tool or a device. The room has a wooden floor and a door in the background."
+        ],
+        "tokens_after": 458,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in a bedroom, capturing a scene with a wooden door and a curtain. The robot is holding a black object, possibly a tool or a device. The room has a wooden floor and a door in the background.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in a bedroom, capturing a scene with a wooden door and a curtain. The robot is holding a black object, possibly a tool or a device. The room has a wooden floor and a door in the background.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in a bedroom, capturing a scene with a wooden door and a curtain. The robot is holding a black object, possibly a tool or a device. The room has a wooden floor and a door in the background."
+        ],
+        "tokens_after": 458,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 458,
+    "n_lines": 6,
+    "secs": 4.81
+  },
+  {
+    "item_id": "E11",
+    "step": 11,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in a bedroom, capturing a scene with a wooden door and a curtain. The robot is holding a black object, possibly a tool or a device. The room has a wooden floor and a door in the background.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in a bedroom, capturing a scene with a wooden door and a curtain. The robot is holding a black object, possibly a tool or a device. The room has a wooden floor and a door in the background.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in a bedroom, capturing a scene with a wooden door and a curtain. The robot is holding a black object, possibly a tool or a device. The room has a wooden floor and a door in the background."
+        ],
+        "tokens_after": 458,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in a bedroom, capturing a scene with a wooden door and a curtain. The robot is holding a black object, possibly a tool or a device. The room has a wooden floor and a door in the background.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in a bedroom, capturing a scene with a wooden door and a curtain. The robot is holding a black object, possibly a tool or a device. The room has a wooden floor and a door in the background.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in a bedroom, capturing a scene with a wooden door and a curtain. The robot is holding a black object, possibly a tool or a device. The room has a wooden floor and a door in the background."
+        ],
+        "tokens_after": 458,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 458,
+    "n_lines": 6,
+    "secs": 4.8
+  },
+  {
+    "item_id": "E12",
+    "step": 12,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in a bedroom, capturing a scene with a wooden door and a curtain. The robot is holding a black object, possibly a tool or a device. The room has a wooden floor and a door in the background.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in a bedroom, capturing a scene with a wooden door and a curtain. The robot is holding a black object, possibly a tool or a device. The room has a wooden floor and a door in the background.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in a bedroom, capturing a scene with a wooden door and a curtain. The robot is holding a black object, possibly a tool or a device. The room has a wooden floor and a door in the background."
+        ],
+        "tokens_after": 458,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in a bedroom, capturing a scene with a wooden door and a curtain. The robot is holding a black object, possibly a tool or a device. The room has a wooden floor and a door in the background.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in a bedroom, capturing a scene with a wooden door and a curtain. The robot is holding a black object, possibly a tool or a device. The room has a wooden floor and a door in the background.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in a bedroom, capturing a scene with a wooden door and a curtain. The robot is holding a black object, possibly a tool or a device. The room has a wooden floor and a door in the background."
+        ],
+        "tokens_after": 458,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 458,
+    "n_lines": 6,
+    "secs": 4.8
+  },
+  {
+    "item_id": "E13",
+    "step": 13,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in a bedroom, both holding phones. One woman is wearing a black dress and has a white handbag. The room has a wooden door and a bed with a wooden headboard. There is a sign on the door with a red and white sticker. The robot camera is positioned in the middle of the room, capturing the scene.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in a bedroom, both holding phones. One woman is wearing a black dress and has a white handbag. The room has a wooden door and a bed with a wooden headboard. There is a sign on the door with a red and white sticker. The robot camera is positioned in the middle of the room, capturing the scene.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 554,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in a bedroom, both holding phones. One woman is wearing a black dress and has a white handbag. The room has a wooden door and a bed in the background. The robot camera is positioned in the doorway, capturing the scene.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in a bedroom, both holding phones. One woman is wearing a black dress and has a white handbag. The room has a wooden door and a bed in the background. The robot camera is positioned in the doorway, capturing the scene.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 534,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m1",
+        "text": "Two people are sitting on a bed in a bedroom. One person is holding a phone and the other is holding a book. There is a wooden wardrobe, a clock, and a table with books and a cup in the background. The room has a wooden floor and a door in the background.",
+        "sources": ["E01"]
+      }
+    ],
+    "tokens": 449,
+    "n_lines": 6,
+    "secs": 5.5
+  },
+  {
+    "item_id": "E14",
+    "step": 14,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two hands wearing black gloves are typing on a MacBook Pro keyboard. The laptop screen shows a Chinese error message. The background is a bed with a checkered blanket.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two hands wearing black gloves are typing on a MacBook Pro keyboard. The laptop screen shows a Chinese error message. The background is a bed with a checkered blanket.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two hands wearing black gloves are typing on a MacBook Pro keyboard. The laptop screen shows a Chinese error message. The background is a bed with a checkered blanket."
+        ],
+        "tokens_after": 449,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two hands wearing black gloves are typing on a MacBook Pro keyboard. The laptop screen shows a Chinese error message. The background is a bed with a checkered blanket.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two hands wearing black gloves are typing on a MacBook Pro keyboard. The laptop screen shows a Chinese error message. The background is a bed with a checkered blanket.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two hands wearing black gloves are typing on a MacBook Pro keyboard. The laptop screen shows a Chinese error message. The background is a bed with a checkered blanket."
+        ],
+        "tokens_after": 449,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 449,
+    "n_lines": 6,
+    "secs": 4.03
+  },
+  {
+    "item_id": "E15",
+    "step": 15,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in a bedroom, capturing a scene with a wooden door and a curtain. The robot is holding a black object, possibly a tool or a device. The room has a wooden floor and a door in the background.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in a bedroom, capturing a scene with a wooden door and a curtain. The robot is holding a black object, possibly a tool or a device. The room has a wooden floor and a door in the background.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in a bedroom, capturing a scene with a wooden door and a curtain. The robot is holding a black object, possibly a tool or a device. The room has a wooden floor and a door in the background."
+        ],
+        "tokens_after": 449,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in a bedroom, capturing a scene with a wooden door and a curtain. The robot is holding a black object, possibly a tool or a device. The room has a wooden floor and a door in the background.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in a bedroom, capturing a scene with a wooden door and a curtain. The robot is holding a black object, possibly a tool or a device. The room has a wooden floor and a door in the background.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in a bedroom, capturing a scene with a wooden door and a curtain. The robot is holding a black object, possibly a tool or a device. The room has a wooden floor and a door in the background."
+        ],
+        "tokens_after": 449,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 449,
+    "n_lines": 6,
+    "secs": 4.8
+  },
+  {
+    "item_id": "E16",
+    "step": 16,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in a kitchen, capturing a scene with a white countertop and a red backsplash. The robot is holding a black object, possibly a tool or a device. There is a person wearing a gray sweater and a blue wristband visible in the foreground.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in a kitchen, capturing a scene with a white countertop and a red backsplash. The robot is holding a black object, possibly a tool or a device. There is a person wearing a gray sweater and a blue wristband visible in the foreground.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 529,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in a kitchen, capturing a scene with a white countertop and a red backsplash. The robot is holding a black object, possibly a tool or a device. There is a person wearing a gray sweater and a blue wristband visible in the foreground.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in a kitchen, capturing a scene with a white countertop and a red backsplash. The robot is holding a black object, possibly a tool or a device. There is a person wearing a gray sweater and a blue wristband visible in the foreground.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 529,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m2",
+        "text": "Two people are standing in a bedroom. One person is holding a phone and a wallet, while the other is holding a phone. There is a wooden wardrobe, a clock, and a table with books and a cup in the background. The room has a wooden floor and a door in the background.",
+        "sources": ["E02"]
+      }
+    ],
+    "tokens": 443,
+    "n_lines": 6,
+    "secs": 5.21
+  },
+  {
+    "item_id": "E17",
+    "step": 17,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in a kitchen, capturing a scene with a white countertop and a red backsplash. The robot is holding a black object, possibly a tool or a device. There is a person wearing a gray sweater and a blue wristband visible in the foreground.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in a kitchen, capturing a scene with a white countertop and a red backsplash. The robot is holding a black object, possibly a tool or a device. There is a person wearing a gray sweater and a blue wristband visible in the foreground.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in a kitchen, capturing a scene with a white countertop and a red backsplash. The robot is holding a black object, possibly a tool or a device. There is a person wearing a gray sweater and a blue wristband visible in the foreground."
+        ],
+        "tokens_after": 443,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in a kitchen, capturing a scene with a white countertop and a red backsplash. The robot is holding a black object, possibly a tool or a device. There is a person wearing a gray sweater and a blue wristband visible in the foreground.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in a kitchen, capturing a scene with a white countertop and a red backsplash. The robot is holding a black object, possibly a tool or a device. There is a person wearing a gray sweater and a blue wristband visible in the foreground.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in a kitchen, capturing a scene with a white countertop and a red backsplash. The robot is holding a black object, possibly a tool or a device. There is a person wearing a gray sweater and a blue wristband visible in the foreground."
+        ],
+        "tokens_after": 443,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 443,
+    "n_lines": 6,
+    "secs": 5.21
+  },
+  {
+    "item_id": "E18",
+    "step": 18,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in a kitchen, capturing a scene with a white countertop and a red backsplash. The robot is holding a black object, possibly a tool or a device. There is a person wearing a gray sweater and a blue wristband visible in the foreground.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in a kitchen, capturing a scene with a white countertop and a red backsplash. The robot is holding a black object, possibly a tool or a device. There is a person wearing a gray sweater and a blue wristband visible in the foreground.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in a kitchen, capturing a scene with a white countertop and a red backsplash. The robot is holding a black object, possibly a tool or a device. There is a person wearing a gray sweater and a blue wristband visible in the foreground."
+        ],
+        "tokens_after": 443,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in a kitchen, capturing a scene with a white countertop and a red backsplash. The robot is holding a black object, possibly a tool or a device. There is a person wearing a gray sweater and a blue wristband visible in the foreground.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in a kitchen, capturing a scene with a white countertop and a red backsplash. The robot is holding a black object, possibly a tool or a device. There is a person wearing a gray sweater and a blue wristband visible in the foreground.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in a kitchen, capturing a scene with a white countertop and a red backsplash. The robot is holding a black object, possibly a tool or a device. There is a person wearing a gray sweater and a blue wristband visible in the foreground."
+        ],
+        "tokens_after": 443,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 443,
+    "n_lines": 6,
+    "secs": 5.21
+  },
+  {
+    "item_id": "E19",
+    "step": 19,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a phone. There is a wooden wardrobe, a clock, and a table with books and a cup in the background. The room has a wooden floor and a door in the background.\", \"sources\": [\"E19\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a phone. There is a wooden wardrobe, a clock, and a table with books and a cup in the background. The room has a wooden floor and a door in the background.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 528,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a phone. There is a wooden wardrobe, a clock, and a table with books and a cup in the background. The room has a wooden floor and a door in the background.\", \"sources\": [\"E19\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a phone. There is a wooden wardrobe, a clock, and a table with books and a cup in the background. The room has a wooden floor and a door in the background.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 528,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m3",
+        "text": "Two people are sitting on a bed in a bedroom. One person is holding a tablet and the other is holding a book. There is a wooden wardrobe, a clock, and a table with books and a cup in the background. The room has a wooden floor and a door in the background.",
+        "sources": ["E03"]
+      }
+    ],
+    "tokens": 443,
+    "n_lines": 6,
+    "secs": 5.36
+  }
+]

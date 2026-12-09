@@ -1,0 +1,11 @@
+<strategy>
+Enforce strict multi-modal preference by retaining only image/video descriptions with identifiable landmarks/objects and avoiding generic terms ("crowd"→specific nouns). Prioritize spatial relations (e.g., "left of", "above") and explicit object interactions (e.g., "holding"). Maintain actionable summaries using numerical/categorical formats within `[mX source]: [detail]` structure. Apply Jaccard-based deduplication to merge semantically identical entries. During evictions, eliminate non-descriptive/text-heavy records first, followed by older entries. Preserve high-priority contexts: structural changes > infrastructure impacts > rescue ops. Validate pre-commit templates and enforce ≤512 tokens via aggressive pruning.
+</strategy>
+
+<rationale>
+This approach optimizes retrieval efficacy through multimodal grounding while maintaining compact representations. Spatial/interaction metadata enables precise answering without verbosity. Semantic deduplication prevents redundancy, while prioritized eviction safeguards mission-critical information. Numerical/categorical structuring aligns with query resolution patterns observed across streams (median 0.22 success rate suggests need for more concrete anchors).
+</rationale>
+
+<changes>
+Added explicit mandates for spatial relationships and interaction semantics per evaluation shortfalls. Enhanced specificity requirements address recurring failures in identifying temporal sequences and object states. Strengthened validation rules target persistent issues with contextual continuity across node scores (<0.3 median indicates insufficient descriptive fidelity).
+</changes>

@@ -1,0 +1,377 @@
+[
+  {
+    "step": 1,
+    "tokens": 343,
+    "lines": [
+      {
+        "id": "m1",
+        "text": "building | condition = flooded | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m2",
+        "text": "vehicle | type = car | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m3",
+        "text": "water | condition = flooded | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m4",
+        "text": "CONFLICT (with m5, m6): building | type = office | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m5",
+        "text": "CONFLICT (with m4): building | type = residential | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m6",
+        "text": "CONFLICT (with m4): building | type = parking lot | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      }
+    ]
+  },
+  {
+    "step": 2,
+    "tokens": 395,
+    "lines": [
+      {
+        "id": "m1",
+        "text": "building | condition = flooded | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m2",
+        "text": "vehicle | type = car | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m3",
+        "text": "water | condition = flooded | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m4",
+        "text": "CONFLICT (with m5, m6): building | type = office | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m5",
+        "text": "CONFLICT (with m4): building | type = residential | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m6",
+        "text": "CONFLICT (with m4): building | type = parking lot | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m7",
+        "text": "road | condition = flooded | since 2017-09-19 16:51 UTC",
+        "sources": ["E02"]
+      }
+    ]
+  },
+  {
+    "step": 3,
+    "tokens": 422,
+    "lines": [
+      {
+        "id": "m1",
+        "text": "building | condition = flooded | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m2",
+        "text": "vehicle | type = car | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m3",
+        "text": "water | condition = flooded | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m4",
+        "text": "CONFLICT (with m5, m6): building | type = office | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m5",
+        "text": "CONFLICT (with m4): building | type = residential | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m6",
+        "text": "CONFLICT (with m4): building | type = parking lot | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m7",
+        "text": "road | condition = flooded | since 2017-09-19 16:51 UTC | seen 2x",
+        "sources": ["E02", "E03"]
+      }
+    ]
+  },
+  {
+    "step": 4,
+    "tokens": 444,
+    "lines": [
+      {
+        "id": "m1",
+        "text": "building | condition = flooded | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m2",
+        "text": "vehicle | type = car | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m3",
+        "text": "water | condition = flooded | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m4",
+        "text": "CONFLICT (with m5, m6): building | type = office | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m5",
+        "text": "CONFLICT (with m4): building | type = residential | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m6",
+        "text": "CONFLICT (with m4): building | type = parking lot | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m7",
+        "text": "road | condition = flooded | since 2017-09-19 16:51 UTC | seen 3x",
+        "sources": ["E02", "E03", "E04"]
+      }
+    ]
+  },
+  {
+    "step": 5,
+    "tokens": 466,
+    "lines": [
+      {
+        "id": "m1",
+        "text": "building | condition = flooded | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m2",
+        "text": "vehicle | type = car | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m3",
+        "text": "water | condition = flooded | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m4",
+        "text": "CONFLICT (with m5, m6): building | type = office | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m5",
+        "text": "CONFLICT (with m4): building | type = residential | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m6",
+        "text": "CONFLICT (with m4): building | type = parking lot | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m7",
+        "text": "road | condition = flooded | since 2017-09-19 16:51 UTC | seen 4x",
+        "sources": ["E02", "E03", "E04", "E05"]
+      }
+    ]
+  },
+  {
+    "step": 6,
+    "tokens": 488,
+    "lines": [
+      {
+        "id": "m1",
+        "text": "building | condition = flooded | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m2",
+        "text": "vehicle | type = car | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m3",
+        "text": "water | condition = flooded | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m4",
+        "text": "CONFLICT (with m5, m6): building | type = office | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m5",
+        "text": "CONFLICT (with m4): building | type = residential | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m6",
+        "text": "CONFLICT (with m4): building | type = parking lot | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m7",
+        "text": "road | condition = flooded | since 2017-09-19 16:51 UTC | seen 5x",
+        "sources": ["E02", "E03", "E04", "E05", "E06"]
+      }
+    ]
+  },
+  {
+    "step": 7,
+    "tokens": 512,
+    "lines": [
+      {
+        "id": "m1",
+        "text": "building | condition = flooded | since 2017-09-19 16:33 UTC | seen 2x",
+        "sources": ["E01", "E07"]
+      },
+      {
+        "id": "m3",
+        "text": "water | condition = flooded | since 2017-09-19 16:33 UTC | seen 2x",
+        "sources": ["E01", "E07"]
+      },
+      {
+        "id": "m4",
+        "text": "CONFLICT (with m5, m6): building | type = office | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m5",
+        "text": "CONFLICT (with m4): building | type = residential | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m6",
+        "text": "CONFLICT (with m4): building | type = parking lot | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m7",
+        "text": "road | condition = flooded | since 2017-09-19 16:51 UTC | seen 6x",
+        "sources": ["E02", "E03", "E04", "E05", "E06", "E07"]
+      }
+    ]
+  },
+  {
+    "step": 8,
+    "tokens": 455,
+    "lines": [
+      {
+        "id": "m3",
+        "text": "water | condition = flooded | since 2017-09-19 16:33 UTC | seen 2x",
+        "sources": ["E01", "E07"]
+      },
+      {
+        "id": "m4",
+        "text": "CONFLICT (with m5, m6): building | type = office | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m5",
+        "text": "CONFLICT (with m4): building | type = residential | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m6",
+        "text": "CONFLICT (with m4): building | type = parking lot | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m7",
+        "text": "road | condition = flooded | since 2017-09-19 16:51 UTC | seen 7x",
+        "sources": ["E02", "E03", "E04", "E05", "E06", "E07", "E08"]
+      }
+    ]
+  },
+  {
+    "step": 9,
+    "tokens": 443,
+    "lines": [
+      {
+        "id": "m4",
+        "text": "CONFLICT (with m5, m6): building | type = office | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m5",
+        "text": "CONFLICT (with m4): building | type = residential | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m6",
+        "text": "CONFLICT (with m4, m11): building | type = parking lot | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m7",
+        "text": "road | condition = flooded | since 2017-09-19 16:51 UTC | seen 7x",
+        "sources": ["E02", "E03", "E04", "E05", "E06", "E07", "E08"]
+      },
+      {
+        "id": "m11",
+        "text": "CONFLICT (with m6): building | type = convention center | since 2017-09-19 19:51 UTC",
+        "sources": ["E09"]
+      }
+    ]
+  },
+  {
+    "step": 10,
+    "tokens": 496,
+    "lines": [
+      {
+        "id": "m4",
+        "text": "CONFLICT (with m5, m6): building | type = office | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m5",
+        "text": "CONFLICT (with m4): building | type = residential | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m6",
+        "text": "CONFLICT (with m4, m11): building | type = parking lot | since 2017-09-19 16:33 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m7",
+        "text": "road | condition = flooded | since 2017-09-19 16:51 UTC | seen 7x",
+        "sources": ["E02", "E03", "E04", "E05", "E06", "E07", "E08"]
+      },
+      {
+        "id": "m11",
+        "text": "CONFLICT (with m6): building | type = convention center | since 2017-09-19 19:51 UTC",
+        "sources": ["E09"]
+      },
+      {
+        "id": "m22",
+        "text": "smoke | condition = present | since 2017-09-19 20:20 UTC",
+        "sources": ["E10"]
+      }
+    ]
+  }
+]

@@ -1,0 +1,392 @@
+[
+  {
+    "step": 1,
+    "tokens": 278,
+    "lines": [
+      {
+        "id": "m1",
+        "text": "fire | status = burning | since 2017-10-12 03:11 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m2",
+        "text": "trees | condition = burning | since 2017-10-12 03:11 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m3",
+        "text": "people | activity = walking | since 2017-10-12 03:11 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m4",
+        "text": "CONFLICT (with m5): fire | location = ground | since 2017-10-12 03:11 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m5",
+        "text": "CONFLICT (with m4): fire | location = trees | since 2017-10-12 03:11 UTC",
+        "sources": ["E01"]
+      }
+    ]
+  },
+  {
+    "step": 2,
+    "tokens": 437,
+    "lines": [
+      {
+        "id": "m1",
+        "text": "fire | status = burning | since 2017-10-12 03:11 UTC | seen 2x",
+        "sources": ["E01", "E02"]
+      },
+      {
+        "id": "m2",
+        "text": "trees | condition = burning | since 2017-10-12 03:11 UTC | seen 2x",
+        "sources": ["E01", "E02"]
+      },
+      {
+        "id": "m3",
+        "text": "people | activity = walking | since 2017-10-12 03:11 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m4",
+        "text": "CONFLICT (with m5): fire | location = ground | since 2017-10-12 03:11 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m5",
+        "text": "CONFLICT (with m4): fire | location = trees | since 2017-10-12 03:11 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m6",
+        "text": "smoke | source = fire | since 2017-10-12 03:14 UTC",
+        "sources": ["E02"]
+      },
+      {
+        "id": "m7",
+        "text": "sky | condition = hazy | since 2017-10-12 03:14 UTC",
+        "sources": ["E02"]
+      }
+    ]
+  },
+  {
+    "step": 3,
+    "tokens": 461,
+    "lines": [
+      {
+        "id": "m1",
+        "text": "fire | status = burning | since 2017-10-12 03:11 UTC | seen 2x",
+        "sources": ["E01", "E02"]
+      },
+      {
+        "id": "m2",
+        "text": "trees | condition = burning | since 2017-10-12 03:11 UTC | seen 3x",
+        "sources": ["E01", "E02", "E03"]
+      },
+      {
+        "id": "m4",
+        "text": "CONFLICT (with m5): fire | location = ground | since 2017-10-12 03:11 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m5",
+        "text": "CONFLICT (with m4): fire | location = trees | since 2017-10-12 03:11 UTC",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m9",
+        "text": "debris | condition = burned | since 2017-10-12 03:22 UTC",
+        "sources": ["E03"]
+      },
+      {
+        "id": "m10",
+        "text": "people | activity = searching | since 2017-10-12 03:22 UTC",
+        "sources": ["E03"]
+      },
+      {
+        "id": "m11",
+        "text": "smoke | condition = hazy | since 2017-10-12 03:22 UTC",
+        "sources": ["E03"]
+      }
+    ]
+  },
+  {
+    "step": 4,
+    "tokens": 507,
+    "lines": [
+      {
+        "id": "m1",
+        "text": "fire | status = burning | since 2017-10-12 03:11 UTC | seen 3x",
+        "sources": ["E01", "E02", "E04"]
+      },
+      {
+        "id": "m2",
+        "text": "trees | condition = burning | since 2017-10-12 03:11 UTC | seen 4x",
+        "sources": ["E01", "E02", "E03", "E04"]
+      },
+      {
+        "id": "m4",
+        "text": "CONFLICT (with m5): fire | location = ground | since 2017-10-12 03:11 UTC | seen 2x",
+        "sources": ["E01", "E04"]
+      },
+      {
+        "id": "m5",
+        "text": "CONFLICT (with m4): fire | location = trees | since 2017-10-12 03:11 UTC | seen 2x",
+        "sources": ["E01", "E04"]
+      },
+      {
+        "id": "m10",
+        "text": "people | activity = searching | since 2017-10-12 03:22 UTC",
+        "sources": ["E03"]
+      },
+      {
+        "id": "m11",
+        "text": "smoke | condition = hazy | since 2017-10-12 03:22 UTC",
+        "sources": ["E03"]
+      }
+    ]
+  },
+  {
+    "step": 5,
+    "tokens": 392,
+    "lines": [
+      {
+        "id": "m4",
+        "text": "CONFLICT (with m5, m15): fire | location = ground | since 2017-10-12 03:11 UTC | seen 2x",
+        "sources": ["E01", "E04"]
+      },
+      {
+        "id": "m5",
+        "text": "CONFLICT (with m4): fire | location = trees | since 2017-10-12 03:11 UTC | seen 3x",
+        "sources": ["E01", "E04", "E05"]
+      },
+      {
+        "id": "m13",
+        "text": "CONFLICT (with m14): light | type = headlights | since 2017-10-17 16:04 UTC",
+        "sources": ["E05"]
+      },
+      {
+        "id": "m14",
+        "text": "CONFLICT (with m13): light | type = emergency lights | since 2017-10-17 16:04 UTC",
+        "sources": ["E05"]
+      },
+      {
+        "id": "m15",
+        "text": "CONFLICT (with m4): fire | location = mountain | since 2017-10-17 16:04 UTC",
+        "sources": ["E05"]
+      }
+    ]
+  },
+  {
+    "step": 6,
+    "tokens": 457,
+    "lines": [
+      {
+        "id": "m5",
+        "text": "fire | location = trees | since 2017-10-12 03:11 UTC | seen 4x",
+        "sources": ["E01", "E04", "E05", "E06"]
+      },
+      {
+        "id": "m13",
+        "text": "CONFLICT (with m14): light | type = headlights | since 2017-10-17 16:04 UTC",
+        "sources": ["E05"]
+      },
+      {
+        "id": "m14",
+        "text": "CONFLICT (with m13): light | type = emergency lights | since 2017-10-17 16:04 UTC",
+        "sources": ["E05"]
+      },
+      {
+        "id": "m15",
+        "text": "fire | location = mountain | since 2017-10-17 16:04 UTC | seen 2x",
+        "sources": ["E05", "E06"]
+      },
+      {
+        "id": "m16",
+        "text": "CONFLICT (with m19): smoke | location = mountain | since 2017-10-18 07:23 UTC",
+        "sources": ["E06"]
+      },
+      {
+        "id": "m19",
+        "text": "CONFLICT (with m16): smoke | location = trees | since 2017-10-18 07:23 UTC",
+        "sources": ["E06"]
+      }
+    ]
+  },
+  {
+    "step": 7,
+    "tokens": 493,
+    "lines": [
+      {
+        "id": "m13",
+        "text": "CONFLICT (with m14): light | type = headlights | since 2017-10-17 16:04 UTC",
+        "sources": ["E05"]
+      },
+      {
+        "id": "m14",
+        "text": "CONFLICT (with m13): light | type = emergency lights | since 2017-10-17 16:04 UTC",
+        "sources": ["E05"]
+      },
+      {
+        "id": "m15",
+        "text": "fire | location = mountain | since 2017-10-17 16:04 UTC | seen 2x",
+        "sources": ["E05", "E06"]
+      },
+      {
+        "id": "m16",
+        "text": "CONFLICT (with m19): smoke | location = mountain | since 2017-10-18 07:23 UTC",
+        "sources": ["E06"]
+      },
+      {
+        "id": "m19",
+        "text": "CONFLICT (with m16): smoke | location = trees | since 2017-10-18 07:23 UTC",
+        "sources": ["E06"]
+      },
+      {
+        "id": "m23",
+        "text": "people | activity = watching | since 2017-10-18 20:21 UTC",
+        "sources": ["E07"]
+      },
+      {
+        "id": "m24",
+        "text": "vehicle | type = truck | since 2017-10-18 20:21 UTC",
+        "sources": ["E07"]
+      },
+      {
+        "id": "m25",
+        "text": "vehicle | condition = parked | since 2017-10-18 20:21 UTC",
+        "sources": ["E07"]
+      }
+    ]
+  },
+  {
+    "step": 8,
+    "tokens": 494,
+    "lines": [
+      {
+        "id": "m13",
+        "text": "CONFLICT (with m14): light | type = headlights | since 2017-10-17 16:04 UTC",
+        "sources": ["E05"]
+      },
+      {
+        "id": "m14",
+        "text": "CONFLICT (with m13): light | type = emergency lights | since 2017-10-17 16:04 UTC",
+        "sources": ["E05"]
+      },
+      {
+        "id": "m15",
+        "text": "fire | location = mountain | since 2017-10-17 16:04 UTC | seen 2x",
+        "sources": ["E05", "E06"]
+      },
+      {
+        "id": "m16",
+        "text": "CONFLICT (with m19): smoke | location = mountain | since 2017-10-18 07:23 UTC",
+        "sources": ["E06"]
+      },
+      {
+        "id": "m19",
+        "text": "CONFLICT (with m16): smoke | location = trees | since 2017-10-18 07:23 UTC",
+        "sources": ["E06"]
+      },
+      {
+        "id": "m29",
+        "text": "water | condition = spraying | since 2017-10-19 07:36 UTC",
+        "sources": ["E08"]
+      },
+      {
+        "id": "m30",
+        "text": "people | activity = fighting fire | since 2017-10-19 07:36 UTC",
+        "sources": ["E08"]
+      },
+      {
+        "id": "m31",
+        "text": "building | condition = threatened | since 2017-10-19 07:36 UTC",
+        "sources": ["E08"]
+      }
+    ]
+  },
+  {
+    "step": 9,
+    "tokens": 461,
+    "lines": [
+      {
+        "id": "m13",
+        "text": "CONFLICT (with m14): light | type = headlights | since 2017-10-17 16:04 UTC",
+        "sources": ["E05"]
+      },
+      {
+        "id": "m14",
+        "text": "CONFLICT (with m13): light | type = emergency lights | since 2017-10-17 16:04 UTC",
+        "sources": ["E05"]
+      },
+      {
+        "id": "m15",
+        "text": "fire | location = mountain | since 2017-10-17 16:04 UTC | seen 2x",
+        "sources": ["E05", "E06"]
+      },
+      {
+        "id": "m16",
+        "text": "CONFLICT (with m19): smoke | location = mountain | since 2017-10-18 07:23 UTC",
+        "sources": ["E06"]
+      },
+      {
+        "id": "m19",
+        "text": "CONFLICT (with m16): smoke | location = trees | since 2017-10-18 07:23 UTC",
+        "sources": ["E06"]
+      },
+      {
+        "id": "m30",
+        "text": "CONFLICT (with m35): people | activity = fighting fire | since 2017-10-19 07:36 UTC",
+        "sources": ["E08"]
+      },
+      {
+        "id": "m35",
+        "text": "CONFLICT (with m30): people | activity = watching | since 2017-10-19 07:36 UTC",
+        "sources": ["E09"]
+      }
+    ]
+  },
+  {
+    "step": 10,
+    "tokens": 488,
+    "lines": [
+      {
+        "id": "m13",
+        "text": "CONFLICT (with m14): light | type = headlights | since 2017-10-17 16:04 UTC",
+        "sources": ["E05"]
+      },
+      {
+        "id": "m14",
+        "text": "CONFLICT (with m13): light | type = emergency lights | since 2017-10-17 16:04 UTC",
+        "sources": ["E05"]
+      },
+      {
+        "id": "m15",
+        "text": "fire | location = mountain | since 2017-10-17 16:04 UTC | seen 2x",
+        "sources": ["E05", "E06"]
+      },
+      {
+        "id": "m16",
+        "text": "CONFLICT (with m19): smoke | location = mountain | since 2017-10-18 07:23 UTC",
+        "sources": ["E06"]
+      },
+      {
+        "id": "m19",
+        "text": "CONFLICT (with m16): smoke | location = trees | since 2017-10-18 07:23 UTC",
+        "sources": ["E06"]
+      },
+      {
+        "id": "m30",
+        "text": "CONFLICT (with m35): people | activity = fighting fire | since 2017-10-19 07:36 UTC | seen 2x",
+        "sources": ["E08", "E10"]
+      },
+      {
+        "id": "m35",
+        "text": "CONFLICT (with m30): people | activity = watching | since 2017-10-19 07:36 UTC",
+        "sources": ["E09"]
+      }
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+<strategy>
+Prioritize storing multi-modal, high-evidence content (images/videos with distinct landmarks/objects) via structured templates (`mX [source]: Key details...`). Retain actionable summaries (object counts, event identifiers) and enforce strict token limits (<512). Discard redundant entries during updates. Preserve disaster-critical features (e.g., structural collapses, fire sources) and contextual landmarks (e.g., vehicle types) during eviction. Tag memories with disaster categories (e.g., `[wildfire]`). Avoid vague terms—replace "chaotic" with specifics like "falling bricks." Validate template consistency pre-commit.
+</strategy>
+
+<rationale>
+This strategy optimizes memory efficiency by focusing on high-value visual data critical for downstream QA tasks. Structured templates ensure clarity and reduce ambiguity, enabling faster retrieval of factual details (e.g., object counts, disaster types). Token constraints force summarization, aligning with real-world edge computing limitations. Eviction policies safeguard disaster-specific clues essential for accurate answers, while keyword-based deduplication minimizes redundancy. Vague abstractions hinder precision, so explicit descriptions improve validation accuracy.
+</rationale>
+
+<changes>
+1. Clarified "actionable summaries" to include explicit metrics (e.g., object counts, event identifiers) instead of general keywords.
+2. Emphasized deletion of redundant entries *during updates*, not just post-processing, to enforce proactive maintenance within token budgets.
+3. Added explicit examples for disaster-critical features (collapses, fires) and contextual landmarks (vehicles, infrastructure) to guide implementation.
+4. Strengthened emphasis on tagging memories with disaster categories (e.g., `[wildfire]`) to enable filtered analysis later.
+5. Replaced generic "low-value text-only records" with specific criteria: retain only if paired with actionable metadata (e.g., timestamps linked to event triggers).
+</changes>

@@ -1,0 +1,334 @@
+{
+  "node_id": 15,
+  "parent_id": 14,
+  "dataset": "disastervqa",
+  "eval_stream": "len10",
+  "budget": 512,
+  "strategy_id": "0a805bbbe343",
+  "harness_id": "f1e9605a8ecb",
+  "switches": {
+    "memory_strategy": "dynamic",
+    "meta_harness": "dynamic"
+  },
+  "created_by": {
+    "kind": "meta",
+    "harness_rationale": "Enhancements focus on three areas:\n\n1. **Temporal Decay & Metadata Scoring**: Added half-life degradation prevents stale data persistence. Geotag/time boost (+1.5x) ensures location-critical info survives longer than generic descriptions.\n\n2. **Eviction Heuristics**: Combined LRU with complexity penalties creates smarter deletions \u2013 text-heavy abstract summaries get replaced faster than multi-modal records with coordinates.\n\n3. **Verification Protocol**: Structured flags create audit trails without bloating memory. Phrases like \"emergency vehicles reported\" remain until verified by subsequent updates.\n\nThese changes address original shortcomings where location context was prematurely lost (dvqa-earthquake's missing bricks evidence), temporal patterns weren't reinforced (flood recurrence clues), and ambiguous terms persisted unnecessarily. Token efficiency gains come from both strategic retention and aggressive summarization of repetitive event patterns.",
+    "strategy_rationale": "This strategy optimizes memory efficiency by focusing on verifiable, multi-modal content that provides objective, spatially anchored facts. Structured templates force conciseness while ensuring recoverability of critical disaster parameters. Token constraints are managed proactively through quality-based pruning rather than passive expiration, preserving actionable intelligence. Dynamic weighting ensures visually rich inputs dominate memory allocation, aligning with human cognitive biases toward spatial/visual recall. Temporal decay balances recency needs with resource limits, while keyword comparisons prevent wasteful duplication. Unverified claims are tagged but retained until validated, avoiding premature dismissal of potentially useful (if unconfirmed) information.",
+    "changes": [
+      "Implemented stricter multi-modal prioritization (+3\u00d7 token allocation) versus initial plan's 2\u20133\u00d7 range. Added explicit temporal decay rule (halve relevance/day) missing in original description. Enhanced duplicate detection methodology by formalizing keyword comparison protocol. Refined evaluation criteria focus on evidence presence/correctness rather than generic \"score\". Introduced LRU metadata scoring system balancing complexity penalties and geo/timestamp bonuses absent in baseline proposal."
+    ],
+    "harness_parsed": true,
+    "strategy_parsed": true,
+    "meta_seed": 15000
+  },
+  "scores": {
+    "esqa_mean": 0.36,
+    "correct_count": "8/25",
+    "retention_final": 0.72,
+    "by_set": {
+      "-": {
+        "n": 25,
+        "score": 9.0,
+        "correct": 8,
+        "abstained": 5,
+        "retained": 18,
+        "retention_n": 25,
+        "mean": 0.36
+      }
+    },
+    "by_evidence_source": {
+      "-": {
+        "n": 25,
+        "score": 9.0,
+        "correct": 8,
+        "abstained": 5,
+        "retained": 18,
+        "retention_n": 25,
+        "mean": 0.36
+      }
+    },
+    "abstained": 0.2,
+    "budget_fallbacks": 10,
+    "evaluator_errors": 0,
+    "evaluator_version": 2,
+    "categories": {
+      "correct": 8,
+      "partially_correct": 2,
+      "wrong_answer_evidence_in_memory": 3,
+      "wrong_answer_evidence_missing": 5,
+      "unnecessary_abstention": 3,
+      "invalid_citation": 1,
+      "abstained_evidence_missing": 2,
+      "unsupported": 1
+    },
+    "streams": {
+      "dvqa-hurricane-len10-010": {
+        "by_set": {
+          "-": {
+            "n": 5,
+            "score": 1.5,
+            "correct": 1,
+            "abstained": 0,
+            "retained": 3,
+            "retention_n": 5,
+            "mean": 0.3
+          }
+        },
+        "by_evidence_source": {
+          "-": {
+            "n": 5,
+            "score": 1.5,
+            "correct": 1,
+            "abstained": 0,
+            "retained": 3,
+            "retention_n": 5,
+            "mean": 0.3
+          }
+        },
+        "esqa_mean": 0.3,
+        "answered_correct": 0.2,
+        "abstained": 0.0,
+        "correct_count": "1/5",
+        "retention_final": 0.6,
+        "retention_n": 5,
+        "categories": {
+          "correct": 1,
+          "partially_correct": 1,
+          "wrong_answer_evidence_in_memory": 1,
+          "wrong_answer_evidence_missing": 2
+        },
+        "budget_fallbacks": 0,
+        "final_memory_tokens": 430,
+        "final_memory_lines": 6,
+        "n_questions": 5,
+        "n_items": 10,
+        "evaluator_errors": 0,
+        "evaluator_version": 2
+      },
+      "dvqa-flood-len10-024": {
+        "by_set": {
+          "-": {
+            "n": 5,
+            "score": 1.0,
+            "correct": 1,
+            "abstained": 1,
+            "retained": 4,
+            "retention_n": 5,
+            "mean": 0.2
+          }
+        },
+        "by_evidence_source": {
+          "-": {
+            "n": 5,
+            "score": 1.0,
+            "correct": 1,
+            "abstained": 1,
+            "retained": 4,
+            "retention_n": 5,
+            "mean": 0.2
+          }
+        },
+        "esqa_mean": 0.2,
+        "answered_correct": 0.4,
+        "abstained": 0.2,
+        "correct_count": "1/5",
+        "retention_final": 0.8,
+        "retention_n": 5,
+        "categories": {
+          "wrong_answer_evidence_missing": 1,
+          "correct": 1,
+          "unnecessary_abstention": 1,
+          "invalid_citation": 1,
+          "wrong_answer_evidence_in_memory": 1
+        },
+        "budget_fallbacks": 3,
+        "final_memory_tokens": 489,
+        "final_memory_lines": 7,
+        "n_questions": 5,
+        "n_items": 10,
+        "evaluator_errors": 0,
+        "evaluator_version": 2
+      },
+      "dvqa-earthquake-len10-054": {
+        "by_set": {
+          "-": {
+            "n": 5,
+            "score": 2.0,
+            "correct": 2,
+            "abstained": 3,
+            "retained": 4,
+            "retention_n": 5,
+            "mean": 0.4
+          }
+        },
+        "by_evidence_source": {
+          "-": {
+            "n": 5,
+            "score": 2.0,
+            "correct": 2,
+            "abstained": 3,
+            "retained": 4,
+            "retention_n": 5,
+            "mean": 0.4
+          }
+        },
+        "esqa_mean": 0.4,
+        "answered_correct": 0.4,
+        "abstained": 0.6,
+        "correct_count": "2/5",
+        "retention_final": 0.8,
+        "retention_n": 5,
+        "categories": {
+          "abstained_evidence_missing": 1,
+          "correct": 2,
+          "unnecessary_abstention": 2
+        },
+        "budget_fallbacks": 4,
+        "final_memory_tokens": 487,
+        "final_memory_lines": 6,
+        "n_questions": 5,
+        "n_items": 10,
+        "evaluator_errors": 0,
+        "evaluator_version": 2
+      },
+      "dvqa-wildfire-len10-064": {
+        "by_set": {
+          "-": {
+            "n": 5,
+            "score": 1.5,
+            "correct": 1,
+            "abstained": 0,
+            "retained": 3,
+            "retention_n": 5,
+            "mean": 0.3
+          }
+        },
+        "by_evidence_source": {
+          "-": {
+            "n": 5,
+            "score": 1.5,
+            "correct": 1,
+            "abstained": 0,
+            "retained": 3,
+            "retention_n": 5,
+            "mean": 0.3
+          }
+        },
+        "esqa_mean": 0.3,
+        "answered_correct": 0.4,
+        "abstained": 0.0,
+        "correct_count": "1/5",
+        "retention_final": 0.6,
+        "retention_n": 5,
+        "categories": {
+          "wrong_answer_evidence_missing": 2,
+          "partially_correct": 1,
+          "correct": 1,
+          "unsupported": 1
+        },
+        "budget_fallbacks": 3,
+        "final_memory_tokens": 431,
+        "final_memory_lines": 5,
+        "n_questions": 5,
+        "n_items": 10,
+        "evaluator_errors": 0,
+        "evaluator_version": 2
+      },
+      "dvqa-fire-len10-066": {
+        "by_set": {
+          "-": {
+            "n": 5,
+            "score": 3.0,
+            "correct": 3,
+            "abstained": 1,
+            "retained": 4,
+            "retention_n": 5,
+            "mean": 0.6
+          }
+        },
+        "by_evidence_source": {
+          "-": {
+            "n": 5,
+            "score": 3.0,
+            "correct": 3,
+            "abstained": 1,
+            "retained": 4,
+            "retention_n": 5,
+            "mean": 0.6
+          }
+        },
+        "esqa_mean": 0.6,
+        "answered_correct": 0.6,
+        "abstained": 0.2,
+        "correct_count": "3/5",
+        "retention_final": 0.8,
+        "retention_n": 5,
+        "categories": {
+          "abstained_evidence_missing": 1,
+          "correct": 3,
+          "wrong_answer_evidence_in_memory": 1
+        },
+        "budget_fallbacks": 0,
+        "final_memory_tokens": 502,
+        "final_memory_lines": 6,
+        "n_questions": 5,
+        "n_items": 10,
+        "evaluator_errors": 0,
+        "evaluator_version": 2
+      }
+    }
+  },
+  "models": {
+    "memory_agent": "qwen2-vl-7b",
+    "meta_agent": "nemotron-12b-vl",
+    "answering_agent": "qwen2-vl-7b",
+    "evaluator": "qwen2-vl-7b",
+    "profile": "minimal_v2",
+    "prompts": {
+      "memory/frame_minimal_v2.txt": "07503b79cdb8",
+      "meta/frames/harness_update_minimal.txt": "3d742a993eff",
+      "meta/frames/strategy_update_minimal.txt": "ff236306ed78",
+      "answering/prompt.txt": "27ea786833a0",
+      "judge/answer.txt": "62f39b3e1b14",
+      "judge/evidence.txt": "48a317919cb6"
+    },
+    "experiment": {
+      "profile": "minimal_v2",
+      "budget": 512,
+      "memory_strategy": "dynamic",
+      "meta_harness": "dynamic",
+      "parent_selection": "score_child_prop",
+      "iterations": 30,
+      "stream_selection": "list",
+      "selection_seed": 0,
+      "streams": [
+        "dvqa-hurricane-len10-010",
+        "dvqa-flood-len10-024",
+        "dvqa-earthquake-len10-054",
+        "dvqa-wildfire-len10-064",
+        "dvqa-fire-len10-066"
+      ],
+      "streams_from": "qwen_run1",
+      "exclude_streams_from": [],
+      "stream_length": 10,
+      "n_streams": 5,
+      "memory_agent": "qwen2-vl-7b",
+      "memory_method": "agent",
+      "reject_duplicates": true,
+      "experiment": "short5_qwen_population",
+      "dataset": "disastervqa",
+      "config": "/home/blahb/Projects/Agents282/configs/experiments/disastervqa.yaml",
+      "eviction_policy": "oldest",
+      "answer_at": "end",
+      "excluded_streams": []
+    }
+  },
+  "stream_length": 10,
+  "eval_streams": [
+    "dvqa-hurricane-len10-010",
+    "dvqa-flood-len10-024",
+    "dvqa-earthquake-len10-054",
+    "dvqa-wildfire-len10-064",
+    "dvqa-fire-len10-066"
+  ]
+}

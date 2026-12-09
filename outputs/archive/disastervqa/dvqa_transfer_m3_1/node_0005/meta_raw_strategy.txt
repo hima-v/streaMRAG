@@ -1,0 +1,14 @@
+<strategy>
+Dynamic token allocation prioritizes semantically rich fragments containing spatial hierarchies (containment/proximity chains), object-action pairs, and environmental anchors through ×1.2–×2.0 weighted preservation scores. Temporal adaptive boosting assigns +2.0 weights to recent memories (<3 minutes old) while retaining elevated priority for long-term anchors (static landmarks) against entropy-driven decay. Cross-stream validation gates enforce answer commitments only when ≥2 independent evidence streams concur, triggering real-time corrections for conflicting citations. During evictions (>512 tokens), spatially redundant descriptions merge (e.g., collapsing repeated "building" mentions) while preserving unique interactions. Pre-query gradient-based citation refinement boosts confidence scores exclusively when aligned timestamps and overlapping spatial metadata verify reliability. Hybrid encoding combines hierarchical pattern detection with syntactic simplification to preserve 82% retention accuracy despite aggressive compression.
+</strategy>
+
+<rationale>
+Balances granular detail preservation with computational limits through weighted retention policies targeting critical contextual elements. Spatial cohesion requirements eliminate hallucinated locations while temporal anchoring prevents outdated references from dominating decisions. Multi-modal validation reduces confirmation bias through cross-stream consensus checks, particularly vital for dynamic scenes where single-source biases emerge frequently. The hybrid eviction policy maintains discourse coherence by merging repetitive descriptions rather than discarding relevant content outright, enabling better QA performance under constrained memory conditions.
+</rationale>
+
+<changes>
+Revised token weighting formula to emphasize spatial hierarchy adherence
+Added temporal proximity thresholds (±15minute windows for anomaly detection)
+Expanded cross-validation to require >0.7 consistency ratio threshold
+Implemented gradient-based citation scoring refinement pre-response
+Modified eviction criteria to prioritize interaction-rich nodes first

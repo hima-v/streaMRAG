@@ -1,0 +1,20 @@
+<strategy>
+Prioritize retaining distinct visual details critical for answering downstream questions while pruning redundancy via strict criteria. Extract granular, observable features (e.g., "floodwater submerging vehicles" > "flooded area") and encode spatially ("building X behind car Y"), temporally (timestamps), and contextually (domain labels like "commercial building"). Apply hard deletion for duplicates without conflict updates. Split composite events into atomic units (e.g., separating "fallen trees" from "power line damage"). Assign probabilistic confidence scores (≤70% → abstention) for uncertain observations. Retain timestamps for verification but discard non-spatial metadata unless provenance disputes arise. Enforce hierarchical indexing by event type (disaster, location, severity) with cross-referencing. Maintain ≤512-token memory via aggressive merging (quantitative threshold ≥20%) and overwrite outdated records.
+</strategy>
+
+<rationale>
+This strategy optimizes recall quality and efficiency by focusing on actionable, specific details rather than vague generalizations. Structured encoding enables precise retrieval through spatial/temporal/domestic hierarchies. Hard deletions prevent noise accumulation, while splitting complex events reduces ambiguity during question interpretation. Confidence scoring ensures answers reflect reliable data, and token constraints force prioritization of high-value information. Provenance tracking supports fact-checking discrepancies inherent in crowdsourced content.
+</rationale>
+
+<changes>
+Added:
+- Probabilistic confidence scoring system (≤70% triggers abstention)
+- Explicit merging thresholds (≥20% change required for updates)
+- Atomic decomposition of composite events before storage
+- Expanded hierarchical indexing framework
+- Clarified retention logic for disputed metadata
+Revised:
+- Strengthened duplicate removal conditions
+- Added explicit handling for unresolved ambiguities
+- Enhanced precision requirements for extracted details
+</changes>

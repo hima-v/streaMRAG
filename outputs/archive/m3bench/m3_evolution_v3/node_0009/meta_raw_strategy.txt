@@ -1,0 +1,10 @@
+<strategy>
+Prioritize encoding multi-modal, temporally dense facts via structured triples (object, relation, context) emphasizing unique objects ("wooden wardrobe"), spatial relations ("left of"), distinct attributes ("black top" vs. "navy cardigan"), and narrative actions ("pouring liquid"). Abstract generic terms (e.g., "white walls"). Temporally anchor triples with time intervals/markers (e.g., "after heating soup") and store contextual metadata (timestamps, rooms). Use hierarchical storage: base layer holds atomic facts; upper layers link concepts (e.g., associating ["person", "wears", "black_top"] with ["person", "wears", "cream hoodie"]. Apply dynamic pruning using entropy-scored relevance to discard low-priority triples near the 512-token cap, retaining sequences/causal links (e.g., "event X occurs post-heating Y"). Validate abstractions against recent queries to prevent erasure of context-critical data. Cross-reference citations via timestamps/event IDs for coherence.  
+</strategy>
+
+<rationale>
+This approach balances precision and efficiency by focusing on discriminative visual/temporal features while managing limited capacity. Structured triples enable rapid retrieval of actionable knowledge, while temporal/hierarchical organization supports reasoning about sequences and relationships. Dynamic pruning prevents overflow without sacrificing mission-critical continuity. Validation checks mitigate over-generalization risks, ensuring retained memories remain diagnostically valuable. Metadata linkage enables disambiguation during inference, crucial for cross-stream consistency.
+</rationale>
+
+<changes>
+Adjusted hierarchy to emphasize causal/event chains over simple categorization. Strengthened temporal anchoring requirements. Added explicit validation protocol for abstracted triples. Enhanced metadata cross-linking mechanism beyond basic ID referencing.

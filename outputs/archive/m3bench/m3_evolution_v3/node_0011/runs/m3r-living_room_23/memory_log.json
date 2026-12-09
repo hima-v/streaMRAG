@@ -1,0 +1,732 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Living room with two people sitting on a couch, large television on a stand, coffee table with items, chandelier, marble-like wallpaper, large windows with blue curtains, patio area with table and chairs, well-lit with natural and artificial light, overall color scheme includes\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Living room with two people sitting on a couch, large television on a stand, coffee table with items, chandelier, marble-like wallpaper, large windows with blue curtains, patio area with table and chairs, well-lit with natural and artificial light, overall color scheme includes",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 80,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a living room with two people sitting on a couch. The room has a large television on a stand, a coffee table with a few items on it, and a chandelier hanging from the ceiling. The walls are decorated with marble-like wallpaper, and there are large windows with blue curtains. Outside the windows, there is a patio area with a table and chairs. The room is well-lit with a combination of natural and artificial light. The overall color scheme includes",
+      "secs": 2.67
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 80,
+    "n_lines": 1,
+    "secs": 4.79
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The image shows a living room with two individuals sitting at a table, engaged in an activity. The room features a large television on a stand, a sofa with a large stuffed animal, and a coffee table with some items on it. The walls are decorated with blue curtains and a marble-like wallpaper. The room is well-lit, and there is a door leading to an outdoor area. The overall color scheme includes shades of blue, white, and beige.\", \"sources\": [\"E02\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Living room with two people sitting on a couch, large television on a stand, coffee table with items, chandelier, marble-like wallpaper, large windows with blue curtains, patio area with table and chairs, well-lit with natural and artificial light, overall color scheme includes shades of blue, white, and beige.\", \"sources\": [\"E01\"]}], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The image shows a living room with two individuals sitting at a table, engaged in an activity. The room features a large television on a stand, a sofa with a large stuffed animal, and a coffee table with some items on it. The walls are decorated with blue curtains and a marble-like wallpaper. The room is well-lit, and there is a door leading to an outdoor area. The overall color scheme includes shades of blue, white, and beige.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Living room with two people sitting on a couch, large television on a stand, coffee table with items, chandelier, marble-like wallpaper, large windows with blue curtains, patio area with table and chairs, well-lit with natural and artificial light, overall color scheme includes shades of blue, white, and beige.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 206,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a living room with two individuals sitting at a table, engaged in an activity. The room features a large television on a stand, a sofa with a large stuffed animal, and a coffee table with some items on it. The walls are decorated with blue curtains and a marble-like wallpaper. The room is well-lit, and there is a door leading to an outdoor area. The overall color scheme includes shades of blue, white, and beige.",
+      "secs": 2.6
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 206,
+    "n_lines": 2,
+    "secs": 7.71
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The image shows a living room with two individuals sitting at a table, one of whom is using a tablet.\", \"sources\": [\"E03\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Living room with two people sitting on a couch, large television on a stand, coffee table with items, chandelier, marble-like wallpaper, large windows with blue curtains, patio area with table and chairs, well-lit with natural and artificial light, overall color scheme includes shades of blue, white, and beige.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The image shows a living room with two individuals sitting at a table, one of whom is using a tablet.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Living room with two people sitting on a couch, large television on a stand, coffee table with items, chandelier, marble-like wallpaper, large windows with blue curtains, patio area with table and chairs, well-lit with natural and artificial light, overall color scheme includes shades of blue, white, and beige.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [],
+        "tokens_after": 135,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a living room with two individuals sitting at a table, one of whom is using a tablet. The room features a large television on a stand, a sofa with cushions, and a coffee table. The walls are decorated with marble-like wallpaper, and there are blue curtains on the windows. The room is well-lit, and there are some decorative items, such as red decorations, visible in the background. The overall color scheme includes shades of blue, white, and",
+      "secs": 2.67
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 135,
+    "n_lines": 2,
+    "secs": 6.14
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A laptop is being used by one person on the couch.\", \"sources\": [\"E04\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Living room with two people sitting on a couch, large television on a stand, coffee table with items, chandelier, marble-like wallpaper, large windows with blue curtains, patio area with table and chairs, well-lit with natural and artificial light, overall color scheme includes shades of blue, white, and beige.\", \"sources\": [\"E01\", \"E04\"]}], \"delete\": [\"m3\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A laptop is being used by one person on the couch.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Living room with two people sitting on a couch, large television on a stand, coffee table with items, chandelier, marble-like wallpaper, large windows with blue curtains, patio area with table and chairs, well-lit with natural and artificial light, overall color scheme includes shades of blue, white, and beige.",
+              "sources": ["E01", "E04"]
+            }
+          ],
+          "delete": ["m3"]
+        },
+        "problems": [],
+        "tokens_after": 144,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a living room with two people sitting on a couch. One person is using a laptop, while the other is sitting next to them. The room is decorated with a large TV on a stand, a coffee table, and a sofa with a large stuffed animal on it. The walls are adorned with blue curtains and a marble-like wallpaper. There is a door leading to an outdoor area with a red lantern hanging. The room is well-lit with a chandelier hanging",
+      "secs": 2.67
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 144,
+    "n_lines": 2,
+    "secs": 5.99
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in the living room.\", \"sources\": [\"E05\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Living room with two people sitting on a couch, large television on a stand, coffee table with items, chandelier, marble-like wallpaper, large windows with blue curtains, patio area with table and chairs, well-lit with natural and artificial light, overall color scheme includes shades of blue, white, and beige.\", \"sources\": [\"E01\", \"E04\"]}], \"delete\": [\"m4\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in the living room.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Living room with two people sitting on a couch, large television on a stand, coffee table with items, chandelier, marble-like wallpaper, large windows with blue curtains, patio area with table and chairs, well-lit with natural and artificial light, overall color scheme includes shades of blue, white, and beige.",
+              "sources": ["E01", "E04"]
+            }
+          ],
+          "delete": ["m4"]
+        },
+        "problems": [],
+        "tokens_after": 144,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a living room with two women sitting on a couch. One woman is wearing a white shirt and the other is wearing a purple shirt. They appear to be working on a laptop placed on a coffee table in front of them. The room has a modern design with a large flat-screen TV on the left side, a marble floor, and blue curtains. There is a large stuffed animal on the couch and a small table with a vase and a red lantern. The room",
+      "secs": 2.67
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 144,
+    "n_lines": 2,
+    "secs": 5.99
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The living room has a modern design with a large television on a stand, a coffee table with various items, and a large window with blue curtains.\", \"sources\": [\"E06\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Living room with two people sitting on a couch, large television on a stand, coffee table with items, chandelier, marble-like wallpaper, large windows with blue curtains, patio area with table and chairs, well-lit with natural and artificial light, overall color scheme includes shades of blue, white, and beige.\", \"sources\": [\"E01\", \"E04\", \"E06\"]}], \"delete\": [\"m5\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The living room has a modern design with a large television on a stand, a coffee table with various items, and a large window with blue curtains.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Living room with two people sitting on a couch, large television on a stand, coffee table with items, chandelier, marble-like wallpaper, large windows with blue curtains, patio area with table and chairs, well-lit with natural and artificial light, overall color scheme includes shades of blue, white, and beige.",
+              "sources": ["E01", "E04", "E06"]
+            }
+          ],
+          "delete": ["m5"]
+        },
+        "problems": [],
+        "tokens_after": 181,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a living room with two individuals sitting on a couch. The room has a modern design with a large television on a stand, a coffee table with various items, and a large window with blue curtains. Outside the window, there is a patio area with a table and chairs. The room is decorated with red decorations, possibly for a festive occasion. The individuals are engaged in an activity, possibly working or studying, as they are both looking at a tablet or a similar",
+      "secs": 2.68
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 181,
+    "n_lines": 2,
+    "secs": 6.57
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The living room has a large stuffed animal on the couch.\", \"sources\": [\"E07\"]}], \"update\": [{\"id\": \"m6\", \"text\": \"The living room has a modern design with a large TV on a stand, a coffee table with various items, and a door leading to an outdoor area. The walls are decorated with blue curtains and red decorations, and there is a large stuffed animal on the couch. The floor is tiled, and there is a rug on the floor. The room appears to be well-lit with natural light coming from the door and windows.\", \"sources\": [\"E07\"]}], \"delete\": [\"m1\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The living room has a large stuffed animal on the couch.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m6",
+              "text": "The living room has a modern design with a large TV on a stand, a coffee table with various items, and a door leading to an outdoor area. The walls are decorated with blue curtains and red decorations, and there is a large stuffed animal on the couch. The floor is tiled, and there is a rug on the floor. The room appears to be well-lit with natural light coming from the door and windows.",
+              "sources": ["E07"]
+            }
+          ],
+          "delete": ["m1"]
+        },
+        "problems": [],
+        "tokens_after": 165,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a living room with two people sitting on a couch. The room has a large TV on a stand, a coffee table with some items on it, and a door leading to an outdoor area. The walls are decorated with blue curtains and red decorations, and there is a large stuffed animal on the couch. The floor is tiled, and there is a rug on the floor. The room appears to be well-lit with natural light coming from the door and windows.",
+      "secs": 2.68
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 165,
+    "n_lines": 2,
+    "secs": 6.44
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The living room has a modern design with a large TV on a stand, a coffee table with various items, and a door leading to an outdoor area. The walls are decorated with blue curtains and red decorations, and there is a large stuffed animal on the couch. The floor is tiled, and there is a rug on the floor. The room appears to be well-lit with natural light coming from the door and windows.\", \"sources\": [\"E06\", \"E07\"]}], \"update\": [{\"id\": \"m6\", \"text\": \"The living room has a modern design with a large TV on a stand, a coffee table with various items, and a door leading to an outdoor area. The walls are decorated with blue curtains and red decorations, and there is a large stuffed animal on the couch. The floor is tiled, and there is a rug on the floor. The room appears to be well-lit with natural light coming from the door and windows.\", \"sources\": [\"E06\", \"E07\"]}], \"delete\": [\"m7\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The living room has a modern design with a large TV on a stand, a coffee table with various items, and a door leading to an outdoor area. The walls are decorated with blue curtains and red decorations, and there is a large stuffed animal on the couch. The floor is tiled, and there is a rug on the floor. The room appears to be well-lit with natural light coming from the door and windows.",
+              "sources": ["E06", "E07"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m6",
+              "text": "The living room has a modern design with a large TV on a stand, a coffee table with various items, and a door leading to an outdoor area. The walls are decorated with blue curtains and red decorations, and there is a large stuffed animal on the couch. The floor is tiled, and there is a rug on the floor. The room appears to be well-lit with natural light coming from the door and windows.",
+              "sources": ["E06", "E07"]
+            }
+          ],
+          "delete": ["m7"]
+        },
+        "problems": [
+          "duplicate add rejected: The living room has a modern design with a large TV on a stand, a coffee table with various items, and a door leading to an outdoor area. The walls are decorated with blue curtains and red decorations, and there is a large stuffed animal on the couch. The floor is tiled, and there is a rug on the floor. The room appears to be well-lit with natural light coming from the door and windows."
+        ],
+        "tokens_after": 129,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting at a table in the living room.\", \"sources\": [\"E08\"]}, {\"text\": \"One person is wearing a white shirt and the other is wearing a purple shirt.\", \"sources\": [\"E08\"]}, {\"text\": \"The table has a laptop and a cup on it.\", \"sources\": [\"E08\"]}, {\"text\": \"The room has a modern and clean appearance with a mix of white and\", \"sources\": [\"E08\"]}], \"update\": [{\"id\": \"m6\", \"text\": \"The living room has a modern design with a large TV on a stand, a coffee table with various items, and a door leading to an outdoor area. The walls are decorated with blue curtains and red decorations, and there is a large stuffed animal on the couch. The floor is tiled, and there is a rug on the floor. The room appears to be well-lit with natural light coming from the door and windows.\", \"sources\": [\"E08\", \"m6\"]}], \"delete\": [\"m7\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting at a table in the living room.",
+              "sources": ["E08"]
+            },
+            {
+              "text": "One person is wearing a white shirt and the other is wearing a purple shirt.",
+              "sources": ["E08"]
+            },
+            {
+              "text": "The table has a laptop and a cup on it.",
+              "sources": ["E08"]
+            },
+            {
+              "text": "The room has a modern and clean appearance with a mix of white and",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m6",
+              "text": "The living room has a modern design with a large TV on a stand, a coffee table with various items, and a door leading to an outdoor area. The walls are decorated with blue curtains and red decorations, and there is a large stuffed animal on the couch. The floor is tiled, and there is a rug on the floor. The room appears to be well-lit with natural light coming from the door and windows.",
+              "sources": ["E08", "m6"]
+            }
+          ],
+          "delete": ["m7"]
+        },
+        "problems": ["update m6: undelivered sources dropped"],
+        "tokens_after": 299,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a living room with two people sitting at a table. One person is wearing a white shirt and the other is wearing a purple shirt. The table has some items on it, including a laptop and a cup. The room has a large TV on a stand, a sofa with cushions, and a door leading to an outdoor area. The walls are decorated with blue curtains and a red decorative item. The room has a modern and clean appearance with a mix of white and",
+      "secs": 2.67
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "tokens": 299,
+    "n_lines": 5,
+    "secs": 14.38
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A black cable, a red box, and a white object are on the coffee table.\", \"sources\": [\"E09\"]}], \"update\": [{\"id\": \"m6\", \"text\": \"The living room has a modern design with a large TV on a stand, a coffee table with various items, including a black cable, a red box, and a white object, and a door leading to an outdoor area. The walls are decorated with blue curtains and red decorations, and there is a large stuffed animal on the couch. The floor is tiled, and there is a rug on the floor. The room appears to be well-lit with natural light coming from the door and windows.\", \"sources\": [\"E06\", \"E07\", \"E08\", \"E09\"]}], \"delete\": [\"m8\", \"m9\", \"m10\", \"m11\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A black cable, a red box, and a white object are on the coffee table.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m6",
+              "text": "The living room has a modern design with a large TV on a stand, a coffee table with various items, including a black cable, a red box, and a white object, and a door leading to an outdoor area. The walls are decorated with blue curtains and red decorations, and there is a large stuffed animal on the couch. The floor is tiled, and there is a rug on the floor. The room appears to be well-lit with natural light coming from the door and windows.",
+              "sources": ["E06", "E07", "E08", "E09"]
+            }
+          ],
+          "delete": ["m8", "m9", "m10", "m11"]
+        },
+        "problems": [],
+        "tokens_after": 224,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a living room with a coffee table in the center. On the table, there are a few items, including a black cable, a red box, and a white object. The room has a sofa with decorative pillows, a window with blue curtains, and a door leading to an outdoor area. Outside, there is a bicycle and some decorations. The room appears to be well-lit with natural light coming through the window.",
+      "secs": 2.5
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 224,
+    "n_lines": 2,
+    "secs": 7.54
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person is standing near a window, cleaning or adjusting something.\", \"sources\": [\"E10\"]}], \"update\": [{\"id\": \"m6\", \"text\": \"The living room has a modern design with a large TV on a stand, a coffee table with various items, including a black cable, a red box, and a white object, and a door leading to an outdoor area. The walls are decorated with blue curtains and red decorations, and there is a large stuffed animal on the couch. The floor is tiled, and there is a rug on the floor. The room appears to be well-lit with natural light coming from the door and windows.\", \"sources\": [\"E06\", \"E07\", \"E08\", \"E09\"]}], \"delete\": [\"m12\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person is standing near a window, cleaning or adjusting something.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m6",
+              "text": "The living room has a modern design with a large TV on a stand, a coffee table with various items, including a black cable, a red box, and a white object, and a door leading to an outdoor area. The walls are decorated with blue curtains and red decorations, and there is a large stuffed animal on the couch. The floor is tiled, and there is a rug on the floor. The room appears to be well-lit with natural light coming from the door and windows.",
+              "sources": ["E06", "E07", "E08", "E09"]
+            }
+          ],
+          "delete": ["m12"]
+        },
+        "problems": [],
+        "tokens_after": 219,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a living room with a person standing near a window, cleaning or adjusting something. The room features a large flat-screen TV on a white entertainment unit, a chandelier, and blue curtains. The walls are decorated with a marble-like pattern and red decorations. The person is wearing a light-colored shirt and camouflage pants. The room is well-lit with natural light coming through the window. There is a sofa with cushions and a coffee table with various items on it.",
+      "secs": 2.67
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 219,
+    "n_lines": 2,
+    "secs": 7.21
+  },
+  {
+    "item_id": "E11",
+    "step": 11,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The living room has a large flat-screen TV on a stand, a chandelier hanging from the ceiling, and blue curtains on the windows.\", \"sources\": [\"E11\"]}], \"update\": [{\"id\": \"m6\", \"text\": \"The living room has a modern design with a large TV on a stand, a coffee table with various items, including a black cable, a red box, and a white object, and a door leading to an outdoor area. The walls are decorated with blue curtains and red decorations, and there is a large stuffed animal on the couch. The floor is tiled, and there is a rug on the floor. The room appears to be well-lit with natural light coming from the door and windows.\", \"sources\": [\"E06\", \"E07\", \"E08\", \"E09\"]}], \"delete\": [\"m13\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The living room has a large flat-screen TV on a stand, a chandelier hanging from the ceiling, and blue curtains on the windows.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m6",
+              "text": "The living room has a modern design with a large TV on a stand, a coffee table with various items, including a black cable, a red box, and a white object, and a door leading to an outdoor area. The walls are decorated with blue curtains and red decorations, and there is a large stuffed animal on the couch. The floor is tiled, and there is a rug on the floor. The room appears to be well-lit with natural light coming from the door and windows.",
+              "sources": ["E06", "E07", "E08", "E09"]
+            }
+          ],
+          "delete": ["m13"]
+        },
+        "problems": [],
+        "tokens_after": 235,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a living room with two people sitting on a couch. The room has a large flat-screen TV on a stand, a chandelier hanging from the ceiling, and blue curtains on the windows. There are various decorative items, including red lanterns and a large teddy bear on the couch. The room is well-lit with a combination of natural and artificial light. The walls are decorated with a marble-like pattern.",
+      "secs": 2.45
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 235,
+    "n_lines": 2,
+    "secs": 7.37
+  },
+  {
+    "item_id": "E12",
+    "step": 12,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The living room has a large flat-screen TV on the left wall, a chandelier, and a door leading to an outdoor area.\", \"sources\": [\"E12\"]}], \"update\": [{\"id\": \"m6\", \"text\": \"The living room has a modern design with a large TV on a stand, a coffee table with various items, including a black cable, a red box, and a white object, and a door leading to an outdoor area. The walls are decorated with blue curtains and red decorations, and there is a large stuffed animal on the couch. The floor is tiled, and there is a rug on the floor. The room appears to be well-lit with natural light coming from the door and windows.\", \"sources\": [\"E06\", \"E07\", \"E08\", \"E09\"]}], \"delete\": [\"m14\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The living room has a large flat-screen TV on the left wall, a chandelier, and a door leading to an outdoor area.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m6",
+              "text": "The living room has a modern design with a large TV on a stand, a coffee table with various items, including a black cable, a red box, and a white object, and a door leading to an outdoor area. The walls are decorated with blue curtains and red decorations, and there is a large stuffed animal on the couch. The floor is tiled, and there is a rug on the floor. The room appears to be well-lit with natural light coming from the door and windows.",
+              "sources": ["E06", "E07", "E08", "E09"]
+            }
+          ],
+          "delete": ["m14"]
+        },
+        "problems": [],
+        "tokens_after": 234,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a living room with two people sitting on a couch. The room has a large flat-screen TV on the left wall, a chandelier, and a door leading to an outdoor area. The couch is adorned with various cushions and a red bucket is on the floor. The walls are decorated with red and gold decorations, and the overall color scheme includes shades of blue, white, and gold. The room appears to be well-lit with natural light coming from the windows",
+      "secs": 2.67
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 234,
+    "n_lines": 2,
+    "secs": 7.57
+  },
+  {
+    "item_id": "E13",
+    "step": 13,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The living room has a modern design with a large TV on a stand, a coffee table with various items, including a black cable, a red box, and a white object, and a door leading to an outdoor area. The walls are decorated with blue curtains and red decorations, and there is a large stuffed animal on the couch. The floor is tiled, and there is a rug on the floor. The room appears to be well-lit with natural light coming from the door and windows.\", \"sources\": [\"E15\"]}], \"update\": [{\"id\": \"m6\", \"text\": \"The living room has a modern design with a large TV on a stand, a coffee table with various items, including a black cable, a red box, and a white object, and a door leading to an outdoor area. The walls are decorated with blue curtains and red decorations, and there is a large stuffed animal on the couch. The floor is tiled, and there is a rug on the floor. The room appears to be well-lit with natural light coming from the door and windows.\", \"sources\": [\"E15\", \"E13\"]}], \"delete\": [\"m15\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The living room has a modern design with a large TV on a stand, a coffee table with various items, including a black cable, a red box, and a white object, and a door leading to an outdoor area. The walls are decorated with blue curtains and red decorations, and there is a large stuffed animal on the couch. The floor is tiled, and there is a rug on the floor. The room appears to be well-lit with natural light coming from the door and windows.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m6",
+              "text": "The living room has a modern design with a large TV on a stand, a coffee table with various items, including a black cable, a red box, and a white object, and a door leading to an outdoor area. The walls are decorated with blue curtains and red decorations, and there is a large stuffed animal on the couch. The floor is tiled, and there is a rug on the floor. The room appears to be well-lit with natural light coming from the door and windows.",
+              "sources": ["E15", "E13"]
+            }
+          ],
+          "delete": ["m15"]
+        },
+        "problems": ["update m6: undelivered sources dropped", "add without valid sources"],
+        "tokens_after": 200,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a living room with two people sitting on a white sofa. The room has a large television on a stand, a coffee table with various items, and a chandelier hanging from the ceiling. The walls are decorated with blue curtains and a marble-like wallpaper. There are several pillows on the sofa, and a yellow blanket is draped over the armrest. The room has a modern and cozy atmosphere.",
+      "secs": 2.35
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 200,
+    "n_lines": 1,
+    "secs": 8.8
+  },
+  {
+    "item_id": "E14",
+    "step": 14,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The kitchen area has a stainless steel countertop and a window with a white curtain. Outside the window, there is a patio area with a table and chairs.\", \"sources\": [\"E14\"]}], \"update\": [{\"id\": \"m6\", \"text\": \"The living room has a modern design with a large TV on a stand, a coffee table with various items, including a black cable, a red box, and a white object, and a door leading to an outdoor area. The walls are decorated with blue curtains and red decorations, and there is a large stuffed animal on the couch. The floor is tiled, and there is a rug on the floor. The room appears to be well-lit with natural light coming from the door and windows.\", \"sources\": [\"E06\", \"E07\", \"E08\", \"E09\", \"E13\"]}], \"delete\": [\"E13\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The kitchen area has a stainless steel countertop and a window with a white curtain. Outside the window, there is a patio area with a table and chairs.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m6",
+              "text": "The living room has a modern design with a large TV on a stand, a coffee table with various items, including a black cable, a red box, and a white object, and a door leading to an outdoor area. The walls are decorated with blue curtains and red decorations, and there is a large stuffed animal on the couch. The floor is tiled, and there is a rug on the floor. The room appears to be well-lit with natural light coming from the door and windows.",
+              "sources": ["E06", "E07", "E08", "E09", "E13"]
+            }
+          ],
+          "delete": ["E13"]
+        },
+        "problems": ["delete of unknown line E13"],
+        "tokens_after": 257,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a kitchen area with a stainless steel countertop and a window with a white curtain. Outside the window, there is a patio area with a table and chairs. On the countertop, there are various items including a toaster, a coffee maker, a plate with slices of watermelon, and a few other small objects. The wall is painted in a light color, and there is a power outlet on the wall. The overall scene appears to be a domestic kitchen setting",
+      "secs": 2.67
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 257,
+    "n_lines": 2,
+    "secs": 7.81
+  },
+  {
+    "item_id": "E15",
+    "step": 15,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The living room has a chandelier, a large television, and various decorative items.\", \"sources\": [\"E15\"]}], \"update\": [{\"id\": \"m6\", \"text\": \"The living room has a modern design with a large TV on a stand, a coffee table with various items, including a black cable, a red box, and a white object, and a door leading to an outdoor area. The walls are decorated with blue curtains and red decorations, and there is a large stuffed animal on the couch. The floor is tiled, and there is a rug on the floor. The room appears to be well-lit with natural light coming from the door and windows.\", \"sources\": [\"E06\", \"E07\", \"E08\", \"E09\", \"E13\"]}], \"delete\": [\"E14\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The living room has a chandelier, a large television, and various decorative items.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m6",
+              "text": "The living room has a modern design with a large TV on a stand, a coffee table with various items, including a black cable, a red box, and a white object, and a door leading to an outdoor area. The walls are decorated with blue curtains and red decorations, and there is a large stuffed animal on the couch. The floor is tiled, and there is a rug on the floor. The room appears to be well-lit with natural light coming from the door and windows.",
+              "sources": ["E06", "E07", "E08", "E09", "E13"]
+            }
+          ],
+          "delete": ["E14"]
+        },
+        "problems": ["delete of unknown line E14"],
+        "tokens_after": 300,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two individuals in a living room. One person is holding a broom and appears to be sweeping the floor, while the other is bending over, possibly picking up or arranging items on a coffee table. The room is decorated with a chandelier, a large television, and various decorative items. The walls are adorned with marble-like wallpaper, and there are blue curtains on the windows. The room is well-lit, and there are several pillows and a stuffed animal on",
+      "secs": 2.67
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 300,
+    "n_lines": 3,
+    "secs": 7.46
+  },
+  {
+    "item_id": "E16",
+    "step": 16,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are present in the living room, one bending over a table and the other standing nearby.\", \"sources\": [\"E16\"]}], \"update\": [{\"id\": \"m17\", \"text\": \"The living room has a chandelier, a large television, and various decorative items, including a black object on the table.\", \"sources\": [\"E16\"]}], \"delete\": [\"m6\", \"m16\", \"m17\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are present in the living room, one bending over a table and the other standing nearby.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m17",
+              "text": "The living room has a chandelier, a large television, and various decorative items, including a black object on the table.",
+              "sources": ["E16"]
+            }
+          ],
+          "delete": ["m6", "m16", "m17"]
+        },
+        "problems": ["update of unknown line m17"],
+        "tokens_after": 45,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two individuals in a living room. One person is bending over a table, possibly adjusting or setting up a black object, while the other person is standing nearby, looking down at the same object. The room is furnished with a large TV on a stand, a sofa with cushions, and various decorative items such as a chandelier, red decorations, and a window with blue curtains. The floor is tiled, and there is a coffee table in the center of the room",
+      "secs": 2.67
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 45,
+    "n_lines": 1,
+    "secs": 5.47
+  },
+  {
+    "item_id": "E17",
+    "step": 17,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The living room has a large TV on a stand, a coffee table with various items, and a door leading to another room.\", \"sources\": [\"E17\"]}], \"update\": [{\"id\": \"m18\", \"text\": \"Two individuals are present in the living room, one bending over a table and the other standing nearby.\", \"sources\": [\"E16\"]}], \"delete\": [\"E17\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The living room has a large TV on a stand, a coffee table with various items, and a door leading to another room.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m18",
+              "text": "Two individuals are present in the living room, one bending over a table and the other standing nearby.",
+              "sources": ["E16"]
+            }
+          ],
+          "delete": ["E17"]
+        },
+        "problems": ["delete of unknown line E17"],
+        "tokens_after": 96,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a living room with three people sitting on a couch. The room has a large TV on a stand, a coffee table with various items, and a door leading to another room. The walls are decorated with blue curtains and a red decorative item. There are several plush toys on the couch. The room has a modern and cozy atmosphere with a mix of blue and white colors.",
+      "secs": 2.26
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 96,
+    "n_lines": 2,
+    "secs": 4.76
+  }
+]

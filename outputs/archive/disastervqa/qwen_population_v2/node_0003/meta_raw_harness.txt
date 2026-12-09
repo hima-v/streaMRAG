@@ -1,0 +1,29 @@
+<harness>
+Improve the memory strategy.
+
+MEMORY STRATEGY:
+Update the memory with the new item, prioritizing retention of details critical for answering potential future questions. When evicting due to token limits, use LRU (Least Recently Used) with semantic similarity scoring to retain information likely relevant to upcoming queries. Track metadata like question types encountered to bias retention toward high-value content.
+
+Add a validation step before storage: discard vague/generic descriptions unless directly tied to observable features (e.g., "fallen tree" without location specificity gets pruned if no spatial context exists).
+
+Include temporal decay for older entries when new data arrives, weighted by relevance confidence scores derived from past question alignment.
+
+EVALUATION LOG:
+[Same evaluation log format remains unchanged]
+</harness>
+<rationale>
+This revised strategy addresses key failures observed:
+
+1. **LRU + Semantic Similarity**: Prevents arbitrary evictions while focusing on actionable details (e.g., retaining "flooded railway" over generic "urban street" when earthquakes/wildfires might follow floods)
+
+2. **Pre-storage Validation**: Eliminates low-informational-content entries ("scene appears..." phrases without unique identifiers) that consume capacity unproductively
+
+3. **Temporal Decay Mechanism**: Allows adaptation to changing contexts - e.g., dropping early hurricane debris descriptions when later scenes show different phases
+
+Metrics improvements expected via:
+- Reduced "wrong answer evidence missing" errors from better recall of time-sensitive details
+- Increased "correct" answers through more accurate citations
+- Fewer unnecessary abstentions by maintaining sufficient contextual depth
+
+Token usage optimization comes from discarding redundant/vague content rather than forced compression, preserving retrieval accuracy.
+</rationale>

@@ -1,0 +1,335 @@
+{
+  "node_id": 1,
+  "parent_id": 0,
+  "dataset": "disastervqa",
+  "eval_stream": "len10",
+  "budget": 512,
+  "strategy_id": "f0be624a03a5",
+  "harness_id": "4af7d980e5ff",
+  "switches": {
+    "memory_strategy": "dynamic",
+    "meta_harness": "dynamic"
+  },
+  "created_by": {
+    "kind": "meta",
+    "harness_rationale": "",
+    "strategy_rationale": "Original strategy failed due to vague retention criteria, causing inconsistencies: earthquake debris misidentified without material specifics, flood vehicles redundantly described, and fire ladder counts misrecorded. New constraints address this:  \n1. **Multi-modal preference**: Images encode spatial relationships (e.g., \u201ctrain tracks submerged\u201d) better than text alone.  \n2. **Structured brevity**: Templates standardize format, reducing token waste (e.g., \u201cm6 [src E08]: Fallen tree blocks road + broken power pole\u201d vs. verbose paragraphs).  \n3. **Contextual triage**: Eviction favors disaster-defining features (fire types, collapse severity) over peripheral details.  \nThis reduces noise (e.g., duplicate vehicle reports) and ensures critical evidence survives eviction cycles, directly targeting prior errors like missing submerged cars or conflating debris materials.",
+    "changes": [
+      "Added explicit rules for:",
+      "1. **Template enforcement**: Mandatory `[source]` tagging and bullet-point-style summaries.",
+      "2. **Eviction logic**: Context-aware priority lists (disaster-specific keywords > general descriptors).",
+      "3. **Redundancy checks**: Token-based comparison to prune overlapping entries pre-commit.",
+      "Removed reliance on passive filtering (\u201cavoid verbatim repetition\u201d), replacing with proactive validation steps. Introduced token accounting guardrails (budget fallbacks \u22642 triggers per iteration)."
+    ],
+    "harness_parsed": true,
+    "strategy_parsed": true,
+    "meta_seed": 1000
+  },
+  "scores": {
+    "esqa_mean": 0.34,
+    "correct_count": "8/25",
+    "retention_final": 0.68,
+    "by_set": {
+      "-": {
+        "n": 25,
+        "score": 8.5,
+        "correct": 8,
+        "abstained": 2,
+        "retained": 17,
+        "retention_n": 25,
+        "mean": 0.34
+      }
+    },
+    "by_evidence_source": {
+      "-": {
+        "n": 25,
+        "score": 8.5,
+        "correct": 8,
+        "abstained": 2,
+        "retained": 17,
+        "retention_n": 25,
+        "mean": 0.34
+      }
+    },
+    "abstained": 0.08,
+    "budget_fallbacks": 8,
+    "evaluator_errors": 0,
+    "evaluator_version": 2,
+    "categories": {
+      "invalid_citation": 7,
+      "partially_correct": 1,
+      "wrong_answer_evidence_in_memory": 4,
+      "wrong_answer_evidence_missing": 3,
+      "correct": 8,
+      "abstained_evidence_missing": 1,
+      "unnecessary_abstention": 1
+    },
+    "streams": {
+      "dvqa-hurricane-len10-010": {
+        "by_set": {
+          "-": {
+            "n": 5,
+            "score": 1.5,
+            "correct": 1,
+            "abstained": 0,
+            "retained": 3,
+            "retention_n": 5,
+            "mean": 0.3
+          }
+        },
+        "by_evidence_source": {
+          "-": {
+            "n": 5,
+            "score": 1.5,
+            "correct": 1,
+            "abstained": 0,
+            "retained": 3,
+            "retention_n": 5,
+            "mean": 0.3
+          }
+        },
+        "esqa_mean": 0.3,
+        "answered_correct": 0.4,
+        "abstained": 0.0,
+        "correct_count": "1/5",
+        "retention_final": 0.6,
+        "retention_n": 5,
+        "categories": {
+          "invalid_citation": 1,
+          "partially_correct": 1,
+          "wrong_answer_evidence_in_memory": 1,
+          "wrong_answer_evidence_missing": 1,
+          "correct": 1
+        },
+        "budget_fallbacks": 1,
+        "final_memory_tokens": 482,
+        "final_memory_lines": 7,
+        "n_questions": 5,
+        "n_items": 10,
+        "evaluator_errors": 0,
+        "evaluator_version": 2
+      },
+      "dvqa-flood-len10-024": {
+        "by_set": {
+          "-": {
+            "n": 5,
+            "score": 3.0,
+            "correct": 3,
+            "abstained": 0,
+            "retained": 4,
+            "retention_n": 5,
+            "mean": 0.6
+          }
+        },
+        "by_evidence_source": {
+          "-": {
+            "n": 5,
+            "score": 3.0,
+            "correct": 3,
+            "abstained": 0,
+            "retained": 4,
+            "retention_n": 5,
+            "mean": 0.6
+          }
+        },
+        "esqa_mean": 0.6,
+        "answered_correct": 0.8,
+        "abstained": 0.0,
+        "correct_count": "3/5",
+        "retention_final": 0.8,
+        "retention_n": 5,
+        "categories": {
+          "wrong_answer_evidence_missing": 1,
+          "correct": 3,
+          "invalid_citation": 1
+        },
+        "budget_fallbacks": 2,
+        "final_memory_tokens": 510,
+        "final_memory_lines": 7,
+        "n_questions": 5,
+        "n_items": 10,
+        "evaluator_errors": 0,
+        "evaluator_version": 2
+      },
+      "dvqa-earthquake-len10-054": {
+        "by_set": {
+          "-": {
+            "n": 5,
+            "score": 2.0,
+            "correct": 2,
+            "abstained": 2,
+            "retained": 4,
+            "retention_n": 5,
+            "mean": 0.4
+          }
+        },
+        "by_evidence_source": {
+          "-": {
+            "n": 5,
+            "score": 2.0,
+            "correct": 2,
+            "abstained": 2,
+            "retained": 4,
+            "retention_n": 5,
+            "mean": 0.4
+          }
+        },
+        "esqa_mean": 0.4,
+        "answered_correct": 0.6,
+        "abstained": 0.4,
+        "correct_count": "2/5",
+        "retention_final": 0.8,
+        "retention_n": 5,
+        "categories": {
+          "abstained_evidence_missing": 1,
+          "correct": 2,
+          "unnecessary_abstention": 1,
+          "invalid_citation": 1
+        },
+        "budget_fallbacks": 3,
+        "final_memory_tokens": 482,
+        "final_memory_lines": 6,
+        "n_questions": 5,
+        "n_items": 10,
+        "evaluator_errors": 0,
+        "evaluator_version": 2
+      },
+      "dvqa-wildfire-len10-064": {
+        "by_set": {
+          "-": {
+            "n": 5,
+            "score": 2.0,
+            "correct": 2,
+            "abstained": 0,
+            "retained": 3,
+            "retention_n": 5,
+            "mean": 0.4
+          }
+        },
+        "by_evidence_source": {
+          "-": {
+            "n": 5,
+            "score": 2.0,
+            "correct": 2,
+            "abstained": 0,
+            "retained": 3,
+            "retention_n": 5,
+            "mean": 0.4
+          }
+        },
+        "esqa_mean": 0.4,
+        "answered_correct": 1.0,
+        "abstained": 0.0,
+        "correct_count": "2/5",
+        "retention_final": 0.6,
+        "retention_n": 5,
+        "categories": {
+          "invalid_citation": 3,
+          "correct": 2
+        },
+        "budget_fallbacks": 2,
+        "final_memory_tokens": 505,
+        "final_memory_lines": 7,
+        "n_questions": 5,
+        "n_items": 10,
+        "evaluator_errors": 0,
+        "evaluator_version": 2
+      },
+      "dvqa-fire-len10-066": {
+        "by_set": {
+          "-": {
+            "n": 5,
+            "score": 0.0,
+            "correct": 0,
+            "abstained": 0,
+            "retained": 3,
+            "retention_n": 5,
+            "mean": 0.0
+          }
+        },
+        "by_evidence_source": {
+          "-": {
+            "n": 5,
+            "score": 0.0,
+            "correct": 0,
+            "abstained": 0,
+            "retained": 3,
+            "retention_n": 5,
+            "mean": 0.0
+          }
+        },
+        "esqa_mean": 0.0,
+        "answered_correct": 0.2,
+        "abstained": 0.0,
+        "correct_count": "0/5",
+        "retention_final": 0.6,
+        "retention_n": 5,
+        "categories": {
+          "wrong_answer_evidence_in_memory": 3,
+          "wrong_answer_evidence_missing": 1,
+          "invalid_citation": 1
+        },
+        "budget_fallbacks": 0,
+        "final_memory_tokens": 507,
+        "final_memory_lines": 6,
+        "n_questions": 5,
+        "n_items": 10,
+        "evaluator_errors": 0,
+        "evaluator_version": 2
+      }
+    }
+  },
+  "models": {
+    "memory_agent": "qwen2-vl-7b",
+    "meta_agent": "nemotron-12b-vl",
+    "answering_agent": "qwen2-vl-7b",
+    "evaluator": "qwen2-vl-7b",
+    "profile": "minimal_v2",
+    "prompts": {
+      "memory/frame_minimal_v2.txt": "07503b79cdb8",
+      "meta/frames/harness_update_minimal.txt": "3d742a993eff",
+      "meta/frames/strategy_update_minimal.txt": "ff236306ed78",
+      "answering/prompt.txt": "27ea786833a0",
+      "judge/answer.txt": "62f39b3e1b14",
+      "judge/evidence.txt": "48a317919cb6"
+    },
+    "experiment": {
+      "profile": "minimal_v2",
+      "budget": 512,
+      "memory_strategy": "dynamic",
+      "meta_harness": "dynamic",
+      "parent_selection": "score_child_prop",
+      "iterations": 30,
+      "stream_selection": "list",
+      "selection_seed": 0,
+      "streams": [
+        "dvqa-hurricane-len10-010",
+        "dvqa-flood-len10-024",
+        "dvqa-earthquake-len10-054",
+        "dvqa-wildfire-len10-064",
+        "dvqa-fire-len10-066"
+      ],
+      "streams_from": "qwen_run1",
+      "exclude_streams_from": [],
+      "stream_length": 10,
+      "n_streams": 5,
+      "memory_agent": "qwen2-vl-7b",
+      "memory_method": "agent",
+      "reject_duplicates": true,
+      "experiment": "short5_qwen_population",
+      "dataset": "disastervqa",
+      "config": "/home/blahb/Projects/Agents282/configs/experiments/disastervqa.yaml",
+      "eviction_policy": "oldest",
+      "answer_at": "end",
+      "excluded_streams": []
+    }
+  },
+  "stream_length": 10,
+  "eval_streams": [
+    "dvqa-hurricane-len10-010",
+    "dvqa-flood-len10-024",
+    "dvqa-earthquake-len10-054",
+    "dvqa-wildfire-len10-064",
+    "dvqa-fire-len10-066"
+  ]
+}

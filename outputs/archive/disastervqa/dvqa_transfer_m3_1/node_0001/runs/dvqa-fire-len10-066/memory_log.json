@@ -1,0 +1,398 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A nighttime scene of a fire incident with firefighters and emergency vehicles. The building has multiple fire escapes and a sign indicating '1247' and '1248'.\"}, {\"text\": \"Emergency personnel are gathered around the building, with a ladder extended to the second floor. An American flag is visible in the foreground.\"}, {\"text\": \"The timestamp is 2017-02-25 03:14 UTC.\"}, {\"text\": \"The image is a social media photo from a web source.\"}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A nighttime scene of a fire incident with firefighters and emergency vehicles. The building has multiple fire escapes and a sign indicating '1247' and '1248'."
+            },
+            {
+              "text": "Emergency personnel are gathered around the building, with a ladder extended to the second floor. An American flag is visible in the foreground."
+            },
+            {
+              "text": "The timestamp is 2017-02-25 03:14 UTC."
+            },
+            {
+              "text": "The image is a social media photo from a web source."
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "add without valid sources",
+          "add without valid sources",
+          "add without valid sources",
+          "add without valid sources"
+        ],
+        "tokens_after": 0,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 0,
+    "n_lines": 0,
+    "secs": 3.78
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A firefighter is standing on top of a fire truck, observing a large fire in the background. The fire truck is parked on a street with several cars around it. The sky is dark, indicating it is either early morning or late evening. There is a visible moon in the sky. The fire is intense, with flames and smoke billowing. The scene is chaotic and dangerous, with emergency services present.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A firefighter is standing on top of a fire truck, observing a large fire in the background. The fire truck is parked on a street with several cars around it. The sky is dark, indicating it is either early morning or late evening. There is a visible moon in the sky. The fire is intense, with flames and smoke billowing. The scene is chaotic and dangerous, with emergency services present.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 109,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 109,
+    "n_lines": 1,
+    "secs": 3.2
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A fire truck is on fire, surrounded by debris and smoke. There are several cars and a fence in the background. The sky is clear and the scene is chaotic.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A fire truck is on fire, surrounded by debris and smoke. There are several cars and a fence in the background. The sky is clear and the scene is chaotic.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 170,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 170,
+    "n_lines": 2,
+    "secs": 1.89
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A fire truck is on fire, surrounded by debris and smoke. There are several cars and a fence in the background. The sky is clear and the scene is chaotic.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A fire truck is on fire, surrounded by debris and smoke. There are several cars and a fence in the background. The sky is clear and the scene is chaotic.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A fire truck is on fire, surrounded by debris and smoke. There are several cars and a fence in the background. The sky is clear and the scene is chaotic."
+        ],
+        "tokens_after": 170,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A fire truck is on fire, surrounded by debris and smoke. There are several cars and a fence in the background. The sky is clear and the scene is chaotic.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A fire truck is on fire, surrounded by debris and smoke. There are several cars and a fence in the background. The sky is clear and the scene is chaotic.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A fire truck is on fire, surrounded by debris and smoke. There are several cars and a fence in the background. The sky is clear and the scene is chaotic."
+        ],
+        "tokens_after": 170,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 170,
+    "n_lines": 2,
+    "secs": 4.13
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A fire is burning in a high-rise building, with smoke rising from the windows. The sky is clear and the scene is chaotic.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A fire is burning in a high-rise building, with smoke rising from the windows. The sky is clear and the scene is chaotic.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 225,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 225,
+    "n_lines": 3,
+    "secs": 1.64
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A fire is burning in a high-rise building, with smoke rising from the windows. The sky is clear and the scene is chaotic. The fire truck is parked on a street with several cars around it. The sky is dark, indicating it is either early morning or late evening. There is a visible moon in the sky. The fire is intense, with flames and smoke billowing. The scene is chaotic and dangerous, with emergency services present.\", \"sources\": [\"E02\", \"E03\", \"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A fire is burning in a high-rise building, with smoke rising from the windows. The sky is clear and the scene is chaotic. The fire truck is parked on a street with several cars around it. The sky is dark, indicating it is either early morning or late evening. There is a visible moon in the sky. The fire is intense, with flames and smoke billowing. The scene is chaotic and dangerous, with emergency services present.",
+              "sources": ["E02", "E03", "E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 386,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 386,
+    "n_lines": 4,
+    "secs": 3.79
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A fire is burning in a house, with black smoke and flames visible. The house is surrounded by a fence and there is a ladder in front of it. The sky is cloudy and the scene is chaotic. Firefighters are present.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A fire is burning in a house, with black smoke and flames visible. The house is surrounded by a fence and there is a ladder in front of it. The sky is cloudy and the scene is chaotic. Firefighters are present.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 462,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 462,
+    "n_lines": 5,
+    "secs": 2.47
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A military person is standing in the middle of a street, surrounded by smoke and debris. There are several cars and a damaged building in the background. The sky is dark and the scene is chaotic.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A military person is standing in the middle of a street, surrounded by smoke and debris. There are several cars and a damaged building in the background. The sky is dark and the scene is chaotic.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 529,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A military person is standing in the middle of a street, surrounded by smoke and debris. There are several cars and a damaged building in the background. The sky is dark and the scene is chaotic.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A military person is standing in the middle of a street, surrounded by smoke and debris. There are several cars and a damaged building in the background. The sky is dark and the scene is chaotic.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 529,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m1",
+        "text": "A firefighter is standing on top of a fire truck, observing a large fire in the background. The fire truck is parked on a street with several cars around it. The sky is dark, indicating it is either early morning or late evening. There is a visible moon in the sky. The fire is intense, with flames and smoke billowing. The scene is chaotic and dangerous, with emergency services present.",
+        "sources": ["E02"]
+      }
+    ],
+    "tokens": 420,
+    "n_lines": 5,
+    "secs": 4.06
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A fire is burning in an industrial area, with black smoke and flames visible. The scene is chaotic and dangerous, with emergency services present.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A fire is burning in an industrial area, with black smoke and flames visible. The scene is chaotic and dangerous, with emergency services present.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 475,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 475,
+    "n_lines": 6,
+    "secs": 1.7
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A fire is burning in an industrial area, with black smoke and flames visible. The scene is chaotic and dangerous, with emergency services present.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A fire is burning in an industrial area, with black smoke and flames visible. The scene is chaotic and dangerous, with emergency services present.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A fire is burning in an industrial area, with black smoke and flames visible. The scene is chaotic and dangerous, with emergency services present."
+        ],
+        "tokens_after": 475,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A fire is burning in an industrial area, with black smoke and flames visible. The scene is chaotic and dangerous, with emergency services present.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A fire is burning in an industrial area, with black smoke and flames visible. The scene is chaotic and dangerous, with emergency services present.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A fire is burning in an industrial area, with black smoke and flames visible. The scene is chaotic and dangerous, with emergency services present."
+        ],
+        "tokens_after": 475,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 475,
+    "n_lines": 6,
+    "secs": 3.97
+  }
+]

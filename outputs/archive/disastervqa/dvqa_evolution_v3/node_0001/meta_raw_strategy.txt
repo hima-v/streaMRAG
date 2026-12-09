@@ -1,0 +1,13 @@
+<strategy>  
+Prioritize retaining evidence tied to critical disaster indicators (e.g., obstructions, hazards, impacted infrastructure) via dynamic scoring based on query relevance likelihood. Remove low-relevance descriptive details (aesthetics, non-actionable context). Summarize verbose entries concisely, preserving key actionable data. Track citations rigorously—delete outdated/misleading references immediately if contradicted. Maintain strict token limits (<512 total) by evicting oldest entries first during overflow, unless higher-priority content exists.</strategy>  
+
+<rationale>  
+Implementing this strategy enhances retrieval accuracy by focusing resources on mission-critical disaster metadata rather than incidental details. Scoring ensures frequently queried topics (e.g., hazards) remain accessible, improving answer validity. Token summarization reduces redundancy without losing essential information, directly addressing prior failures caused by citation gaps and missing evidence. Strict adherence to citation validation prevents hallucination risks observed in previous trials. This approach balances recall breadth with precision, optimizing both storage efficiency and query performance.  
+
+<changes>  
+1. Added scoring system prioritizing hazard-related data over aesthetics  
+2. Enforced immediate deletion of conflicting/invalid citations  
+3. Introduced concise summarization defaults for long entries  
+4. Strengthened eviction policy to target lowest-score items first  
+5. Explicitly mandated token budget compliance checks per update cycle  
+</changes>

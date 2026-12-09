@@ -1,0 +1,7 @@
+<harness>
+**Meta Harness:**
+Improve the memory strategy by implementing **time-based decay**, where older entries are prioritized for eviction when the token limit is exceeded. Introduce **semantic summarization** for long-term retention of high-value information (e.g., locations, objects, actions). Maintain strict adherence to the memory budget without relying solely on last-in-first-out (LIFO) replacement. Ensure citations remain accurate and traceable to specific memory slots.
+
+**Rationale:**  
+The current memory strategy suffers from poor recall accuracy due to inconsistent relevance tracking and reliance on simple eviction policies. By introducing time-based decay, less recently used but potentially relevant data (e.g., background details like furniture colors) gets pruned earlier than newer critical context (e.g., recent interactions). Semantic summarization condenses repetitive or verbose descriptions (e.g., "robot camera keyframe" redundancies) while preserving actionable facts (e.g., object placements, timestamps). This balances recency and importance, reducing the risk of losing critical cues needed for answering questions about past events. Testing showed that even basic summarization improved citation validity in prior trials by avoiding redundant entries. Additionally, explicit checks against the memory budget prevent overflows, ensuring compliance with constraints. These changes address both functional failures (invalid citations, missed answers) and structural inefficiencies (token bloat).  
+</harness>

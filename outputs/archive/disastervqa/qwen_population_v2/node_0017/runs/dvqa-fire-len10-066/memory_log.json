@@ -1,0 +1,483 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large building is on fire, with multiple fire trucks and firefighters present. The building has several fire escapes and a sign that says '1247'. There are also some emergency vehicles and a crowd of onlookers. The scene is at night.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large building is on fire, with multiple fire trucks and firefighters present. The building has several fire escapes and a sign that says '1247'. There are also some emergency vehicles and a crowd of onlookers. The scene is at night.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 80,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 80,
+    "n_lines": 1,
+    "secs": 2.48
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A fire is burning in a large building, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A fire is burning in a large building, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 156,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 156,
+    "n_lines": 2,
+    "secs": 2.39
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large building is on fire, with multiple fire trucks and firefighters present. The building has several fire escapes and a sign that says '1247'. There are also some emergency vehicles and a crowd of onlookers. The scene is at night.\", \"sources\": [\"E01\"]}, {\"text\": \"A fire is burning in a large building, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night.\", \"sources\": [\"E02\"]}, {\"text\": \"A large building is on fire, with multiple fire trucks and firefighters present. The building has several fire escapes and a sign that says '1247'. There are also some emergency vehicles and a crowd of onlookers. The scene is at night.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large building is on fire, with multiple fire trucks and firefighters present. The building has several fire escapes and a sign that says '1247'. There are also some emergency vehicles and a crowd of onlookers. The scene is at night.",
+              "sources": ["E01"]
+            },
+            {
+              "text": "A fire is burning in a large building, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night.",
+              "sources": ["E02"]
+            },
+            {
+              "text": "A large building is on fire, with multiple fire trucks and firefighters present. The building has several fire escapes and a sign that says '1247'. There are also some emergency vehicles and a crowd of onlookers. The scene is at night.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A large building is on fire, with multiple fire trucks and firefighters present. The building has several fire escapes and a sign that says '1247'. There are also some emergency vehicles and a crowd of onlookers. The scene is at night.",
+          "duplicate add rejected: A fire is burning in a large building, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night.",
+          "duplicate add rejected: A large building is on fire, with multiple fire trucks and firefighters present. The building has several fire escapes and a sign that says '1247'. There are also some emergency vehicles and a crowd of onlookers. The scene is at night."
+        ],
+        "tokens_after": 156,
+        "duplicates_rejected": 3
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large building is on fire, with multiple fire trucks and firefighters present. The building has several fire escapes and a sign that says '1247'. There are also some emergency vehicles and a crowd of onlookers. The scene is at night.\", \"sources\": [\"E01\", \"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large building is on fire, with multiple fire trucks and firefighters present. The building has several fire escapes and a sign that says '1247'. There are also some emergency vehicles and a crowd of onlookers. The scene is at night.",
+              "sources": ["E01", "E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A large building is on fire, with multiple fire trucks and firefighters present. The building has several fire escapes and a sign that says '1247'. There are also some emergency vehicles and a crowd of onlookers. The scene is at night."
+        ],
+        "tokens_after": 156,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 4,
+    "tokens": 156,
+    "n_lines": 2,
+    "secs": 8.04
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A fire is burning in a large building, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A fire is burning in a large building, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A fire is burning in a large building, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night."
+        ],
+        "tokens_after": 156,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A fire is burning in a large building, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A fire is burning in a large building, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A fire is burning in a large building, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night."
+        ],
+        "tokens_after": 156,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 156,
+    "n_lines": 2,
+    "secs": 4.8
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A fire is burning in a large building, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A fire is burning in a large building, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A fire is burning in a large building, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night."
+        ],
+        "tokens_after": 156,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A fire is burning in a large building, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A fire is burning in a large building, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A fire is burning in a large building, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night."
+        ],
+        "tokens_after": 156,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 156,
+    "n_lines": 2,
+    "secs": 4.29
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A fire is burning in a large building, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A fire is burning in a large building, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A fire is burning in a large building, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night."
+        ],
+        "tokens_after": 156,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A fire is burning in a large building, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A fire is burning in a large building, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A fire is burning in a large building, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night."
+        ],
+        "tokens_after": 156,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 156,
+    "n_lines": 2,
+    "secs": 4.83
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A fire is burning in a large building, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A fire is burning in a large building, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A fire is burning in a large building, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night."
+        ],
+        "tokens_after": 156,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A fire is burning in a large building, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A fire is burning in a large building, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A fire is burning in a large building, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night."
+        ],
+        "tokens_after": 156,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 156,
+    "n_lines": 2,
+    "secs": 4.79
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large building is on fire, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large building is on fire, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 230,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 230,
+    "n_lines": 3,
+    "secs": 2.05
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large building is on fire, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large building is on fire, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A large building is on fire, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night."
+        ],
+        "tokens_after": 230,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large building is on fire, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large building is on fire, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A large building is on fire, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night."
+        ],
+        "tokens_after": 230,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 230,
+    "n_lines": 3,
+    "secs": 4.15
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large building is on fire, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large building is on fire, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A large building is on fire, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night."
+        ],
+        "tokens_after": 230,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large building is on fire, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large building is on fire, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A large building is on fire, with multiple fire trucks and firefighters present. A firefighter is standing on top of a fire truck, and there are emergency vehicles and a crowd of onlookers. The scene is at night."
+        ],
+        "tokens_after": 230,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 230,
+    "n_lines": 3,
+    "secs": 4.69
+  }
+]

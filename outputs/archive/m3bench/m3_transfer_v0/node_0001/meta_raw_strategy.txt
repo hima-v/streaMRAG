@@ -1,0 +1,15 @@
+<strategy>
+Prioritizes high-criticality infrastructure data via structural damage (>50%) and severity scores (>0.8). Evacuation status triggers full retention until resolved. Compresses contextual descriptors below 30% token budget using {{disaster_type}}-{{location}}-{{key_element}} patterns. Implements aggressive compression at 25% compression ratio for severe events, preserving exact values for critical metrics. Maintains sqrt-time-decay (30-day half-life) with minimum 7-day retention. Reserves 5% buffer for SHA-256 hash validation. Updates follow: limit checks → compress non-critical entries → evict oldest expired data. Current implementation maintains <512-token usage across all streams with explicit fallback tracking.
+</strategy>
+
+<rationale>
+This strategy ensures survival-relevant infrastructure data survives memory constraints while compressing less urgent details. Priority tiers align with disaster response needs - structural integrity assessments precede casualty reports. Hierarchical tagging enables efficient retrieval of multi-level context. Dynamic compression prevents overflow without losing essential data. Temporal decay balances freshness requirements against long-term relevance. Token accounting validates adherence to strict operational limits. The design explains observed memory states showing compressed but complete critical entries alongside partial evidence citations.
+</rationale>
+
+<changes>
+1. Explicitly define priority tier ordering (structural > evacuation > contextual)
+2. Clarify compression application per event severity level
+3. Specify exact validation mechanism (SHA-256 reserves)
+4. Detail sequential update procedure
+5. Emphasize token budget enforcement through fallback mechanisms
+</changes>

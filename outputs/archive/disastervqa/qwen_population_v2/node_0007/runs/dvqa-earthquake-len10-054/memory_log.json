@@ -1,0 +1,435 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo from Twitter shows a scene of a building collapse. Two individuals are standing on a ladder, inspecting the debris. The building appears to have suffered significant structural damage, with parts of the roof and walls collapsed. The image is taken at night, and there are power lines visible in the foreground. The photo is labeled as a social media photo from Twitter.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo from Twitter shows a scene of a building collapse. Two individuals are standing on a ladder, inspecting the debris. The building appears to have suffered significant structural damage, with parts of the roof and walls collapsed. The image is taken at night, and there are power lines visible in the foreground. The photo is labeled as a social media photo from Twitter.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 102,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 102,
+    "n_lines": 1,
+    "secs": 2.85
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo from Twitter shows a scene of a building collapse. Two individuals are standing on a ladder, inspecting the debris. The building appears to have suffered significant structural damage, with parts of the roof and walls collapsed. The image is taken at night, and there are power lines visible in the foreground. The photo is labeled as a social media photo from Twitter.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo from Twitter shows a scene of a building collapse. Two individuals are standing on a ladder, inspecting the debris. The building appears to have suffered significant structural damage, with parts of the roof and walls collapsed. The image is taken at night, and there are power lines visible in the foreground. The photo is labeled as a social media photo from Twitter.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A social media photo from Twitter shows a scene of a building collapse. Two individuals are standing on a ladder, inspecting the debris. The building appears to have suffered significant structural damage, with parts of the roof and walls collapsed. The image is taken at night, and there are power lines visible in the foreground. The photo is labeled as a social media photo from Twitter."
+        ],
+        "tokens_after": 102,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A black Toyota car is parked on a cracked road, with a police officer in a high-visibility vest standing next to it. There are people standing around the car, observing the damage. The scene appears to be in an urban area, possibly after an earthquake.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A black Toyota car is parked on a cracked road, with a police officer in a high-visibility vest standing next to it. There are people standing around the car, observing the damage. The scene appears to be in an urban area, possibly after an earthquake.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 182,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "tokens": 182,
+    "n_lines": 2,
+    "secs": 5.85
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo from Twitter shows a scene of a building collapse. Several rescue workers are working on the debris, and a crowd of people is gathered around, some raising their hands. The image is taken during the day, and there are trees visible in the background.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo from Twitter shows a scene of a building collapse. Several rescue workers are working on the debris, and a crowd of people is gathered around, some raising their hands. The image is taken during the day, and there are trees visible in the background.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 263,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 263,
+    "n_lines": 3,
+    "secs": 2.68
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman is riding a yellow bicycle with a trailer attached, passing by a building that has collapsed. The building has large cracks and debris is scattered around. There are no readable texts in the image.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman is riding a yellow bicycle with a trailer attached, passing by a building that has collapsed. The building has large cracks and debris is scattered around. There are no readable texts in the image.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 330,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 330,
+    "n_lines": 4,
+    "secs": 2.31
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A group of rescue workers are carrying a stretcher with a person on it, walking through the debris of a collapsed building. The workers are wearing helmets and carrying tools. The scene is illuminated by natural light, and there are power lines visible in the foreground. The image is taken during the day, and there are trees visible in the background.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A group of rescue workers are carrying a stretcher with a person on it, walking through the debris of a collapsed building. The workers are wearing helmets and carrying tools. The scene is illuminated by natural light, and there are power lines visible in the foreground. The image is taken during the day, and there are trees visible in the background.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 427,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 427,
+    "n_lines": 5,
+    "secs": 2.76
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Aerial view of a building collapse scene with a large crowd of people and rescue workers. The building appears to have suffered significant structural damage, with parts of the roof and walls collapsed. There are power lines visible in the foreground. The scene is illuminated by natural light, and there are trees visible in the background.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Aerial view of a building collapse scene with a large crowd of people and rescue workers. The building appears to have suffered significant structural damage, with parts of the roof and walls collapsed. There are power lines visible in the foreground. The scene is illuminated by natural light, and there are trees visible in the background.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 517,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Aerial view of a building collapse scene with a large crowd of rescue workers and onlookers. The building appears to have suffered significant structural damage, with parts of the roof and walls collapsed. The scene is illuminated by natural light, and there are power lines visible in the foreground. The image is taken during the day, and there are trees visible in the background.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Aerial view of a building collapse scene with a large crowd of rescue workers and onlookers. The building appears to have suffered significant structural damage, with parts of the roof and walls collapsed. The scene is illuminated by natural light, and there are power lines visible in the foreground. The image is taken during the day, and there are trees visible in the background.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 528,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m1",
+        "text": "A social media photo from Twitter shows a scene of a building collapse. Two individuals are standing on a ladder, inspecting the debris. The building appears to have suffered significant structural damage, with parts of the roof and walls collapsed. The image is taken at night, and there are power lines visible in the foreground. The photo is labeled as a social media photo from Twitter.",
+        "sources": ["E01"]
+      }
+    ],
+    "tokens": 426,
+    "n_lines": 5,
+    "secs": 6.36
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A silver car is partially buried under the debris of a collapsed building. The building has significant structural damage, with parts of the roof and walls collapsed. The scene is illuminated by natural light, and there are power lines visible in the foreground. The image is taken during the day, and there are trees visible in the background.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A silver car is partially buried under the debris of a collapsed building. The building has significant structural damage, with parts of the roof and walls collapsed. The scene is illuminated by natural light, and there are power lines visible in the foreground. The image is taken during the day, and there are trees visible in the background.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 518,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A silver car is partially buried under the rubble of a collapsed building. The building has significant structural damage, with parts of the roof and walls collapsed. The scene is illuminated by natural light, and there are power lines visible in the foreground. The image is taken during the day, and there are trees visible in the background.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A silver car is partially buried under the rubble of a collapsed building. The building has significant structural damage, with parts of the roof and walls collapsed. The scene is illuminated by natural light, and there are power lines visible in the foreground. The image is taken during the day, and there are trees visible in the background.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 519,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m2",
+        "text": "A black Toyota car is parked on a cracked road, with a police officer in a high-visibility vest standing next to it. There are people standing around the car, observing the damage. The scene appears to be in an urban area, possibly after an earthquake.",
+        "sources": ["E02"]
+      }
+    ],
+    "tokens": 439,
+    "n_lines": 5,
+    "secs": 5.75
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo from Twitter shows a scene of a building collapse. An excavator is working on the debris, and rescue workers are present. The image is taken during the day, and there are trees visible in the background.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo from Twitter shows a scene of a building collapse. An excavator is working on the debris, and rescue workers are present. The image is taken during the day, and there are trees visible in the background.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 512,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 512,
+    "n_lines": 6,
+    "secs": 2.28
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"m9 [src E09 @2017-09-21 10:33 UTC] A social media photo from Twitter shows a scene of a building collapse. Several rescue workers are working on the debris, and a crowd of people is gathered around, some raising their hands. The image is taken during the day, and there are trees visible in the background.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "m9 [src E09 @2017-09-21 10:33 UTC] A social media photo from Twitter shows a scene of a building collapse. Several rescue workers are working on the debris, and a crowd of people is gathered around, some raising their hands. The image is taken during the day, and there are trees visible in the background.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 619,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo from Twitter shows a scene of a building collapse. Several rescue workers are working on the debris, and a crowd of people is gathered around, some raising their hands. The image is taken during the day, and there are trees visible in the background.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo from Twitter shows a scene of a building collapse. Several rescue workers are working on the debris, and a crowd of people is gathered around, some raising their hands. The image is taken during the day, and there are trees visible in the background.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A social media photo from Twitter shows a scene of a building collapse. Several rescue workers are working on the debris, and a crowd of people is gathered around, some raising their hands. The image is taken during the day, and there are trees visible in the background."
+        ],
+        "tokens_after": 512,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "tokens": 512,
+    "n_lines": 6,
+    "secs": 6.29
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A dog is searching for survivors in the rubble of a collapsed building. There are clothes and a red bag on the ground. The scene is illuminated by natural light, and there are trees visible in the background.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A dog is searching for survivors in the rubble of a collapsed building. There are clothes and a red bag on the ground. The scene is illuminated by natural light, and there are trees visible in the background.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 582,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A dog is searching for survivors in the rubble of a collapsed building. There are clothes and a red coat on the ground. The scene is illuminated by natural light, and there are trees visible in the background.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A dog is searching for survivors in the rubble of a collapsed building. There are clothes and a red coat on the ground. The scene is illuminated by natural light, and there are trees visible in the background.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 582,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m3",
+        "text": "A social media photo from Twitter shows a scene of a building collapse. Several rescue workers are working on the debris, and a crowd of people is gathered around, some raising their hands. The image is taken during the day, and there are trees visible in the background.",
+        "sources": ["E03"]
+      }
+    ],
+    "tokens": 501,
+    "n_lines": 6,
+    "secs": 4.69
+  }
+]

@@ -1,0 +1,31 @@
+<harness>
+**Optimized Memory Strategy & Meta Harness:**
+
+**Structured Triples:**  
+- **Hierarchical Encoding:** Base layer stores atomic facts (e.g., `object: "coffee machine", location: "kitchen counter"`). Higher layers link concepts (e.g., `person: "Robot" → action: "preparing drink" → tool: "espresso machine"`).  
+- **Contextual Timestamps:** Embed event times (`E16@20:00`) and relationships ("after E15") to anchor sequences.  
+- **Attribute Distinctions:** Capture subtle differences (e.g., `"black glove vs. navy cardigan"` in META HARNESS evaluation).  
+
+**Dynamic Pruning:**  
+- Apply entropy scoring to discard low-relevance triples (e.g., generic decor like "red curtains" unless tied to explicit queries).  
+- Preserve critical dependencies: Temporal markers ("during E17"), recurring objects ("printer on green table"), and spatial anchors ("left of gas stove").  
+
+**Causal/Temporal Tracking:**  
+- Log cause-effect chains (e.g., `"expired ingredients discarded due to check at E17"`).  
+- Use cross-references (timestamp IDs) to resolve ambiguous citations (e.g., linking E18→E19 transitions).  
+
+**Redundancy:**  
+- Replicate core-path elements (e.g., repeated mentions of "green table" if central to tasks).  
+
+**Implicit Assumptions:**  
+- Note inferred data (e.g., *"likely placed here based on prior activity"* when objects lack direct evidence).  
+</harness>
+
+<rationale>  
+This revision sharpens focus on high-value, multi-modal data while improving structural rigor. Key updates:  
+1. **Explicit Attribute Handling**: Emphasizes distinctions (colors, materials) to reduce ambiguity in evaluations where partial credit occurred (e.g., distinguishing "black top" vs. "cream hoodie").  
+2. **Temporal Precision**: Strengthens tracking of time-based relationships (e.g., "before/after" sequences) to aid inference across sparse memory windows.  
+3. **Pruning Criteria**: Clarifies entropy thresholds to eliminate noise without losing dependency-critical nodes (e.g., kitchen tools linked to cooking steps).  
+4. **Causal Linkage**: Adds explicit cause-effect encoding to bridge gaps in episodic recall.  
+These changes address observed failures (e.g., unanswered grocery costs, misplaced pen locations) by prioritizing spatio-temporal coherence and inferential readiness within token constraints.  
+</rationale>

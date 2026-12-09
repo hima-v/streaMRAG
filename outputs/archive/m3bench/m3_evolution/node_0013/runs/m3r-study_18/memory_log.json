@@ -1,0 +1,1165 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 75,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 75,
+    "n_lines": 1,
+    "secs": 2.4
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A kitchen scene with a refrigerator, a TV, and a trash can on the floor. The TV is turned off and there is a green chair in the background.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A kitchen scene with a refrigerator, a TV, and a trash can on the floor. The TV is turned off and there is a green chair in the background.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 132,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 132,
+    "n_lines": 2,
+    "secs": 1.95
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E01\"]}, {\"text\": \"A kitchen scene with a refrigerator, a TV, and a trash can on the floor. The TV is turned off and there is a green chair in the background.\", \"sources\": [\"E02\"]}, {\"text\": \"Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background.",
+              "sources": ["E01"]
+            },
+            {
+              "text": "A kitchen scene with a refrigerator, a TV, and a trash can on the floor. The TV is turned off and there is a green chair in the background.",
+              "sources": ["E02"]
+            },
+            {
+              "text": "Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background.",
+          "duplicate add rejected: A kitchen scene with a refrigerator, a TV, and a trash can on the floor. The TV is turned off and there is a green chair in the background.",
+          "duplicate add rejected: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 132,
+        "duplicates_rejected": 3
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe from 04:00-06:00 of the video shows two people sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a red tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe from 04:00-06:00 of the video shows two people sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a red tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 261,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 3,
+    "tokens": 261,
+    "n_lines": 3,
+    "secs": 9.11
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 369,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 369,
+    "n_lines": 4,
+    "secs": 3.31
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area."
+        ],
+        "tokens_after": 369,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area."
+        ],
+        "tokens_after": 369,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 369,
+    "n_lines": 4,
+    "secs": 6.76
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area."
+        ],
+        "tokens_after": 369,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area."
+        ],
+        "tokens_after": 369,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 369,
+    "n_lines": 4,
+    "secs": 6.75
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area."
+        ],
+        "tokens_after": 369,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area."
+        ],
+        "tokens_after": 369,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 369,
+    "n_lines": 4,
+    "secs": 6.75
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area."
+        ],
+        "tokens_after": 369,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area."
+        ],
+        "tokens_after": 369,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 369,
+    "n_lines": 4,
+    "secs": 6.72
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are standing at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are standing at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 477,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 477,
+    "n_lines": 5,
+    "secs": 3.35
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area."
+        ],
+        "tokens_after": 477,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E10: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E10: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 589,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m1",
+        "text": "Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background.",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m2",
+        "text": "A kitchen scene with a refrigerator, a TV, and a trash can on the floor. The TV is turned off and there is a green chair in the background.",
+        "sources": ["E02"]
+      }
+    ],
+    "tokens": 457,
+    "n_lines": 4,
+    "secs": 6.89
+  },
+  {
+    "item_id": "E11",
+    "step": 11,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E11: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E11: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 569,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E11: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E11: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 569,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m3",
+        "text": "A robot camera keyframe from 04:00-06:00 of the video shows two people sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a red tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+        "sources": ["E03"]
+      }
+    ],
+    "tokens": 440,
+    "n_lines": 4,
+    "secs": 6.96
+  },
+  {
+    "item_id": "E12",
+    "step": 12,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E12: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E12: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 552,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E12: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E12: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 552,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m4",
+        "text": "Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+        "sources": ["E04"]
+      }
+    ],
+    "tokens": 444,
+    "n_lines": 4,
+    "secs": 6.96
+  },
+  {
+    "item_id": "E13",
+    "step": 13,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E13: Two people are standing at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E13: Two people are standing at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 556,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E13: Two people are standing at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E13: Two people are standing at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 556,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m5",
+        "text": "Two people are standing at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+        "sources": ["E09"]
+      }
+    ],
+    "tokens": 448,
+    "n_lines": 4,
+    "secs": 6.96
+  },
+  {
+    "item_id": "E14",
+    "step": 14,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E14: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E14: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 561,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E14: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E14: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 561,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m6",
+        "text": "E10: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+        "sources": ["E10"]
+      }
+    ],
+    "tokens": 449,
+    "n_lines": 4,
+    "secs": 6.98
+  },
+  {
+    "item_id": "E15",
+    "step": 15,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 558,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E15: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E15: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 562,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m7",
+        "text": "E11: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+        "sources": ["E11"]
+      }
+    ],
+    "tokens": 450,
+    "n_lines": 4,
+    "secs": 6.87
+  },
+  {
+    "item_id": "E16",
+    "step": 16,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E16: A person is wearing gloves and is interacting with a metal cart with blue shelves. There are papers and a pen on the cart. The cart is located in a room with a painting on the wall and a door in the background. The room appears to be a kitchen or a study area.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E16: A person is wearing gloves and is interacting with a metal cart with blue shelves. There are papers and a pen on the cart. The cart is located in a room with a painting on the wall and a door in the background. The room appears to be a kitchen or a study area.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 537,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E16: A person is sorting through papers on a metal shelf. The shelf has a stack of books, a notebook, and a pen on top. The person is wearing gloves and appears to be organizing documents. The setting is indoors, likely a study or office environment.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E16: A person is sorting through papers on a metal shelf. The shelf has a stack of books, a notebook, and a pen on top. The person is wearing gloves and appears to be organizing documents. The setting is indoors, likely a study or office environment.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 531,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m8",
+        "text": "E12: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+        "sources": ["E12"]
+      }
+    ],
+    "tokens": 419,
+    "n_lines": 4,
+    "secs": 5.51
+  },
+  {
+    "item_id": "E17",
+    "step": 17,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E17: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E17: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 532,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E17: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E17: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 532,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m9",
+        "text": "E13: Two people are standing at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+        "sources": ["E13"]
+      }
+    ],
+    "tokens": 420,
+    "n_lines": 4,
+    "secs": 6.97
+  },
+  {
+    "item_id": "E18",
+    "step": 18,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E18: A person is standing near a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E18: A person is standing near a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 533,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E18: A person is standing near a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E18: A person is standing near a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 533,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m10",
+        "text": "E14: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+        "sources": ["E14"]
+      }
+    ],
+    "tokens": 420,
+    "n_lines": 4,
+    "secs": 6.96
+  },
+  {
+    "item_id": "E19",
+    "step": 19,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E19: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.\", \"sources\": [\"E19\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E19: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 533,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E19: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.\", \"sources\": [\"E19\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E19: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 533,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m11",
+        "text": "E15: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+        "sources": ["E15"]
+      }
+    ],
+    "tokens": 420,
+    "n_lines": 4,
+    "secs": 6.95
+  },
+  {
+    "item_id": "E20",
+    "step": 20,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E20: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.\", \"sources\": [\"E20\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E20: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+              "sources": ["E20"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 533,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E20: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.\", \"sources\": [\"E20\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E20: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+              "sources": ["E20"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 533,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m12",
+        "text": "E16: A person is sorting through papers on a metal shelf. The shelf has a stack of books, a notebook, and a pen on top. The person is wearing gloves and appears to be organizing documents. The setting is indoors, likely a study or office environment.",
+        "sources": ["E16"]
+      }
+    ],
+    "tokens": 452,
+    "n_lines": 4,
+    "secs": 6.96
+  },
+  {
+    "item_id": "E21",
+    "step": 21,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E21: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.\", \"sources\": [\"E21\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E21: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+              "sources": ["E21"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 565,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E21: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.\", \"sources\": [\"E21\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E21: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+              "sources": ["E21"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 565,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m13",
+        "text": "E17: Two people are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+        "sources": ["E17"]
+      }
+    ],
+    "tokens": 452,
+    "n_lines": 4,
+    "secs": 6.96
+  },
+  {
+    "item_id": "E22",
+    "step": 22,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E22: A person is standing near a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.\", \"sources\": [\"E22\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E22: A person is standing near a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+              "sources": ["E22"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 565,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E22: A person is standing near a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.\", \"sources\": [\"E22\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E22: A person is standing near a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+              "sources": ["E22"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 565,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m14",
+        "text": "E18: A person is standing near a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a painting on the wall and a door in the background. The table has a green tablecloth and there is a metal cart with blue shelves under the table. The room appears to be a kitchen or a study area.",
+        "sources": ["E18"]
+      }
+    ],
+    "tokens": 452,
+    "n_lines": 4,
+    "secs": 6.97
+  }
+]

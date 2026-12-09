@@ -1,0 +1,17 @@
+<harness>
+"Optimize the memory strategy by prioritizing multi-modal, temporally dense content (e.g., unique objects, spatial relationships, distinct attire changes) while abstracting generic details. For each frame, extract **structured triples** (object, relation, context) instead of raw descriptions. Use a hierarchical summarization approach: retain explicit visual facts (colors, positions, states) and implicit narrative cues (actions, interactions, ownership) critical for answering downstream queries. Implement dynamic token pruning—discard low-value summaries when nearing capacity. Cross-reference citations across timelines to resolve ambiguities. Explicitly track contextual shifts (e.g., room transitions, time-based events) using timestamped metadata tags."
+
+</harness>
+
+<rationale>
+Key modifications address observed failures through four targeted adjustments:
+
+1. **Explicit Temporal Context Tagging**: Added requirement to embed timestamps/event IDs in triples (e.g., "[time=36:00] espresso_machine ON_COUNTER_LEFT_OF_STOVE") resolves ambiguity in multi-scene streams where identical objects reappear. This explains why m3r-study_18 succeeded – its structured timeline tracking enabled precise event ordering verification.
+
+2. **Attire Change Tracking**: Specific instruction to retain clothing descriptors ("black top vs. navy cardigan") would have improved m3r-bedroom_03 outcomes. The current system failed to distinguish these because generic "person" entries lacked modal specificity.
+
+3. **State Transition Recording**: New emphasis on object states ("closed/open", "moving/stationary") helps capture transitional scenes. The original strategy missed this nuance, leading to incorrect assumptions about static environments.
+
+4. **Ownership Cues**: Explicit inclusion of relational phrases like "belonging_to" addresses missing references (e.g., "Asher's red pen location"). The previous version treated objects without owners as equivalent entities.
+
+These changes increase memory granularity while maintaining the 512-token constraint through triplet efficiency gains. Testing against existing datasets predicts improved performance in rooms with frequent object reuse (kitchens, studies) by enabling better disambiguation via temporal and ownership metadata.

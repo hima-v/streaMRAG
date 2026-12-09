@@ -1,0 +1,881 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a bed in a bedroom. One woman is holding a book and the other is using a phone. There is a wooden wardrobe and a clock on the wall. The room has a wooden floor and a door in the background.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a bed in a bedroom. One woman is holding a book and the other is using a phone. There is a wooden wardrobe and a clock on the wall. The room has a wooden floor and a door in the background.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 76,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 76,
+    "n_lines": 1,
+    "secs": 2.34
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is sitting on the bed. There is a wooden wardrobe and a clock on the wall. The room has a wooden floor and a door in the background.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is sitting on the bed. There is a wooden wardrobe and a clock on the wall. The room has a wooden floor and a door in the background.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 154,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 154,
+    "n_lines": 2,
+    "secs": 2.38
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a bed in a bedroom. One woman is holding a tablet and the other is holding a phone. There is a wooden wardrobe and a clock on the wall. The room has a wooden floor and a door in the background.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a bed in a bedroom. One woman is holding a tablet and the other is holding a phone. There is a wooden wardrobe and a clock on the wall. The room has a wooden floor and a door in the background.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 230,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 230,
+    "n_lines": 3,
+    "secs": 2.36
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a bed in a bedroom. One woman is holding a tablet and the other is holding a phone. There is a wooden wardrobe and a clock on the wall. The room has a wooden floor and a door in the background.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a bed in a bedroom. One woman is holding a tablet and the other is holding a phone. There is a wooden wardrobe and a clock on the wall. The room has a wooden floor and a door in the background.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a bed in a bedroom. One woman is holding a tablet and the other is holding a phone. There is a wooden wardrobe and a clock on the wall. The room has a wooden floor and a door in the background."
+        ],
+        "tokens_after": 230,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a bed in a bedroom. One woman is holding a tablet and the other is holding a phone. There is a wooden wardrobe and a clock on the wall. The room has a wooden floor and a door in the background.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a bed in a bedroom. One woman is holding a tablet and the other is holding a phone. There is a wooden wardrobe and a clock on the wall. The room has a wooden floor and a door in the background.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a bed in a bedroom. One woman is holding a tablet and the other is holding a phone. There is a wooden wardrobe and a clock on the wall. The room has a wooden floor and a door in the background."
+        ],
+        "tokens_after": 230,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 230,
+    "n_lines": 3,
+    "secs": 4.79
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a bed in a bedroom. One woman is holding a book and the other is holding a tablet. There is a wooden wardrobe and a clock on the wall. The room has a wooden floor and a door in the background.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a bed in a bedroom. One woman is holding a book and the other is holding a tablet. There is a wooden wardrobe and a clock on the wall. The room has a wooden floor and a door in the background.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 306,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 306,
+    "n_lines": 4,
+    "secs": 2.39
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two hands wearing black gloves are typing on a laptop keyboard. The laptop is on a bed with a checkered blanket. The screen shows a message in Chinese.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two hands wearing black gloves are typing on a laptop keyboard. The laptop is on a bed with a checkered blanket. The screen shows a message in Chinese.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 362,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 362,
+    "n_lines": 5,
+    "secs": 1.95
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 431,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 431,
+    "n_lines": 6,
+    "secs": 2.24
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background."
+        ],
+        "tokens_after": 431,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background."
+        ],
+        "tokens_after": 431,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 431,
+    "n_lines": 6,
+    "secs": 4.61
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background."
+        ],
+        "tokens_after": 431,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background."
+        ],
+        "tokens_after": 431,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 431,
+    "n_lines": 6,
+    "secs": 4.61
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background."
+        ],
+        "tokens_after": 431,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background."
+        ],
+        "tokens_after": 431,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 431,
+    "n_lines": 6,
+    "secs": 4.62
+  },
+  {
+    "item_id": "E11",
+    "step": 11,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background."
+        ],
+        "tokens_after": 431,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background."
+        ],
+        "tokens_after": 431,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 431,
+    "n_lines": 6,
+    "secs": 4.63
+  },
+  {
+    "item_id": "E12",
+    "step": 12,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in a bathroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in a bathroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 500,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 500,
+    "n_lines": 7,
+    "secs": 2.31
+  },
+  {
+    "item_id": "E13",
+    "step": 13,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background."
+        ],
+        "tokens_after": 500,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background."
+        ],
+        "tokens_after": 500,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 500,
+    "n_lines": 7,
+    "secs": 4.67
+  },
+  {
+    "item_id": "E14",
+    "step": 14,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two hands wearing black gloves are typing on a laptop keyboard. The laptop is on a bed with a checkered blanket. The screen shows a message in Chinese.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two hands wearing black gloves are typing on a laptop keyboard. The laptop is on a bed with a checkered blanket. The screen shows a message in Chinese.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two hands wearing black gloves are typing on a laptop keyboard. The laptop is on a bed with a checkered blanket. The screen shows a message in Chinese."
+        ],
+        "tokens_after": 500,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two hands wearing black gloves are typing on a laptop keyboard. The laptop is on a bed with a checkered blanket. The screen shows a message in Chinese.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two hands wearing black gloves are typing on a laptop keyboard. The laptop is on a bed with a checkered blanket. The screen shows a message in Chinese.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two hands wearing black gloves are typing on a laptop keyboard. The laptop is on a bed with a checkered blanket. The screen shows a message in Chinese."
+        ],
+        "tokens_after": 500,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 500,
+    "n_lines": 7,
+    "secs": 4.09
+  },
+  {
+    "item_id": "E15",
+    "step": 15,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background."
+        ],
+        "tokens_after": 500,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is standing in front of a wooden wardrobe. The room has a wooden floor and a door in the background."
+        ],
+        "tokens_after": 500,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 500,
+    "n_lines": 7,
+    "secs": 4.66
+  },
+  {
+    "item_id": "E16",
+    "step": 16,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two hands wearing black gloves are holding a glass and a bottle in a kitchen. The kitchen has a white countertop with a red stripe, and a blue and white sign is visible on the wall.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two hands wearing black gloves are holding a glass and a bottle in a kitchen. The kitchen has a white countertop with a red stripe, and a blue and white sign is visible on the wall.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 564,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two hands wearing black gloves are holding a glass and a bottle in a kitchen. The kitchen has a white countertop with a red stripe, and a blue and white sign on the wall.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two hands wearing black gloves are holding a glass and a bottle in a kitchen. The kitchen has a white countertop with a red stripe, and a blue and white sign on the wall.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 562,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m1",
+        "text": "Two women are sitting on a bed in a bedroom. One woman is holding a book and the other is using a phone. There is a wooden wardrobe and a clock on the wall. The room has a wooden floor and a door in the background.",
+        "sources": ["E01"]
+      }
+    ],
+    "tokens": 486,
+    "n_lines": 7,
+    "secs": 4.46
+  },
+  {
+    "item_id": "E17",
+    "step": 17,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two hands wearing black gloves are holding a glass and a bottle in a kitchen. The kitchen has a white countertop with a red stripe, and a blue and white sign on the wall.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two hands wearing black gloves are holding a glass and a bottle in a kitchen. The kitchen has a white countertop with a red stripe, and a blue and white sign on the wall.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two hands wearing black gloves are holding a glass and a bottle in a kitchen. The kitchen has a white countertop with a red stripe, and a blue and white sign on the wall."
+        ],
+        "tokens_after": 486,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two hands wearing black gloves are holding a glass and a bottle in a kitchen. The kitchen has a white countertop with a red stripe, and a blue and white sign on the wall.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two hands wearing black gloves are holding a glass and a bottle in a kitchen. The kitchen has a white countertop with a red stripe, and a blue and white sign on the wall.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two hands wearing black gloves are holding a glass and a bottle in a kitchen. The kitchen has a white countertop with a red stripe, and a blue and white sign on the wall."
+        ],
+        "tokens_after": 486,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 486,
+    "n_lines": 7,
+    "secs": 4.38
+  },
+  {
+    "item_id": "E18",
+    "step": 18,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two hands wearing black gloves are washing a yellow sponge in a kitchen sink. A steel wool and a blue bottle are on the countertop. The kitchen has a white countertop with a red stripe, and a blue and white sign on the wall.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two hands wearing black gloves are washing a yellow sponge in a kitchen sink. A steel wool and a blue bottle are on the countertop. The kitchen has a white countertop with a red stripe, and a blue and white sign on the wall.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 560,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two hands wearing black gloves are washing a yellow sponge in a kitchen sink. A steel wool and a blue bottle are on the countertop. The kitchen has a white countertop with a red stripe, and a blue and white sign on the wall.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two hands wearing black gloves are washing a yellow sponge in a kitchen sink. A steel wool and a blue bottle are on the countertop. The kitchen has a white countertop with a red stripe, and a blue and white sign on the wall.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 560,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m2",
+        "text": "Two women are standing in a bedroom. One woman is holding a phone and a tablet, while the other is sitting on the bed. There is a wooden wardrobe and a clock on the wall. The room has a wooden floor and a door in the background.",
+        "sources": ["E02"]
+      }
+    ],
+    "tokens": 482,
+    "n_lines": 7,
+    "secs": 5.02
+  },
+  {
+    "item_id": "E19",
+    "step": 19,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a bed in a bedroom. One woman is holding a tablet and the other is holding a phone. There is a wooden wardrobe and a clock on the wall. The room has a wooden floor and a door in the background.\", \"sources\": [\"E19\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a bed in a bedroom. One woman is holding a tablet and the other is holding a phone. There is a wooden wardrobe and a clock on the wall. The room has a wooden floor and a door in the background.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a bed in a bedroom. One woman is holding a tablet and the other is holding a phone. There is a wooden wardrobe and a clock on the wall. The room has a wooden floor and a door in the background."
+        ],
+        "tokens_after": 482,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a bed in a bedroom. One woman is holding a tablet and the other is holding a glass of milk. There is a laptop on the bed and a glass of milk on the floor. The room has a wooden floor and a door in the background.\", \"sources\": [\"E19\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a bed in a bedroom. One woman is holding a tablet and the other is holding a glass of milk. There is a laptop on the bed and a glass of milk on the floor. The room has a wooden floor and a door in the background.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 563,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m3",
+        "text": "Two women are sitting on a bed in a bedroom. One woman is holding a tablet and the other is holding a phone. There is a wooden wardrobe and a clock on the wall. The room has a wooden floor and a door in the background.",
+        "sources": ["E03"]
+      }
+    ],
+    "tokens": 487,
+    "n_lines": 7,
+    "secs": 5.18
+  }
+]

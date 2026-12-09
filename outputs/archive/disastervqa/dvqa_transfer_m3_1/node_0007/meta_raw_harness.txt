@@ -1,0 +1,26 @@
+<harness>
+1. **Token Budget Safeguards**  
+   - Enforce strict 512-token limit: Evict oldest entries *only* when exceeding budget during insertion. Retain highest-priority fragments even if full.  
+   - Add *priority-based pruning*: If budget allows ≤50 tokens free, delete lowest-weighted fragments until sufficient space remains.  
+
+2. **Evidence Integrity Enhancements**  
+   - Implement *co-occurrence validation*: Require ≥3 semantically linked fragments before storing complex events (e.g., "floodwater" + "submerged cars" + "emergency vehicles").  
+   - Expand *cross-reference checks*: Compare new snippets against existing memories for contradictions (e.g., conflicting timelines or locations).  
+
+3. **Contextual Relevance Optimization**  
+   - Add *temporal proximity scoring*: Fragments from same event (same timestamp ±1h) gain +0.3× weight when queried together.  
+   - Modify *confidence thresholds*: Lower abstention threshold to C=0.5 for time-critical answers; maintain C=0.6 otherwise.  
+
+4. **Memory Consolidation Protocol**  
+   - After every 3 insertions, perform *semantic clustering*: Merge fragments describing similar scenes (e.g., combine duplicate wildfire descriptions).  
+   - Apply *decay-resistant tagging*: Attach immutable tags like `CRITICAL` (for high-stakes events) or `RARE` (for unique observations) to prevent accidental deletion.  
+</harness>
+
+<rationale>
+These modifications address systemic issues observed in evaluation logs:
+1. Strict token enforcement prevents overflow-related deletions seen in earthquake/wildfire tests where critical evidence was prematurely evicted despite limited alternatives.
+2. Co-occurrence validation would have captured missing flood vehicle details (dvqa-flood-len10-024 Q3) by requiring corroborating elements.
+3. Temporal proximity scoring improves recall of sequential disasters (hurricane/flood cases) where related events occurred within tight windows.
+4. Tagging preserves essential context like the fire ladder count (Q1 in dvqa-fire-len10-066) that gets lost during routine compression cycles.
+The changes add <100 words while directly targeting failure modes involving evidence loss due to insufficient weighting, temporal fragmentation, and arbitrary evictions under budget constraints.
+</rationale>

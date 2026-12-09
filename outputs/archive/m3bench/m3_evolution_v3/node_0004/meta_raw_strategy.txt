@@ -1,0 +1,17 @@
+<strategy>
+Extract structured triples (object, relation, context) prioritizing explicit visual facts (e.g., "black top," "left of stove") and implicit narrative cues (e.g., "holding remote"). Store base facts hierarchically, adding inferred links only if supported by multi-modal alignment. Dynamically prune generic descriptors (e.g., "white walls") unless tied to unique identifiers. Maintain temporal coherence via timestamp cross-references. When nearing the 512-token limit, discard lowest-priority entries based on specificity and relevance to potential queries. Use concise encoding (e.g., ["espresso_machine", "on_counter_left_of_stove"]) to maximize detail density.
+</strategy>
+
+<rationale>
+This approach balances precision and brevity by focusing on actionable details (spatial/temporal anchors) while filtering noise. Hierarchical storage enables efficient querying through direct fact retrieval before inference. Token constraints demand rigorous pruning—generic terms fail the "specific identifier" test automatically. Multi-modal fusion ensures answers leverage both visible content and implied narratives, reducing ambiguity. The example encoding format minimizes redundancy while preserving resolvability.
+</rationale>
+
+<changes>
+Revised to explicitly emphasize:
+1. Strict adherence to triples for factual extraction
+2. Elimination of all non-specific spatial references
+3. Clear hierarchy: observable → inferred relationships
+4. Token management protocol integrated into deletion policy
+5. Mandatory multi-modal correlation checks before storage
+6. Encoding standardization for maximum information compression
+</changes>

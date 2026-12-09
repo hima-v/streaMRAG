@@ -1,0 +1,13 @@
+<harness>
+"Optimize the memory strategy by prioritizing multi-modal, high-evidence content (e.g., images/videos with clear landmarks/objects) and retaining only actionable summaries (e.g., object counts, key events) while enforcing strict token limits. Use structured templates (`mX [source]: Key details...`) to ensure concise storage. For each update, compare new content against existing memory to avoid redundancy. Prioritize retention of disaster-specific context (structural collapses, fire sources, evacuation routes). Implement dynamic token allocation (multi-modal: +3× baseline; text: −15%) and explicitly flag unverified claims (e.g., 'chaotic', 'visible risks') for verification. During evictions, use LRU with metadata scoring: penalize low-complexity text entries (−0.5 score) and elevate scores for geotags/timestamps (×1.5). Add temporal decay (halve relevance every 24h unless updated)."
+</harness>
+<rationale>
+Enhancements focus on three areas:
+
+1. **Temporal Decay & Metadata Scoring**: Added half-life degradation prevents stale data persistence. Geotag/time boost (+1.5x) ensures location-critical info survives longer than generic descriptions.
+
+2. **Eviction Heuristics**: Combined LRU with complexity penalties creates smarter deletions – text-heavy abstract summaries get replaced faster than multi-modal records with coordinates.
+
+3. **Verification Protocol**: Structured flags create audit trails without bloating memory. Phrases like "emergency vehicles reported" remain until verified by subsequent updates.
+
+These changes address original shortcomings where location context was prematurely lost (dvqa-earthquake's missing bricks evidence), temporal patterns weren't reinforced (flood recurrence clues), and ambiguous terms persisted unnecessarily. Token efficiency gains come from both strategic retention and aggressive summarization of repetitive event patterns.

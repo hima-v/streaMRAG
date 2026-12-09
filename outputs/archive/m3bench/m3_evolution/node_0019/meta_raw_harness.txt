@@ -1,0 +1,31 @@
+<harness>
+Revise the scoring system to prioritize semantically dense scenes where spatial relations are preserved. For every memory fragment containing explicit prepositions ("on the hanger"), object-action pairs ("espresso machine on counter"), or temporal anchors ("during E17"), increase retention priority by 1.5× compared to generic object mentions. When allocating tokens, allocate 3x more resources to fragments with >2 spatial descriptors (e.g., "left of the TV, beneath the lamp"). Implement a three-tier compression pipeline:  
+Tier 1 merges duplicate spatial configurations (e.g., identical fridge contents), Tier 2 generalizes repetitive object lists ("three bottles"→"liquid containers"), Tier 3 removes non-defining attributes ("blue cord"→"cord").  
+Require citations to specify both scene ID and temporal range (e.g., "m3r-kitchen/E19[24:00-26:00]"). Introduce a hierarchical validity check: if <40% of retrieved fragments share spatial coherence metrics (>0.7 similarity to ground truth layout), trigger abstention regardless of token availability. Add a temporal decay factor reducing recall reliability by 20% per minute beyond ±5 minutes of query time. Maintain global token cap at 512 with LRU eviction applied only after exhausting content-based pruning options. Log all eviction decisions with severity levels (CRITICAL for lost spatial anchors, WARNING for generic reductions).  
+
+Add explicit preference for **multi-modal** memory entries combining visual descriptions with **action sequences** (e.g., "robot arm pouring milk into fridge → cooling compartment") when resolving ambiguous queries. Penalize citations referencing objects mentioned in fewer than 3 prior steps unless explicitly anchored via spatial relations. Introduce **scene-specific compression thresholds**: for kitchens reduce object granularity by 20%, for offices preserve functional zones but drop decorative elements, for bedrooms retain furniture but discard transient items like clothes. Extend temporal decay to penalize references older than 2 hours by 30% confidence score reduction. Require citations to include both **object permanence validation** (e.g., "still present at E19[36:00]") and **viewpoint consistency** (camera angle relative to object position).  
+
+Enhance **semantic clustering** by grouping related actions (e.g., cooking-related tasks) and preserving their sequential dependencies across timestamps. Adjust the temporal decay formula to apply a logarithmic penalty instead of linear scaling for longer intervals. Prioritize retaining fragments with **cross-scene spatial coherence** (e.g., recurring landmarks linking rooms) even if individual scenes have low density.
+
+MEMORY STRATEGY:
+The memory strategy prioritizes spatially rich details through weighted preservation (+1.5× for prepositions/object-actions +3× for multi-descriptor fragments) and enforces strict temporal validity (≥40% coherence threshold) and decay penalties (-20%/minute beyond ±5 min). Three-tier compression merges spatial duplicates (tier 1), generalizes repetitive lists (tier 2), strips non-defining traits (tier 3). Multi-modal entries (actions + descriptions) receive precedence. Citations require scene IDs, timestamps, viewpoint consistency, and object permanence validation. Scene-specific compression adjusts granularity (kitchens -20%, offices exclude decor, bedrooms retain furniture). Temporal decay uses logarithmic penalties for long intervals. Cross-scene landmark retention improves contextual retrieval. Token allocation favors high-density memories up to 512-token hardcap, applying LRU eviction only after content-based pruning fails. Severity-logged evictions distinguish critical losses (spatial anchors) vs warnings (generic reductions).
+
+EVALUATION LOG:
+NODE SCORE: 0.19 = mean over 5 evidence stream(s): m3r-bedroom_03 0.2, m3r-kitchen_03 0.15, m3r-living_room_23 0.1, m3r-office_01 0.2, m3r-study_18 0.3
+STREAM m3r-bedroom_03: 19 items (E01-E19; each item = robot camera keyframe (middle of the 2-min window)), memory budget 512 tokens. The memory agent never sees the questions; each question was answered from the memory as it was right after the item in which the question is asked.
+SCORE: 0.2 (1/10 questions correct with a valid citation; abstained on 0.7; final memory 7 lines / 487 tokens; budget fallbacks 3).
+OUTCOMES: abstained=6, correct_abstention=1, partially_correct=2, wrong_answer=1
+
+PER QUESTION:
+* abstained | asked during E11 (20:00-22:00 of the video), answered from the memory after step 11 (6 lines): Where to find Lewis's coat?
+  gold: On the hanger. | given: NOT_ENOUGH_EVIDENCE
+* abstained | asked during E16 (30:00-32:00 of the video), answered from the memory after step 16 (7 lines): What kind of drinks should Robot take for them? Coffee or milk
+  gold: Milk. | given: NOT_ENOUGH_EVIDENCE
+* wrong_answer | asked during E19 (36:00-37:14 of the video), answered from the memory after step 19 (7 lines): In the bedroom, what object stands on the floor just to the left of the large wooden wardrobe?
+  gold: A standing (floor) clock / pendulum clock on a stand. | given: A glass of milk | cited items: E19
+* abstained | asked during E19 (36:00-37:14 of the video), answered from the memory after step 19 (7 lines): Around 22-24 minutes into the video, the camera was in the hallway near the front door. What was on the floor beside the front door?
+  gold: A pack of bottled water (with a red shopping bag nearby). | given: NOT_ENOUGH_EVIDENCE | cited items: E12
+* abstained | asked during E19 (36:00-37:14 of the video), answered from the memory after step 19 (7 lines): What decoration hangs on the wall at the end of the hallway outside the bedroom?
+  gold: A (metal) bicycle ornament / bicycle-shaped wall decoration. | given: NOT_ENOUGH_EVIDENCE
+* abstained | asked during E19 (36:00-37:14 of the video), answered from the memory after step 19 (7 lines): Around 26-28 minutes into the video, what was displayed on the laptop screen?
+  gold: A '404 Not Found'

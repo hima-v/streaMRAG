@@ -1,0 +1,15 @@
+<strategy>  
+This memory system uses temporal semantic clustering to group related concepts (e.g., sequential events, recurring objects) into unified semantic units, avoiding isolated snapshot storage. Dynamic weighting assigns adaptive priority scores to clusters based on recency, relevance, and user focus, overriding simple time decay. Importance-driven eviction removes low-score clusters entirely, prioritizing retention of high-value information. Summarization captures cross-timestamp event relationships (e.g., "Object X moved from Y to Z") alongside per-item condensation. Persistent UUID mappings (`m#` → source ID) ensure traceability post-compression. When exceeding token budgets, older or less salient clusters are collapsed or removed first, maintaining coherence without losing critical details like recurring locations.  
+</strategy>  
+
+<rationale>  
+Temporal semantic clustering addresses fragmentation by linking temporally adjacent or conceptually related elements (e.g., connected rooms in navigation tasks), improving recall of multi-step dependencies. Dynamic weighting ensures mission-critical data persists longer through adaptive scoring, reducing premature eviction. Importance-driven eviction avoids arbitrary FIFO removal, favoring utility-based pruning. Cross-timestamp summarization enhances contextual understanding beyond static descriptions, while UUIDs preserve provenance for validation. This approach outperforms prior strategies in balancing detail density and retrieval accuracy under tight constraints.  
+</rationale>  
+
+<changes>  
+1. Replaced linear time-decay with importance-driven eviction + temporal clustering  
+2. Added relationship-aware summarization ("movement events") vs basic condensing  
+3. Enhanced dynamic scoring formula (recency × relevance × focus) vs fixed thresholds  
+4. Introduced UUID linkage preservation despite aggregation/collapse  
+5. Cluster-level eviction policy replaces item-wise replacement logic  
+</changes>

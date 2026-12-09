@@ -1,0 +1,11 @@
+<strategy>
+Prioritize retaining explicit disaster types, geographic locations, event severities, and unique identifiers (e.g., vehicle models, building names). Summarize descriptive details concisely to minimize token use, discarding redundant observations (e.g., repeated mentions of "overcast skies"). Validate relevance by cross-checking evidence against potential question categories (e.g., deferring disaster-type retention if conflicting reports arise). Evict non-critical details first during deletions, ensuring core context persists within token limits. Avoid literal verbatim storage—use generalized terms where sufficient (e.g., "flooded streets" instead of specific road names unless uniquely identifiable).  
+</strategy>
+
+<rationale>
+This approach addresses prior failures by anchoring memory to actionable metadata rather than verbose descriptions. For instance, retaining "falling trees" as a disaster type (not just "fallen trees") preserves utility across questions. Token efficiency is achieved via abstraction ("industrial complex" vs. detailed facility layouts), reducing redundancy seen in earlier streams. Deletion rules now protect high-value nodes (e.g., avoiding eviction of E05’s tree detail until forced), mitigating citation errors. By structuring memory around question-relevant primitives, the agent better aligns retained data with downstream task needs, improving recall precision despite strict budgets.  
+</rationale>
+
+<changes>
+Revised eviction priority to protect disaster typologies and locational anchors (vs. earlier focus on recency alone). Introduced validation checks comparing stored evidence against known question patterns. Added summarization guidelines for situational descriptions (e.g., replacing "a large tree fell" with "tree collapse event"). Modified token tracking to explicitly account for metadata tags, preventing overflow issues observed in earlier runs.  
+</changes>

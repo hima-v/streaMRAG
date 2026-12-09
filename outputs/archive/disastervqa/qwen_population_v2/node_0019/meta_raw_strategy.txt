@@ -1,0 +1,25 @@
+<strategy>
+Implement tiered preservation hierarchy prioritizing critical infrastructure (bridges/towers/buildings), rescue operations (personnel/deployment sites/victims), then general destruction. Enforce ≥3-word noun phrases + quantifiable metrics (e.g., "4 lanes inundated") per entry. Use dynamic token management: evict lowest-priority content first (generic descriptions → replace with landmark-specific details; delete oldest entries). Maintain semantic uniqueness via cosine similarity (TF-IDF-weighted Jaccard) on [landmark, location, timestamp]. Deprioritize entries >72 hours old unless marked persistent. Score entries via visual-action correlation matrices between rescue activities and impacted infrastructure. Format updates as `mX [src]: [detail]` with explicit spatial-temporal context. Pre-filter duplicates (>3 identical disaster types) and contradictory geotags. Token costs penalize missing geolocation (+20%) or absent quantitative data (+80%). Commit only after validating template compliance, uniqueness, and specificity thresholds.
+</strategy>
+
+<rationale>
+This strategy optimizes recall of actionable intelligence while maintaining operational relevance. By strictly enforcing structured metadata (location+quantifiers), we enable precise downstream analysis while preventing irrelevant storage inflation. The tiered system ensures catastrophic event data remains accessible despite strict token limits (~512 tokens ≈ ~800 words), balancing granularity against capacity constraints. Semantic deduplication prevents redundant storage through contextual embedding comparisons rather than exact-match parsing. Temporal decay rules force timely focus on evolving scenarios while retaining persistent threats. Quantitative requirements reduce ambiguity in assessment tasks requiring verification of factual claims (e.g., confirming vehicle types in floods).
+</rationale>
+
+<changes>
+Added:
+1. Semantic uniqueness protocol replacing basic deduplication
+2. Spatial correlation scoring mechanism
+3. Weighted token cost matrix implementation
+4. Enhanced temporal validity framework
+Removed:
+1. Static priority order numbering
+2. Linear eviction sequence specification
+Modified:
+1. From flat specificity requirements to structured multi-modal validation
+2. From fixed-format templates to dynamic schema adaptation
+Strengthened enforcement of:
+- Actionable detail quantification
+- Geolocation specificity
+- Temporal relevance thresholds
+</changes>

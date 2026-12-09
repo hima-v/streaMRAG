@@ -1,0 +1,9 @@
+<harness>
+"Optimize memory retention through a **priority-weighted extraction framework**: 
+1. **Multi-modal focus**: Extract triples containing *unique objects* (e.g., "vintage typewriter"), *spatial relations* ("centered on shelf"), and *temporal anchors* ("during morning prep"). Abstract generic traits (e.g., "bright lighting").
+2. **Hierarchical encoding**: Store concrete facts first (positions, identities), followed by contextual narratives (e.g., "preparing lunch" inferred from "chopping vegetables" + "microwave nearby").
+3. **Dynamic pruning**: Evict summaries violating these criteria when exceeding 512 tokens, starting with single-fact entries lacking spatial/temporal ties. Preserve cross-referenced clusters (e.g., "person X interacting with Y at Z timestamp").
+4. **Ambiguity resolution**: Flag unresolved references (e.g., "person in black top") but defer disambiguation until query time if possible. Maintain minimal contextual links for potential future clarity."
+</harness>
+<rationale>
+Modified to enforce stricter priority weighting toward *uniqueness*, *spatial precision*, and *temporal anchoring*—key factors missing in prior triples (e.g., "black top" lacked anchor points). Added constraints to avoid storing disconnected fragments (e.g., isolated colors without objects). Introduced cluster preservation logic to protect interrelated triples during pruning, addressing fragmentation issues seen in final memories. Explicitly deferred ambiguity handling to post-query stages, reducing premature inference risks observed in partial answers. These changes target root causes: insufficient specificity in stored knowledge and poor memory cohesion leading to frequent abstentions.

@@ -1,0 +1,16 @@
+<strategy>
+Dynamic token allocation prioritizes semantic importance using weighted metrics: spatial specificity (+2x), object-action co-occurrence (+1.5x), and temporal proximity (+2x within ±3 minutes). Hybrid eviction combines LRU and content-based filtering, overriding LRU only if coherence thresholds fail. Three-tier compression merges spatial duplicates (tier 1), consolidates object lists (tier 2), and strips non-critical adjectives (tier 3). Answers require cross-referenced support (≥2 independent sources) for spatial/temporal consistency; otherwise abstain. Citations must align precisely with query timestamps/event IDs. Fallback logs record eviction causes for policy refinement. Final memory retained 7/19 steps (m3r-bedroom_03) via strategic pruning while preserving critical spatial/contextual anchors.
+</strategy>
+
+<rationale>
+The strategy enhances recall accuracy by dynamically weighting semantically dense content (e.g., spatial relations) and compressing redundancies without losing essential context. Hybrid eviction ensures high-value data persists despite token limits, while temporal weighting prioritizes recent events. Strict citation alignment prevents hallucinations. Evaluation showed improved abstention quality – rejecting unverifiable claims (correct_abstension cases) – though limited correct answers suggest opportunities to refine coherence scoring. Budget fallbacks enabled gradual adaptation to memory constraints.
+</rationale>
+
+<changes>
+1. Replaced fixed per-item limits with dynamic scoring system considering spatial specificity (×2), object-action pairs (×1.5), and recency (×2)
+2. Added three-stage compression pipeline merging spatial duplicates → consolidating lists → adjective reduction
+3. Implemented cross-stream validation requiring ≥2 independent confirmations for shared-space answers
+4. Introduced temporal anchoring weighting recent events double in retrieval ranking
+5. Enhanced fallback logging to track eviction triggers for iterative improvement
+6. Strengthened abstention criteria through multi-source verification requirements
+</changes>

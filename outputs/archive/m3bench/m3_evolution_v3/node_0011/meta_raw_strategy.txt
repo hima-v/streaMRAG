@@ -1,0 +1,11 @@
+<strategy>
+Prioritize multi-modal, temporally dense facts via structured triples (object, relation, context) emphasizing unique objects, spatial relations, attribute distinctions, and narrative actions. Use hierarchical encoding: base layer for atomic facts (e.g., "sapphire vase on windowsill"), upper layers for conceptual linkages (e.g., "vase → owner: Sarah"). Embed explicit timestamps/event IDs as contexts. Apply dual-layer pruning: first eliminate redundancy (identical facts across streams), then discard low-relevance nodes via entropy scoring (retain ≥0.8 score). Preserve cross-stream coherence (shared objects like recurring tools) and temporal adjacency constraints (sequential events linked by "after" markers). Retain only observable details—omit abstractions (e.g., "decorative vase" → specific "blue ceramic vase"). Maintain compressed summaries per step (<5 lines/token limit) while tracking causality/inference pathways.
+</strategy>
+
+<rationale>
+Balances granularity and efficiency by focusing on perceptible, actionable details (concrete nouns + distinguishing attributes) rather than vague descriptors. Temporal anchoring ensures chronological retrieval, while structural hierarchy enables scalable knowledge integration. Entropy-driven pruning optimizes token usage without sacrificing critical paths for inference. Spatial grounding aids navigation tasks requiring precise object localization. The strategy implicitly biases toward visually salient/frequent elements observed in high-score outcomes.
+</rationale>
+
+<changes>
+Added emphasis on temporal adjacency preservation (via "after"/"before" markers) following partial credit losses due to broken sequence recall. Explicitly defined entropy thresholds (≥0.8) and stricter token management rules to address recurrent budget overflows. Enhanced focus on cross-stream object consistency to mitigate failures in recognizing shared entities (e.g., misidentified kitchen appliances vs. bedroom furniture). Introduced deliberate exclusion of non-visual metadata (e.g., implied costs, unshown prices) based on correct abstention patterns.
+</changes>

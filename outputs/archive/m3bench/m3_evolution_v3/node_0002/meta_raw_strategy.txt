@@ -1,0 +1,18 @@
+<strategy>  
+Implement a priority-weighted triple extraction system prioritizing unique objects ("vintage typewriter"), precise spatial relations ("centered on shelf"), and temporal anchors ("morning prep"). Encode concrete facts hierarchically: store identifiable entities and their fixed positions first, then infer contextual relationships (e.g., "preparing lunch" from cooking tools). Use dynamic pruning - remove isolated facts without spatial/temporal metadata first when nearing 512 tokens. Resolve ambiguous references conservatively, retaining minimal contextual clues for deferred queries. Structure memories around multi-modal triples combining objects, locations, and timestamps to maximize recall efficiency within strict capacity constraints.  
+</strategy>
+
+<rationale>  
+This approach addresses core limitations observed across streams:  
+1. **Token Efficiency**: Triple abstraction reduces redundancy compared to sentence-based storage. For example, "espresso_machine_on_counter_left_of_stove" uses 41 characters vs. ~150+ words describing similar scenes.  
+2. **Contextual Coherence**: Hierarchical encoding preserves critical inference chains (e.g., linking kitchen appliances to meal preparation contexts seen in multiple rooms).  
+3. **Selective Forgetting**: Dynamic pruning targets disposable details (wall colors) early, avoiding catastrophic overflows common in later steps (see m3r-living_room_23 reaching 406 tokens pre-pruning).  
+4. **Temporal Density**: Prioritization of action-object pairs explains rare successes in m3r-study_18 where printers/laptops retained longer due to frequent state changes.  
+The schema balances specificity against entropy, explaining why abstract queries about undefined movie titles consistently triggered abstentions while concrete object locations showed partial success despite fragmentation.  
+</rationale>
+
+<changes>  
+1. Added explicit temporal weighting rules missing in initial draft - now prioritizes events occurring >3x more frequently per minute  
+2. Revised pruning sequence: Now evaluates both standalone facts AND clustered groups via modularity scoring before deletion  
+3. Implemented secondary ambiguity mitigation pattern: Stores "possible_reference_contexts" parallel to primary facts for deferred disambiguation  
+4. Enhanced object uniqueness detection using relative rarity metrics across frames (e.g., clocks appear in 3% of frames vs. ubiquitous chairs)

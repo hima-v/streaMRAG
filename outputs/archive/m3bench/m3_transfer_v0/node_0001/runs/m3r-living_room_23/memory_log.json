@@ -1,0 +1,847 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The image shows a living room with two women sitting on a couch. The room has a large TV, a chandelier, and a marble floor. The women are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a door leading to an outdoor area with a red lantern hanging on the wall.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The image shows a living room with two women sitting on a couch. The room has a large TV, a chandelier, and a marble floor. The women are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a door leading to an outdoor area with a red lantern hanging on the wall.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 97,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 97,
+    "n_lines": 1,
+    "secs": 3.09
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The image shows two women sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The image shows two women sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 190,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 190,
+    "n_lines": 2,
+    "secs": 2.97
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The image shows two women sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The image shows two women sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: The image shows two women sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall."
+        ],
+        "tokens_after": 190,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 281,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "tokens": 281,
+    "n_lines": 3,
+    "secs": 5.98
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall."
+        ],
+        "tokens_after": 281,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall."
+        ],
+        "tokens_after": 281,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 281,
+    "n_lines": 3,
+    "secs": 6.11
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall."
+        ],
+        "tokens_after": 281,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall."
+        ],
+        "tokens_after": 281,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 281,
+    "n_lines": 3,
+    "secs": 6.01
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall."
+        ],
+        "tokens_after": 281,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall."
+        ],
+        "tokens_after": 281,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 281,
+    "n_lines": 3,
+    "secs": 6.19
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall."
+        ],
+        "tokens_after": 281,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall."
+        ],
+        "tokens_after": 281,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 281,
+    "n_lines": 3,
+    "secs": 6.66
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall."
+        ],
+        "tokens_after": 281,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall."
+        ],
+        "tokens_after": 281,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 281,
+    "n_lines": 3,
+    "secs": 6.05
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The image shows a living room with two women sitting on a couch. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall. There is a small table with a book and a cup on it. The room has a door leading to an outdoor area with a red lantern hanging on the wall.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The image shows a living room with two women sitting on a couch. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall. There is a small table with a book and a cup on it. The room has a door leading to an outdoor area with a red lantern hanging on the wall.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 385,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 385,
+    "n_lines": 4,
+    "secs": 3.4
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person is cleaning the window in the living room. The room has a large TV, a chandelier, and a marble floor. There is a door leading to an outdoor area with a red lantern hanging on the wall. The room has a small table with a book and a cup on it. The room has a door leading to an outdoor area with a red lantern hanging on the wall.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person is cleaning the window in the living room. The room has a large TV, a chandelier, and a marble floor. There is a door leading to an outdoor area with a red lantern hanging on the wall. The room has a small table with a book and a cup on it. The room has a door leading to an outdoor area with a red lantern hanging on the wall.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 489,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 489,
+    "n_lines": 5,
+    "secs": 3.48
+  },
+  {
+    "item_id": "E11",
+    "step": 11,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall. There is a small table with a book and a cup on it. The room has a door leading to an outdoor area with a red lantern hanging on the wall.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall. There is a small table with a book and a cup on it. The room has a door leading to an outdoor area with a red lantern hanging on the wall.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 613,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall. There is a small table with a book and a cup on it. The room has a door leading to an outdoor area with a red lantern hanging on the wall.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall. There is a small table with a book and a cup on it. The room has a door leading to an outdoor area with a red lantern hanging on the wall.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 613,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m1",
+        "text": "The image shows a living room with two women sitting on a couch. The room has a large TV, a chandelier, and a marble floor. The women are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a door leading to an outdoor area with a red lantern hanging on the wall.",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m2",
+        "text": "The image shows two women sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall.",
+        "sources": ["E02"]
+      }
+    ],
+    "tokens": 423,
+    "n_lines": 4,
+    "secs": 8.21
+  },
+  {
+    "item_id": "E12",
+    "step": 12,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall."
+        ],
+        "tokens_after": 423,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall."
+        ],
+        "tokens_after": 423,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 423,
+    "n_lines": 4,
+    "secs": 6.0
+  },
+  {
+    "item_id": "E13",
+    "step": 13,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall."
+        ],
+        "tokens_after": 423,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall."
+        ],
+        "tokens_after": 423,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 423,
+    "n_lines": 4,
+    "secs": 6.0
+  },
+  {
+    "item_id": "E14",
+    "step": 14,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in a kitchen area, capturing a view of the window and the outdoor area. The window has a curtain and a decorative item hanging on it. There is a table with various items, including a toaster, a cup, and a plate with food. The room has a white curtain and a blue curtain. The text on the decorative item reads '新' and '福' (Chinese characters for 'new' and 'fortune').\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in a kitchen area, capturing a view of the window and the outdoor area. The window has a curtain and a decorative item hanging on it. There is a table with various items, including a toaster, a cup, and a plate with food. The room has a white curtain and a blue curtain. The text on the decorative item reads '新' and '福' (Chinese characters for 'new' and 'fortune').",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 540,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in a kitchen area, capturing a view of the window and the outdoor area. The window has a curtain and a decorative item hanging on it. There is a table with various items, including a toaster, a plate with food, and a cup. The room has a white curtain and a blue curtain. The door leads to an outdoor area with a red lantern hanging on the wall.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in a kitchen area, capturing a view of the window and the outdoor area. The window has a curtain and a decorative item hanging on it. There is a table with various items, including a toaster, a plate with food, and a cup. The room has a white curtain and a blue curtain. The door leads to an outdoor area with a red lantern hanging on the wall.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 530,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m3",
+        "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall.",
+        "sources": ["E03"]
+      }
+    ],
+    "tokens": 439,
+    "n_lines": 4,
+    "secs": 7.8
+  },
+  {
+    "item_id": "E15",
+    "step": 15,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are cleaning the living room. One woman is holding a broom, and the other is cleaning a robot camera. The room has a large TV, a chandelier, and a marble floor. There is a door leading to an outdoor area with a red lantern hanging on the wall. The room has a small table with a book and a cup on it. The room has a door leading to an outdoor area with a red lantern hanging on the wall.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are cleaning the living room. One woman is holding a broom, and the other is cleaning a robot camera. The room has a large TV, a chandelier, and a marble floor. There is a door leading to an outdoor area with a red lantern hanging on the wall. The room has a small table with a book and a cup on it. The room has a door leading to an outdoor area with a red lantern hanging on the wall.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 557,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are cleaning the living room. One is holding a broom, and the other is cleaning a robot camera. The room has a large TV, a chandelier, and a marble floor. There is a door leading to an outdoor area with a red lantern hanging on the wall. The room has a small table with a book and a cup on it. The room has a door leading to an outdoor area with a red lantern hanging on the wall.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are cleaning the living room. One is holding a broom, and the other is cleaning a robot camera. The room has a large TV, a chandelier, and a marble floor. There is a door leading to an outdoor area with a red lantern hanging on the wall. The room has a small table with a book and a cup on it. The room has a door leading to an outdoor area with a red lantern hanging on the wall.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 556,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m4",
+        "text": "The image shows a living room with two women sitting on a couch. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall. There is a small table with a book and a cup on it. The room has a door leading to an outdoor area with a red lantern hanging on the wall.",
+        "sources": ["E09"]
+      }
+    ],
+    "tokens": 452,
+    "n_lines": 4,
+    "secs": 8.06
+  },
+  {
+    "item_id": "E16",
+    "step": 16,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are cleaning the living room. One is holding a broom, and the other is cleaning a robot camera. The room has a large TV, a chandelier, and a marble floor. There is a door leading to an outdoor area with a red lantern hanging on the wall. The room has a small table with a book and a cup on it. The room has a door leading to an outdoor area with a red lantern hanging on the wall.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are cleaning the living room. One is holding a broom, and the other is cleaning a robot camera. The room has a large TV, a chandelier, and a marble floor. There is a door leading to an outdoor area with a red lantern hanging on the wall. The room has a small table with a book and a cup on it. The room has a door leading to an outdoor area with a red lantern hanging on the wall.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are cleaning the living room. One is holding a broom, and the other is cleaning a robot camera. The room has a large TV, a chandelier, and a marble floor. There is a door leading to an outdoor area with a red lantern hanging on the wall. The room has a small table with a book and a cup on it. The room has a door leading to an outdoor area with a red lantern hanging on the wall."
+        ],
+        "tokens_after": 452,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are cleaning the living room. One is holding a broom, and the other is cleaning a robot camera. The room has a large TV, a chandelier, and a marble floor. There is a door leading to an outdoor area with a red lantern hanging on the wall. The room has a small table with a book and a cup on it. The room has a door leading to an outdoor area with a red lantern hanging on the wall.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are cleaning the living room. One is holding a broom, and the other is cleaning a robot camera. The room has a large TV, a chandelier, and a marble floor. There is a door leading to an outdoor area with a red lantern hanging on the wall. The room has a small table with a book and a cup on it. The room has a door leading to an outdoor area with a red lantern hanging on the wall.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are cleaning the living room. One is holding a broom, and the other is cleaning a robot camera. The room has a large TV, a chandelier, and a marble floor. There is a door leading to an outdoor area with a red lantern hanging on the wall. The room has a small table with a book and a cup on it. The room has a door leading to an outdoor area with a red lantern hanging on the wall."
+        ],
+        "tokens_after": 452,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 452,
+    "n_lines": 4,
+    "secs": 7.82
+  },
+  {
+    "item_id": "E17",
+    "step": 17,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall. The room has a small table with a book and a cup on it. The room has a door leading to an outdoor area with a red lantern hanging on the wall.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall. The room has a small table with a book and a cup on it. The room has a door leading to an outdoor area with a red lantern hanging on the wall.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 577,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E17: Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall. The room has a small table with a book and a cup on it. The room has a door leading to an outdoor area with a red lantern hanging on the wall.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E17: Two women are sitting on a couch in a living room. They are engaged in a conversation, and there is a small table with a book and a cup on it. The room has a large TV, a chandelier, and a marble floor. The door leads to an outdoor area with a red lantern hanging on the wall. The room has a small table with a book and a cup on it. The room has a door leading to an outdoor area with a red lantern hanging on the wall.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 581,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m5",
+        "text": "A person is cleaning the window in the living room. The room has a large TV, a chandelier, and a marble floor. There is a door leading to an outdoor area with a red lantern hanging on the wall. The room has a small table with a book and a cup on it. The room has a door leading to an outdoor area with a red lantern hanging on the wall.",
+        "sources": ["E10"]
+      }
+    ],
+    "tokens": 477,
+    "n_lines": 4,
+    "secs": 8.12
+  }
+]

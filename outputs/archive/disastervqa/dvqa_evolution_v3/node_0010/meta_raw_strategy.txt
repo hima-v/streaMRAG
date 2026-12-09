@@ -1,0 +1,14 @@
+<strategy>
+The META HARNESS V2 enforces strict token efficiency (512 max) via phased pruning:  
+1. **Tiered Retention**: Preserve Tier 1 (coordinates/disaster type/IDs), condense Tier 2 (severity), generalize Tier 3 (environmental contexts), and purge Tier 4 redundancies (>5% overlap).  
+2. **Structural Rules**: Maintain 2+ disaster types, encode coordinates as "XX°YY'ZZ", mandate [disaster_type]/[location_region] tags, and limit 4 slots/per disaster.  
+3. **Workflow**: Compress → deduplicate → trim while reconciling historical QA patterns. Delete oldest-lowest priority memories at step 5 intervals, validating query relevance pre-deletion.  
+Priority is given to actionable details (e.g., "submerged auto-rickshaw" > vague "flood").  
+</strategy>
+
+<rationale>
+Balances specificity and brevity: Retaining geocoordinates enables location-based recall, while generalizing environmental patterns reduces noise. Dynamic pruning adapts to emerging needs (e.g., prioritizing post-disaster resources during relief efforts). Token limits force summarization without sacrificing core investigative value—critical for QA systems where missing evidence directly impacts downstream task performance. Historical validation ensures deletions align with real-world question trends, avoiding over-pruning niche but relevant data.  
+</rationale>
+
+<changes>
+Adjusted coordination encoding format to match specification. Clarified deletion protocol phases. Added emphasis on dynamic adaptation triggers (novelty detection, spatial conflicts) absent in initial draft. Specified minimum retained disasters (2+) to maintain contextual diversity. Streamlined rationale focus to system mechanics rather than implementation pseudocode.

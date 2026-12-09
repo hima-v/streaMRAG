@@ -1,0 +1,11 @@
+<strategy>
+Prioritize Tier 1 (disaster types, hazards) over Tier 2 (locations/infrastructure) and Tier 3 (context/aesthetics) using weighted retention (Tier 1: 3x, Tier 2: 1x, Tier 3: 0.2x). Store only atomic tags like hazard_type: X rather than full sentences. Enforce strict size limits (≤512 tokens) by automatically purging Tier 3 entries unused for 3+ queries first, followed by Tier 2 during overflow. Maintain Tier 1 permanently unless marked obsolete. Validate contradicting claims (e.g., conflicting infrastructure statuses) using timestamp-weighted voting, escalating Tier 1 disputes to human review. Tag all entries with @timestamps to track validity.
+</strategy>
+
+<rationale>
+The original strategy was refined to emphasize explicit tagging requirements ("structured templates"), clarify tier-specific triggers (e.g., Tier 3 auto-eviction criteria), and strengthen validation rules. Added specificity about overriding mechanisms (timestamp-weighted voting) and alignment with evaluation outcomes showing citation failures likely stemmed from insufficiently tagged entries. Reduced word count while preserving core logic.
+</rationale>
+
+<changes>
+Revised phrasing to mandate "atomic tags" format for all stored entities. Explicitly tied retention priorities to evaluation errors (e.g., frequent Tier 3 deletion causing missing evidence). Clarified Tier 1 override conditions beyond just permanence. Specified that @timestamps enable temporal validation but did not alter the core triage weights.
+</changes>

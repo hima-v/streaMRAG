@@ -1,0 +1,386 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are walking through a burning area with trees and grass on fire. The scene is dark and smoky.\", \"sources\": [\"E01\"]}]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are walking through a burning area with trees and grass on fire. The scene is dark and smoky.",
+              "sources": ["E01"]
+            }
+          ]
+        },
+        "problems": [],
+        "tokens_after": 50,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 50,
+    "n_lines": 1,
+    "secs": 1.52
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are walking through a burning area with trees and grass on fire. The scene is dark and smoky.\", \"sources\": [\"E01\", \"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are walking through a burning area with trees and grass on fire. The scene is dark and smoky.",
+              "sources": ["E01", "E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are walking through a burning area with trees and grass on fire. The scene is dark and smoky."
+        ],
+        "tokens_after": 50,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A fire is burning in the distance, with flames visible against a smoky background. The scene is dark and hazy.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A fire is burning in the distance, with flames visible against a smoky background. The scene is dark and hazy.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 102,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "tokens": 102,
+    "n_lines": 2,
+    "secs": 3.59
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are walking through a burnt area with trees and grass on fire. The scene is dark and smoky.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are walking through a burnt area with trees and grass on fire. The scene is dark and smoky.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 152,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 152,
+    "n_lines": 3,
+    "secs": 1.78
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A firefighter is using a flashlight to illuminate a burning area with trees and grass on fire. The scene is dark and smoky.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A firefighter is using a flashlight to illuminate a burning area with trees and grass on fire. The scene is dark and smoky.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 207,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 207,
+    "n_lines": 4,
+    "secs": 1.58
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A truck with illuminated headlights is driving through a burning area with trees and grass on fire. The scene is dark and smoky.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A truck with illuminated headlights is driving through a burning area with trees and grass on fire. The scene is dark and smoky.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 261,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 261,
+    "n_lines": 5,
+    "secs": 1.65
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A fire is burning in the distance, with flames visible against a smoky background. The scene is dark and hazy.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A fire is burning in the distance, with flames visible against a smoky background. The scene is dark and hazy.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A fire is burning in the distance, with flames visible against a smoky background. The scene is dark and hazy."
+        ],
+        "tokens_after": 261,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A fire is burning in the distance, with flames visible against a smoky background. The scene is dark and hazy.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A fire is burning in the distance, with flames visible against a smoky background. The scene is dark and hazy.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A fire is burning in the distance, with flames visible against a smoky background. The scene is dark and hazy."
+        ],
+        "tokens_after": 261,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 261,
+    "n_lines": 5,
+    "secs": 3.81
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A group of people is standing near a truck on a road, observing a large plume of black smoke rising from a burning area in the distance. The scene is outdoors with a clear sky and mountains in the background. There is no readable text in the image.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A group of people is standing near a truck on a road, observing a large plume of black smoke rising from a burning area in the distance. The scene is outdoors with a clear sky and mountains in the background. There is no readable text in the image.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 340,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 340,
+    "n_lines": 6,
+    "secs": 2.6
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A firefighter is using a hose to extinguish a fire in a forest. The scene is outdoors with a house and a fence visible in the background. There is no readable text in the image.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A firefighter is using a hose to extinguish a fire in a forest. The scene is outdoors with a house and a fence visible in the background. There is no readable text in the image.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 407,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 407,
+    "n_lines": 7,
+    "secs": 2.29
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large fire is burning in a forest at night, with trees and flames visible. There are people standing on a bridge watching the fire, and a police car with lights on is present. The scene is outdoors with a clear sky and mountains in the background. There is no readable text in the image.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large fire is burning in a forest at night, with trees and flames visible. There are people standing on a bridge watching the fire, and a police car with lights on is present. The scene is outdoors with a clear sky and mountains in the background. There is no readable text in the image.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 495,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 495,
+    "n_lines": 8,
+    "secs": 2.84
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A firefighter is on top of a fire truck, using a hose to extinguish a fire in a forest at night. There are trees and flames visible, and people are standing on the ground watching the fire. There is no readable text in the image.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A firefighter is on top of a fire truck, using a hose to extinguish a fire in a forest at night. There are trees and flames visible, and people are standing on the ground watching the fire. There is no readable text in the image.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 574,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A firefighter is on top of a fire truck, extinguishing a large fire in a forest at night. Trees and flames are visible, and there are people standing nearby. The scene is outdoors with a clear sky and mountains in the background. There is no readable text in the image.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A firefighter is on top of a fire truck, extinguishing a large fire in a forest at night. Trees and flames are visible, and there are people standing nearby. The scene is outdoors with a clear sky and mountains in the background. There is no readable text in the image.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 581,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m1",
+        "text": "Two people are walking through a burning area with trees and grass on fire. The scene is dark and smoky.",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m2",
+        "text": "A fire is burning in the distance, with flames visible against a smoky background. The scene is dark and hazy.",
+        "sources": ["E02"]
+      }
+    ],
+    "tokens": 479,
+    "n_lines": 7,
+    "secs": 5.12
+  }
+]

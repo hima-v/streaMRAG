@@ -1,0 +1,856 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. The women are engaged in a conversation.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. The women are engaged in a conversation.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 96,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 96,
+    "n_lines": 1,
+    "secs": 2.84
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. The women are engaged in a conversation.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. The women are engaged in a conversation.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. The women are engaged in a conversation."
+        ],
+        "tokens_after": 96,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 139,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "tokens": 139,
+    "n_lines": 2,
+    "secs": 4.49
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation."
+        ],
+        "tokens_after": 139,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation."
+        ],
+        "tokens_after": 139,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 139,
+    "n_lines": 2,
+    "secs": 3.18
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation."
+        ],
+        "tokens_after": 139,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation."
+        ],
+        "tokens_after": 139,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 139,
+    "n_lines": 2,
+    "secs": 3.18
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. The women are engaged in a conversation.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. The women are engaged in a conversation.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 242,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 242,
+    "n_lines": 3,
+    "secs": 3.09
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. The women are engaged in a conversation.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. The women are engaged in a conversation.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. The women are engaged in a conversation."
+        ],
+        "tokens_after": 242,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. The women are engaged in a conversation.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. The women are engaged in a conversation.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. The women are engaged in a conversation."
+        ],
+        "tokens_after": 242,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 242,
+    "n_lines": 3,
+    "secs": 6.29
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. The women are engaged in a conversation.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. The women are engaged in a conversation.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. The women are engaged in a conversation."
+        ],
+        "tokens_after": 242,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. The women are engaged in a conversation.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. The women are engaged in a conversation.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. The women are engaged in a conversation."
+        ],
+        "tokens_after": 242,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 242,
+    "n_lines": 3,
+    "secs": 6.29
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. The women are engaged in a conversation.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. The women are engaged in a conversation.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. The women are engaged in a conversation."
+        ],
+        "tokens_after": 242,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. The women are engaged in a conversation.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. The women are engaged in a conversation.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. The women are engaged in a conversation."
+        ],
+        "tokens_after": 242,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 242,
+    "n_lines": 3,
+    "secs": 6.29
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. The women are engaged in a conversation.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. The women are engaged in a conversation.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. The women are engaged in a conversation."
+        ],
+        "tokens_after": 242,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. The women are engaged in a conversation.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. The women are engaged in a conversation.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. The women are engaged in a conversation."
+        ],
+        "tokens_after": 242,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 242,
+    "n_lines": 3,
+    "secs": 6.29
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. The women are engaged in a conversation.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. The women are engaged in a conversation.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. The women are engaged in a conversation."
+        ],
+        "tokens_after": 242,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is keyframing a middle of a 2-minute window from 18:00-20:00 of the video. The scene shows a living room with a large TV, a chandelier, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is keyframing a middle of a 2-minute window from 18:00-20:00 of the video. The scene shows a living room with a large TV, a chandelier, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 372,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "tokens": 372,
+    "n_lines": 4,
+    "secs": 6.97
+  },
+  {
+    "item_id": "E11",
+    "step": 11,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 484,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 484,
+    "n_lines": 5,
+    "secs": 3.41
+  },
+  {
+    "item_id": "E12",
+    "step": 12,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something."
+        ],
+        "tokens_after": 484,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something."
+        ],
+        "tokens_after": 484,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 484,
+    "n_lines": 5,
+    "secs": 6.98
+  },
+  {
+    "item_id": "E13",
+    "step": 13,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something."
+        ],
+        "tokens_after": 484,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something."
+        ],
+        "tokens_after": 484,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 484,
+    "n_lines": 5,
+    "secs": 6.97
+  },
+  {
+    "item_id": "E14",
+    "step": 14,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something."
+        ],
+        "tokens_after": 484,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something."
+        ],
+        "tokens_after": 484,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 484,
+    "n_lines": 5,
+    "secs": 6.97
+  },
+  {
+    "item_id": "E15",
+    "step": 15,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something."
+        ],
+        "tokens_after": 484,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are cleaning the living room. One woman is sweeping the floor with a broom, while the other is dusting a coffee table with a duster. The room has a large TV, a chandelier, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are cleaning the living room. One woman is sweeping the floor with a broom, while the other is dusting a coffee table with a duster. The room has a large TV, a chandelier, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 610,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m1",
+        "text": "Two women are sitting on a couch in a living room. The room has a large TV, a chandelier, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. The women are engaged in a conversation.",
+        "sources": ["E01"]
+      },
+      {
+        "id": "m2",
+        "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation.",
+        "sources": ["E02"]
+      }
+    ],
+    "tokens": 471,
+    "n_lines": 4,
+    "secs": 7.34
+  },
+  {
+    "item_id": "E16",
+    "step": 16,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in a living room, one holding a black bag and the other standing near a coffee table. The room has a large TV, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in a living room, one holding a black bag and the other standing near a coffee table. The room has a large TV, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 582,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are cleaning the living room. One woman is sweeping the floor with a broom, while the other is dusting a coffee table with a duster. The room has a large TV, a chandelier, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are cleaning the living room. One woman is sweeping the floor with a broom, while the other is dusting a coffee table with a duster. The room has a large TV, a chandelier, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are cleaning the living room. One woman is sweeping the floor with a broom, while the other is dusting a coffee table with a duster. The room has a large TV, a chandelier, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something."
+        ],
+        "tokens_after": 471,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "tokens": 471,
+    "n_lines": 4,
+    "secs": 7.34
+  },
+  {
+    "item_id": "E17",
+    "step": 17,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something."
+        ],
+        "tokens_after": 471,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are sitting on a couch in a living room. They are engaged in a conversation. The room has a large TV, a chandelier, blue curtains, and a door leading to an outdoor area. There is a coffee table in the center of the room with a book and a remote control. The room is decorated with blue curtains and a marble floor. A person is standing near the window, possibly cleaning or adjusting something."
+        ],
+        "tokens_after": 471,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 471,
+    "n_lines": 4,
+    "secs": 6.97
+  }
+]

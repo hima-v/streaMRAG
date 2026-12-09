@@ -1,0 +1,14 @@
+<strategy>
+Prioritize multi-modal evidence (images/videos with identifiable landmarks/objects) and actionable summaries (numerical counts, categorical labels) using `mX [source]: [Key detail]` format. Enforce <512 tokens via:  
+1) **Duplicate removal**: Semantic similarity checks (Jaccard index on keywords) to avoid redundancy.  
+2) **Eviction logic**: Replace non-disaster-specific descriptors (e.g., "crowds" → "brick debris"), retain structural/critical infrastructure data, and drop older/contextually lower-priority entries.  
+3) **Precision mandates**: Reject vague terms ("destroyed" → "roof caved in"); ensure citations align with stored memory.  
+Pre-commit validation enforces template compliance and keyword uniqueness.  
+</strategy>
+
+<rationale>
+The strategy emphasizes precise, multimodal recall to enhance accuracy while adhering to strict token limits. By focusing on identifiable landmarks and quantifiable details, it reduces ambiguity and supports fact-based reasoning. Duplicate elimination prevents redundant information, ensuring efficient use of limited memory capacity. Contextual priority weighting (structural damage > infrastructure > rescue ops) optimizes retention of critical event details. Token constraints enforce brevity without sacrificing specificity, aligning with real-time processing demands. This approach mitigates common errors seen in evaluations, such as citation mismatches and unsupported answers, by rigorously validating content before storage.  
+</rationale>
+
+<changes>
+Adjusted eviction criteria to emphasize structural integrity and critical infrastructure per observed evaluation gaps. Strengthened keyword uniqueness enforcement to address duplication issues causing missed evidence. Clarified precision rules to reject ambiguous terms, reducing partial correctness scores. Streamlined template formatting to improve readability within token budgets. Added explicit prohibition of generic terms (e.g., "damage") to force granular descriptions.

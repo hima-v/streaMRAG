@@ -1,0 +1,869 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe from 00:00-02:00 of the video shows two people in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. There is a couch in the background with a backpack on it. The timestamp is 00:00-02:00.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe from 00:00-02:00 of the video shows two people in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. There is a couch in the background with a backpack on it. The timestamp is 00:00-02:00.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 104,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 104,
+    "n_lines": 1,
+    "secs": 2.94
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. There is a couch in the background with a backpack on it.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. There is a couch in the background with a backpack on it.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 171,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 171,
+    "n_lines": 2,
+    "secs": 2.06
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. There is a couch in the background with a backpack on it.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. There is a couch in the background with a backpack on it.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. There is a couch in the background with a backpack on it."
+        ],
+        "tokens_after": 171,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. There is a couch in the background with a backpack on it.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. There is a couch in the background with a backpack on it.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. There is a couch in the background with a backpack on it."
+        ],
+        "tokens_after": 171,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 171,
+    "n_lines": 2,
+    "secs": 4.22
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe from 06:00-08:00 of the video shows two people in a kitchen. One person is cutting meat on a cutting board, and the other is standing next to a table with a bag on it. There is a couch in the background with a backpack on it. The timestamp is 06:00-08:00.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe from 06:00-08:00 of the video shows two people in a kitchen. One person is cutting meat on a cutting board, and the other is standing next to a table with a bag on it. There is a couch in the background with a backpack on it. The timestamp is 06:00-08:00.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 277,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 277,
+    "n_lines": 3,
+    "secs": 3.08
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe from 08:00-10:00 of the video shows two people in a kitchen. One person is cutting meat on a cutting board, and the other is standing next to a table with a bag on it. There is a couch in the background with a backpack on it. The timestamp is 08:00-10:00.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe from 08:00-10:00 of the video shows two people in a kitchen. One person is cutting meat on a cutting board, and the other is standing next to a table with a bag on it. There is a couch in the background with a backpack on it. The timestamp is 08:00-10:00.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 383,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 383,
+    "n_lines": 4,
+    "secs": 3.12
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are in a kitchen. One person is cutting meat on a cutting board, and the other is standing next to a table with a bag on it. There is a couch in the background with a backpack on it. The timestamp is 06:00-08:00.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are in a kitchen. One person is cutting meat on a cutting board, and the other is standing next to a table with a bag on it. There is a couch in the background with a backpack on it. The timestamp is 06:00-08:00.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 468,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 468,
+    "n_lines": 5,
+    "secs": 2.61
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe from 12:00-14:00 of the video shows two people in a kitchen. One person is cutting meat on a cutting board, and the other is standing next to a table with a bag on it. There is a couch in the background with a backpack on it. The timestamp is 12:00-14:00.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe from 12:00-14:00 of the video shows two people in a kitchen. One person is cutting meat on a cutting board, and the other is standing next to a table with a bag on it. There is a couch in the background with a backpack on it. The timestamp is 12:00-14:00.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 574,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe from 12:00-14:00 of the video shows a person cutting meat on a cutting board in a kitchen. There is a couch in the background with a backpack on it. The timestamp is 12:00-14:00.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe from 12:00-14:00 of the video shows a person cutting meat on a cutting board in a kitchen. There is a couch in the background with a backpack on it. The timestamp is 12:00-14:00.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 555,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m1",
+        "text": "A robot camera keyframe from 00:00-02:00 of the video shows two people in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. There is a couch in the background with a backpack on it. The timestamp is 00:00-02:00.",
+        "sources": ["E01"]
+      }
+    ],
+    "tokens": 451,
+    "n_lines": 5,
+    "secs": 5.89
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person is reaching into a refrigerator, which contains two containers of yogurt and a carton of milk. The timestamp is 14:00-16:00.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person is reaching into a refrigerator, which contains two containers of yogurt and a carton of milk. The timestamp is 14:00-16:00.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 512,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 512,
+    "n_lines": 6,
+    "secs": 2.03
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. There is a couch in the background with a backpack on it.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. There is a couch in the background with a backpack on it.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. There is a couch in the background with a backpack on it."
+        ],
+        "tokens_after": 512,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. There is a couch in the background with a backpack on it.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. There is a couch in the background with a backpack on it.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. There is a couch in the background with a backpack on it."
+        ],
+        "tokens_after": 512,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 512,
+    "n_lines": 6,
+    "secs": 4.42
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. There is a couch in the background with a backpack on it.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. There is a couch in the background with a backpack on it.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two people are in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. There is a couch in the background with a backpack on it."
+        ],
+        "tokens_after": 512,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person is reaching into a refrigerator, which contains two containers of yogurt and a carton of milk. The timestamp is 14:00-16:00.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person is reaching into a refrigerator, which contains two containers of yogurt and a carton of milk. The timestamp is 14:00-16:00.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A person is reaching into a refrigerator, which contains two containers of yogurt and a carton of milk. The timestamp is 14:00-16:00."
+        ],
+        "tokens_after": 512,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 512,
+    "n_lines": 6,
+    "secs": 4.27
+  },
+  {
+    "item_id": "E11",
+    "step": 11,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are in a kitchen. One person is reaching into a refrigerator, which contains two containers of yogurt and a carton of milk. The timestamp is 20:00-22:00.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are in a kitchen. One person is reaching into a refrigerator, which contains two containers of yogurt and a carton of milk. The timestamp is 20:00-22:00.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 580,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are in a kitchen. One person is reaching into a refrigerator, which contains two containers of yogurt and a carton of milk. The timestamp is 20:00-22:00.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are in a kitchen. One person is reaching into a refrigerator, which contains two containers of yogurt and a carton of milk. The timestamp is 20:00-22:00.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 580,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m2",
+        "text": "Two people are in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. There is a couch in the background with a backpack on it.",
+        "sources": ["E02"]
+      },
+      {
+        "id": "m3",
+        "text": "A robot camera keyframe from 06:00-08:00 of the video shows two people in a kitchen. One person is cutting meat on a cutting board, and the other is standing next to a table with a bag on it. There is a couch in the background with a backpack on it. The timestamp is 06:00-08:00.",
+        "sources": ["E04"]
+      }
+    ],
+    "tokens": 407,
+    "n_lines": 5,
+    "secs": 4.47
+  },
+  {
+    "item_id": "E12",
+    "step": 12,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing at a table in a kitchen. One woman is holding a phone, and the other is holding a notebook. There is a bottle on the table and a couch in the background. The timestamp is 22:00-24:00.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing at a table in a kitchen. One woman is holding a phone, and the other is holding a notebook. There is a bottle on the table and a couch in the background. The timestamp is 22:00-24:00.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 487,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 487,
+    "n_lines": 6,
+    "secs": 2.5
+  },
+  {
+    "item_id": "E13",
+    "step": 13,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing at a table in a kitchen. One woman is holding a phone, and the other is holding a notebook. There is a bottle on the table and a couch in the background. The timestamp is 22:00-24:00.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing at a table in a kitchen. One woman is holding a phone, and the other is holding a notebook. There is a bottle on the table and a couch in the background. The timestamp is 22:00-24:00.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are standing at a table in a kitchen. One woman is holding a phone, and the other is holding a notebook. There is a bottle on the table and a couch in the background. The timestamp is 22:00-24:00."
+        ],
+        "tokens_after": 487,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing at a table in a kitchen. One woman is holding a phone, and the other is holding a notebook. There is a bottle on the table and a couch in the background. The timestamp is 22:00-24:00.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing at a table in a kitchen. One woman is holding a phone, and the other is holding a notebook. There is a bottle on the table and a couch in the background. The timestamp is 22:00-24:00.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are standing at a table in a kitchen. One woman is holding a phone, and the other is holding a notebook. There is a bottle on the table and a couch in the background. The timestamp is 22:00-24:00."
+        ],
+        "tokens_after": 487,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 487,
+    "n_lines": 6,
+    "secs": 5.08
+  },
+  {
+    "item_id": "E14",
+    "step": 14,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing at a table in a kitchen. One woman is holding a phone, and the other is holding a notebook. There is a bottle on the table and a couch in the background. The timestamp is 22:00-24:00.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing at a table in a kitchen. One woman is holding a phone, and the other is holding a notebook. There is a bottle on the table and a couch in the background. The timestamp is 22:00-24:00.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are standing at a table in a kitchen. One woman is holding a phone, and the other is holding a notebook. There is a bottle on the table and a couch in the background. The timestamp is 22:00-24:00."
+        ],
+        "tokens_after": 487,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing at a table in a kitchen. One woman is holding a phone, and the other is holding a notebook. There is a bottle on the table and a couch in the background. The timestamp is 22:00-24:00.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing at a table in a kitchen. One woman is holding a phone, and the other is holding a notebook. There is a bottle on the table and a couch in the background. The timestamp is 22:00-24:00.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are standing at a table in a kitchen. One woman is holding a phone, and the other is holding a notebook. There is a bottle on the table and a couch in the background. The timestamp is 22:00-24:00."
+        ],
+        "tokens_after": 487,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 487,
+    "n_lines": 6,
+    "secs": 5.08
+  },
+  {
+    "item_id": "E15",
+    "step": 15,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A green bag of light soy sauce is placed on a white surface, with some stains and a circular mark. The timestamp is 28:00-30:00.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A green bag of light soy sauce is placed on a white surface, with some stains and a circular mark. The timestamp is 28:00-30:00.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 550,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A green bag of light soy sauce is on a white surface, with a stain and a ring from a glass.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A green bag of light soy sauce is on a white surface, with a stain and a ring from a glass.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 535,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m4",
+        "text": "A robot camera keyframe from 08:00-10:00 of the video shows two people in a kitchen. One person is cutting meat on a cutting board, and the other is standing next to a table with a bag on it. There is a couch in the background with a backpack on it. The timestamp is 08:00-10:00.",
+        "sources": ["E05"]
+      }
+    ],
+    "tokens": 429,
+    "n_lines": 6,
+    "secs": 3.74
+  },
+  {
+    "item_id": "E16",
+    "step": 16,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in a kitchen. One woman is holding a phone, and the other is holding a notebook. There is a bottle on the table and a couch in the background. The timestamp is 22:00-24:00.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in a kitchen. One woman is holding a phone, and the other is holding a notebook. There is a bottle on the table and a couch in the background. The timestamp is 22:00-24:00.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 507,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 507,
+    "n_lines": 7,
+    "secs": 2.43
+  },
+  {
+    "item_id": "E17",
+    "step": 17,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are in a kitchen. One woman is reaching into a refrigerator, which contains two containers of yogurt and a carton of milk. The timestamp is 32:00-34:00.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are in a kitchen. One woman is reaching into a refrigerator, which contains two containers of yogurt and a carton of milk. The timestamp is 32:00-34:00.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 576,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are in a kitchen. One woman is reaching into a refrigerator, which contains two containers of yogurt and a carton of milk. The timestamp is 32:00-34:00.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are in a kitchen. One woman is reaching into a refrigerator, which contains two containers of yogurt and a carton of milk. The timestamp is 32:00-34:00.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 576,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m5",
+        "text": "Two people are in a kitchen. One person is cutting meat on a cutting board, and the other is standing next to a table with a bag on it. There is a couch in the background with a backpack on it. The timestamp is 06:00-08:00.",
+        "sources": ["E04"]
+      }
+    ],
+    "tokens": 491,
+    "n_lines": 7,
+    "secs": 4.47
+  },
+  {
+    "item_id": "E18",
+    "step": 18,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person is washing dishes in a kitchen sink. There is a roll of paper towels, a bottle of dish soap, and a sponge on the counter. The timestamp is 34:00-36:00.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person is washing dishes in a kitchen sink. There is a roll of paper towels, a bottle of dish soap, and a sponge on the counter. The timestamp is 34:00-36:00.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 564,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person is washing dishes in a kitchen sink. There is a roll of paper towels, a bottle of green liquid, and a sponge on the counter. The timestamp is 34:00-36:00.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person is washing dishes in a kitchen sink. There is a roll of paper towels, a bottle of green liquid, and a sponge on the counter. The timestamp is 34:00-36:00.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 564,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m6",
+        "text": "A robot camera keyframe from 12:00-14:00 of the video shows a person cutting meat on a cutting board in a kitchen. There is a couch in the background with a backpack on it. The timestamp is 12:00-14:00.",
+        "sources": ["E07"]
+      }
+    ],
+    "tokens": 477,
+    "n_lines": 7,
+    "secs": 4.58
+  },
+  {
+    "item_id": "E19",
+    "step": 19,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in a kitchen. One woman is holding a phone, and the other is holding a notebook. There is a bottle on the table and a couch in the background. The timestamp is 22:00-24:00.\", \"sources\": [\"E11\", \"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in a kitchen. One woman is holding a phone, and the other is holding a notebook. There is a bottle on the table and a couch in the background. The timestamp is 22:00-24:00.",
+              "sources": ["E11", "E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are standing in a kitchen. One woman is holding a phone, and the other is holding a notebook. There is a bottle on the table and a couch in the background. The timestamp is 22:00-24:00."
+        ],
+        "tokens_after": 477,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in a kitchen. One woman is holding a phone, and the other is holding a notebook. There is a bottle on the table and a couch in the background. The timestamp is 22:00-24:00.\", \"sources\": [\"E11\", \"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in a kitchen. One woman is holding a phone, and the other is holding a notebook. There is a bottle on the table and a couch in the background. The timestamp is 22:00-24:00.",
+              "sources": ["E11", "E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two women are standing in a kitchen. One woman is holding a phone, and the other is holding a notebook. There is a bottle on the table and a couch in the background. The timestamp is 22:00-24:00."
+        ],
+        "tokens_after": 477,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 477,
+    "n_lines": 7,
+    "secs": 5.18
+  }
+]

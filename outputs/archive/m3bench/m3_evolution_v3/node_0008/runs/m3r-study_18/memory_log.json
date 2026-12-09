@@ -1,0 +1,1106 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting at a table in a room.\", \"sources\": [\"E01\"]}, {\"text\": \"The table is covered with a green and orange tablecloth.\", \"sources\": [\"E01\"]}, {\"text\": \"Various items are on the table, including a laptop, papers, and a printer.\", \"sources\": [\"E01\"]}, {\"text\": \"The room has a white floor, a white curtain, and a door in the background.\", \"sources\": [\"E01\"]}, {\"text\": \"A broom and a dustpan are on the floor near the table.\", \"sources\": [\"E01\"]}, {\"text\": \"The lighting in the room is natural, coming from a window on the left side.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting at a table in a room.",
+              "sources": ["E01"]
+            },
+            {
+              "text": "The table is covered with a green and orange tablecloth.",
+              "sources": ["E01"]
+            },
+            {
+              "text": "Various items are on the table, including a laptop, papers, and a printer.",
+              "sources": ["E01"]
+            },
+            {
+              "text": "The room has a white floor, a white curtain, and a door in the background.",
+              "sources": ["E01"]
+            },
+            {
+              "text": "A broom and a dustpan are on the floor near the table.",
+              "sources": ["E01"]
+            },
+            {
+              "text": "The lighting in the room is natural, coming from a window on the left side.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 235,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two individuals sitting at a table in a room. The table is covered with a green and orange tablecloth and has various items on it, including a laptop, papers, and a printer. The room has a white floor, a white curtain, and a door in the background. There is a broom and a dustpan on the floor near the table. The lighting in the room is natural, coming from a window on the left side.",
+      "secs": 2.61
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 235,
+    "n_lines": 6,
+    "secs": 7.19
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A tiled floor is visible in the room.\", \"sources\": [\"E02\"]}, {\"text\": \"A refrigerator is on the left side of the room.\", \"sources\": [\"E02\"]}, {\"text\": \"A small table with a few items is on the left side of the room.\", \"sources\": [\"E02\"]}, {\"text\": \"A green chair is in the center of the room.\", \"sources\": [\"E02\"]}, {\"text\": \"A television set is on the right side of the room.\", \"sources\": [\"E02\"]}, {\"text\": \"The room appears to be a kitchen or a living area.\", \"sources\": [\"E02\"]}, {\"text\": \"The colors in the image are neutral, with white and beige dominating the scene.\", \"sources\": [\"E02\"]}, {\"text\": \"There is no readable text in the image.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A tiled floor is visible in the room.",
+              "sources": ["E02"]
+            },
+            {
+              "text": "A refrigerator is on the left side of the room.",
+              "sources": ["E02"]
+            },
+            {
+              "text": "A small table with a few items is on the left side of the room.",
+              "sources": ["E02"]
+            },
+            {
+              "text": "A green chair is in the center of the room.",
+              "sources": ["E02"]
+            },
+            {
+              "text": "A television set is on the right side of the room.",
+              "sources": ["E02"]
+            },
+            {
+              "text": "The room appears to be a kitchen or a living area.",
+              "sources": ["E02"]
+            },
+            {
+              "text": "The colors in the image are neutral, with white and beige dominating the scene.",
+              "sources": ["E02"]
+            },
+            {
+              "text": "There is no readable text in the image.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 529,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A tiled floor is visible in the room.\", \"sources\": [\"E02\"]}], \"update\": [{\"id\": \"m4\", \"text\": \"The room has a white floor, a white curtain, and a tiled floor in the background.\", \"sources\": [\"E01\", \"E02\"]}], \"delete\": [\"m5\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A tiled floor is visible in the room.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m4",
+              "text": "The room has a white floor, a white curtain, and a tiled floor in the background.",
+              "sources": ["E01", "E02"]
+            }
+          ],
+          "delete": ["m5"]
+        },
+        "problems": [],
+        "tokens_after": 251,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a room with a tiled floor. On the left side, there is a refrigerator and a small table with a few items on it. In the center, there is a green chair. On the right side, there is a television set. The room appears to be a kitchen or a living area. The colors in the image are neutral, with white and beige dominating the scene. There is no readable text in the image.",
+      "secs": 2.51
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 251,
+    "n_lines": 6,
+    "secs": 10.27
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The person on the left is using a laptop.\", \"sources\": [\"E03\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Two individuals are sitting at a table in a room.\", \"sources\": [\"E01\", \"E03\"]}], \"delete\": [\"m2\", \"m3\", \"m4\", \"m6\", \"m7\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The person on the left is using a laptop.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Two individuals are sitting at a table in a room.",
+              "sources": ["E01", "E03"]
+            }
+          ],
+          "delete": ["m2", "m3", "m4", "m6", "m7"]
+        },
+        "problems": [],
+        "tokens_after": 88,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two individuals sitting at a table, one on the left and one on the right. The person on the left is using a laptop, while the person on the right is looking at a notebook. The table is covered with a red tablecloth and has various items on it, including papers, a notebook, and a glass. There is a black chair next to the table. In the background, there is a green mat on the floor and a white wall. The",
+      "secs": 2.68
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 88,
+    "n_lines": 2,
+    "secs": 5.1
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The room has a window with sunlight streaming in, casting shadows on the wall.\", \"sources\": [\"E04\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Two individuals are sitting at a table in a room. The room has a window with sunlight streaming in, casting shadows on the wall.\", \"sources\": [\"E01\", \"E03\", \"E04\"]}], \"delete\": [\"m8\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The room has a window with sunlight streaming in, casting shadows on the wall.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Two individuals are sitting at a table in a room. The room has a window with sunlight streaming in, casting shadows on the wall.",
+              "sources": ["E01", "E03", "E04"]
+            }
+          ],
+          "delete": ["m8"]
+        },
+        "problems": [],
+        "tokens_after": 129,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two individuals sitting at a table in a room. One person is using a laptop, while the other is working on a document. The table is covered with a green and orange tablecloth. There is a printer on the table, and various papers and a notebook are scattered around. The room has a window with sunlight streaming in, casting shadows on the wall. There is a trash can and a small table with a lamp in the background. The overall scene appears to",
+      "secs": 2.68
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 129,
+    "n_lines": 2,
+    "secs": 5.32
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The room has a window with curtains.\", \"sources\": [\"E05\"]}], \"update\": [{\"id\": \"m9\", \"text\": \"The room has a window with sunlight streaming in, casting shadows on the wall.\", \"sources\": [\"E04\"]}], \"delete\": [\"m1\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The room has a window with curtains.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m9",
+              "text": "The room has a window with sunlight streaming in, casting shadows on the wall.",
+              "sources": ["E04"]
+            }
+          ],
+          "delete": ["m1"]
+        },
+        "problems": [],
+        "tokens_after": 73,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two individuals sitting at a table in a room. The table is covered with a green and orange tablecloth. On the table, there is a laptop, some papers, and a printer. The room has a window with curtains, and there is a broom and a dustpan on the floor. The walls are painted white, and there is a painting on the wall. The room appears to be a study or workspace.",
+      "secs": 2.5
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 73,
+    "n_lines": 2,
+    "secs": 4.43
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The room has a neutral color scheme with white walls and a painting on the wall.\", \"sources\": [\"E06\"]}], \"update\": [{\"id\": \"m9\", \"text\": \"The room has a window with sunlight streaming in, casting shadows on the wall.\", \"sources\": [\"E04\"]}], \"delete\": [\"m10\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The room has a neutral color scheme with white walls and a painting on the wall.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m9",
+              "text": "The room has a window with sunlight streaming in, casting shadows on the wall.",
+              "sources": ["E04"]
+            }
+          ],
+          "delete": ["m10"]
+        },
+        "problems": [],
+        "tokens_after": 82,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two individuals sitting at a table with laptops. They are engaged in a discussion or collaborative work. The table is covered with a green tablecloth on one side and an orange tablecloth on the other. There are several papers and documents spread out on the table. The room has a neutral color scheme with white walls and a painting on the wall. There is a printer on the left side of the table, and a trash can is visible on the floor. The overall",
+      "secs": 2.67
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 82,
+    "n_lines": 2,
+    "secs": 4.85
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The room has a white wall with a painting and a door in the background.\", \"sources\": [\"E07\"]}], \"update\": [{\"id\": \"m11\", \"text\": \"The room has a neutral color scheme with white walls and a painting on the wall.\", \"sources\": [\"E04\", \"E06\", \"E07\"]}], \"delete\": [\"m9\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The room has a white wall with a painting and a door in the background.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m11",
+              "text": "The room has a neutral color scheme with white walls and a painting on the wall.",
+              "sources": ["E04", "E06", "E07"]
+            }
+          ],
+          "delete": ["m9"]
+        },
+        "problems": [],
+        "tokens_after": 121,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two individuals sitting at a table in a room. The table is covered with a green tablecloth on one side and an orange tablecloth on the other. There are laptops, papers, and other items on the table. The room has a white wall with a painting and a door in the background. There is a trash can on the floor near the table. The room appears to be a workspace or office.",
+      "secs": 2.43
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 121,
+    "n_lines": 2,
+    "secs": 4.85
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The room has a white wall with a painting and a door in the background.\", \"sources\": [\"E07\"]}], \"update\": [{\"id\": \"m11\", \"text\": \"The room has a neutral color scheme with white walls and a painting on the wall.\", \"sources\": [\"E04\", \"E06\", \"E07\"]}], \"delete\": [\"m12\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The room has a white wall with a painting and a door in the background.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m11",
+              "text": "The room has a neutral color scheme with white walls and a painting on the wall.",
+              "sources": ["E04", "E06", "E07"]
+            }
+          ],
+          "delete": ["m12"]
+        },
+        "problems": [],
+        "tokens_after": 121,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two individuals sitting at a table in a room. They are working on laptops, surrounded by papers and a printer. The table is covered with a green tablecloth on one side and an orange tablecloth on the other. The room has a white wall with a painting and a door in the background. There is a trash can on the floor near the table. The overall scene appears to be a workspace or office environment.",
+      "secs": 2.48
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 121,
+    "n_lines": 2,
+    "secs": 4.92
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The room has a white wall with a painting, a ceiling light, and a door in the background.\", \"sources\": [\"E07\"]}], \"update\": [{\"id\": \"m11\", \"text\": \"The room has a neutral color scheme with white walls and a painting on the wall.\", \"sources\": [\"E04\", \"E06\", \"E07\"]}], \"delete\": [\"m13\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The room has a white wall with a painting, a ceiling light, and a door in the background.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m11",
+              "text": "The room has a neutral color scheme with white walls and a painting on the wall.",
+              "sources": ["E04", "E06", "E07"]
+            }
+          ],
+          "delete": ["m13"]
+        },
+        "problems": [],
+        "tokens_after": 126,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two individuals standing in a room with a table covered by a green cloth. On the table, there is a laptop, a printer, and some papers. The room has a white wall with a painting, a ceiling light, and a door in the background. There is also a small table with a plant and a trash can nearby. The room appears to be a workspace or office.",
+      "secs": 2.31
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 126,
+    "n_lines": 2,
+    "secs": 4.89
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The room has a neutral color scheme with white walls and a painting on the wall.\", \"sources\": [\"E10\"]}], \"update\": [{\"id\": \"m11\", \"text\": \"The room has a neutral color scheme with white walls and a painting on the wall.\", \"sources\": [\"E04\", \"E06\", \"E07\"]}], \"delete\": [\"m14\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The room has a neutral color scheme with white walls and a painting on the wall.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m11",
+              "text": "The room has a neutral color scheme with white walls and a painting on the wall.",
+              "sources": ["E04", "E06", "E07"]
+            }
+          ],
+          "delete": ["m14"]
+        },
+        "problems": [
+          "duplicate add rejected: The room has a neutral color scheme with white walls and a painting on the wall."
+        ],
+        "tokens_after": 80,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The room has a neutral color scheme with white walls and a painting on the wall.\", \"sources\": [\"E10\"]}, {\"text\": \"The room has a white wall with a painting, a ceiling light, and a door in the background.\", \"sources\": [\"E10\"]}, {\"text\": \"The room appears to be a home office or study area.\", \"sources\": [\"E10\"]}, {\"text\": \"The colors in the room\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The room has a neutral color scheme with white walls and a painting on the wall.",
+              "sources": ["E10"]
+            },
+            {
+              "text": "The room has a white wall with a painting, a ceiling light, and a door in the background.",
+              "sources": ["E10"]
+            },
+            {
+              "text": "The room appears to be a home office or study area.",
+              "sources": ["E10"]
+            },
+            {
+              "text": "The colors in the room",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: The room has a neutral color scheme with white walls and a painting on the wall.",
+          "duplicate add rejected: The room has a white wall with a painting, a ceiling light, and a door in the background."
+        ],
+        "tokens_after": 193,
+        "duplicates_rejected": 2
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two individuals sitting at a table in a room. One person is wearing a white shirt and the other is wearing a black shirt. They are both looking at a laptop screen. The table is covered with a green cloth and has a printer, a mouse, and some papers on it. There is a curtain on the left side of the room, and a painting on the wall. The room appears to be a home office or study area. The colors in the room",
+      "secs": 2.68
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 3,
+    "tokens": 193,
+    "n_lines": 4,
+    "secs": 8.43
+  },
+  {
+    "item_id": "E11",
+    "step": 11,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The room has a white wall with a painting and a small picture frame.\", \"sources\": [\"E11\"]}], \"update\": [{\"id\": \"m11\", \"text\": \"The room has a neutral color scheme with white walls and a painting on the wall.\", \"sources\": [\"E04\", \"E06\", \"E07\"]}], \"delete\": [\"m14\", \"m15\", \"m16\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The room has a white wall with a painting and a small picture frame.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m11",
+              "text": "The room has a neutral color scheme with white walls and a painting on the wall.",
+              "sources": ["E04", "E06", "E07"]
+            }
+          ],
+          "delete": ["m14", "m15", "m16"]
+        },
+        "problems": [],
+        "tokens_after": 120,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two individuals sitting at a table with laptops and papers. The table is covered with a green tablecloth on one side and an orange tablecloth on the other. There is a printer on the left side of the table, and a trash can is visible on the floor to the right. The room has a white wall with a painting and a small picture frame. The individuals appear to be working or studying.",
+      "secs": 2.4
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 120,
+    "n_lines": 2,
+    "secs": 5.1
+  },
+  {
+    "item_id": "E12",
+    "step": 12,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The room has a white wall with a painting and a door in the background.\", \"sources\": [\"E12\"]}], \"update\": [{\"id\": \"m11\", \"text\": \"The room has a neutral color scheme with white walls and a painting on the wall.\", \"sources\": [\"E04\", \"E06\", \"E07\"]}], \"delete\": [\"m17\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The room has a white wall with a painting and a door in the background.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m11",
+              "text": "The room has a neutral color scheme with white walls and a painting on the wall.",
+              "sources": ["E04", "E06", "E07"]
+            }
+          ],
+          "delete": ["m17"]
+        },
+        "problems": [],
+        "tokens_after": 121,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two individuals sitting at a table in a room. The table is covered with a green cloth on one side and an orange cloth on the other. There are two laptops, a printer, and some papers on the table. The room has a white wall with a painting and a door in the background. There is a small table with a white cloth to the left of the main table and a trash can on the floor near the door. The room appears to be a",
+      "secs": 2.67
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 121,
+    "n_lines": 2,
+    "secs": 5.31
+  },
+  {
+    "item_id": "E13",
+    "step": 13,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The room has a white wall with a painting, a door, and a trash can in the background.\", \"sources\": [\"E13\"]}], \"update\": [{\"id\": \"m11\", \"text\": \"The room has a neutral color scheme with white walls and a painting on the wall.\", \"sources\": [\"E04\", \"E06\", \"E07\"]}], \"delete\": [\"m18\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The room has a white wall with a painting, a door, and a trash can in the background.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m11",
+              "text": "The room has a neutral color scheme with white walls and a painting on the wall.",
+              "sources": ["E04", "E06", "E07"]
+            }
+          ],
+          "delete": ["m18"]
+        },
+        "problems": [],
+        "tokens_after": 126,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two individuals in an office setting. One person is standing and interacting with a laptop on a table covered with a green tablecloth, while the other person is seated and writing on a piece of paper. The table also has a printer and some other items on it. The room has a white wall with a painting, a door, and a trash can in the background. The floor is tiled, and there is a broom leaning against the wall. The overall scene",
+      "secs": 2.87
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 126,
+    "n_lines": 2,
+    "secs": 5.53
+  },
+  {
+    "item_id": "E14",
+    "step": 14,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The room has a white curtain on the left side and a painting on the wall.\", \"sources\": [\"E14\"]}], \"update\": [{\"id\": \"m11\", \"text\": \"The room has a neutral color scheme with white walls and a painting on the wall.\", \"sources\": [\"E04\", \"E06\", \"E07\"]}], \"delete\": [\"m19\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The room has a white curtain on the left side and a painting on the wall.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m11",
+              "text": "The room has a neutral color scheme with white walls and a painting on the wall.",
+              "sources": ["E04", "E06", "E07"]
+            }
+          ],
+          "delete": ["m19"]
+        },
+        "problems": [],
+        "tokens_after": 122,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two individuals sitting at a table with two laptops. The table is covered with a green and orange tablecloth. There is a printer on the left side of the table, and a broom and dustpan are leaning against the wall in the background. The room has a white curtain on the left side and a painting on the wall. The individuals are focused on their laptops, and there is a small table with a white cloth and a bucket on the floor. The",
+      "secs": 2.72
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 122,
+    "n_lines": 2,
+    "secs": 5.31
+  },
+  {
+    "item_id": "E15",
+    "step": 15,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The room has a white curtain, a painting on the wall, and a trash can on the floor.\", \"sources\": [\"E15\"]}], \"update\": [{\"id\": \"m20\", \"text\": \"The room has a white curtain on the left side and a painting on the wall.\", \"sources\": [\"E15\"]}], \"delete\": [\"m11\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The room has a white curtain, a painting on the wall, and a trash can on the floor.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m20",
+              "text": "The room has a white curtain on the left side and a painting on the wall.",
+              "sources": ["E15"]
+            }
+          ],
+          "delete": ["m11"]
+        },
+        "problems": [],
+        "tokens_after": 107,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two individuals sitting at a table with laptops. The table is covered with a green and orange tablecloth. There is a printer, a plastic bag, and a metal stand on the table. The room has a white curtain, a painting on the wall, and a trash can on the floor. The individuals are focused on their laptops, and the room appears to be a home office or study area.",
+      "secs": 2.44
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 107,
+    "n_lines": 2,
+    "secs": 4.89
+  },
+  {
+    "item_id": "E16",
+    "step": 16,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A pair of hands wearing black gloves is reaching for a piece of paper on a metal shelf.\", \"sources\": [\"E16\"]}], \"update\": [{\"id\": \"m20\", \"text\": \"The room has a white curtain on the left side, a painting on the wall, and a pair of hands wearing black gloves reaching for a piece of paper on a metal shelf.\", \"sources\": [\"E16\", \"m20\"]}], \"delete\": [\"m21\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A pair of hands wearing black gloves is reaching for a piece of paper on a metal shelf.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m20",
+              "text": "The room has a white curtain on the left side, a painting on the wall, and a pair of hands wearing black gloves reaching for a piece of paper on a metal shelf.",
+              "sources": ["E16", "m20"]
+            }
+          ],
+          "delete": ["m21"]
+        },
+        "problems": ["update m20: undelivered sources dropped"],
+        "tokens_after": 143,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a pair of hands wearing black gloves reaching for a piece of paper on a metal shelf. The shelf is filled with various items, including a stack of books, a notebook, and a pen. The books are stacked on the left side of the shelf, and the notebook and pen are on the right side. The background includes a wall and a floor. The colors in the image are muted, with the black gloves and metal shelf being prominent. There is no readable",
+      "secs": 2.7
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 143,
+    "n_lines": 2,
+    "secs": 5.63
+  },
+  {
+    "item_id": "E17",
+    "step": 17,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A pair of hands wearing black gloves is reaching for a piece of paper on a metal shelf.\", \"sources\": [\"E16\"]}], \"update\": [{\"id\": \"m22\", \"text\": \"A pair of hands wearing black gloves is reaching for a piece of paper on a metal shelf.\", \"sources\": [\"E16\"]}], \"delete\": [\"m20\", \"m21\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A pair of hands wearing black gloves is reaching for a piece of paper on a metal shelf.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m22",
+              "text": "A pair of hands wearing black gloves is reaching for a piece of paper on a metal shelf.",
+              "sources": ["E16"]
+            }
+          ],
+          "delete": ["m20", "m21"]
+        },
+        "problems": [
+          "delete of unknown line m21",
+          "duplicate add rejected: A pair of hands wearing black gloves is reaching for a piece of paper on a metal shelf."
+        ],
+        "tokens_after": 44,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The room has a white curtain on the left side.\", \"sources\": [\"E17\"]}, {\"text\": \"There is a trash can on the floor.\", \"sources\": [\"E17\"]}, {\"text\": \"The scene appears to be set in a home office or study area.\", \"sources\": [\"E17\"]}, {\"text\": \"The table is covered with a green tablecloth on one side and an orange tablecloth on the other.\", \"sources\": [\"E17\"]}, {\"text\": \"There is a printer, a water bottle, and some papers on the table.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The room has a white curtain on the left side.",
+              "sources": ["E17"]
+            },
+            {
+              "text": "There is a trash can on the floor.",
+              "sources": ["E17"]
+            },
+            {
+              "text": "The scene appears to be set in a home office or study area.",
+              "sources": ["E17"]
+            },
+            {
+              "text": "The table is covered with a green tablecloth on one side and an orange tablecloth on the other.",
+              "sources": ["E17"]
+            },
+            {
+              "text": "There is a printer, a water bottle, and some papers on the table.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 341,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two individuals sitting at a table with laptops, working together. The table is covered with a green tablecloth on one side and an orange tablecloth on the other. There is a printer, a water bottle, and some papers on the table. The room has a white curtain on the left side and a trash can on the floor. The scene appears to be set in a home office or study area.",
+      "secs": 2.65
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "tokens": 341,
+    "n_lines": 7,
+    "secs": 9.28
+  },
+  {
+    "item_id": "E18",
+    "step": 18,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"There are two laptops on the table.\", \"sources\": [\"E18\"]}], \"update\": [{\"id\": \"m26\", \"text\": \"The table is covered with a green tablecloth on one side and an orange tablecloth on the other.\", \"sources\": [\"E17\"]}], \"delete\": [\"m27\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "There are two laptops on the table.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m26",
+              "text": "The table is covered with a green tablecloth on one side and an orange tablecloth on the other.",
+              "sources": ["E17"]
+            }
+          ],
+          "delete": ["m27"]
+        },
+        "problems": [],
+        "tokens_after": 334,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a room with a table covered in a green and orange tablecloth. On the table, there are two laptops, a printer, and some papers. There are two people in the room, one standing near the table and another walking by. The room has a white curtain, a painting on the wall, and a trash can on the floor. The room appears to be a home office or study area.",
+      "secs": 2.6
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 334,
+    "n_lines": 7,
+    "secs": 4.92
+  },
+  {
+    "item_id": "E19",
+    "step": 19,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The room has a white curtain on the left side.\", \"sources\": [\"E19\"]}, {\"text\": \"There is a trash can on the floor.\", \"sources\": [\"E19\"]}, {\"text\": \"A painting on the wall.\", \"sources\": [\"E19\"]}, {\"text\": \"The table is covered with a green and orange tablecloth.\", \"sources\": [\"E19\"]}, {\"text\": \"There are two laptops on the table.\", \"sources\": [\"E19\"]}], \"update\": [{\"id\": \"m20\", \"text\": \"The room has a white curtain on the left side, a painting on the wall, and a pair of hands wearing black gloves reaching for a piece of paper on a metal shelf.\", \"sources\": [\"E19\"]}], \"delete\": [\"m22\", \"m23\", \"m24\", \"m25\", \"m26\", \"m28\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The room has a white curtain on the left side.",
+              "sources": ["E19"]
+            },
+            {
+              "text": "There is a trash can on the floor.",
+              "sources": ["E19"]
+            },
+            {
+              "text": "A painting on the wall.",
+              "sources": ["E19"]
+            },
+            {
+              "text": "The table is covered with a green and orange tablecloth.",
+              "sources": ["E19"]
+            },
+            {
+              "text": "There are two laptops on the table.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m20",
+              "text": "The room has a white curtain on the left side, a painting on the wall, and a pair of hands wearing black gloves reaching for a piece of paper on a metal shelf.",
+              "sources": ["E19"]
+            }
+          ],
+          "delete": ["m22", "m23", "m24", "m25", "m26", "m28"]
+        },
+        "problems": [],
+        "tokens_after": 291,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two individuals sitting at a table with laptops, engaged in a discussion or collaborative work. The table is covered with a green and orange tablecloth. On the table, there are two laptops, papers, and some other items. The room has a white curtain on the left side, a trash can on the floor, and a painting on the wall. The overall setting appears to be a home or office environment.",
+      "secs": 2.64
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 291,
+    "n_lines": 6,
+    "secs": 8.08
+  },
+  {
+    "item_id": "E20",
+    "step": 20,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"There are two individuals sitting at a table with two laptops.\", \"sources\": [\"E20\"]}, {\"text\": \"The table is covered with a green and orange tablecloth.\", \"sources\": [\"E20\"]}, {\"text\": \"On the table, there are several items including a printer, a book, and some papers.\", \"sources\": [\"E20\"]}, {\"text\": \"The room has a white curtain on the left side and a trash can on the floor.\", \"sources\": [\"E20\"]}, {\"text\": \"The walls are painted white, and there is a painting on the wall above the table.\", \"sources\": [\"E20\"]}, {\"text\": \"The room appears to be a home office or study area.\", \"sources\": [\"E20\"]}], \"update\": [{\"id\": \"m29\", \"text\": \"The room has a white curtain on the left side.\", \"sources\": [\"E19\"]}], \"delete\": [\"m30\", \"m31\", \"m32\", \"m33\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "There are two individuals sitting at a table with two laptops.",
+              "sources": ["E20"]
+            },
+            {
+              "text": "The table is covered with a green and orange tablecloth.",
+              "sources": ["E20"]
+            },
+            {
+              "text": "On the table, there are several items including a printer, a book, and some papers.",
+              "sources": ["E20"]
+            },
+            {
+              "text": "The room has a white curtain on the left side and a trash can on the floor.",
+              "sources": ["E20"]
+            },
+            {
+              "text": "The walls are painted white, and there is a painting on the wall above the table.",
+              "sources": ["E20"]
+            },
+            {
+              "text": "The room appears to be a home office or study area.",
+              "sources": ["E20"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m29",
+              "text": "The room has a white curtain on the left side.",
+              "sources": ["E19"]
+            }
+          ],
+          "delete": ["m30", "m31", "m32", "m33"]
+        },
+        "problems": [],
+        "tokens_after": 397,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two individuals sitting at a table with two laptops. The table is covered with a green and orange tablecloth. On the table, there are several items including a printer, a book, and some papers. The room has a white curtain on the left side and a trash can on the floor. The walls are painted white, and there is a painting on the wall above the table. The room appears to be a home office or study area.",
+      "secs": 2.72
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 397,
+    "n_lines": 8,
+    "secs": 8.97
+  },
+  {
+    "item_id": "E21",
+    "step": 21,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"There is a green and orange tablecloth on the table.\", \"sources\": [\"E21\"]}], \"update\": [{\"id\": \"m35\", \"text\": \"The table is covered with a green and orange tablecloth.\", \"sources\": [\"E21\"]}], \"delete\": [\"m36\", \"m37\", \"m38\", \"m39\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "There is a green and orange tablecloth on the table.",
+              "sources": ["E21"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m35",
+              "text": "The table is covered with a green and orange tablecloth.",
+              "sources": ["E21"]
+            }
+          ],
+          "delete": ["m36", "m37", "m38", "m39"]
+        },
+        "problems": [],
+        "tokens_after": 287,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two individuals sitting at a table with a green and orange tablecloth. They are looking at a laptop. The table has a printer, a cup, and some papers on it. There is a broom and a dustpan leaning against the wall, a small table with a lamp, and a trash can nearby. The room has white walls and a door in the background. The colors in the image are predominantly green, orange, and white.",
+      "secs": 2.7
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 287,
+    "n_lines": 5,
+    "secs": 5.14
+  },
+  {
+    "item_id": "E22",
+    "step": 22,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"There is a green and orange tablecloth on the table.\", \"sources\": [\"E22\"]}], \"update\": [{\"id\": \"m35\", \"text\": \"The table is covered with a green and orange tablecloth.\", \"sources\": [\"E20\", \"E21\"]}], \"delete\": [\"m34\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "There is a green and orange tablecloth on the table.",
+              "sources": ["E22"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m35",
+              "text": "The table is covered with a green and orange tablecloth.",
+              "sources": ["E20", "E21"]
+            }
+          ],
+          "delete": ["m34"]
+        },
+        "problems": ["duplicate add rejected: There is a green and orange tablecloth on the table."],
+        "tokens_after": 249,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"There is a printer, a laptop, and a small plant on the table.\", \"sources\": [\"E22\"]}, {\"text\": \"The room has a white floor.\", \"sources\": [\"E22\"]}, {\"text\": \"There is a small trash can on the floor near the table.\", \"sources\": [\"E22\"]}, {\"text\": \"The room appears to be a home office or a study area.\", \"sources\": [\"E22\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "There is a printer, a laptop, and a small plant on the table.",
+              "sources": ["E22"]
+            },
+            {
+              "text": "The room has a white floor.",
+              "sources": ["E22"]
+            },
+            {
+              "text": "There is a small trash can on the floor near the table.",
+              "sources": ["E22"]
+            },
+            {
+              "text": "The room appears to be a home office or a study area.",
+              "sources": ["E22"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 436,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a room with a table covered by a green and orange tablecloth. On the table, there is a printer, a laptop, and a small plant. The room has a white floor, a white wall with a painting, and a door in the background. There is a small trash can on the floor near the table. The room appears to be a home office or a study area.",
+      "secs": 2.36
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "tokens": 436,
+    "n_lines": 9,
+    "secs": 7.63
+  }
+]

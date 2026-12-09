@@ -1,0 +1,11 @@
+<strategy>
+Prioritizes multi-modal evidence with identifiable landmarks and actionable numerical/categorical details using `mX [source]: [Key detail]` formatting under 512 tokens. Applies semantic similarity (Jaccard index on keywords) for deduplication, replacing duplicates with higher-quality entries. Eviction follows strict hierarchy: replace generic descriptors first (e.g., "crowds" → "brick debris"), then remove text-only entries if richer media exists, finally evict oldest items. Maintains contextual priorities—structural collapses > infrastructure impacts > rescue ops—to preserve critical event context. Validates entries against source metadata, rejects vague terms like "destroyed," ensures keyword uniqueness, and enforces precise citations. Memory focuses on dense, multimodal snapshots of events to maximize retrieval accuracy.
+</strategy>
+
+<rationale>
+This strategy emphasizes specificity and reliability. By prioritizing identifiable landmarks and numerical data, the system retains high-value information for accurate QA. Deduplication via Jaccard indexing prevents redundancy while ensuring only the best version survives. Contextual tiering aligns with domain knowledge—structural collapse details often answer more complex questions than generic observations. Token limits force concise encoding, pushing agents toward salient details. Validation steps reduce hallucination risks (e.g., requiring explicit citations). Trade-offs include potential loss of low-priority but occasionally useful edge cases, though empirical scores suggest gains outweigh costs in typical scenarios.
+</rationale>
+
+<changes>
+Adjusted token limit enforcement to prevent overflow during mass deletions/additions. Added explicit validation rule for timestamp ordering during evictions. Refined contextual priority wording to emphasize hierarchical decision-making clarity. Explicitly tied keyword uniqueness checks to both deduplication and entry creation phases.
+</changes>

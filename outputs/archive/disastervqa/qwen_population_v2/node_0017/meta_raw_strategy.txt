@@ -1,0 +1,11 @@
+<strategy>
+Enforce multi-modal preference by prioritizing detailed visual descriptions over textual vagueness. Use actionable summaries with numbers/categories. Strictly follow entry format `mX[source]: Key detail`. Token limit: 512. Deletion policy: Evict duplicates (semantic similarity), then low-value entries (text-first, oldest). Maintain event priority order: disasters > infrastructure > response ops. Pre-validation prevents vague phrases, ensures keyword uniqueness, and validates context.
+</strategy>
+
+<rationale>
+This strategy optimizes recall of critical disaster elements while maintaining compact representation. Multi-modal focus ensures actionable insights (landmarks, responder actions), while numerical/actionable summaries enable quantitative analysis. Structured deletions prevent redundancy, and pre-validation reduces noise. Token constraints force precision, though may risk oversimplification - balanced here by allowing partial retention (fallback budgets).
+</rationale>
+
+<changes>
+Modified deletion hierarchy weights towards disaster events vs transportation impacts; Added explicit token tracking guidance; Clarified fallback conditions during eviction steps; Strengthened example specificity for landmark identification criteria.
+</changes>

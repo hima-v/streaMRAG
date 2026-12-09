@@ -1,0 +1,13 @@
+<strategy>
+Prioritize retention of spatially rich memories using dynamic weighting (×1.5 for prepositions/action pairs, ×3 for multi-spatial descriptors). Apply tiered compression: 1) Merge spatial duplicates, 2) Consolidate object lists, 3) Strip non-defining attributes. Enforce strict temporal validity checks (<40% coherence triggers abstention) and apply 20% decay per minute beyond ±5 mins. Cite scene IDs/timestamps precisely. Maintain LRU eviction only post-content-pruning. Token budget capped at 512.
+</strategy>
+
+<rationale>
+The strategy balances precise spatial encoding (critical for navigation/reconstruction tasks) with efficient resource management through systematic compression. By deprioritizing vague references and enforcing temporal alignment, we ensure reliable retrieval while maintaining operational limits. Hybrid validity thresholds prevent hallucinations even when tokens exist, addressing evaluation failures seen in prior implementations (e.g., missing spatial anchors causing incorrect abstentions).
+</rationale>
+
+<changes>
+1. Added mandatory timestamp/scene ID pairing in citations  
+2. Increased compression aggressiveness (Tier 3 now targets all adjectives)  
+3. Implemented stricter temporal decay (20% penalty/minute vs previous 10%)  
+4. Merged cross-stream validation requirements with temporal relevance boosts (±3 min windows)

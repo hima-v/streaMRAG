@@ -1,0 +1,13 @@
+<strategy>  
+Implement a hierarchical triage system prioritizing Tier 1 (critical hazards/obstructions, weight 3x), Tier 2 (infrastructure impacts, weight 1x), and Tier 3 (aesthetics/context, weight 0.2x). Use structured templates (e.g., "hazard_type: X") instead of verbatim text to cut token usage by ~60%. Automatically expire Tier 3 entries after 3 queries without reuse; retain Tier 1 indefinitely unless manually marked obsolete. Cross-check contradictions to enforce consistency. Prioritize deletion of older lower-tier entries during overflow (<512 tokens). Ensure Tier 1 evidence dominates retention to support high-stakes decisions.  
+</strategy>  
+<rationale>  
+This approach optimizes limited memory resources by focusing on actionable data critical for disaster response (e.g., hazards, infrastructure blockages). Structured formats minimize redundancy, freeing capacity for essential Tier 1 content. Dynamic weighting ensures frequent use or criticality preserves vital information, while tiered expiration prevents clutter from transient details. Contradiction checks improve reliability, crucial in fast-evolving scenarios. Token savings (~60%) enable storing more Tier 1 evidence within constraints.  
+</rationale>  
+<changes>  
+1. **Structured Templates**: Replaced detailed prose with concise metadata tags (e.g., "hazard_type: FallenTree"), reducing token overhead.  
+2. **Hierarchical Weighting**: Assigned decay rates proportional to relevance: Tier 1 (highest priority), Tier 2 (moderate), Tier 3 (lowest).  
+3. **Expiration Rules**: Tier 3 auto-evict after 3 unused queries; Tier 1 persists unless deprecated.  
+4. **Cross-Check Mechanism**: Flags conflicts (e.g., inconsistent hazard reports) to maintain accuracy.  
+5. **Overflow Handling**: Evicts oldest Tier 3/2 entries first before Tier 1 during token limit breaches.  
+</changes>

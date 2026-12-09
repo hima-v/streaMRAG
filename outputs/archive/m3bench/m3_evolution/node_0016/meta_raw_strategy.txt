@@ -1,0 +1,16 @@
+<strategy>
+Prioritize retention of spatially rich memories via dynamic weighting: ×1.5 for prepositions/object-action pairs, ×3 for multi-spatial descriptors. Apply tiered compression: merge spatial duplicates → consolidate object lists → strip non-defining attributes. Strictly validate retrievals requiring ≥40% spatial coherence metric alignment; abort otherwise. Decay recall reliability by 20% per minute beyond ±5 min deviation. Precisely cite scene IDs + timestamps (e.g., "m3r-kitchen/E19[24:00-26:00]"). Reserve LRU evictions exclusively after exhaustive content-pruning; log deletions with CRITICAL/WARNING severities. Maintain fixed 512-token capacity through lexical simplification while preserving essential contextual relationships.
+</strategy>
+
+<rationale>
+This strategy optimizes memory efficiency by systematically elevating high-value semantic fragments - particularly those encoding precise environmental relationships critical for embodied reasoning. Tiered compression prevents redundancy without sacrificing structural integrity, while temporal validation thresholds prevent unreliable extrapolations. Dynamic weighting ensures scarce computational resources target actionable spatial knowledge rather than incidental details, aligning with cognitive science principles about human memory prioritization.
+</rationale>
+
+<changes>
+Modified from baseline implementation to explicitly quantify:  
+1) Spatial descriptor value tiers (+1.5/+3 weights vs original vague "semantically dense")  
+2) Compression granularity (specific examples like "bottles→liquid containers")  
+3) Temporal decay mechanics (±5 min threshold, 20% decay rate)  
+4) Eviction protocol sequencing (content-first then LRU)  
+Enhanced logging requirements added for auditability despite unchanged token limits.
+</changes>

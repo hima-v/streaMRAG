@@ -1,0 +1,383 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The image shows a scene of a collapsed building at night. There are two individuals, one wearing a white helmet and the other in a green vest, standing on a ladder and working near the debris. The building has significant structural damage, with collapsed walls and exposed beams. The area is illuminated by artificial lighting, and there are power lines visible in the foreground. The scene appears to be a rescue or investigation operation.\", \"sources\": [\"E01\"]}]}",
+          "",
+          "{\"update\": [{\"id\": \"E01\", \"text\": \"The image shows a scene of a collapsed building at night. There are two individuals, one wearing a white helmet and the other in a green vest, standing on a ladder and working near the debris. The building has significant structural damage, with collapsed walls and exposed beams. The area is illuminated by artificial lighting, and there are power lines visible in the foreground. The scene appears to be a rescue or investigation operation.\", \"sources\": [\"E01\"]}]}",
+          "",
+          "{\"delete\": [\"E01\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The image shows a scene of a collapsed building at night. There are two individuals, one wearing a white helmet and the other in a green vest, standing on a ladder and working near the debris. The building has significant structural damage, with collapsed walls and exposed beams. The area is illuminated by artificial lighting, and there are power lines visible in the foreground. The scene appears to be a rescue or investigation operation.",
+              "sources": ["E01"]
+            }
+          ]
+        },
+        "problems": [],
+        "tokens_after": 110,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a scene of a collapsed building at night. There are two individuals, one wearing a white helmet and the other in a green vest, standing on a ladder and working near the debris. The building has significant structural damage, with collapsed walls and exposed beams. The area is illuminated by artificial lighting, and there are power lines visible in the foreground. The scene appears to be a rescue or investigation operation.",
+      "secs": 2.22
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 110,
+    "n_lines": 1,
+    "secs": 7.67
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The image shows a social media photo of a car parked on a cracked asphalt road. There are several people around, including a police officer in a high-visibility vest and a man in a red shirt. The car is a Toyota, and the scene appears to be taking place in an urban area, possibly near a building with a concrete facade. The road is damaged, with large cracks visible, and there is debris on the ground. The text on the police officer's vest reads\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The image shows a social media photo of a car parked on a cracked asphalt road. There are several people around, including a police officer in a high-visibility vest and a man in a red shirt. The car is a Toyota, and the scene appears to be taking place in an urban area, possibly near a building with a concrete facade. The road is damaged, with large cracks visible, and there is debris on the ground. The text on the police officer's vest reads",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 233,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a social media photo of a car parked on a cracked asphalt road. There are several people around, including a police officer in a high-visibility vest and a man in a red shirt. The car is a Toyota, and the scene appears to be taking place in an urban area, possibly near a building with a concrete facade. The road is damaged, with large cracks visible, and there is debris on the ground. The text on the police officer's vest reads",
+      "secs": 2.79
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 233,
+    "n_lines": 2,
+    "secs": 6.0
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The image shows a scene of a rescue operation at a collapsed building. There are several people, including emergency responders and civilians, with their hands raised in the air. The responders are wearing helmets and high-visibility vests, and some are using tools to search through the rubble. The building is in ruins, with debris scattered around. The scene appears to be taking place outdoors, possibly in an urban area. The colors are muted due to the dust and debris, with some responders wearing\", \"sources\": [\"E03\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"The image shows a scene of a collapsed building at night. There are two individuals, one wearing a white helmet and the other in a green vest, standing on a ladder and working near the debris. The building has significant structural damage, with collapsed walls and exposed beams. The area is illuminated by artificial lighting, and there are power lines visible in the foreground. The scene appears to be a rescue or investigation operation.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The image shows a scene of a rescue operation at a collapsed building. There are several people, including emergency responders and civilians, with their hands raised in the air. The responders are wearing helmets and high-visibility vests, and some are using tools to search through the rubble. The building is in ruins, with debris scattered around. The scene appears to be taking place outdoors, possibly in an urban area. The colors are muted due to the dust and debris, with some responders wearing",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "The image shows a scene of a collapsed building at night. There are two individuals, one wearing a white helmet and the other in a green vest, standing on a ladder and working near the debris. The building has significant structural damage, with collapsed walls and exposed beams. The area is illuminated by artificial lighting, and there are power lines visible in the foreground. The scene appears to be a rescue or investigation operation.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [],
+        "tokens_after": 236,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a scene of a rescue operation at a collapsed building. There are several people, including emergency responders and civilians, with their hands raised in the air. The responders are wearing helmets and high-visibility vests, and some are using tools to search through the rubble. The building is in ruins, with debris scattered around. The scene appears to be taking place outdoors, possibly in an urban area. The colors are muted due to the dust and debris, with some responders wearing",
+      "secs": 2.8
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 236,
+    "n_lines": 2,
+    "secs": 8.65
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman is riding a yellow tricycle with a cargo area in front, next to a partially demolished building with yellow walls and piles of debris. The scene is outdoors, with a cloudy sky overhead and some greenery in the background. The tricycle is primarily yellow, and there is a green object in the cargo area. The woman is wearing a white shirt and purple shorts. There is no readable text in the image.\", \"sources\": [\"E04\"]}]}, {\"update\": [{\"id\": \"m1\", \"text\": \"The image shows a scene of a collapsed building at night. There are two individuals, one wearing a white helmet and the other in a green vest, standing on a ladder and working near the debris. The building has significant structural damage, with collapsed walls and exposed beams. The area is illuminated by artificial lighting, and there are power lines visible in the foreground. The scene appears to be a rescue or investigation operation.\", \"sources\": [\"E01\"]}]}, {\"delete\": [\"m3\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman is riding a yellow tricycle with a cargo area in front, next to a partially demolished building with yellow walls and piles of debris. The scene is outdoors, with a cloudy sky overhead and some greenery in the background. The tricycle is primarily yellow, and there is a green object in the cargo area. The woman is wearing a white shirt and purple shorts. There is no readable text in the image.",
+              "sources": ["E04"]
+            }
+          ]
+        },
+        "problems": [],
+        "tokens_after": 349,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "A woman is riding a yellow tricycle with a cargo area in front, next to a partially demolished building with yellow walls and piles of debris. The scene is outdoors, with a cloudy sky overhead and some greenery in the background. The tricycle is primarily yellow, and there is a green object in the cargo area. The woman is wearing a white shirt and purple shorts. There is no readable text in the image.",
+      "secs": 2.54
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 349,
+    "n_lines": 3,
+    "secs": 8.12
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The image shows a group of construction workers and emergency responders working together to rescue a person from a damaged building. The workers are wearing hard hats, safety vests, and gloves. The scene appears to be taking place on a rooftop or an upper floor of a building, with visible debris and structural damage. The workers are using a stretcher to carry the rescued individual, who is covered with a blanket. The background includes a white wall and some blue structures, possibly windows or doors.\", \"sources\": [\"E05\"]}]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The image shows a group of construction workers and emergency responders working together to rescue a person from a damaged building. The workers are wearing hard hats, safety vests, and gloves. The scene appears to be taking place on a rooftop or an upper floor of a building, with visible debris and structural damage. The workers are using a stretcher to carry the rescued individual, who is covered with a blanket. The background includes a white wall and some blue structures, possibly windows or doors.",
+              "sources": ["E05"]
+            }
+          ]
+        },
+        "problems": [],
+        "tokens_after": 475,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a group of construction workers and emergency responders working together to rescue a person from a damaged building. The workers are wearing hard hats, safety vests, and gloves. The scene appears to be taking place on a rooftop or an upper floor of a building, with visible debris and structural damage. The workers are using a stretcher to carry the rescued individual, who is covered with a blanket. The background includes a white wall and some blue structures, possibly windows or doors.",
+      "secs": 2.45
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 475,
+    "n_lines": 4,
+    "secs": 5.49
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The image shows an aerial view of a disaster scene with a large crowd of people gathered around a collapsed building. The crowd appears to be searching through the rubble, possibly for survivors or to recover belongings. The scene is chaotic, with debris scattered everywhere. The building is surrounded by other structures, including residential buildings and a tree. The crowd is diverse, with people wearing different colored clothing. The overall color palette is muted, with the debris and buildings in shades of gray and brown.\", \"sources\": [\"E06\"]}]}, {\"update\": [{\"id\": \"m1\", \"text\": \"The image shows a scene of a collapsed building at night. There are two individuals, one wearing a white helmet and the other in a green vest, standing on a ladder and working near the debris. The building has significant structural damage, with collapsed walls and exposed beams. The area is illuminated by artificial lighting, and there are power lines visible in the foreground. The scene appears to be a rescue or investigation operation.\", \"sources\": [\"E01\"]}]}, {\"delete\": [\"m3\", \"m4\", \"m5\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The image shows an aerial view of a disaster scene with a large crowd of people gathered around a collapsed building. The crowd appears to be searching through the rubble, possibly for survivors or to recover belongings. The scene is chaotic, with debris scattered everywhere. The building is surrounded by other structures, including residential buildings and a tree. The crowd is diverse, with people wearing different colored clothing. The overall color palette is muted, with the debris and buildings in shades of gray and brown.",
+              "sources": ["E06"]
+            }
+          ]
+        },
+        "problems": [],
+        "tokens_after": 599,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The image shows an aerial view of a disaster scene with a large crowd of people gathered around a collapsed building. The crowd appears to be searching through the rubble, possibly for survivors or to recover belongings. The scene is chaotic, with debris scattered everywhere. The building is surrounded by other structures, including residential buildings and a tree. The crowd is diverse, with people wearing different colored clothing. The overall color palette is muted, with the debris and buildings in shades of gray and brown.\", \"sources\": [\"E06\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"The image shows a scene of a collapsed building at night. There are two individuals, one wearing a white helmet and the other in a green vest, standing on a ladder and working near the debris. The building has significant structural damage, with collapsed walls and exposed beams. The area is illuminated by artificial lighting, and there are power lines visible in the foreground. The scene appears to be a rescue or investigation operation.\", \"sources\": [\"E01\"]}], \"delete\": [\"m3\", \"m4\", \"m5\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The image shows an aerial view of a disaster scene with a large crowd of people gathered around a collapsed building. The crowd appears to be searching through the rubble, possibly for survivors or to recover belongings. The scene is chaotic, with debris scattered everywhere. The building is surrounded by other structures, including residential buildings and a tree. The crowd is diverse, with people wearing different colored clothing. The overall color palette is muted, with the debris and buildings in shades of gray and brown.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "The image shows a scene of a collapsed building at night. There are two individuals, one wearing a white helmet and the other in a green vest, standing on a ladder and working near the debris. The building has significant structural damage, with collapsed walls and exposed beams. The area is illuminated by artificial lighting, and there are power lines visible in the foreground. The scene appears to be a rescue or investigation operation.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m3", "m4", "m5"]
+        },
+        "problems": [],
+        "tokens_after": 234,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows an aerial view of a disaster scene with a large crowd of people gathered around a collapsed building. The crowd appears to be searching through the rubble, possibly for survivors or to recover belongings. The scene is chaotic, with debris scattered everywhere. The building is surrounded by other structures, including residential buildings and a tree. The crowd is diverse, with people wearing different colored clothing. The overall color palette is muted, with the debris and buildings in shades of gray and brown.",
+      "secs": 2.79
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 234,
+    "n_lines": 2,
+    "secs": 16.04
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The image shows a scene of destruction with a partially collapsed building and debris surrounding it. A car is partially buried under the rubble, with its door open and items inside. The building appears to be in a state of collapse, with exposed structural elements and collapsed walls. The sky is visible in the background, suggesting an outdoor location. The scene is chaotic, with various pieces of debris scattered around the area.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The image shows a scene of destruction with a partially collapsed building and debris surrounding it. A car is partially buried under the rubble, with its door open and items inside. The building appears to be in a state of collapse, with exposed structural elements and collapsed walls. The sky is visible in the background, suggesting an outdoor location. The scene is chaotic, with various pieces of debris scattered around the area.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 343,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a scene of destruction with a partially collapsed building and debris surrounding it. A car is partially buried under the rubble, with its door open and items inside. The building appears to be in a state of collapse, with exposed structural elements and collapsed walls. The sky is visible in the background, suggesting an outdoor location. The scene is chaotic, with various pieces of debris scattered around the area.",
+      "secs": 2.55
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 343,
+    "n_lines": 3,
+    "secs": 5.65
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The image shows a construction site with a partially demolished building. A yellow excavator is positioned near the ruins, and there are several workers wearing hard hats and safety gear. Debris is scattered around the site, and a large pile of rubble is visible. The sky is overcast, and the overall scene appears to be a rescue or demolition operation. The workers are engaged in clearing the debris and possibly searching for survivors or evidence. The colors are muted due to the overcast weather.\", \"sources\": [\"E08\"]}]}, {\"update\": [{\"id\": \"m1\", \"text\": \"The image shows a scene of a collapsed building at night. There are two individuals, one wearing a white helmet and the other in a green vest, standing on a ladder and working near the debris. The building has significant structural damage, with collapsed walls and exposed beams. The area is illuminated by artificial lighting, and there are power lines visible in the foreground. The scene appears to be a rescue or investigation operation.\", \"sources\": [\"E01\"]}]}, {\"delete\": [\"m6\", \"m7\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The image shows a construction site with a partially demolished building. A yellow excavator is positioned near the ruins, and there are several workers wearing hard hats and safety gear. Debris is scattered around the site, and a large pile of rubble is visible. The sky is overcast, and the overall scene appears to be a rescue or demolition operation. The workers are engaged in clearing the debris and possibly searching for survivors or evidence. The colors are muted due to the overcast weather.",
+              "sources": ["E08"]
+            }
+          ]
+        },
+        "problems": [],
+        "tokens_after": 468,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a construction site with a partially demolished building. A yellow excavator is positioned near the ruins, and there are several workers wearing hard hats and safety gear. Debris is scattered around the site, and a large pile of rubble is visible. The sky is overcast, and the overall scene appears to be a rescue or demolition operation. The workers are engaged in clearing the debris and possibly searching for survivors or evidence. The colors are muted due to the overcast weather",
+      "secs": 2.64
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 468,
+    "n_lines": 4,
+    "secs": 9.34
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The image shows a rescue operation at a collapsed building. There are multiple emergency responders, including firefighters and military personnel, working together to clear debris and search for survivors. The scene is chaotic, with various tools and equipment, such as ladders and searchlights, scattered around. The responders are wearing helmets and protective gear, and the area is illuminated by spotlights. The building appears to be in a state of disrepair, with walls and structures partially collapsed. The responders are actively\", \"sources\": [\"E09\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"The image shows a scene of a collapsed building at night. There are two individuals, one wearing a white helmet and the other in a green vest, standing on a ladder and working near the debris. The building has significant structural damage, with collapsed walls and exposed beams. The area is illuminated by artificial lighting, and there are power lines visible in the foreground. The scene appears to be a rescue or investigation operation.\", \"sources\": [\"E01\"]}], \"delete\": [\"m6\", \"m7\", \"m8\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The image shows a rescue operation at a collapsed building. There are multiple emergency responders, including firefighters and military personnel, working together to clear debris and search for survivors. The scene is chaotic, with various tools and equipment, such as ladders and searchlights, scattered around. The responders are wearing helmets and protective gear, and the area is illuminated by spotlights. The building appears to be in a state of disrepair, with walls and structures partially collapsed. The responders are actively",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "The image shows a scene of a collapsed building at night. There are two individuals, one wearing a white helmet and the other in a green vest, standing on a ladder and working near the debris. The building has significant structural damage, with collapsed walls and exposed beams. The area is illuminated by artificial lighting, and there are power lines visible in the foreground. The scene appears to be a rescue or investigation operation.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m6", "m7", "m8"]
+        },
+        "problems": [],
+        "tokens_after": 237,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a rescue operation at a collapsed building. There are multiple emergency responders, including firefighters and military personnel, working together to clear debris and search for survivors. The scene is chaotic, with various tools and equipment, such as ladders and searchlights, scattered around. The responders are wearing helmets and protective gear, and the area is illuminated by spotlights. The building appears to be in a state of disrepair, with walls and structures partially collapsed. The responders are actively",
+      "secs": 3.07
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 237,
+    "n_lines": 2,
+    "secs": 9.51
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"The image shows a dog in a debris-filled area, likely a site of a recent disaster. The dog is standing on a concrete slab surrounded by rubble, including bricks, stones, and scattered clothing items. There are several pieces of clothing, including a red dress, a black bag, and some blue and black garments. The scene appears to be in an outdoor setting, possibly a garden or a yard, with greenery visible in the background. The overall color palette is dominated by\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "The image shows a dog in a debris-filled area, likely a site of a recent disaster. The dog is standing on a concrete slab surrounded by rubble, including bricks, stones, and scattered clothing items. There are several pieces of clothing, including a red dress, a black bag, and some blue and black garments. The scene appears to be in an outdoor setting, possibly a garden or a yard, with greenery visible in the background. The overall color palette is dominated by",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 362,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a dog in a debris-filled area, likely a site of a recent disaster. The dog is standing on a concrete slab surrounded by rubble, including bricks, stones, and scattered clothing items. There are several pieces of clothing, including a red dress, a black bag, and some blue and black garments. The scene appears to be in an outdoor setting, possibly a garden or a yard, with greenery visible in the background. The overall color palette is dominated by",
+      "secs": 2.76
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 362,
+    "n_lines": 3,
+    "secs": 6.16
+  }
+]

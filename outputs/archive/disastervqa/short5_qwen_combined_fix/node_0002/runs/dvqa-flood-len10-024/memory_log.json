@@ -1,0 +1,533 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Flood - RVs - partially submerged\", \"sources\": [\"E01\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Flood - RVs - partially submerged\", \"sources\": [\"E01\"]}], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Flood - RVs - partially submerged",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Flood - RVs - partially submerged",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": []
+        },
+        "problems": ["update of unknown line m1"],
+        "tokens_after": 34,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 34,
+    "n_lines": 1,
+    "secs": 2.18
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Flood - Street - fully submerged\", \"sources\": [\"E02\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Flood - Street - fully submerged\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Flood - Street - fully submerged",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Flood - Street - fully submerged",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2", "duplicate add rejected: Flood - Street - fully submerged"],
+        "tokens_after": 33,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Street flooding\", \"sources\": [\"E02\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Street flooding - RVs - partially submerged\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Street flooding",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Street flooding - RVs - partially submerged",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 64,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "tokens": 64,
+    "n_lines": 2,
+    "secs": 4.29
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Street flooding - RVs - partially submerged\", \"sources\": [\"E03\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Street flooding - RVs - partially submerged\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Street flooding - RVs - partially submerged",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Street flooding - RVs - partially submerged",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["duplicate add rejected: Street flooding - RVs - partially submerged"],
+        "tokens_after": 35,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Street flooding - RVs - partially submerged\", \"sources\": [\"E03\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Street flooding - RVs - partially submerged\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Street flooding - RVs - partially submerged",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Street flooding - RVs - partially submerged",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["duplicate add rejected: Street flooding - RVs - partially submerged"],
+        "tokens_after": 35,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 35,
+    "n_lines": 1,
+    "secs": 4.12
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Street flooding - pedestrians - partially submerged\", \"sources\": [\"E04\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Street flooding - pedestrians - partially submerged\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Street flooding - pedestrians - partially submerged",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Street flooding - pedestrians - partially submerged",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [
+          "delete of unknown line m2",
+          "duplicate add rejected: Street flooding - pedestrians - partially submerged"
+        ],
+        "tokens_after": 35,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Street flooding - pedestrians - partially submerged\", \"sources\": [\"E04\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Street flooding - pedestrians - partially submerged\", \"sources\": [\"E01\"]}], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Street flooding - pedestrians - partially submerged",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Street flooding - pedestrians - partially submerged",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": []
+        },
+        "problems": ["duplicate add rejected: Street flooding - pedestrians - partially submerged"],
+        "tokens_after": 35,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 35,
+    "n_lines": 1,
+    "secs": 4.11
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Street flooding - man holding rope - partially submerged\", \"sources\": [\"E05\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Street flooding - man holding rope - partially submerged\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Street flooding - man holding rope - partially submerged",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Street flooding - man holding rope - partially submerged",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [
+          "delete of unknown line m2",
+          "duplicate add rejected: Street flooding - man holding rope - partially submerged"
+        ],
+        "tokens_after": 36,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Man in water holding a rope\", \"sources\": [\"E05\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Street flooding - man in water holding a rope - partially submerged\", \"sources\": [\"E01\"]}], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Man in water holding a rope",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Street flooding - man in water holding a rope - partially submerged",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 72,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "tokens": 72,
+    "n_lines": 2,
+    "secs": 4.52
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Street flooding - multiple individuals in water holding ropes - partially submerged\", \"sources\": [\"E06\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Street flooding - multiple individuals in water holding ropes - partially submerged\", \"sources\": [\"E01\"]}], \"delete\": [\"m3\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Street flooding - multiple individuals in water holding ropes - partially submerged",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Street flooding - multiple individuals in water holding ropes - partially submerged",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m3"]
+        },
+        "problems": [
+          "duplicate add rejected: Street flooding - multiple individuals in water holding ropes - partially submerged"
+        ],
+        "tokens_after": 39,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Street flooding - people walking through water\", \"sources\": [\"E06\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Street flooding - people walking through water\", \"sources\": [\"E01\"]}], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Street flooding - people walking through water",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Street flooding - people walking through water",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": []
+        },
+        "problems": ["duplicate add rejected: Street flooding - people walking through water"],
+        "tokens_after": 67,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 67,
+    "n_lines": 2,
+    "secs": 4.04
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Flooded street with people walking through water\", \"sources\": [\"E07\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Street flooding - people walking through water\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Flooded street with people walking through water",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Street flooding - people walking through water",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 102,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 102,
+    "n_lines": 3,
+    "secs": 1.9
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Train station flooded - trains stranded\", \"sources\": [\"E08\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Street flooding - people walking through water\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Train station flooded - trains stranded",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Street flooding - people walking through water",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 135,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 135,
+    "n_lines": 4,
+    "secs": 2.2
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"People carrying children in buckets through flooded street\", \"sources\": [\"E09\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Street flooding - people carrying children in buckets through water\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "People carrying children in buckets through flooded street",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Street flooding - people carrying children in buckets through water",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 173,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 173,
+    "n_lines": 5,
+    "secs": 2.09
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Flooded street with people walking through water\", \"sources\": [\"E10\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Street flooding - people carrying children in buckets through water\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Flooded street with people walking through water",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Street flooding - people carrying children in buckets through water",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [
+          "delete of unknown line m2",
+          "duplicate add rejected: Flooded street with people walking through water"
+        ],
+        "tokens_after": 173,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"People standing on a flooded street under a bridge\", \"sources\": [\"E10\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Street flooding - people carrying children in buckets through water\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "People standing on a flooded street under a bridge",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Street flooding - people carrying children in buckets through water",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 209,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "tokens": 209,
+    "n_lines": 6,
+    "secs": 4.16
+  }
+]

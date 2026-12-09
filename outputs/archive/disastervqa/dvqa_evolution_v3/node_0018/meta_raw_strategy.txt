@@ -1,0 +1,15 @@
+<strategy>
+Retain disaster-critical details (locations, hazards, impacts) via structured metadata (timestamps, tags). Summarize events concisely (<4 lines) prioritizing observable facts over interpretations. During eviction: remove contradictory abstractions first (older conflicting reports), then purge low-frequency/historical data. Update entries only when new data unequivocally overrides prior claims. Log deletions (redundancy/budget) to optimize retention policies. Maintain 512-token limit using hierarchical summarization - store core context separately from ephemeral observations.
+</strategy>
+
+<rationale>
+Current strategy failed to distinguish between factual observation (critical) and speculative interpretation (ephemeral). Abstract phrases ("dark and gloomy") conflicted with later evidence despite timestamp proximity. Metadata tracking enabled temporal analysis but lacked explicit version control for conflicting claims. Strict token limits forced oversimplification, losing spatial relationships crucial for multi-element queries. Deletion rationale logging remains valuable but requires integration with active contradiction detection during writes.
+</rationale>
+
+<changes>
+1. Add "conflict resolution" rule: Cross-reference timestamps + geospatial coordinates before merging/evicting similar events
+2. Implement layered retention: Core context (location/time/infrastructure) always preserved, sensory details subject to periodic review
+3. Introduce metadata weighting system favoring verified sources/timestamps within 24h windows
+4. Expand deletion criteria to include spatial irrelevance relative to current query clusters
+5. Add automated summary validation against source metadata before final storage
+</changes>

@@ -1,0 +1,1106 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 86,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 86,
+    "n_lines": 1,
+    "secs": 2.55
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in the middle of the room, capturing the scene. The room has a white floor, a green chair, a white refrigerator, and a black TV on a stand. There is a plastic bag on the floor near the refrigerator. The room appears to be a kitchen or living area.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing the scene. The room has a white floor, a green chair, a white refrigerator, and a black TV on a stand. There is a plastic bag on the floor near the refrigerator. The room appears to be a kitchen or living area.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 172,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 172,
+    "n_lines": 2,
+    "secs": 2.62
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E01\"]}, {\"text\": \"A robot camera is positioned in the middle of the room, capturing the scene. The room has a white floor, a green chair, a white refrigerator, and a black TV on a stand. There is a plastic bag on the floor near the refrigerator. The room appears to be a kitchen or living area.\", \"sources\": [\"E02\"]}, {\"text\": \"Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E01"]
+            },
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing the scene. The room has a white floor, a green chair, a white refrigerator, and a black TV on a stand. There is a plastic bag on the floor near the refrigerator. The room appears to be a kitchen or living area.",
+              "sources": ["E02"]
+            },
+            {
+              "text": "Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background.",
+          "duplicate add rejected: A robot camera is positioned in the middle of the room, capturing the scene. The room has a white floor, a green chair, a white refrigerator, and a black TV on a stand. There is a plastic bag on the floor near the refrigerator. The room appears to be a kitchen or living area.",
+          "duplicate add rejected: Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 172,
+        "duplicates_rejected": 3
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a red tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a red tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 262,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 3,
+    "tokens": 262,
+    "n_lines": 3,
+    "secs": 9.15
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 354,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 354,
+    "n_lines": 4,
+    "secs": 2.8
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator."
+        ],
+        "tokens_after": 354,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator."
+        ],
+        "tokens_after": 354,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 354,
+    "n_lines": 4,
+    "secs": 5.67
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator."
+        ],
+        "tokens_after": 354,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator."
+        ],
+        "tokens_after": 354,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 354,
+    "n_lines": 4,
+    "secs": 5.67
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator."
+        ],
+        "tokens_after": 354,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator."
+        ],
+        "tokens_after": 354,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 354,
+    "n_lines": 4,
+    "secs": 5.67
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator."
+        ],
+        "tokens_after": 354,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator."
+        ],
+        "tokens_after": 354,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 354,
+    "n_lines": 4,
+    "secs": 5.67
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are standing at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are standing at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 446,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 446,
+    "n_lines": 5,
+    "secs": 2.83
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator."
+        ],
+        "tokens_after": 446,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator."
+        ],
+        "tokens_after": 446,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 446,
+    "n_lines": 5,
+    "secs": 5.79
+  },
+  {
+    "item_id": "E11",
+    "step": 11,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator."
+        ],
+        "tokens_after": 446,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator."
+        ],
+        "tokens_after": 446,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 446,
+    "n_lines": 5,
+    "secs": 5.78
+  },
+  {
+    "item_id": "E12",
+    "step": 12,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator."
+        ],
+        "tokens_after": 446,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator."
+        ],
+        "tokens_after": 446,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 446,
+    "n_lines": 5,
+    "secs": 5.79
+  },
+  {
+    "item_id": "E13",
+    "step": 13,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are standing at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are standing at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are standing at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator."
+        ],
+        "tokens_after": 446,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are standing at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are standing at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are standing at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator."
+        ],
+        "tokens_after": 446,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 446,
+    "n_lines": 5,
+    "secs": 5.79
+  },
+  {
+    "item_id": "E14",
+    "step": 14,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 446,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 446,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 446,
+    "n_lines": 5,
+    "secs": 5.48
+  },
+  {
+    "item_id": "E15",
+    "step": 15,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator."
+        ],
+        "tokens_after": 446,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 446,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 446,
+    "n_lines": 5,
+    "secs": 5.63
+  },
+  {
+    "item_id": "E16",
+    "step": 16,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are standing at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are standing at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are standing at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator."
+        ],
+        "tokens_after": 446,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are standing at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are standing at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are standing at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator."
+        ],
+        "tokens_after": 446,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 446,
+    "n_lines": 5,
+    "secs": 5.78
+  },
+  {
+    "item_id": "E17",
+    "step": 17,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 446,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 446,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 446,
+    "n_lines": 5,
+    "secs": 5.48
+  },
+  {
+    "item_id": "E18",
+    "step": 18,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are standing at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are standing at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are standing at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator."
+        ],
+        "tokens_after": 446,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are standing at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are standing at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are standing at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator."
+        ],
+        "tokens_after": 446,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 446,
+    "n_lines": 5,
+    "secs": 5.79
+  },
+  {
+    "item_id": "E19",
+    "step": 19,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 446,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E19\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 446,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 446,
+    "n_lines": 5,
+    "secs": 5.47
+  },
+  {
+    "item_id": "E20",
+    "step": 20,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 446,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E20\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E20"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 446,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 446,
+    "n_lines": 5,
+    "secs": 5.48
+  },
+  {
+    "item_id": "E21",
+    "step": 21,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 446,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a broom and dustpan on the floor to the left of the table. The room has a painting on the wall and a door in the background."
+        ],
+        "tokens_after": 446,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 446,
+    "n_lines": 5,
+    "secs": 5.48
+  },
+  {
+    "item_id": "E22",
+    "step": 22,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.\", \"sources\": [\"E22\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.",
+              "sources": ["E22"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator."
+        ],
+        "tokens_after": 446,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.\", \"sources\": [\"E22\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator.",
+              "sources": ["E22"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop, printer, and papers. The table is covered with a green and orange tablecloth. There is a metal cart with books under the table. The room has a white floor, a black chair, and a white refrigerator. There is a plastic bag on the floor near the refrigerator."
+        ],
+        "tokens_after": 446,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 446,
+    "n_lines": 5,
+    "secs": 5.79
+  }
+]

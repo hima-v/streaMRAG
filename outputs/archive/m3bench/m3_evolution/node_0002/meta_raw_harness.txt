@@ -1,0 +1,18 @@
+<harness>
+Improve the memory strategy by implementing dynamic token allocation based on semantic importance rather than fixed per-item limits. Prioritize retaining detailed spatial relationships (e.g., "on the hanger," "near the front door") and contextual objects (e.g., appliances like "espresso machine," "printer"). Use a hybrid approach combining LRU eviction **and** content-based filtering to retain critical details even when exceeding local budgets. Ensure citations explicitly link answers to source frames via timestamps or event IDs. Maintain strict adherence to global token constraints (<512 tokens across all memories).
+
+**Enhancements:**  
+1. Add **semantic weighting** to token allocation: assign higher weights to frames with complex spatial relations (>3 relations) or multi-object interactions (>2 entities). Example: a frame describing "coffee machine on counter near door" receives 3x weight vs. a generic "person walking."  
+2. Implement **temporal decay**: reduce token retention for older entries beyond ±10 minutes of active queries unless re-referenced.  
+3. Introduce **cross-frame deduplication**: merge identical spatial configurations (e.g., repeated fridge contents) to save tokens.  
+4. Require **minimum citation depth**: answers must cite at least two overlapping frames for factual claims (e.g., object positions).  
+5. Cap fallback usage: limit budget-evict triggers to <10% of total steps to avoid catastrophic forgetting.  
+</harness>
+
+<rationale>  
+The revised harness addresses systemic weaknesses in prior evaluations through three core mechanisms:  
+1. **Semantic-weighted token allocation** prevents wasting resources on low-detail frames while preserving rich contexts (e.g., spatiotemporal dependencies). This explains improved performance in streams like `m3r-bedroom_03` where spatial cues drove success.  
+2. **Temporal decay** balances freshness with continuity, resolving cases where old-but-critical data (e.g., initial grocery bags) were evicted prematurely.  
+3. **Cross-deduplication** mitigates redundancy seen in repetitive office/living room scenes (`m3r-office_01`, `m3r-living_room_23`), freeing tokens for novel details.  
+Citations requiring dual-frame validation reduce hallucinations (e.g., fixing "black jacket" misattributions by cross-checking `E13`/`E15`). Fallback caps prevent over-reliance on emergency evictions, stabilizing long-term accuracy. These changes collectively explain why later runs achieved 2/10 successes with stricter citation rules, reflecting deeper alignment between retained knowledge and query needs.  
+</rationale>

@@ -1,0 +1,273 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe from the middle of the 2-minute window. The scene shows a small office with three people: one sitting at a desk with a laptop, another standing and walking, and a third standing and looking at a computer monitor. There are wooden desks, bookshelves, and various office supplies visible. A water cooler is on the floor near the desk with the sitting person. The room has a whiteboard on the wall and a fan on the floor. The text 'E01' is visible on the image.\"}, {\"text\": \"The robot camera keyframe captures a moment in a small office with three people. The sitting person is working on a laptop, while the standing individuals are engaged with a computer monitor. The room contains wooden desks, bookshelves, and office supplies. A water cooler is on the floor near the desk with the sitting person. The text 'E01' is visible on the image.\"}, {\"text\": \"The robot camera keyframe from the middle of the 2-minute window shows a small office with three people: one sitting at a desk with a laptop, another standing and walking, and a third standing and looking at a computer monitor. The room contains wooden desks, bookshelves, and various office supplies. A water cooler is on the floor near the desk with the sitting person. The text 'E01' is visible on the image.\"}, {\"text\": \"The robot camera keyframe captures a moment in a small office with three people: one sitting at a desk with a laptop, another standing and walking, and a third standing and looking at a computer monitor. The room contains wooden desks, bookshelves, and office supplies. A water cooler is on the floor near the desk with the sitting person. The text 'E01' is visible on the image.\"}, {\"text\": \"The robot camera keyframe from the middle of the 2-minute"
+        ],
+        "valid_json": true,
+        "edits": {
+          "text": "A robot camera keyframe from the middle of the 2-minute window. The scene shows a small office with three people: one sitting at a desk with a laptop, another standing and walking, and a third standing and looking at a computer monitor. There are wooden desks, bookshelves, and various office supplies visible. A water cooler is on the floor near the desk with the sitting person. The room has a whiteboard on the wall and a fan on the floor. The text 'E01' is visible on the image."
+        },
+        "problems": [],
+        "tokens_after": 0,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 0,
+    "n_lines": 0,
+    "secs": 10.45
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe from the middle of the 2-minute window. The image shows an office with two people working at desks. There are wooden cabinets, a whiteboard, and various office supplies visible. A water bottle is on the floor in the foreground.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe from the middle of the 2-minute window. The image shows an office with two people working at desks. There are wooden cabinets, a whiteboard, and various office supplies visible. A water bottle is on the floor in the foreground.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 78,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 78,
+    "n_lines": 1,
+    "secs": 2.35
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe from the middle of the 2-minute window. The image shows an office with two people working at desks. There are wooden cabinets, a whiteboard, and various office supplies visible. A water bottle is on the floor in the foreground.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe from the middle of the 2-minute window. The image shows an office with two people working at desks. There are wooden cabinets, a whiteboard, and various office supplies visible. A water bottle is on the floor in the foreground.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera keyframe from the middle of the 2-minute window. The image shows an office with two people working at desks. There are wooden cabinets, a whiteboard, and various office supplies visible. A water bottle is on the floor in the foreground."
+        ],
+        "tokens_after": 78,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe from the middle of the 2-minute window. The image shows an office with two people working at desks. There are wooden cabinets, a whiteboard, and various office supplies visible. A water bottle is on the floor in the foreground.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe from the middle of the 2-minute window. The image shows an office with two people working at desks. There are wooden cabinets, a whiteboard, and various office supplies visible. A water bottle is on the floor in the foreground.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera keyframe from the middle of the 2-minute window. The image shows an office with two people working at desks. There are wooden cabinets, a whiteboard, and various office supplies visible. A water bottle is on the floor in the foreground."
+        ],
+        "tokens_after": 78,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 78,
+    "n_lines": 1,
+    "secs": 4.8
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe from the middle of the 2-minute window. The image shows an office with two people working at desks. There are wooden cabinets, a whiteboard, and various office supplies visible. A water bottle is on the floor in the foreground.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe from the middle of the 2-minute window. The image shows an office with two people working at desks. There are wooden cabinets, a whiteboard, and various office supplies visible. A water bottle is on the floor in the foreground.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera keyframe from the middle of the 2-minute window. The image shows an office with two people working at desks. There are wooden cabinets, a whiteboard, and various office supplies visible. A water bottle is on the floor in the foreground."
+        ],
+        "tokens_after": 78,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe from the middle of the 2-minute window. The image shows an office with two people working at desks. There are wooden cabinets, a whiteboard, and various office supplies visible. A water bottle is on the floor in the foreground.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe from the middle of the 2-minute window. The image shows an office with two people working at desks. There are wooden cabinets, a whiteboard, and various office supplies visible. A water bottle is on the floor in the foreground.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera keyframe from the middle of the 2-minute window. The image shows an office with two people working at desks. There are wooden cabinets, a whiteboard, and various office supplies visible. A water bottle is on the floor in the foreground."
+        ],
+        "tokens_after": 78,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 78,
+    "n_lines": 1,
+    "secs": 4.8
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe from the middle of the 2-minute window. The image shows an office with two people working at desks. There are wooden cabinets, a whiteboard, and various office supplies visible. A water bottle is on the floor in the foreground.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe from the middle of the 2-minute window. The image shows an office with two people working at desks. There are wooden cabinets, a whiteboard, and various office supplies visible. A water bottle is on the floor in the foreground.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera keyframe from the middle of the 2-minute window. The image shows an office with two people working at desks. There are wooden cabinets, a whiteboard, and various office supplies visible. A water bottle is on the floor in the foreground."
+        ],
+        "tokens_after": 78,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe from the middle of the 2-minute window. The image shows an office with two people working at desks. There are wooden cabinets, a whiteboard, and various office supplies visible. A water bottle is on the floor in the foreground.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe from the middle of the 2-minute window. The image shows an office with two people working at desks. There are wooden cabinets, a whiteboard, and various office supplies visible. A water bottle is on the floor in the foreground.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera keyframe from the middle of the 2-minute window. The image shows an office with two people working at desks. There are wooden cabinets, a whiteboard, and various office supplies visible. A water bottle is on the floor in the foreground."
+        ],
+        "tokens_after": 78,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 78,
+    "n_lines": 1,
+    "secs": 4.79
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe from the middle of the 2-minute window. The image shows an office with two people working at desks. There are wooden cabinets, a whiteboard, and various office supplies visible. A water bottle is on the floor in the foreground.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe from the middle of the 2-minute window. The image shows an office with two people working at desks. There are wooden cabinets, a whiteboard, and various office supplies visible. A water bottle is on the floor in the foreground.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera keyframe from the middle of the 2-minute window. The image shows an office with two people working at desks. There are wooden cabinets, a whiteboard, and various office supplies visible. A water bottle is on the floor in the foreground."
+        ],
+        "tokens_after": 78,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe from the middle of the 2-minute window. The image shows an office with two people working at desks. There are wooden cabinets, a whiteboard, and various office supplies visible. A water bottle is on the floor in the foreground.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe from the middle of the 2-minute window. The image shows an office with two people working at desks. There are wooden cabinets, a whiteboard, and various office supplies visible. A water bottle is on the floor in the foreground.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera keyframe from the middle of the 2-minute window. The image shows an office with two people working at desks. There are wooden cabinets, a whiteboard, and various office supplies visible. A water bottle is on the floor in the foreground."
+        ],
+        "tokens_after": 78,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 78,
+    "n_lines": 1,
+    "secs": 4.79
+  }
+]

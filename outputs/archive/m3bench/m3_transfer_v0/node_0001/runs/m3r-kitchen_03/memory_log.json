@@ -1,0 +1,940 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe from 00:00-02:00 of the video shows two individuals in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe from 00:00-02:00 of the video shows two individuals in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 98,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 98,
+    "n_lines": 1,
+    "secs": 3.04
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 175,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 175,
+    "n_lines": 2,
+    "secs": 2.5
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 254,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 254,
+    "n_lines": 3,
+    "secs": 2.76
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable."
+        ],
+        "tokens_after": 254,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable."
+        ],
+        "tokens_after": 254,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 254,
+    "n_lines": 3,
+    "secs": 5.49
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable."
+        ],
+        "tokens_after": 254,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable."
+        ],
+        "tokens_after": 254,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 254,
+    "n_lines": 3,
+    "secs": 5.36
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable."
+        ],
+        "tokens_after": 254,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable."
+        ],
+        "tokens_after": 254,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 254,
+    "n_lines": 3,
+    "secs": 5.3
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe from 12:00-14:00 of the video shows two individuals in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe from 12:00-14:00 of the video shows two individuals in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 352,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 352,
+    "n_lines": 4,
+    "secs": 3.17
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable."
+        ],
+        "tokens_after": 352,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera keyframe from 14:00-16:00 of the video shows two individuals in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera keyframe from 14:00-16:00 of the video shows two individuals in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 450,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "tokens": 450,
+    "n_lines": 5,
+    "secs": 5.88
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable."
+        ],
+        "tokens_after": 450,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable."
+        ],
+        "tokens_after": 450,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 450,
+    "n_lines": 5,
+    "secs": 5.42
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable."
+        ],
+        "tokens_after": 450,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable."
+        ],
+        "tokens_after": 450,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 450,
+    "n_lines": 5,
+    "secs": 5.37
+  },
+  {
+    "item_id": "E11",
+    "step": 11,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable."
+        ],
+        "tokens_after": 450,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable."
+        ],
+        "tokens_after": 450,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 450,
+    "n_lines": 5,
+    "secs": 5.36
+  },
+  {
+    "item_id": "E12",
+    "step": 12,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable."
+        ],
+        "tokens_after": 450,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are preparing food in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable."
+        ],
+        "tokens_after": 450,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 450,
+    "n_lines": 5,
+    "secs": 5.38
+  },
+  {
+    "item_id": "E13",
+    "step": 13,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable."
+        ],
+        "tokens_after": 450,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 528,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m1",
+        "text": "A robot camera keyframe from 00:00-02:00 of the video shows two individuals in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.",
+        "sources": ["E01"]
+      }
+    ],
+    "tokens": 430,
+    "n_lines": 5,
+    "secs": 5.32
+  },
+  {
+    "item_id": "E14",
+    "step": 14,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable."
+        ],
+        "tokens_after": 430,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable."
+        ],
+        "tokens_after": 430,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 430,
+    "n_lines": 5,
+    "secs": 5.66
+  },
+  {
+    "item_id": "E15",
+    "step": 15,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable."
+        ],
+        "tokens_after": 430,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable."
+        ],
+        "tokens_after": 430,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 430,
+    "n_lines": 5,
+    "secs": 5.61
+  },
+  {
+    "item_id": "E16",
+    "step": 16,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable."
+        ],
+        "tokens_after": 430,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable."
+        ],
+        "tokens_after": 430,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 430,
+    "n_lines": 5,
+    "secs": 5.51
+  },
+  {
+    "item_id": "E17",
+    "step": 17,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable."
+        ],
+        "tokens_after": 430,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable."
+        ],
+        "tokens_after": 430,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 430,
+    "n_lines": 5,
+    "secs": 5.42
+  },
+  {
+    "item_id": "E18",
+    "step": 18,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable."
+        ],
+        "tokens_after": 430,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable."
+        ],
+        "tokens_after": 430,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 430,
+    "n_lines": 5,
+    "secs": 5.48
+  },
+  {
+    "item_id": "E19",
+    "step": 19,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.\", \"sources\": [\"E19\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable."
+        ],
+        "tokens_after": 430,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.\", \"sources\": [\"E19\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are standing in a kitchen. One person is holding a plastic bag, and the other is standing next to a table with a bag on it. The room has a couch, a trash can, and some bags on the floor. The text is not readable."
+        ],
+        "tokens_after": 430,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 430,
+    "n_lines": 5,
+    "secs": 5.53
+  }
+]

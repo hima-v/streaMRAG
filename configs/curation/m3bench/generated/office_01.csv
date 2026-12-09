@@ -1,0 +1,9 @@
+gen_id,type,question,gold,evidence_items,evidence_time,ask_time,evidence_age_min,why,verified,keep
+G01,time_anchored,"At 01:00, what color is the standing person's jacket?",Yellow,E01,01:00,11:05,10.1,The person standing in front of the shelves wears a yellow jacket.,yes,keep
+G03,temporal_order,"Which happened first in the sampled views: the orange container was on the round table, or the person in the yellow jacket was holding it?",It was on the round table.,E03;E05,05:00,11:05,6.1,E03 shows it on the table and E05 shows it held by the person in yellow.,yes,keep
+G04,time_anchored,"At 05:00, what color are the shoes of the person standing next to the right-hand desk?",White,E03,05:00,11:05,6.1,"The standing person has light, white shoes.",yes,keep
+G05,time_anchored,"At 03:00, what color is the small cup at the aisle-side edge of the round table?",White,E02,03:00,11:05,8.1,The small cup at the edge of the round table is white.,yes,keep
+G06,stable_fact,What appliance is mounted on the wall directly above the wooden cabinets?,An air conditioner,E06,10:32,11:05,0.6,The wall-mounted indoor AC unit is centered above the cabinets.,yes,keep
+G07,stable_fact,What shape is the tabletop on the small table between the two desks?,Round,E06,10:32,11:05,0.6,"The tabletop has a circular outline, foreshortened by the camera angle.",yes,keep
+G08,time_anchored,"Near the end, what color is the cap on the large water jug in front of the right-hand desk?",Blue,E06,10:32,11:05,0.6,The jug?s narrow neck has a blue cap.,yes,keep
+G09,unanswerable,What is the exact serial number of the wall-mounted air conditioner?,Unanswerable from the stream. Abstain.,,,11:05,,No readable serial label is visible and the subtitles do not supply it.,yes,keep

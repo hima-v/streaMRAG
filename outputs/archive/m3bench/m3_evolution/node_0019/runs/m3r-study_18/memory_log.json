@@ -1,0 +1,1140 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 00:00-02:00.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 00:00-02:00.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 91,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 91,
+    "n_lines": 1,
+    "secs": 2.82
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in the middle of the room, capturing a view of the kitchen. The room contains a refrigerator, a television, and a trash can. The timestamp is 02:00-04:00.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing a view of the kitchen. The room contains a refrigerator, a television, and a trash can. The timestamp is 02:00-04:00.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 164,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 164,
+    "n_lines": 2,
+    "secs": 2.41
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 00:00-02:00.\", \"sources\": [\"E01\"]}, {\"text\": \"A robot camera is positioned in the middle of the room, capturing a view of the kitchen. The room contains a refrigerator, a television, and a trash can. The timestamp is 02:00-04:00.\", \"sources\": [\"E02\"]}, {\"text\": \"Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 00:00-02:00.\", \"sources\": [\"E01\"]}, {\"text\": \"A robot camera is positioned in the middle of the room, capturing a view of the kitchen. The room contains a refrigerator, a television, and a trash can. The timestamp is 02:00-04:00.\", \"sources\": [\"E02\"]}, {\"text\": \"Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 00:00-02:00.\", \"sources\": [\"E01\"]}, {\"text\": \"A robot camera is positioned in the middle of the room, capturing a view of the kitchen. The room contains a refrigerator, a television, and a trash can"
+        ],
+        "valid_json": true,
+        "edits": {
+          "text": "Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 00:00-02:00.",
+          "sources": ["E01"]
+        },
+        "problems": [],
+        "tokens_after": 164,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 164,
+    "n_lines": 2,
+    "secs": 10.96
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in the middle of the room, capturing a view of the kitchen. The room contains a refrigerator, a television, and a trash can. The timestamp is 02:00-04:00.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing a view of the kitchen. The room contains a refrigerator, a television, and a trash can. The timestamp is 02:00-04:00.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in the middle of the room, capturing a view of the kitchen. The room contains a refrigerator, a television, and a trash can. The timestamp is 02:00-04:00."
+        ],
+        "tokens_after": 164,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in the middle of the room, capturing a view of the kitchen. The room contains a refrigerator, a television, and a trash can.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing a view of the kitchen. The room contains a refrigerator, a television, and a trash can.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 221,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "tokens": 221,
+    "n_lines": 3,
+    "secs": 4.47
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 00:00-02:00.\", \"sources\": [\"E01\"]}, {\"text\": \"A robot camera is positioned in the middle of the room, capturing a view of the kitchen. The room contains a refrigerator, a television, and a trash can. The timestamp is 02:00-04:00.\", \"sources\": [\"E02\"]}, {\"text\": \"A robot camera is positioned in the middle of the room, capturing a view of the kitchen. The room contains a refrigerator, a television, and a trash can.\", \"sources\": [\"E04\"]}, {\"text\": \"Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 00:00-02:00.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 00:00-02:00.",
+              "sources": ["E01"]
+            },
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing a view of the kitchen. The room contains a refrigerator, a television, and a trash can. The timestamp is 02:00-04:00.",
+              "sources": ["E02"]
+            },
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing a view of the kitchen. The room contains a refrigerator, a television, and a trash can.",
+              "sources": ["E04"]
+            },
+            {
+              "text": "Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 00:00-02:00.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 00:00-02:00.",
+          "duplicate add rejected: A robot camera is positioned in the middle of the room, capturing a view of the kitchen. The room contains a refrigerator, a television, and a trash can. The timestamp is 02:00-04:00.",
+          "duplicate add rejected: A robot camera is positioned in the middle of the room, capturing a view of the kitchen. The room contains a refrigerator, a television, and a trash can.",
+          "duplicate add rejected: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 00:00-02:00."
+        ],
+        "tokens_after": 221,
+        "duplicates_rejected": 4
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 00:00-02:00.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 00:00-02:00.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 00:00-02:00."
+        ],
+        "tokens_after": 221,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 5,
+    "tokens": 221,
+    "n_lines": 3,
+    "secs": 10.75
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 00:00-02:00.\", \"sources\": [\"E01\"]}, {\"text\": \"A robot camera is positioned in the middle of the room, capturing a view of the kitchen. The room contains a refrigerator, a television, and a trash can. The timestamp is 02:00-04:00.\", \"sources\": [\"E02\"]}, {\"text\": \"A robot camera is positioned in the middle of the room, capturing a view of the kitchen. The room contains a refrigerator, a television, and a trash can.\", \"sources\": [\"E04\"]}, {\"text\": \"Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 00:00-02:00.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 00:00-02:00.",
+              "sources": ["E01"]
+            },
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing a view of the kitchen. The room contains a refrigerator, a television, and a trash can. The timestamp is 02:00-04:00.",
+              "sources": ["E02"]
+            },
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing a view of the kitchen. The room contains a refrigerator, a television, and a trash can.",
+              "sources": ["E04"]
+            },
+            {
+              "text": "Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 00:00-02:00.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 00:00-02:00.",
+          "duplicate add rejected: A robot camera is positioned in the middle of the room, capturing a view of the kitchen. The room contains a refrigerator, a television, and a trash can. The timestamp is 02:00-04:00.",
+          "duplicate add rejected: A robot camera is positioned in the middle of the room, capturing a view of the kitchen. The room contains a refrigerator, a television, and a trash can.",
+          "duplicate add rejected: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 00:00-02:00."
+        ],
+        "tokens_after": 221,
+        "duplicates_rejected": 4
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 296,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 4,
+    "tokens": 296,
+    "n_lines": 4,
+    "secs": 10.35
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall."
+        ],
+        "tokens_after": 296,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall."
+        ],
+        "tokens_after": 296,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 296,
+    "n_lines": 4,
+    "secs": 5.04
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall."
+        ],
+        "tokens_after": 296,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall."
+        ],
+        "tokens_after": 296,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 296,
+    "n_lines": 4,
+    "secs": 5.04
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are standing at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 16:00-18:00.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are standing at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 16:00-18:00.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 387,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 387,
+    "n_lines": 5,
+    "secs": 2.94
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall."
+        ],
+        "tokens_after": 387,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall."
+        ],
+        "tokens_after": 387,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 387,
+    "n_lines": 5,
+    "secs": 5.07
+  },
+  {
+    "item_id": "E11",
+    "step": 11,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 20:00-22:00.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 20:00-22:00.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 478,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 478,
+    "n_lines": 6,
+    "secs": 2.97
+  },
+  {
+    "item_id": "E12",
+    "step": 12,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 22:00-24:00.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 22:00-24:00.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 569,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall."
+        ],
+        "tokens_after": 478,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "tokens": 478,
+    "n_lines": 6,
+    "secs": 5.56
+  },
+  {
+    "item_id": "E13",
+    "step": 13,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall."
+        ],
+        "tokens_after": 478,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are standing at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 24:00-26:00.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are standing at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 24:00-26:00.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 569,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m1",
+        "text": "Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 00:00-02:00.",
+        "sources": ["E01"]
+      }
+    ],
+    "tokens": 478,
+    "n_lines": 6,
+    "secs": 5.58
+  },
+  {
+    "item_id": "E14",
+    "step": 14,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E14: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 26:00-28:00.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E14: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 26:00-28:00.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 573,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E14: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 26:00-28:00.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E14: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 26:00-28:00.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 573,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m2",
+        "text": "A robot camera is positioned in the middle of the room, capturing a view of the kitchen. The room contains a refrigerator, a television, and a trash can. The timestamp is 02:00-04:00.",
+        "sources": ["E02"]
+      }
+    ],
+    "tokens": 500,
+    "n_lines": 6,
+    "secs": 6.22
+  },
+  {
+    "item_id": "E15",
+    "step": 15,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E15: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 28:00-30:00.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E15: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 28:00-30:00.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 595,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E15: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 28:00-30:00.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E15: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 28:00-30:00.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 595,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m3",
+        "text": "A robot camera is positioned in the middle of the room, capturing a view of the kitchen. The room contains a refrigerator, a television, and a trash can.",
+        "sources": ["E04"]
+      },
+      {
+        "id": "m4",
+        "text": "Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall.",
+        "sources": ["E06"]
+      }
+    ],
+    "tokens": 463,
+    "n_lines": 5,
+    "secs": 6.23
+  },
+  {
+    "item_id": "E16",
+    "step": 16,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E16: A robot arm is seen pouring milk into a fridge. The fridge is located in the cooling compartment. The timestamp is 30:00-32:00.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E16: A robot arm is seen pouring milk into a fridge. The fridge is located in the cooling compartment. The timestamp is 30:00-32:00.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 528,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E16: A robot camera is keyframing a middle 2-minute window of the video. The scene shows a metal shelf with various items on it, including a stack of books, a notebook, a pen, and a pair of gloves. The timestamp is 30:00-32:00.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E16: A robot camera is keyframing a middle 2-minute window of the video. The scene shows a metal shelf with various items on it, including a stack of books, a notebook, a pen, and a pair of gloves. The timestamp is 30:00-32:00.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 556,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m5",
+        "text": "Two men are standing at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 16:00-18:00.",
+        "sources": ["E09"]
+      }
+    ],
+    "tokens": 465,
+    "n_lines": 5,
+    "secs": 5.3
+  },
+  {
+    "item_id": "E17",
+    "step": 17,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E17: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 32:00-34:00.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E17: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 32:00-34:00.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 561,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E17: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 32:00-34:00.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E17: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 32:00-34:00.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 561,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m6",
+        "text": "Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 20:00-22:00.",
+        "sources": ["E11"]
+      }
+    ],
+    "tokens": 470,
+    "n_lines": 5,
+    "secs": 6.18
+  },
+  {
+    "item_id": "E18",
+    "step": 18,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E18: A robot camera is keyframing a middle 2-minute window of the video. The scene shows a metal shelf with various items on it, including a stack of books, a notebook, a pen, and a pair of gloves. The timestamp is 30:00-32:00.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E18: A robot camera is keyframing a middle 2-minute window of the video. The scene shows a metal shelf with various items on it, including a stack of books, a notebook, a pen, and a pair of gloves. The timestamp is 30:00-32:00.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 563,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E18: A robot camera is keyframing a middle 2-minute window of the video. The scene shows a metal shelf with various items on it, including a stack of books, a notebook, a pen, and a pair of gloves. The timestamp is 30:00-32:00.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E18: A robot camera is keyframing a middle 2-minute window of the video. The scene shows a metal shelf with various items on it, including a stack of books, a notebook, a pen, and a pair of gloves. The timestamp is 30:00-32:00.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 563,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m7",
+        "text": "Two men are standing at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 24:00-26:00.",
+        "sources": ["E13"]
+      }
+    ],
+    "tokens": 472,
+    "n_lines": 5,
+    "secs": 6.05
+  },
+  {
+    "item_id": "E19",
+    "step": 19,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 36:00-38:00.\", \"sources\": [\"E19\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 36:00-38:00.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 564,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E19: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 36:00-38:00.\", \"sources\": [\"E19\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E19: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 36:00-38:00.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 568,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m8",
+        "text": "E14: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 26:00-28:00.",
+        "sources": ["E14"]
+      }
+    ],
+    "tokens": 473,
+    "n_lines": 5,
+    "secs": 6.1
+  },
+  {
+    "item_id": "E20",
+    "step": 20,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E20: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 38:00-40:00.\", \"sources\": [\"E20\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E20: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 38:00-40:00.",
+              "sources": ["E20"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 569,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E20: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 38:00-40:00.\", \"sources\": [\"E20\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E20: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 38:00-40:00.",
+              "sources": ["E20"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 569,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m9",
+        "text": "E15: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 28:00-30:00.",
+        "sources": ["E15"]
+      }
+    ],
+    "tokens": 474,
+    "n_lines": 5,
+    "secs": 6.22
+  },
+  {
+    "item_id": "E21",
+    "step": 21,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E21: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 40:00-42:00.\", \"sources\": [\"E21\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E21: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 40:00-42:00.",
+              "sources": ["E21"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 570,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E21: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 40:00-42:00.\", \"sources\": [\"E21\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E21: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 40:00-42:00.",
+              "sources": ["E21"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 570,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m10",
+        "text": "E16: A robot camera is keyframing a middle 2-minute window of the video. The scene shows a metal shelf with various items on it, including a stack of books, a notebook, a pen, and a pair of gloves. The timestamp is 30:00-32:00.",
+        "sources": ["E16"]
+      }
+    ],
+    "tokens": 477,
+    "n_lines": 5,
+    "secs": 6.21
+  },
+  {
+    "item_id": "E22",
+    "step": 22,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E22: A robot camera is keyframing a middle 2-minute window of the video. The scene shows a metal shelf with various items on it, including a stack of books, a notebook, a pen, and a pair of gloves. The timestamp is 42:00-43:19.\", \"sources\": [\"E22\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E22: A robot camera is keyframing a middle 2-minute window of the video. The scene shows a metal shelf with various items on it, including a stack of books, a notebook, a pen, and a pair of gloves. The timestamp is 42:00-43:19.",
+              "sources": ["E22"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 570,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E22: A robot camera is keyframing a middle 2-minute window of the video. The scene shows a metal shelf with various items on it, including a stack of books, a notebook, a pen, and a pair of gloves. The timestamp is 42:00-43:19.\", \"sources\": [\"E22\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E22: A robot camera is keyframing a middle 2-minute window of the video. The scene shows a metal shelf with various items on it, including a stack of books, a notebook, a pen, and a pair of gloves. The timestamp is 42:00-43:19.",
+              "sources": ["E22"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 570,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m11",
+        "text": "E17: Two men are sitting at a table with a laptop and papers. There is a printer on the table, a broom and dustpan on the floor, and a trash can. The room has a green tablecloth and a painting on the wall. The timestamp is 32:00-34:00.",
+        "sources": ["E17"]
+      }
+    ],
+    "tokens": 474,
+    "n_lines": 5,
+    "secs": 6.06
+  }
+]

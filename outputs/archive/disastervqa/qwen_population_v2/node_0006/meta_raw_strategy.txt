@@ -1,0 +1,15 @@
+<strategy>
+Memory Strategy:  
+Update memory with new items using relevance scoring (cosine similarity + contextual urgency) and enforce strict retention: retain items with scores >0.7 unless storage limits force eviction, then purge lowest-scoring items first (breaking ties via recency). Temporally prioritize events within 24 hours unless long-term context is required. Validation requires three specific attributes per memory: spatial (coordinates ±5km), temporal (timestamp ±4hrs), and concrete objects (>3). Use NER to extract entities like "highway 12" or "Friday noon." Discard memories failing ≥2 attribute checks. Apply exponential smoothing (λ=0.95/week) with adaptive half-life adjustments (±1 day) based on event duration (e.g., 7 days for hurricanes). Proactively tag memories with geospatial bounds, hazard types, and risk severities. Build inverted indexes for efficient spatiotemporal filtering during queries.  
+</strategy>  
+
+<rationale>  
+This strategy optimizes memory efficiency and accuracy by combining temporal relevance, semantic coherence, and structured data validation. Strict attribute requirements ensure granular, actionable context (e.g., rejecting vague terms like "burning trees"), while hybrid eviction balances recency and importance. Geospatial/hazard tagging enables rapid retrieval, critical for disaster response scenarios where precision outweighs volume. Adaptive decay prevents outdated information from skewing responses, aligning with real-world event lifespans.  
+</rationale>  
+
+<changes>  
+1. **Validation Rules**: Added explicit rejection of ambiguous descriptors without concrete attributes (e.g., requiring counts >3 objects) to reduce false positives.  
+2. **Eviction Logic**: Clarified hybrid LRU/similarity-based purging—lowest-scoring items removed first, even if recently added—to prevent stale high-confidence entries from persisting unnecessarily.  
+3. **Proactive Indexing**: Expanded metadata tagging (risk severity, hazard category) to accelerate QA-phase filtering, addressing gaps in prior implementations where spatial/temporal searches lacked precomputed indices.  
+4. **Dynamic Half-Life Adjustment**: Explicitly tied λ decay parameters to domain-specific durations (e.g., 3-hour windows for flash floods) instead of fixed values, improving adaptability to variable-disaster timelines.  
+</changes>

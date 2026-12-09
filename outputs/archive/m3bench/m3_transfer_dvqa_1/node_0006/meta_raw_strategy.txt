@@ -1,0 +1,10 @@
+<strategy>
+Prioritize multi-modal evidence (images/videos with identifiable objects/landmarks) using strict `mX[source]: Key detail;` format. Enforce actionable summaries via numerical/categorical data. Apply Jaccard similarity to eliminate duplicates, replacing vague terms ("crowds") with specifics ("brick debris"). Evict text-only records, non-critical descriptors, and oldest entries last. Retain contextual priorities: structural integrity > infrastructure > rescue ops. Mandate spatial relations ("left of", "above") and object interactions ("holding", "on top of"). Prune redundancies aggressively within 512-token limit.
+</strategy>
+
+<rationale>
+Balances multimodal specificity with compact encoding through enforced formatting constraints. Semantic deduplication preserves unique information while controlling redundancy. Value-driven eviction targets least informative data first, protecting mission-critical context. Spatial/interaction metadata improves query resolution accuracy despite compression limits.
+</rationale>
+
+<changes>
+Added explicit spatial relationship requirements and interaction tags per updated constraints. Strengthened Jaccard similarity criteria for duplicate removal. Refined value hierarchy during evictions to prioritize structural integrity changes.

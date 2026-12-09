@@ -1,0 +1,16 @@
+<harness>
+"Optimize memory storage by prioritizing multi-modal entries with identifiable landmarks/objects and actionable summaries using numerical/categorical data. Enforce structure: `mX [source]: [Key detail];`. Token limit: <512. Update logic: 1) Remove duplicates via Jaccard similarity (≥0.8 threshold); 2) Evict non-critical entries first: text-only records, vague descriptors ("crowds"→"brick debris"), older timestamps. Priority tiers during eviction: 1) Structural collapse/fire events, 2) Infrastructure disruptions, 3) Rescue operations. Pre-commit validation mandates spatial relationships ("left of", "above") and explicit object interactions ("holding", "on top of"). Retain only unique, high-evidence entries."
+
+MEMORY STRATEGY:
+"Favor multi-modal records with visual identifiers and quantifiable details. Format: `mX[source]: Concise summary.` Apply Jaccard filtering (threshold ≥0.8) to eliminate semantic duplicates. Eviction order: discard text-only entries, generic descriptions replaced with specifics, oldest entries. Criticality hierarchy: disaster-related scenes > infrastructure impacts > routine activities. Require spatial/or relational context in all stored memories. Aggressive pruning maintains ≤512 tokens."
+</harness>
+
+<rationale>
+**Modifications:**
+1. **Duplicate Detection:** Added Jaccard threshold ≥0.8 for clearer duplication criteria.
+2. **Eviction Priorities:** Clarified phrasing to explicitly rank disaster/rescue operations while retaining core logic.
+3. **Validation Rules:** Emphasized mandatory inclusion of spatial/relational metadata during pre-commit checks.
+4. **Criticality Hierarchy:** Simplified wording without altering original intent (structural integrity > infrastructure > rescue).
+
+**Rationale:**  
+The updated harness sharpens ambiguity around duplicate thresholds, reinforces hierarchical eviction logic through explicit terminology alignment, and strengthens validation requirements for contextual awareness. These adjustments address prior failures where insufficient evidence citations occurred due to missing spatial relationships (e.g., unanswered "object location" queries) and redundant text-heavy entries dominating limited memory capacity. By codifying interaction/spatial rules upfront, future systems will better preserve actionable details required for downstream reasoning tasks.

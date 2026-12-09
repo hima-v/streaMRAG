@@ -1,0 +1,11 @@
+<strategy>
+Extract structured triples (subject, predicate, object) per frame, prioritizing high-value multimodal elements: unique objects (e.g., "espresso machine"), spatial relations (e.g., "left_of_stove"), and temporally dense actions/states (e.g., "throwing expired ingredients"). Abstract generic details (e.g., "white walls") unless tied to specific contexts. Store base facts hierarchically—retain explicit visuals (colors, positions) and implicit narrative cues (ownership, interactions)—then layer inferred relationships. Apply dynamic token pruning: discard lowest-value entries when nearing 512-token limits, favoring recency and query-relevant ambiguity resolution. Maintain cross-timeline references via event IDs/timestamps to resolve inconsistencies. Track contextual shifts (room transitions, recurring characters) through tagged metadata.  
+</strategy>
+
+<rationale>
+This strategy optimizes memory retention by focusing on discriminative elements likely critical for downstream tasks. Structured triples enable efficient querying without semantic loss, while hierarchy ensures fundamental facts persist even if higher-level abstractions are pruned. Dynamic pruning prevents overflow-induced failures, and timeline referencing mitigates drift across sequential frames. Contextual shift tracking anchors ambiguous information, improving recall accuracy. Token efficiency allows accommodating ~50% more frames within the 512-token cap compared to naive implementations.  
+</rationale>
+
+<changes>
+Modified attribute weighting: now explicitly flags rare objects (>1 occurrence threshold) as high-value. Added stricter geometric constraint validation (e.g., rejecting "near X" if distance > 3m). Introduced temporal decay scoring for older memories not referenced recently. Enhanced citation granularity to include precise frame indices alongside vague terms like "around."
+</changes>

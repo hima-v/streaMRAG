@@ -1,0 +1,381 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A flooded area with multiple campers submerged in water. The water is brown and the campers are scattered throughout the scene. The trees in the background are partially submerged as well. There is no readable text in the image.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A flooded area with multiple campers submerged in water. The water is brown and the campers are scattered throughout the scene. The trees in the background are partially submerged as well. There is no readable text in the image.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 72,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 72,
+    "n_lines": 1,
+    "secs": 2.28
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A flooded street with multiple vehicles submerged in water. The water is brown and the street is lined with buildings and shops. There is no readable text in the image.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A flooded street with multiple vehicles submerged in water. The water is brown and the street is lined with buildings and shops. There is no readable text in the image.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 132,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 132,
+    "n_lines": 2,
+    "secs": 2.01
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A flooded street with multiple vehicles submerged in water. The water is brown and the street is lined with buildings and shops. There is no readable text in the image.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A flooded street with multiple vehicles submerged in water. The water is brown and the street is lined with buildings and shops. There is no readable text in the image.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A flooded street with multiple vehicles submerged in water. The water is brown and the street is lined with buildings and shops. There is no readable text in the image."
+        ],
+        "tokens_after": 132,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A flooded street with multiple vehicles submerged in water. The water is brown and the street is lined with buildings and shops. There is no readable text in the image.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A flooded street with multiple vehicles submerged in water. The water is brown and the street is lined with buildings and shops. There is no readable text in the image.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A flooded street with multiple vehicles submerged in water. The water is brown and the street is lined with buildings and shops. There is no readable text in the image."
+        ],
+        "tokens_after": 132,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 132,
+    "n_lines": 2,
+    "secs": 3.72
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A flooded street with multiple vehicles submerged in water. The water is brown and the street is lined with buildings and shops. There is no readable text in the image.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A flooded street with multiple vehicles submerged in water. The water is brown and the street is lined with buildings and shops. There is no readable text in the image.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A flooded street with multiple vehicles submerged in water. The water is brown and the street is lined with buildings and shops. There is no readable text in the image."
+        ],
+        "tokens_after": 132,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A flooded street with multiple vehicles submerged in water. The water is brown and the street is lined with buildings and shops. There is no readable text in the image.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A flooded street with multiple vehicles submerged in water. The water is brown and the street is lined with buildings and shops. There is no readable text in the image.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A flooded street with multiple vehicles submerged in water. The water is brown and the street is lined with buildings and shops. There is no readable text in the image."
+        ],
+        "tokens_after": 132,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 132,
+    "n_lines": 2,
+    "secs": 3.83
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A man is swimming in a flooded area, holding onto a rope. The water is brown and the man is wearing a white shirt. There is no readable text in the image.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A man is swimming in a flooded area, holding onto a rope. The water is brown and the man is wearing a white shirt. There is no readable text in the image.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 195,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 195,
+    "n_lines": 3,
+    "secs": 2.08
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A flooded street with multiple people walking through the water. The water is brown and the street is lined with buildings and shops. There is no readable text in the image.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A flooded street with multiple people walking through the water. The water is brown and the street is lined with buildings and shops. There is no readable text in the image.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 256,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 256,
+    "n_lines": 4,
+    "secs": 1.78
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A group of people, including soldiers, are rescuing civilians in a flooded area. The water is brown and the soldiers are wearing life jackets. There is no readable text in the image.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A group of people, including soldiers, are rescuing civilians in a flooded area. The water is brown and the soldiers are wearing life jackets. There is no readable text in the image.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 322,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 322,
+    "n_lines": 5,
+    "secs": 1.85
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A flooded train station with multiple train carriages submerged in water. The water is brown and the station is lined with buildings and trees. There is no readable text in the image.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A flooded train station with multiple train carriages submerged in water. The water is brown and the station is lined with buildings and trees. There is no readable text in the image.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 385,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 385,
+    "n_lines": 6,
+    "secs": 2.17
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A group of people, including civilians and soldiers, are walking through a flooded area. They are carrying items and rescuing a child in a bucket. The water is brown and the scene is lined with trees and buildings. There is no readable text in the image.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A group of people, including civilians and soldiers, are walking through a flooded area. They are carrying items and rescuing a child in a bucket. The water is brown and the scene is lined with trees and buildings. There is no readable text in the image.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 465,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 465,
+    "n_lines": 7,
+    "secs": 2.37
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A flooded street with multiple vehicles submerged in water. The water is brown and the street is lined with buildings and shops. There is no readable text in the image.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A flooded street with multiple vehicles submerged in water. The water is brown and the street is lined with buildings and shops. There is no readable text in the image.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A flooded street with multiple vehicles submerged in water. The water is brown and the street is lined with buildings and shops. There is no readable text in the image."
+        ],
+        "tokens_after": 465,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A flooded street with multiple vehicles submerged in water. The water is brown and the street is lined with buildings and shops. There is no readable text in the image.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A flooded street with multiple vehicles submerged in water. The water is brown and the street is lined with buildings and shops. There is no readable text in the image.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A flooded street with multiple vehicles submerged in water. The water is brown and the street is lined with buildings and shops. There is no readable text in the image."
+        ],
+        "tokens_after": 465,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 465,
+    "n_lines": 7,
+    "secs": 3.68
+  }
+]

@@ -1,0 +1,1254 @@
+[
+  {
+    "step": 1,
+    "item_id": "E01",
+    "n_lines": 4,
+    "tokens": 192,
+    "n_facts": 4,
+    "relations": {
+      "reinforce": 0,
+      "add": 4,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "person | location = in the kitchen",
+        "certain": true,
+        "relation": "add",
+        "entry": "m1",
+        "old": null
+      },
+      {
+        "fact": "table | location = in the kitchen",
+        "certain": true,
+        "relation": "add",
+        "entry": "m2",
+        "old": null
+      },
+      {
+        "fact": "bag | location = on the table",
+        "certain": true,
+        "relation": "add",
+        "entry": "m3",
+        "old": null
+      },
+      {
+        "fact": "cabinet | location = in the kitchen",
+        "certain": true,
+        "relation": "add",
+        "entry": "m4",
+        "old": null
+      }
+    ],
+    "evicted": [],
+    "evicted_detail": [],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"person\", \"attribute\": \"location\", \"value\": \"in the kitchen\", \"certain\": true}, {\"thing\": \"person\", \"attribute\": \"location\", \"value\": \"in the kitchen\", \"certain\": true}, {\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the kitchen\", \"certain\": true}, {\"thing\": \"bag\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"cabinet\", \"attribute\": \"location\", \"value\": \"in the kitchen\", \"certain\": true}, {\"thing\": \"cabinet\", \"attribute\": \"location\", \"value\": \"in the kitchen\", \"certain\": true}]}",
+    "secs": 4.33
+  },
+  {
+    "step": 2,
+    "item_id": "E02",
+    "n_lines": 6,
+    "tokens": 385,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 4,
+      "add": 2,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "person | location = in the kitchen",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m1",
+        "old": "m1"
+      },
+      {
+        "fact": "table | location = in the kitchen",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m2",
+        "old": "m2"
+      },
+      {
+        "fact": "bag | location = on the table",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m3",
+        "old": "m3"
+      },
+      {
+        "fact": "phone | location = on the table",
+        "certain": true,
+        "relation": "add",
+        "entry": "m5",
+        "old": null
+      },
+      {
+        "fact": "cabinet | location = in the kitchen",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m4",
+        "old": "m4"
+      },
+      {
+        "fact": "sofa | location = in the living room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m6",
+        "old": null
+      }
+    ],
+    "evicted": [],
+    "evicted_detail": [],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"person\", \"attribute\": \"location\", \"value\": \"in the kitchen\", \"certain\": true}, {\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the kitchen\", \"certain\": true}, {\"thing\": \"bag\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"phone\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"cabinet\", \"attribute\": \"location\", \"value\": \"in the kitchen\", \"certain\": true}, {\"thing\": \"sofa\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}]}",
+    "secs": 4.43
+  },
+  {
+    "step": 3,
+    "item_id": "E03",
+    "n_lines": 7,
+    "tokens": 509,
+    "n_facts": 5,
+    "relations": {
+      "reinforce": 4,
+      "add": 1,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "person | location = kitchen",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m1",
+        "old": "m1"
+      },
+      {
+        "fact": "table | location = kitchen",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m2",
+        "old": "m2"
+      },
+      {
+        "fact": "bag | location = on the table",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m3",
+        "old": "m3"
+      },
+      {
+        "fact": "food | location = on the table",
+        "certain": true,
+        "relation": "add",
+        "entry": "m7",
+        "old": null
+      },
+      {
+        "fact": "cabinet | location = kitchen",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m4",
+        "old": "m4"
+      }
+    ],
+    "evicted": [],
+    "evicted_detail": [],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"person\", \"attribute\": \"location\", \"value\": \"kitchen\", \"certain\": true}, {\"thing\": \"person\", \"attribute\": \"location\", \"value\": \"kitchen\", \"certain\": true}, {\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"kitchen\", \"certain\": true}, {\"thing\": \"bag\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"food\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"cabinet\", \"attribute\": \"location\", \"value\": \"kitchen\", \"certain\": true}]}",
+    "secs": 4.28
+  },
+  {
+    "step": 4,
+    "item_id": "E04",
+    "n_lines": 6,
+    "tokens": 497,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 2,
+      "add": 3,
+      "state_change": 1,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "person | location = kitchen",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m1",
+        "old": "m1"
+      },
+      {
+        "fact": "food | location = on the cutting board",
+        "certain": true,
+        "relation": "state_change",
+        "entry": "m8",
+        "old": "m7"
+      },
+      {
+        "fact": "sink | location = kitchen",
+        "certain": true,
+        "relation": "add",
+        "entry": "m9",
+        "old": null
+      },
+      {
+        "fact": "cabinet | location = kitchen",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m4",
+        "old": "m4"
+      },
+      {
+        "fact": "person | activity = cutting food",
+        "certain": true,
+        "relation": "add",
+        "entry": "m10",
+        "old": null
+      },
+      {
+        "fact": "sink | state = clean",
+        "certain": true,
+        "relation": "add",
+        "entry": "m11",
+        "old": null
+      }
+    ],
+    "evicted": ["m7", "m5", "m6", "m8", "m9"],
+    "evicted_detail": [
+      {
+        "id": "m7",
+        "tier": 2,
+        "text": "food | location = on the table | since 04:00-06:00 of the video until 06:00-08:00 of the video"
+      },
+      {
+        "id": "m5",
+        "tier": 3,
+        "text": "phone | location = on the table | since 02:00-04:00 of the video"
+      },
+      {
+        "id": "m6",
+        "tier": 3,
+        "text": "sofa | location = in the living room | since 02:00-04:00 of the video"
+      },
+      {
+        "id": "m8",
+        "tier": 3,
+        "text": "food | location = on the cutting board | since 06:00-08:00 of the video"
+      },
+      {
+        "id": "m9",
+        "tier": 3,
+        "text": "sink | location = kitchen | since 06:00-08:00 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"person\", \"attribute\": \"location\", \"value\": \"kitchen\", \"certain\": true}, {\"thing\": \"food\", \"attribute\": \"location\", \"value\": \"on the cutting board\", \"certain\": true}, {\"thing\": \"sink\", \"attribute\": \"location\", \"value\": \"kitchen\", \"certain\": true}, {\"thing\": \"cabinet\", \"attribute\": \"location\", \"value\": \"kitchen\", \"certain\": true}, {\"thing\": \"person\", \"attribute\": \"activity\", \"value\": \"cutting food\", \"certain\": true}, {\"thing\": \"sink\", \"attribute\": \"state\", \"value\": \"clean\", \"certain\": true}]}",
+    "secs": 4.3
+  },
+  {
+    "step": 5,
+    "item_id": "E05",
+    "n_lines": 5,
+    "tokens": 488,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 2,
+      "add": 3,
+      "state_change": 1,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "person | location = kitchen",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m1",
+        "old": "m1"
+      },
+      {
+        "fact": "sink | location = kitchen",
+        "certain": true,
+        "relation": "add",
+        "entry": "m12",
+        "old": null
+      },
+      {
+        "fact": "cabinet | location = kitchen",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m4",
+        "old": "m4"
+      },
+      {
+        "fact": "counter | location = kitchen",
+        "certain": true,
+        "relation": "add",
+        "entry": "m13",
+        "old": null
+      },
+      {
+        "fact": "person | activity = washing dishes",
+        "certain": true,
+        "relation": "state_change",
+        "entry": "m14",
+        "old": "m10"
+      },
+      {
+        "fact": "person | clothing = white jacket",
+        "certain": true,
+        "relation": "add",
+        "entry": "m15",
+        "old": null
+      }
+    ],
+    "evicted": ["m10", "m11", "m12", "m13", "m14"],
+    "evicted_detail": [
+      {
+        "id": "m10",
+        "tier": 2,
+        "text": "person | activity = cutting food | since 06:00-08:00 of the video until 08:00-10:00 of the video"
+      },
+      {
+        "id": "m11",
+        "tier": 3,
+        "text": "sink | state = clean | since 06:00-08:00 of the video"
+      },
+      {
+        "id": "m12",
+        "tier": 3,
+        "text": "sink | location = kitchen | since 08:00-10:00 of the video"
+      },
+      {
+        "id": "m13",
+        "tier": 3,
+        "text": "counter | location = kitchen | since 08:00-10:00 of the video"
+      },
+      {
+        "id": "m14",
+        "tier": 3,
+        "text": "person | activity = washing dishes | since 08:00-10:00 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"person\", \"attribute\": \"location\", \"value\": \"kitchen\", \"certain\": true}, {\"thing\": \"sink\", \"attribute\": \"location\", \"value\": \"kitchen\", \"certain\": true}, {\"thing\": \"cabinet\", \"attribute\": \"location\", \"value\": \"kitchen\", \"certain\": true}, {\"thing\": \"counter\", \"attribute\": \"location\", \"value\": \"kitchen\", \"certain\": true}, {\"thing\": \"person\", \"attribute\": \"activity\", \"value\": \"washing dishes\", \"certain\": true}, {\"thing\": \"person\", \"attribute\": \"clothing\", \"value\": \"white jacket\", \"certain\": true}]}",
+    "secs": 4.25
+  },
+  {
+    "step": 6,
+    "item_id": "E06",
+    "n_lines": 4,
+    "tokens": 459,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 3,
+      "add": 3,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "person | location = in the kitchen",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m1",
+        "old": "m1"
+      },
+      {
+        "fact": "cabinet | location = in the kitchen",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m4",
+        "old": "m4"
+      },
+      {
+        "fact": "sink | location = in the kitchen",
+        "certain": true,
+        "relation": "add",
+        "entry": "m16",
+        "old": null
+      },
+      {
+        "fact": "fridge | location = in the kitchen",
+        "certain": true,
+        "relation": "add",
+        "entry": "m17",
+        "old": null
+      },
+      {
+        "fact": "counter | location = in the kitchen",
+        "certain": true,
+        "relation": "add",
+        "entry": "m18",
+        "old": null
+      },
+      {
+        "fact": "person | clothing = white jacket with blue text",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m15",
+        "old": "m15"
+      }
+    ],
+    "evicted": ["m16", "m17", "m18", "m2"],
+    "evicted_detail": [
+      {
+        "id": "m16",
+        "tier": 3,
+        "text": "sink | location = in the kitchen | since 10:00-12:00 of the video"
+      },
+      {
+        "id": "m17",
+        "tier": 3,
+        "text": "fridge | location = in the kitchen | since 10:00-12:00 of the video"
+      },
+      {
+        "id": "m18",
+        "tier": 3,
+        "text": "counter | location = in the kitchen | since 10:00-12:00 of the video"
+      },
+      {
+        "id": "m2",
+        "tier": 4,
+        "text": "table | location = in the kitchen | since 00:00-02:00 of the video | seen 3x"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"person\", \"attribute\": \"location\", \"value\": \"in the kitchen\", \"certain\": true}, {\"thing\": \"cabinet\", \"attribute\": \"location\", \"value\": \"in the kitchen\", \"certain\": true}, {\"thing\": \"sink\", \"attribute\": \"location\", \"value\": \"in the kitchen\", \"certain\": true}, {\"thing\": \"fridge\", \"attribute\": \"location\", \"value\": \"in the kitchen\", \"certain\": true}, {\"thing\": \"counter\", \"attribute\": \"location\", \"value\": \"in the kitchen\", \"certain\": true}, {\"thing\": \"person\", \"attribute\": \"clothing\", \"value\": \"white jacket with blue text\", \"certain\": true}]}",
+    "secs": 4.45
+  },
+  {
+    "step": 7,
+    "item_id": "E07",
+    "n_lines": 4,
+    "tokens": 459,
+    "n_facts": 0,
+    "relations": {
+      "reinforce": 0,
+      "add": 0,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [],
+    "evicted": [],
+    "evicted_detail": [],
+    "fallback": null,
+    "raw": "{\"facts\": []}",
+    "secs": 0.43
+  },
+  {
+    "step": 8,
+    "item_id": "E08",
+    "n_lines": 4,
+    "tokens": 478,
+    "n_facts": 4,
+    "relations": {
+      "reinforce": 1,
+      "add": 3,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "fridge | location = in the kitchen",
+        "certain": true,
+        "relation": "add",
+        "entry": "m19",
+        "old": null
+      },
+      {
+        "fact": "yogurt | location = in the fridge",
+        "certain": true,
+        "relation": "add",
+        "entry": "m20",
+        "old": null
+      },
+      {
+        "fact": "box | location = in the fridge",
+        "certain": true,
+        "relation": "add",
+        "entry": "m21",
+        "old": null
+      },
+      {
+        "fact": "person | location = outside the fridge",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m1",
+        "old": "m1"
+      }
+    ],
+    "evicted": ["m19", "m20", "m21"],
+    "evicted_detail": [
+      {
+        "id": "m19",
+        "tier": 3,
+        "text": "fridge | location = in the kitchen | since 14:00-16:00 of the video"
+      },
+      {
+        "id": "m20",
+        "tier": 3,
+        "text": "yogurt | location = in the fridge | since 14:00-16:00 of the video"
+      },
+      {
+        "id": "m21",
+        "tier": 3,
+        "text": "box | location = in the fridge | since 14:00-16:00 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"fridge\", \"attribute\": \"location\", \"value\": \"in the kitchen\", \"certain\": true}, {\"thing\": \"yogurt\", \"attribute\": \"location\", \"value\": \"in the fridge\", \"certain\": true}, {\"thing\": \"box\", \"attribute\": \"location\", \"value\": \"in the fridge\", \"certain\": true}, {\"thing\": \"person\", \"attribute\": \"location\", \"value\": \"outside the fridge\", \"certain\": true}]}",
+    "secs": 3.09
+  },
+  {
+    "step": 9,
+    "item_id": "E09",
+    "n_lines": 3,
+    "tokens": 425,
+    "n_facts": 5,
+    "relations": {
+      "reinforce": 2,
+      "add": 3,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "person | location = kitchen",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m1",
+        "old": "m1"
+      },
+      {
+        "fact": "cup | location = on the kitchen counter",
+        "certain": true,
+        "relation": "add",
+        "entry": "m22",
+        "old": null
+      },
+      {
+        "fact": "table | location = kitchen",
+        "certain": true,
+        "relation": "add",
+        "entry": "m23",
+        "old": null
+      },
+      {
+        "fact": "cabinet | location = kitchen",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m4",
+        "old": "m4"
+      },
+      {
+        "fact": "sink | location = kitchen",
+        "certain": true,
+        "relation": "add",
+        "entry": "m24",
+        "old": null
+      }
+    ],
+    "evicted": ["m22", "m23", "m24", "m3"],
+    "evicted_detail": [
+      {
+        "id": "m22",
+        "tier": 3,
+        "text": "cup | location = on the kitchen counter | since 16:00-18:00 of the video"
+      },
+      {
+        "id": "m23",
+        "tier": 3,
+        "text": "table | location = kitchen | since 16:00-18:00 of the video"
+      },
+      {
+        "id": "m24",
+        "tier": 3,
+        "text": "sink | location = kitchen | since 16:00-18:00 of the video"
+      },
+      {
+        "id": "m3",
+        "tier": 4,
+        "text": "bag | location = on the table | since 00:00-02:00 of the video | seen 3x"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"person\", \"attribute\": \"location\", \"value\": \"kitchen\", \"certain\": true}, {\"thing\": \"person\", \"attribute\": \"location\", \"value\": \"kitchen\", \"certain\": true}, {\"thing\": \"cup\", \"attribute\": \"location\", \"value\": \"on the kitchen counter\", \"certain\": true}, {\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"kitchen\", \"certain\": true}, {\"thing\": \"cabinet\", \"attribute\": \"location\", \"value\": \"kitchen\", \"certain\": true}, {\"thing\": \"sink\", \"attribute\": \"location\", \"value\": \"kitchen\", \"certain\": true}]}",
+    "secs": 4.25
+  },
+  {
+    "step": 10,
+    "item_id": "E10",
+    "n_lines": 4,
+    "tokens": 510,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 2,
+      "add": 4,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "person | location = kitchen",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m1",
+        "old": "m1"
+      },
+      {
+        "fact": "table | location = kitchen",
+        "certain": true,
+        "relation": "add",
+        "entry": "m25",
+        "old": null
+      },
+      {
+        "fact": "phone | location = person s hand",
+        "certain": true,
+        "relation": "add",
+        "entry": "m26",
+        "old": null
+      },
+      {
+        "fact": "bag | location = on the table",
+        "certain": true,
+        "relation": "add",
+        "entry": "m27",
+        "old": null
+      },
+      {
+        "fact": "cabinet | location = kitchen",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m4",
+        "old": "m4"
+      },
+      {
+        "fact": "sink | location = kitchen",
+        "certain": true,
+        "relation": "add",
+        "entry": "m28",
+        "old": null
+      }
+    ],
+    "evicted": ["m25", "m26", "m27"],
+    "evicted_detail": [
+      {
+        "id": "m25",
+        "tier": 3,
+        "text": "table | location = kitchen | since 18:00-20:00 of the video"
+      },
+      {
+        "id": "m26",
+        "tier": 3,
+        "text": "phone | location = person s hand | since 18:00-20:00 of the video"
+      },
+      {
+        "id": "m27",
+        "tier": 3,
+        "text": "bag | location = on the table | since 18:00-20:00 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"person\", \"attribute\": \"location\", \"value\": \"kitchen\", \"certain\": true}, {\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"kitchen\", \"certain\": true}, {\"thing\": \"phone\", \"attribute\": \"location\", \"value\": \"person's hand\", \"certain\": true}, {\"thing\": \"bag\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"cabinet\", \"attribute\": \"location\", \"value\": \"kitchen\", \"certain\": true}, {\"thing\": \"sink\", \"attribute\": \"location\", \"value\": \"kitchen\", \"certain\": true}]}",
+    "secs": 4.24
+  },
+  {
+    "step": 11,
+    "item_id": "E11",
+    "n_lines": 3,
+    "tokens": 463,
+    "n_facts": 1,
+    "relations": {
+      "reinforce": 0,
+      "add": 1,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "cup | location = on the kitchen counter",
+        "certain": true,
+        "relation": "add",
+        "entry": "m29",
+        "old": null
+      }
+    ],
+    "evicted": ["m28", "m29"],
+    "evicted_detail": [
+      {
+        "id": "m28",
+        "tier": 3,
+        "text": "sink | location = kitchen | since 18:00-20:00 of the video"
+      },
+      {
+        "id": "m29",
+        "tier": 3,
+        "text": "cup | location = on the kitchen counter | since 20:00-22:00 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"cup\", \"attribute\": \"location\", \"value\": \"on the kitchen counter\", \"certain\": true}]}",
+    "secs": 1.07
+  },
+  {
+    "step": 12,
+    "item_id": "E12",
+    "n_lines": 3,
+    "tokens": 463,
+    "n_facts": 1,
+    "relations": {
+      "reinforce": 0,
+      "add": 1,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "cup | location = on the kitchen counter",
+        "certain": true,
+        "relation": "add",
+        "entry": "m30",
+        "old": null
+      }
+    ],
+    "evicted": ["m30"],
+    "evicted_detail": [
+      {
+        "id": "m30",
+        "tier": 3,
+        "text": "cup | location = on the kitchen counter | since 22:00-24:00 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"cup\", \"attribute\": \"location\", \"value\": \"on the kitchen counter\", \"certain\": true}]}",
+    "secs": 1.07
+  },
+  {
+    "step": 13,
+    "item_id": "E13",
+    "n_lines": 3,
+    "tokens": 327,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 0,
+      "add": 5,
+      "state_change": 0,
+      "conflict": 1
+    },
+    "updates": [
+      {
+        "fact": "woman | location = in the living room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m31",
+        "old": null
+      },
+      {
+        "fact": "man | location = in the living room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m32",
+        "old": null
+      },
+      {
+        "fact": "table | location = in the living room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m33",
+        "old": null
+      },
+      {
+        "fact": "couch | location = in the living room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m34",
+        "old": null
+      },
+      {
+        "fact": "phone | location = in the woman s hand",
+        "certain": true,
+        "relation": "add",
+        "entry": "m35",
+        "old": null
+      },
+      {
+        "fact": "phone | location = in the man s hand",
+        "certain": true,
+        "relation": "conflict",
+        "entry": "m36",
+        "old": "m35"
+      }
+    ],
+    "evicted": ["m31", "m32", "m33", "m34", "m15", "m4"],
+    "evicted_detail": [
+      {
+        "id": "m31",
+        "tier": 3,
+        "text": "woman | location = in the living room | since 24:00-26:00 of the video"
+      },
+      {
+        "id": "m32",
+        "tier": 3,
+        "text": "man | location = in the living room | since 24:00-26:00 of the video"
+      },
+      {
+        "id": "m33",
+        "tier": 3,
+        "text": "table | location = in the living room | since 24:00-26:00 of the video"
+      },
+      {
+        "id": "m34",
+        "tier": 3,
+        "text": "couch | location = in the living room | since 24:00-26:00 of the video"
+      },
+      {
+        "id": "m15",
+        "tier": 4,
+        "text": "person | clothing = white jacket | since 08:00-10:00 of the video | seen 2x"
+      },
+      {
+        "id": "m4",
+        "tier": 4,
+        "text": "cabinet | location = in the kitchen | since 00:00-02:00 of the video | seen 8x"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"woman\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}, {\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}, {\"thing\": \"couch\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}, {\"thing\": \"phone\", \"attribute\": \"location\", \"value\": \"in the woman's hand\", \"certain\": true}, {\"thing\": \"phone\", \"attribute\": \"location\", \"value\": \"in the man's hand\", \"certain\": true}]}",
+    "secs": 4.52
+  },
+  {
+    "step": 14,
+    "item_id": "E14",
+    "n_lines": 6,
+    "tokens": 500,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 1,
+      "add": 5,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "woman | location = standing",
+        "certain": true,
+        "relation": "add",
+        "entry": "m37",
+        "old": null
+      },
+      {
+        "fact": "man | location = sitting",
+        "certain": true,
+        "relation": "add",
+        "entry": "m38",
+        "old": null
+      },
+      {
+        "fact": "table | location = in the living room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m39",
+        "old": null
+      },
+      {
+        "fact": "phone | location = in the woman s hand",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m35",
+        "old": "m35"
+      },
+      {
+        "fact": "book | location = on the table",
+        "certain": true,
+        "relation": "add",
+        "entry": "m40",
+        "old": null
+      },
+      {
+        "fact": "couch | location = in the living room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m41",
+        "old": null
+      }
+    ],
+    "evicted": ["m37", "m38"],
+    "evicted_detail": [
+      {
+        "id": "m37",
+        "tier": 3,
+        "text": "woman | location = standing | since 26:00-28:00 of the video"
+      },
+      {
+        "id": "m38",
+        "tier": 3,
+        "text": "man | location = sitting | since 26:00-28:00 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"woman\", \"attribute\": \"location\", \"value\": \"standing\", \"certain\": true}, {\"thing\": \"man\", \"attribute\": \"location\", \"value\": \"sitting\", \"certain\": true}, {\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}, {\"thing\": \"phone\", \"attribute\": \"location\", \"value\": \"in the woman's hand\", \"certain\": true}, {\"thing\": \"book\", \"attribute\": \"location\", \"value\": \"on the table\", \"certain\": true}, {\"thing\": \"couch\", \"attribute\": \"location\", \"value\": \"in the living room\", \"certain\": true}]}",
+    "secs": 4.37
+  },
+  {
+    "step": 15,
+    "item_id": "E15",
+    "n_lines": 6,
+    "tokens": 500,
+    "n_facts": 1,
+    "relations": {
+      "reinforce": 0,
+      "add": 1,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "cup | location = on the kitchen counter",
+        "certain": true,
+        "relation": "add",
+        "entry": "m42",
+        "old": null
+      }
+    ],
+    "evicted": ["m39"],
+    "evicted_detail": [
+      {
+        "id": "m39",
+        "tier": 3,
+        "text": "table | location = in the living room | since 26:00-28:00 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"cup\", \"attribute\": \"location\", \"value\": \"on the kitchen counter\", \"certain\": true}]}",
+    "secs": 1.07
+  },
+  {
+    "step": 16,
+    "item_id": "E16",
+    "n_lines": 5,
+    "tokens": 469,
+    "n_facts": 4,
+    "relations": {
+      "reinforce": 1,
+      "add": 3,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "person | location = in the kitchen",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m1",
+        "old": "m1"
+      },
+      {
+        "fact": "cabinet | location = in the kitchen",
+        "certain": true,
+        "relation": "add",
+        "entry": "m43",
+        "old": null
+      },
+      {
+        "fact": "sink | location = in the kitchen",
+        "certain": true,
+        "relation": "add",
+        "entry": "m44",
+        "old": null
+      },
+      {
+        "fact": "fridge | location = in the kitchen",
+        "certain": true,
+        "relation": "add",
+        "entry": "m45",
+        "old": null
+      }
+    ],
+    "evicted": ["m40", "m41", "m42", "m43"],
+    "evicted_detail": [
+      {
+        "id": "m40",
+        "tier": 3,
+        "text": "book | location = on the table | since 26:00-28:00 of the video"
+      },
+      {
+        "id": "m41",
+        "tier": 3,
+        "text": "couch | location = in the living room | since 26:00-28:00 of the video"
+      },
+      {
+        "id": "m42",
+        "tier": 3,
+        "text": "cup | location = on the kitchen counter | since 28:00-30:00 of the video"
+      },
+      {
+        "id": "m43",
+        "tier": 3,
+        "text": "cabinet | location = in the kitchen | since 30:00-32:00 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"person\", \"attribute\": \"location\", \"value\": \"in the kitchen\", \"certain\": true}, {\"thing\": \"cabinet\", \"attribute\": \"location\", \"value\": \"in the kitchen\", \"certain\": true}, {\"thing\": \"sink\", \"attribute\": \"location\", \"value\": \"in the kitchen\", \"certain\": true}, {\"thing\": \"fridge\", \"attribute\": \"location\", \"value\": \"in the kitchen\", \"certain\": true}, {\"thing\": \"person\", \"attribute\": \"location\", \"value\": \"in the kitchen\", \"certain\": true}, {\"thing\": \"person\", \"attribute\": \"location\", \"value\": \"in the kitchen\", \"certain\": true}]}",
+    "secs": 4.34
+  },
+  {
+    "step": 17,
+    "item_id": "E17",
+    "n_lines": 5,
+    "tokens": 506,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 2,
+      "add": 3,
+      "state_change": 0,
+      "conflict": 1
+    },
+    "updates": [
+      {
+        "fact": "person | location = in the kitchen",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m1",
+        "old": "m1"
+      },
+      {
+        "fact": "cabinet | location = in the kitchen",
+        "certain": true,
+        "relation": "add",
+        "entry": "m46",
+        "old": null
+      },
+      {
+        "fact": "fridge | location = in the kitchen",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m45",
+        "old": "m45"
+      },
+      {
+        "fact": "table | location = in the kitchen",
+        "certain": true,
+        "relation": "add",
+        "entry": "m47",
+        "old": null
+      },
+      {
+        "fact": "person | activity = standing",
+        "certain": true,
+        "relation": "add",
+        "entry": "m48",
+        "old": null
+      },
+      {
+        "fact": "person | activity = opening the fridge",
+        "certain": true,
+        "relation": "conflict",
+        "entry": "m49",
+        "old": "m48"
+      }
+    ],
+    "evicted": ["m44", "m46", "m47", "m45"],
+    "evicted_detail": [
+      {
+        "id": "m44",
+        "tier": 3,
+        "text": "sink | location = in the kitchen | since 30:00-32:00 of the video"
+      },
+      {
+        "id": "m46",
+        "tier": 3,
+        "text": "cabinet | location = in the kitchen | since 32:00-34:00 of the video"
+      },
+      {
+        "id": "m47",
+        "tier": 3,
+        "text": "table | location = in the kitchen | since 32:00-34:00 of the video"
+      },
+      {
+        "id": "m45",
+        "tier": 4,
+        "text": "fridge | location = in the kitchen | since 30:00-32:00 of the video | seen 2x"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"person\", \"attribute\": \"location\", \"value\": \"in the kitchen\", \"certain\": true}, {\"thing\": \"cabinet\", \"attribute\": \"location\", \"value\": \"in the kitchen\", \"certain\": true}, {\"thing\": \"fridge\", \"attribute\": \"location\", \"value\": \"in the kitchen\", \"certain\": true}, {\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the kitchen\", \"certain\": true}, {\"thing\": \"person\", \"attribute\": \"activity\", \"value\": \"standing\", \"certain\": true}, {\"thing\": \"person\", \"attribute\": \"activity\", \"value\": \"opening the fridge\", \"certain\": true}]}",
+    "secs": 4.35
+  },
+  {
+    "step": 18,
+    "item_id": "E18",
+    "n_lines": 5,
+    "tokens": 506,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 1,
+      "add": 5,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "sink | location = in the kitchen",
+        "certain": true,
+        "relation": "add",
+        "entry": "m50",
+        "old": null
+      },
+      {
+        "fact": "knife | location = on the kitchen counter",
+        "certain": true,
+        "relation": "add",
+        "entry": "m51",
+        "old": null
+      },
+      {
+        "fact": "paper towel | location = on the kitchen counter",
+        "certain": true,
+        "relation": "add",
+        "entry": "m52",
+        "old": null
+      },
+      {
+        "fact": "bottle | location = on the kitchen counter",
+        "certain": true,
+        "relation": "add",
+        "entry": "m53",
+        "old": null
+      },
+      {
+        "fact": "sink | state = water running",
+        "certain": true,
+        "relation": "add",
+        "entry": "m54",
+        "old": null
+      },
+      {
+        "fact": "sink | state = sink full of water",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m54",
+        "old": "m54"
+      }
+    ],
+    "evicted": ["m50", "m51", "m52", "m53", "m54"],
+    "evicted_detail": [
+      {
+        "id": "m50",
+        "tier": 3,
+        "text": "sink | location = in the kitchen | since 34:00-36:00 of the video"
+      },
+      {
+        "id": "m51",
+        "tier": 3,
+        "text": "knife | location = on the kitchen counter | since 34:00-36:00 of the video"
+      },
+      {
+        "id": "m52",
+        "tier": 3,
+        "text": "paper towel | location = on the kitchen counter | since 34:00-36:00 of the video"
+      },
+      {
+        "id": "m53",
+        "tier": 3,
+        "text": "bottle | location = on the kitchen counter | since 34:00-36:00 of the video"
+      },
+      {
+        "id": "m54",
+        "tier": 3,
+        "text": "sink | state = water running | since 34:00-36:00 of the video"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"sink\", \"attribute\": \"location\", \"value\": \"in the kitchen\", \"certain\": true}, {\"thing\": \"knife\", \"attribute\": \"location\", \"value\": \"on the kitchen counter\", \"certain\": true}, {\"thing\": \"paper towel\", \"attribute\": \"location\", \"value\": \"on the kitchen counter\", \"certain\": true}, {\"thing\": \"bottle\", \"attribute\": \"location\", \"value\": \"on the kitchen counter\", \"certain\": true}, {\"thing\": \"sink\", \"attribute\": \"state\", \"value\": \"water running\", \"certain\": true}, {\"thing\": \"sink\", \"attribute\": \"state\", \"value\": \"sink full of water\", \"certain\": true}]}",
+    "secs": 4.44
+  },
+  {
+    "step": 19,
+    "item_id": "E19",
+    "n_lines": 4,
+    "tokens": 262,
+    "n_facts": 5,
+    "relations": {
+      "reinforce": 1,
+      "add": 4,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "cabinet | location = on the wall",
+        "certain": true,
+        "relation": "add",
+        "entry": "m55",
+        "old": null
+      },
+      {
+        "fact": "table | location = in the room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m56",
+        "old": null
+      },
+      {
+        "fact": "couch | location = in the room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m57",
+        "old": null
+      },
+      {
+        "fact": "chair | location = in the room",
+        "certain": true,
+        "relation": "add",
+        "entry": "m58",
+        "old": null
+      },
+      {
+        "fact": "person | location = in the room",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m1",
+        "old": "m1"
+      }
+    ],
+    "evicted": ["m55", "m56", "m57", "m58", "m1"],
+    "evicted_detail": [
+      {
+        "id": "m55",
+        "tier": 3,
+        "text": "cabinet | location = on the wall | since 36:00-36:53 of the video"
+      },
+      {
+        "id": "m56",
+        "tier": 3,
+        "text": "table | location = in the room | since 36:00-36:53 of the video"
+      },
+      {
+        "id": "m57",
+        "tier": 3,
+        "text": "couch | location = in the room | since 36:00-36:53 of the video"
+      },
+      {
+        "id": "m58",
+        "tier": 3,
+        "text": "chair | location = in the room | since 36:00-36:53 of the video"
+      },
+      {
+        "id": "m1",
+        "tier": 4,
+        "text": "person | location = in the kitchen | since 00:00-02:00 of the video | seen 12x"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"cabinet\", \"attribute\": \"location\", \"value\": \"on the wall\", \"certain\": true}, {\"thing\": \"table\", \"attribute\": \"location\", \"value\": \"in the room\", \"certain\": true}, {\"thing\": \"couch\", \"attribute\": \"location\", \"value\": \"in the room\", \"certain\": true}, {\"thing\": \"chair\", \"attribute\": \"location\", \"value\": \"in the room\", \"certain\": true}, {\"thing\": \"person\", \"attribute\": \"location\", \"value\": \"in the room\", \"certain\": true}, {\"thing\": \"person\", \"attribute\": \"location\", \"value\": \"in the room\", \"certain\": true}]}",
+    "secs": 4.35
+  }
+]

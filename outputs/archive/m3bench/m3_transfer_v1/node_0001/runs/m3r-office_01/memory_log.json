@@ -1,0 +1,224 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera captured a keyframe of the middle of the 2-minute window, posted between 00:00 and 02:00 of the video.\", \"sources\": [\"E01\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera captured a keyframe of the middle of the 2-minute window, posted between 00:00 and 02:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera captured a keyframe of the middle of the 2-minute window, posted between 00:00 and 02:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera captured a keyframe of the middle of the 2-minute window, posted between 00:00 and 02:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": []
+        },
+        "problems": ["update of unknown line m1"],
+        "tokens_after": 60,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 60,
+    "n_lines": 1,
+    "secs": 3.43
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera captured a keyframe of the middle of the 2-minute window, posted between 02:00 and 04:00 of the video.\", \"sources\": [\"E02\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera captured a keyframe of the middle of the 2-minute window, posted between 00:00 and 02:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera captured a keyframe of the middle of the 2-minute window, posted between 02:00 and 04:00 of the video.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera captured a keyframe of the middle of the 2-minute window, posted between 00:00 and 02:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 120,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 120,
+    "n_lines": 2,
+    "secs": 3.57
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera captured a keyframe of the middle of the 2-minute window, posted between 04:00 and 06:00 of the video.\", \"sources\": [\"E03\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera captured a keyframe of the middle of the 2-minute window, posted between 00:00 and 02:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera captured a keyframe of the middle of the 2-minute window, posted between 04:00 and 06:00 of the video.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera captured a keyframe of the middle of the 2-minute window, posted between 00:00 and 02:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [],
+        "tokens_after": 120,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 120,
+    "n_lines": 2,
+    "secs": 3.51
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera captured a keyframe of the middle of the 2-minute window, posted between 06:00 and 08:00 of the video.\", \"sources\": [\"E04\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera captured a keyframe of the middle of the 2-minute window, posted between 00:00 and 02:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera captured a keyframe of the middle of the 2-minute window, posted between 06:00 and 08:00 of the video.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera captured a keyframe of the middle of the 2-minute window, posted between 00:00 and 02:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 180,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 180,
+    "n_lines": 3,
+    "secs": 3.52
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera captured a keyframe of the middle of the 2-minute window, posted between 08:00 and 10:00 of the video.\", \"sources\": [\"E05\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera captured a keyframe of the middle of the 2-minute window, posted between 00:00 and 02:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera captured a keyframe of the middle of the 2-minute window, posted between 08:00 and 10:00 of the video.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera captured a keyframe of the middle of the 2-minute window, posted between 00:00 and 02:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 240,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 240,
+    "n_lines": 4,
+    "secs": 3.56
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera captured a keyframe of the middle of the 2-minute window, posted between 10:00 and 11:05 of the video.\", \"sources\": [\"E06\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A robot camera captured a keyframe of the middle of the 2-minute window, posted between 00:00 and 02:00 of the video.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera captured a keyframe of the middle of the 2-minute window, posted between 10:00 and 11:05 of the video.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A robot camera captured a keyframe of the middle of the 2-minute window, posted between 00:00 and 02:00 of the video.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 300,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 300,
+    "n_lines": 5,
+    "secs": 3.59
+  }
+]

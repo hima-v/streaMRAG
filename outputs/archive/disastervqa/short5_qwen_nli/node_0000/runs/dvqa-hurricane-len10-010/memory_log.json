@@ -1,0 +1,496 @@
+[
+  {
+    "step": 1,
+    "item_id": "E01",
+    "n_lines": 6,
+    "tokens": 343,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 0,
+      "add": 4,
+      "state_change": 0,
+      "conflict": 2
+    },
+    "updates": [
+      {
+        "fact": "building | condition = flooded",
+        "certain": true,
+        "relation": "add",
+        "entry": "m1",
+        "old": null
+      },
+      {
+        "fact": "vehicle | type = car",
+        "certain": true,
+        "relation": "add",
+        "entry": "m2",
+        "old": null
+      },
+      {
+        "fact": "water | condition = flooded",
+        "certain": true,
+        "relation": "add",
+        "entry": "m3",
+        "old": null
+      },
+      {
+        "fact": "building | type = office",
+        "certain": true,
+        "relation": "add",
+        "entry": "m4",
+        "old": null
+      },
+      {
+        "fact": "building | type = residential",
+        "certain": true,
+        "relation": "conflict",
+        "entry": "m5",
+        "old": "m4"
+      },
+      {
+        "fact": "building | type = parking lot",
+        "certain": true,
+        "relation": "conflict",
+        "entry": "m6",
+        "old": "m4"
+      }
+    ],
+    "evicted": [],
+    "evicted_detail": [],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"building\", \"attribute\": \"condition\", \"value\": \"flooded\", \"certain\": true}, {\"thing\": \"vehicle\", \"attribute\": \"type\", \"value\": \"car\", \"certain\": true}, {\"thing\": \"water\", \"attribute\": \"condition\", \"value\": \"flooded\", \"certain\": true}, {\"thing\": \"building\", \"attribute\": \"type\", \"value\": \"office\", \"certain\": true}, {\"thing\": \"building\", \"attribute\": \"type\", \"value\": \"residential\", \"certain\": true}, {\"thing\": \"building\", \"attribute\": \"type\", \"value\": \"parking lot\", \"certain\": true}]}",
+    "secs": 6.14
+  },
+  {
+    "step": 2,
+    "item_id": "E02",
+    "n_lines": 7,
+    "tokens": 395,
+    "n_facts": 1,
+    "relations": {
+      "reinforce": 0,
+      "add": 1,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "road | condition = flooded",
+        "certain": true,
+        "relation": "add",
+        "entry": "m7",
+        "old": null
+      }
+    ],
+    "evicted": [],
+    "evicted_detail": [],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"road\", \"attribute\": \"condition\", \"value\": \"flooded\", \"certain\": true}]}",
+    "secs": 0.92
+  },
+  {
+    "step": 3,
+    "item_id": "E03",
+    "n_lines": 7,
+    "tokens": 422,
+    "n_facts": 1,
+    "relations": {
+      "reinforce": 1,
+      "add": 0,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "road | condition = flooded",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m7",
+        "old": "m7"
+      }
+    ],
+    "evicted": [],
+    "evicted_detail": [],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"road\", \"attribute\": \"condition\", \"value\": \"flooded\", \"certain\": true}]}",
+    "secs": 1.21
+  },
+  {
+    "step": 4,
+    "item_id": "E04",
+    "n_lines": 7,
+    "tokens": 444,
+    "n_facts": 1,
+    "relations": {
+      "reinforce": 1,
+      "add": 0,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "road | condition = flooded",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m7",
+        "old": "m7"
+      }
+    ],
+    "evicted": [],
+    "evicted_detail": [],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"road\", \"attribute\": \"condition\", \"value\": \"flooded\", \"certain\": true}]}",
+    "secs": 1.23
+  },
+  {
+    "step": 5,
+    "item_id": "E05",
+    "n_lines": 7,
+    "tokens": 466,
+    "n_facts": 1,
+    "relations": {
+      "reinforce": 1,
+      "add": 0,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "road | condition = flooded",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m7",
+        "old": "m7"
+      }
+    ],
+    "evicted": [],
+    "evicted_detail": [],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"road\", \"attribute\": \"condition\", \"value\": \"flooded\", \"certain\": true}]}",
+    "secs": 1.0
+  },
+  {
+    "step": 6,
+    "item_id": "E06",
+    "n_lines": 7,
+    "tokens": 488,
+    "n_facts": 1,
+    "relations": {
+      "reinforce": 1,
+      "add": 0,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "road | condition = flooded",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m7",
+        "old": "m7"
+      }
+    ],
+    "evicted": [],
+    "evicted_detail": [],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"road\", \"attribute\": \"condition\", \"value\": \"flooded\", \"certain\": true}]}",
+    "secs": 1.14
+  },
+  {
+    "step": 7,
+    "item_id": "E07",
+    "n_lines": 6,
+    "tokens": 512,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 3,
+      "add": 3,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "building | condition = damaged",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m1",
+        "old": "m1"
+      },
+      {
+        "fact": "water | condition = flooded",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m3",
+        "old": "m3"
+      },
+      {
+        "fact": "vehicle | condition = submerged",
+        "certain": true,
+        "relation": "add",
+        "entry": "m8",
+        "old": null
+      },
+      {
+        "fact": "trees | condition = damaged",
+        "certain": true,
+        "relation": "add",
+        "entry": "m9",
+        "old": null
+      },
+      {
+        "fact": "disaster type | name = flood",
+        "certain": true,
+        "relation": "add",
+        "entry": "m10",
+        "old": null
+      },
+      {
+        "fact": "road | condition = flooded",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m7",
+        "old": "m7"
+      }
+    ],
+    "evicted": ["m2", "m8", "m9", "m10"],
+    "evicted_detail": [
+      {
+        "id": "m2",
+        "tier": 3,
+        "text": "vehicle | type = car | since 2017-09-19 16:33 UTC"
+      },
+      {
+        "id": "m8",
+        "tier": 3,
+        "text": "vehicle | condition = submerged | since 2017-09-19 18:40 UTC"
+      },
+      {
+        "id": "m9",
+        "tier": 3,
+        "text": "trees | condition = damaged | since 2017-09-19 18:40 UTC"
+      },
+      {
+        "id": "m10",
+        "tier": 3,
+        "text": "disaster type | name = flood | since 2017-09-19 18:40 UTC"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"building\", \"attribute\": \"condition\", \"value\": \"damaged\", \"certain\": true}, {\"thing\": \"water\", \"attribute\": \"condition\", \"value\": \"flooded\", \"certain\": true}, {\"thing\": \"vehicle\", \"attribute\": \"condition\", \"value\": \"submerged\", \"certain\": true}, {\"thing\": \"trees\", \"attribute\": \"condition\", \"value\": \"damaged\", \"certain\": true}, {\"thing\": \"disaster type\", \"attribute\": \"name\", \"value\": \"flood\", \"certain\": true}, {\"thing\": \"road\", \"attribute\": \"condition\", \"value\": \"flooded\", \"certain\": true}]}",
+    "secs": 4.52
+  },
+  {
+    "step": 8,
+    "item_id": "E08",
+    "n_lines": 5,
+    "tokens": 455,
+    "n_facts": 1,
+    "relations": {
+      "reinforce": 1,
+      "add": 0,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "road | condition = flooded",
+        "certain": true,
+        "relation": "reinforce",
+        "entry": "m7",
+        "old": "m7"
+      }
+    ],
+    "evicted": ["m1"],
+    "evicted_detail": [
+      {
+        "id": "m1",
+        "tier": 4,
+        "text": "building | condition = flooded | since 2017-09-19 16:33 UTC | seen 2x"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"road\", \"attribute\": \"condition\", \"value\": \"flooded\", \"certain\": true}]}",
+    "secs": 1.22
+  },
+  {
+    "step": 9,
+    "item_id": "E09",
+    "n_lines": 5,
+    "tokens": 443,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 0,
+      "add": 5,
+      "state_change": 0,
+      "conflict": 1
+    },
+    "updates": [
+      {
+        "fact": "building | type = convention center",
+        "certain": true,
+        "relation": "conflict",
+        "entry": "m11",
+        "old": "m6"
+      },
+      {
+        "fact": "bed | count = many",
+        "certain": true,
+        "relation": "add",
+        "entry": "m12",
+        "old": null
+      },
+      {
+        "fact": "cots | count = many",
+        "certain": true,
+        "relation": "add",
+        "entry": "m13",
+        "old": null
+      },
+      {
+        "fact": "people | count = few",
+        "certain": true,
+        "relation": "add",
+        "entry": "m14",
+        "old": null
+      },
+      {
+        "fact": "disaster type | type = natural disaster",
+        "certain": true,
+        "relation": "add",
+        "entry": "m15",
+        "old": null
+      },
+      {
+        "fact": "bed | condition = unmade",
+        "certain": true,
+        "relation": "add",
+        "entry": "m16",
+        "old": null
+      }
+    ],
+    "evicted": ["m12", "m13", "m14", "m15", "m16", "m3"],
+    "evicted_detail": [
+      {
+        "id": "m12",
+        "tier": 3,
+        "text": "bed | count = many | since 2017-09-19 19:51 UTC"
+      },
+      {
+        "id": "m13",
+        "tier": 3,
+        "text": "cots | count = many | since 2017-09-19 19:51 UTC"
+      },
+      {
+        "id": "m14",
+        "tier": 3,
+        "text": "people | count = few | since 2017-09-19 19:51 UTC"
+      },
+      {
+        "id": "m15",
+        "tier": 3,
+        "text": "disaster type | type = natural disaster | since 2017-09-19 19:51 UTC"
+      },
+      {
+        "id": "m16",
+        "tier": 3,
+        "text": "bed | condition = unmade | since 2017-09-19 19:51 UTC"
+      },
+      {
+        "id": "m3",
+        "tier": 4,
+        "text": "water | condition = flooded | since 2017-09-19 16:33 UTC | seen 2x"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"building\", \"attribute\": \"type\", \"value\": \"convention center\", \"certain\": true}, {\"thing\": \"bed\", \"attribute\": \"count\", \"value\": \"many\", \"certain\": true}, {\"thing\": \"cots\", \"attribute\": \"count\", \"value\": \"many\", \"certain\": true}, {\"thing\": \"people\", \"attribute\": \"count\", \"value\": \"few\", \"certain\": true}, {\"thing\": \"disaster type\", \"attribute\": \"type\", \"value\": \"natural disaster\", \"certain\": true}, {\"thing\": \"bed\", \"attribute\": \"condition\", \"value\": \"unmade\", \"certain\": true}]}",
+    "secs": 4.43
+  },
+  {
+    "step": 10,
+    "item_id": "E10",
+    "n_lines": 6,
+    "tokens": 496,
+    "n_facts": 6,
+    "relations": {
+      "reinforce": 0,
+      "add": 6,
+      "state_change": 0,
+      "conflict": 0
+    },
+    "updates": [
+      {
+        "fact": "building | condition = damaged",
+        "certain": true,
+        "relation": "add",
+        "entry": "m17",
+        "old": null
+      },
+      {
+        "fact": "power lines | condition = down",
+        "certain": true,
+        "relation": "add",
+        "entry": "m18",
+        "old": null
+      },
+      {
+        "fact": "trees | condition = undamaged",
+        "certain": true,
+        "relation": "add",
+        "entry": "m19",
+        "old": null
+      },
+      {
+        "fact": "people | activity = standing",
+        "certain": true,
+        "relation": "add",
+        "entry": "m20",
+        "old": null
+      },
+      {
+        "fact": "debris | condition = present",
+        "certain": true,
+        "relation": "add",
+        "entry": "m21",
+        "old": null
+      },
+      {
+        "fact": "smoke | condition = present",
+        "certain": true,
+        "relation": "add",
+        "entry": "m22",
+        "old": null
+      }
+    ],
+    "evicted": ["m17", "m18", "m19", "m20", "m21"],
+    "evicted_detail": [
+      {
+        "id": "m17",
+        "tier": 3,
+        "text": "building | condition = damaged | since 2017-09-19 20:20 UTC"
+      },
+      {
+        "id": "m18",
+        "tier": 3,
+        "text": "power lines | condition = down | since 2017-09-19 20:20 UTC"
+      },
+      {
+        "id": "m19",
+        "tier": 3,
+        "text": "trees | condition = undamaged | since 2017-09-19 20:20 UTC"
+      },
+      {
+        "id": "m20",
+        "tier": 3,
+        "text": "people | activity = standing | since 2017-09-19 20:20 UTC"
+      },
+      {
+        "id": "m21",
+        "tier": 3,
+        "text": "debris | condition = present | since 2017-09-19 20:20 UTC"
+      }
+    ],
+    "fallback": null,
+    "raw": "{\"facts\": [{\"thing\": \"building\", \"attribute\": \"condition\", \"value\": \"damaged\", \"certain\": true}, {\"thing\": \"power lines\", \"attribute\": \"condition\", \"value\": \"down\", \"certain\": true}, {\"thing\": \"trees\", \"attribute\": \"condition\", \"value\": \"undamaged\", \"certain\": true}, {\"thing\": \"people\", \"attribute\": \"activity\", \"value\": \"standing\", \"certain\": true}, {\"thing\": \"debris\", \"attribute\": \"condition\", \"value\": \"present\", \"certain\": true}, {\"thing\": \"smoke\", \"attribute\": \"condition\", \"value\": \"present\", \"certain\": true}]}",
+    "secs": 4.48
+  }
+]

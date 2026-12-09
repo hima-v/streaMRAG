@@ -1,0 +1,18 @@
+<strategy>  
+Prioritize storing multi-modal, high-evidence content (images/videos with distinct landmarks/objects) via structured templates (`mX [source]: Key details...`). Retain only actionable summaries (object counts, event identifiers) and enforce strict token limits (<512 total). On updates, discard redundant entries and replace low-value text-only records with richer media. Compare new content against existing memory using keyword matching to prevent duplication. During eviction, preserve disaster-critical elements (e.g., structural collapses, fire sources) and contextual landmarks (e.g., vehicle types, infrastructure damage). Avoid verbose abstractions (e.g., “chaotic” → specify “falling bricks”). Validate template consistency before commits.  
+</strategy>
+
+<rationale>  
+Original strategy failed due to vague retention criteria, causing inconsistencies: earthquake debris misidentified without material specifics, flood vehicles redundantly described, and fire ladder counts misrecorded. New constraints address this:  
+1. **Multi-modal preference**: Images encode spatial relationships (e.g., “train tracks submerged”) better than text alone.  
+2. **Structured brevity**: Templates standardize format, reducing token waste (e.g., “m6 [src E08]: Fallen tree blocks road + broken power pole” vs. verbose paragraphs).  
+3. **Contextual triage**: Eviction favors disaster-defining features (fire types, collapse severity) over peripheral details.  
+This reduces noise (e.g., duplicate vehicle reports) and ensures critical evidence survives eviction cycles, directly targeting prior errors like missing submerged cars or conflating debris materials.  
+</rationale>
+
+<changes>  
+Added explicit rules for:  
+1. **Template enforcement**: Mandatory `[source]` tagging and bullet-point-style summaries.  
+2. **Eviction logic**: Context-aware priority lists (disaster-specific keywords > general descriptors).  
+3. **Redundancy checks**: Token-based comparison to prune overlapping entries pre-commit.  
+Removed reliance on passive filtering (“avoid verbatim repetition”), replacing with proactive validation steps. Introduced token accounting guardrails (budget fallbacks ≤2 triggers per iteration).

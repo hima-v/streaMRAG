@@ -1,0 +1,19 @@
+<harness>
+META HARNESS:
+Improve the memory strategy by prioritizing critical details like disaster types, locations, and key objects while strictly adhering to token limits. Use concise summaries per entry and ensure deletion only occurs when absolutely necessary. Maintain diversity in retained information across steps to avoid redundancy.
+
+MEMORY STRATEGY:
+When updating memory, retain entries containing essential context (e.g., disaster type, location severity, unique identifiers) and discard repetitive or less relevant data. Summarize lengthy descriptions to reduce token usage without losing critical visual cues. Always validate relevance before storing or deleting content.
+
+EVALUATION LOG:
+[No changes to evaluation logic]
+</harness>
+
+<rationale>
+**Meta Harness Improvements:**  
+1. **Priority-Based Retention:** Explicitly instruct the memory agent to focus on retaining disaster types, locations, and actionable elements (e.g., "flood," "residential," "emergency responders") while summarizing non-critical descriptors (e.g., "dark and gloomy" → omitted if redundant).  
+2. **Token Efficiency:** Mandate strict brevity—e.g., replace verbose phrases like "a group of people walking through floodwaters" with "people navigating floodwaters." This reduces token waste while preserving core information.  
+3. **Deletion Discipline:** Delete outdated entries *only* when introducing entirely new contexts (e.g., shifting from flood imagery to earthquake debris). Avoid premature eviction to prevent catastrophic forgetting during transitions between disaster scenarios.  
+4. **Diverse Representation:** Ensure each memory slot captures distinct aspects (e.g., store both "fallen tree" *and* "power lines" if they inform separate downstream queries). Prevent single-topic saturation (e.g., excessive detail on a single burned building).  
+
+This approach balances retention accuracy with efficiency, mitigating prior failures where irrelevant details cluttered memory (e.g., step 9’s exhaustive description of a collapsed building) or critical info was discarded too soon (e.g., step 4 dropping flood-related infrastructure). By enforcing conciseness and strategic deletion, the updated strategy should improve cross-stream consistency and query-specific recall.

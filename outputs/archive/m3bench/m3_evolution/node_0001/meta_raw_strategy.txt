@@ -1,0 +1,11 @@
+<strategy>  
+Implement dynamic token allocation using a weighted scoring system that combines semantic density (number of distinct entities/actions/spatial relations per frame) and temporal proximity to current queries. For example, allocate ~80% of tokens to frames containing >3 spatial relations ("on the hanger," "next to the door") or >2 interacting objects ("milk + coffee machine"), while reserving 20% for lower-density contexts. Prioritize updates to entries within ±5 minutes of query timestamps using LRU eviction only if newer additions exceed allocated capacity. Enforce explicit citations linking answers to specific frame IDs/timestamps, rejecting responses without direct references. Use compression techniques (e.g., merging identical spatial layouts across adjacent frames) to preserve critical details under 512-token constraints.  
+</strategy>
+
+<rationale>  
+This addresses prior failures caused by static token quotas that disproportionately removed spatially rich/high-context data (e.g., losing "Lewis’s coat location" or "kitchen appliance positions"). Dynamic weighting ensures densely informative frames receive higher protection against eviction, while temporal prioritization maintains recency bias aligned with user questioning patterns. Explicit citations prevent knowledge leaks about non-cited details (e.g., correctly abstaining on unverified grocery costs). Compression optimizes token usage without sacrificing core contextual threads essential for grounding answers in concrete environments.  
+</rationale>
+
+<changes>  
+Replaced fixed-per-frame token budgets with adaptive thresholds based on lexical complexity metrics (entity counts, preposition frequency, noun diversity ratios). Integrated timestamp-weighted decay functions so older-but-semantically-rich entries survive longer if frequently accessed. Added mandatory tagging of frames containing demonstrative phrases ("this", "that", "near") to boost their priority score. Modified fallback policy: budget overflow triggers selective deletion starting with lowest-scoring non-critical frames rather than oldest entries alone.  
+</changes>
