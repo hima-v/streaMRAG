@@ -1,0 +1,30 @@
+\paragraph{Scope and comparability.}
+Each dataset contributes five evaluation streams to the fixed-baseline
+comparison. The same questions recur across methods and nodes, and
+evolution and selection reuse evaluation streams. The reported scores
+do not establish held-out generalization. Dataset-specific answer
+formats, modality, and evaluator rules also limit cross-dataset comparison.
+The M3-Bench-Robot runs remove dialogue, although one dialogue-only
+original was still scored as answerable. Model judgments can disagree
+with the reference, and the M3 citation check can accept delivered
+items outside the annotated support set.
+
+\paragraph{Measurement and timing.}
+Source coverage measures provenance rather than semantic sufficiency.
+Some questions lack item-level annotations, and snapshots do not
+always locate an omission in perception, editing, or answering.
+Lexical similarity can flag notes about the same scene even if they
+carry different facts. Midpoint keyframes can miss brief events or
+small details. Because answering uses the snapshot after the
+containing window, six of 50 distinct M3-Bench-Robot evaluation
+questions could see a frame captured after the ask time. The audit
+does not establish whether this exposure affected scores.
+
+\paragraph{Configuration and causal limits.}
+V1 and V2 differ in wording, item metadata layout, and editing
+instructions as well as marker placement. The earlier archives
+do not isolate these changes or establish the effects of V3's
+96-token observation cap. The figure comparisons are retrospective.
+They do not establish causal effects of retaining a source, evicting
+a note, or consolidating memory. The proposed evidence-aware
+feedback remains an offline preview pending a matched experiment.

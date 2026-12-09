@@ -1,0 +1,37 @@
+\paragraph{Failure patterns.}
+The earlier archives are separate from the V3 worked example.
+Figure~\ref{fig:srmag-publication-failures}(a) shows more incorrect
+abstention and lower full correctness among attempts on frames-only
+M3-Bench-Robot. Panel (b) separates sources that survived, disappeared,
+or never appeared in a saved snapshot. Panel (c) shows that 33 of 61
+evaluations with an annotated source ID present still abstained.
+For \texttt{office\_01\_G03}, the V2 node-6 notes retained IDs for the
+orange container on the table and in a person's hands, but the notes
+omitted the position change and the answerer abstained. Provenance can
+survive even when the detail needed to answer is absent.
+
+\paragraph{Consolidation and feedback.}
+The M3-Bench-Robot baselines showed more lexical repetition and logged
+eviction. The V2 evolution proposals primarily added notes. This
+motivates consolidation under the 512-token budget, while proposal
+counts differ from committed edits and budget evictions. The archived
+M3 feedback omits annotated source timelines and the relevant answer
+snapshot notes. An offline preview illustrates how adding them could
+clarify failures.
+\ifcsname r@fig:srmag-publication-memory\endcsname
+Figure~\ref{fig:srmag-publication-memory} in the appendix details the
+fixed-baseline memory statistics and the V2 proposal counts.
+\fi
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{failure_analysis_three_panel.pdf}
+\caption{Failure analysis of the earlier fixed baselines. (a) Incorrect
+abstention among answerable evaluations and full correctness among
+attempts, before citation and evidence checks. (b) Annotated source-ID
+history through the answer snapshot for 120 M3-Bench-Robot generated-question
+evaluations. (c) Abstention grouped by the presence of at least one
+annotated source ID at the answer snapshot. Labels give counts and
+denominators. The conditional rates are descriptive.}
+\label{fig:srmag-publication-failures}
+\end{figure*}
