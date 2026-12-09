@@ -31,7 +31,19 @@ python -X utf8 -B -m pytest tests -q -p no:cacheprovider
 
 The diagnostic reads `outputs/archive/` and writes `outputs/diagnostics/failure_analysis/`. The report generator reads that directory and writes `docs/research/generated/`. For scratch comparisons, pass `--output-dir` to both scripts, and pass the scratch diagnostic path to `--diagnostics` on the report generator. Compare hashes on the same checkout and plotting backend. The diagnostic metadata includes the absolute archive root, so another checkout can change that field. [Diagnostic metadata](../../outputs/diagnostics/failure_analysis/analysis_metadata.json)
 
-All seven fixed-baseline acceptance checks passed. All 15 generated artifacts reproduced byte-for-byte in scratch directories. The offline CPU suite reported 184 passed, one expected failure, and one failure in the unchanged `test_qwen_runner_config.py::test_new_profile_contains_image_marker`. That assertion expects the V2 memory prompt to differ from the older prompt only by an image marker, while the committed V2 prompt also changes its wording and layout.
+All seven fixed-baseline acceptance checks passed. All 15 generated artifacts reproduced byte-for-byte in scratch directories. The offline CPU suite reported 184 passed, one expected failure, and one failure.
+
+### Verified pre-existing test failure
+
+`tests/test_qwen_runner_config.py::test_new_profile_contains_image_marker` failed identically on Shawn's original base `4f7ed1094cd91f53dd1cfddbbd99b050887c0da5` and on the research checkpoint `6206f5441c57654fb04f2cd4e1167d2d7ee17203`. Both isolated runs used the same Python 3.14.6 interpreter, pytest 9.2.0, installed dependencies, CPU-only and offline settings, and disabled pytest caching. The base run used a detached temporary worktree that was removed after the comparison.
+
+Both runs passed the marker-count checks and raised the same `AssertionError` at [test_qwen_runner_config.py:137](../../tests/test_qwen_runner_config.py#L137).
+
+```python
+assert new_frame.replace("<<IMAGE>>\n", "").strip() == old_frame.strip()
+```
+
+The assertion assumes that removing the image marker makes the prompts identical. The V2 prompt also rewrites the item header, adds a one-note instruction, and changes the JSON edit example. The research commits changed none of the relevant test, prompt, configuration, or runner files. The diagnostic reads archived results without rendering these prompts, so the failure does not alter the reconstructed scores. V1–V2 performance comparisons reflect the combined prompt changes and cannot isolate image placement.
 
 ## Remaining limits and next steps
 

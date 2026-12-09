@@ -7,6 +7,8 @@
 3. Use the comparative ESQA and abstention chart in the main results or the source-coverage chart in the failure analysis. Both are vector SVGs with labeled quantities and contain no dataset images. Export to PDF with the team's LaTeX build tooling if it does not accept SVG. [ESQA and abstention](../../outputs/diagnostics/failure_analysis/fixed_baseline_comparison.svg) · [Source coverage](generated/source_coverage.svg)
 4. Insert the LaTeX sections in the body, preserving the caveats on historical archives, repeated evaluations, frames-only inputs, and inference about causes. The two table labels are already referenced by the sections. [Research sections](failure_analysis_sections.tex)
 
+When describing V1–V2 results, state that V2 changes prompt wording, structure, and memory-editing instructions along with image-marker placement. The observed performance differences cannot be attributed exclusively to image placement. [Limitations](failure_analysis_sections.tex) · [Verified test investigation](RESEARCH_HANDOFF.md#verified-pre-existing-test-failure)
+
 With paths relative to the repository root, the LaTeX inputs are:
 
 ```latex
