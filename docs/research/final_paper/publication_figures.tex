@@ -1,0 +1,31 @@
+% Main paper, Section 3.3, after the source-coverage paragraph.
+% Upload failure_analysis_three_panel.pdf beside the main TeX file.
+Figure~\ref{fig:srmag-publication-failures} shows how abstention and
+annotated source coverage differ in the archived fixed baselines.
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{failure_analysis_three_panel.pdf}
+\caption{Failure analysis of the earlier fixed baselines. (a) Incorrect
+abstention and full correctness among attempted answerable evaluations,
+before citation and evidence checks. (b) Source-ID history for 120
+annotated M3-Bench-Robot generated-question evaluations. (c) Abstention
+by source coverage at the answer snapshot. Source IDs measure provenance.
+The conditional abstention rates are descriptive.}
+\label{fig:srmag-publication-failures}
+\end{figure*}
+
+% Optional appendix figure, after the paragraph on redundancy and eviction.
+% Upload failure_analysis_memory_behavior.pdf beside the main TeX file.
+Figure~\ref{fig:srmag-publication-memory} compares lexical redundancy,
+logged eviction, and the distribution of V2 edit proposals.
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{failure_analysis_memory_behavior.pdf}
+\caption{Memory behavior in the archived runs. (a) Nonidentical
+within-snapshot note pairs with word-set Jaccard similarity of at least
+0.65, and item steps with logged eviction, across five fixed baselines
+per dataset. (b) Addition, update, and deletion counts from the last
+valid proposal per step in the M3-Bench-Robot V2 evolutionary archive.
+Proposals do not establish which edits were committed.}
+\label{fig:srmag-publication-memory}
+\end{figure*}

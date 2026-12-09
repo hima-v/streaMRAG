@@ -26,3 +26,9 @@ The diagnostic was re-run from the committed archive inputs without writing to t
 ## Test investigation
 
 The [verified test investigation](../RESEARCH_HANDOFF.md#verified-pre-existing-test-failure) documents identical `AssertionError` outputs at [the full-prompt equality check](../../../tests/test_qwen_runner_config.py#L137) on base `4f7ed1094cd91f53dd1cfddbbd99b050887c0da5` and research checkpoint `6206f5441c57654fb04f2cd4e1167d2d7ee17203`. Marker counts passed in both runs. The stale assertion treats a V2 wording, structure, and instruction change as a marker-only change. The archive diagnostic does not load or render those prompts.
+
+## Publication figures
+
+- [Three-panel figure](failure_analysis_three_panel.pdf). Panel (a) uses the fixed cohort rows in the abstention CSV. Panels (b) and (c) use the annotated M3 cohort in the evidence-retention CSV. The no-coverage group combines the lost and never-observed categories. Its abstention count is 32 + 15 over 41 + 18.
+- [Memory-behavior figure](failure_analysis_memory_behavior.pdf). Panel (a) sums memory counts across the fixed-baseline nodes. Panel (b) sums the last valid edit proposals across the saved M3 evolution nodes.
+- Rebuild from the repository root with `python -X utf8 -B scripts/generate_publication_figures.py`. The [generator](../../../scripts/generate_publication_figures.py) reads the existing diagnostic CSVs, uses Pillow and Arial regular/bold font files for PNG output and text placement, and writes vector PDF and SVG. On another platform pass `--font-dir` pointing to `arial.ttf` and `arialbd.ttf`. No archive rerun is required. The figures contain only aggregated results, with no dataset images.
