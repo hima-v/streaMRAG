@@ -1,0 +1,374 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large fire broke out in a multi-story building at night, with multiple fire trucks and emergency responders on the scene. The building is surrounded by smoke and flames, and several fire trucks are extended with ladders to the upper floors. Firefighters are working to extinguish the fire and rescue any occupants. The scene is chaotic with emergency vehicles and personnel moving quickly to address the situation.\", \"sources\": [\"E01\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"...\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large fire broke out in a multi-story building at night, with multiple fire trucks and emergency responders on the scene. The building is surrounded by smoke and flames, and several fire trucks are extended with ladders to the upper floors. Firefighters are working to extinguish the fire and rescue any occupants. The scene is chaotic with emergency vehicles and personnel moving quickly to address the situation.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "...",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2", "update of unknown line m1"],
+        "tokens_after": 106
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 106,
+    "n_lines": 1,
+    "secs": 3.61
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo was posted on May 13, 2017, showing the scene of the fire with a firefighter standing on top of a fire truck.\", \"sources\": [\"E02\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A large fire broke out in a multi-story building at night, with multiple fire trucks and emergency responders on the scene. The building is surrounded by smoke and flames, and several fire trucks are extended with ladders to the upper floors. Firefighters are working to extinguish the fire and rescue any occupants. The scene is chaotic with emergency vehicles and personnel moving quickly to address the situation.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo was posted on May 13, 2017, showing the scene of the fire with a firefighter standing on top of a fire truck.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A large fire broke out in a multi-story building at night, with multiple fire trucks and emergency responders on the scene. The building is surrounded by smoke and flames, and several fire trucks are extended with ladders to the upper floors. Firefighters are working to extinguish the fire and rescue any occupants. The scene is chaotic with emergency vehicles and personnel moving quickly to address the situation.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 169
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 169,
+    "n_lines": 2,
+    "secs": 4.5
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo was posted on June 1, 2017, showing the scene of the fire with a firefighter standing on top of a fire truck.\", \"sources\": [\"E03\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A large fire broke out in a multi-story building at night, with multiple fire trucks and emergency responders on the scene. The building is surrounded by smoke and flames, and several fire trucks are extended with ladders to the upper floors. Firefighters are working to extinguish the fire and rescue any occupants. The scene is chaotic with emergency vehicles and personnel moving quickly to address the situation.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo was posted on June 1, 2017, showing the scene of the fire with a firefighter standing on top of a fire truck.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A large fire broke out in a multi-story building at night, with multiple fire trucks and emergency responders on the scene. The building is surrounded by smoke and flames, and several fire trucks are extended with ladders to the upper floors. Firefighters are working to extinguish the fire and rescue any occupants. The scene is chaotic with emergency vehicles and personnel moving quickly to address the situation.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [],
+        "tokens_after": 168
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 168,
+    "n_lines": 2,
+    "secs": 4.29
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo was posted on June 25, 2017, showing the scene of the fire with a firefighter standing on top of a fire truck.\", \"sources\": [\"E04\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A large fire broke out in a multi-story building at night, with multiple fire trucks and emergency responders on the scene. The building is surrounded by smoke and flames, and several fire trucks are extended with ladders to the upper floors. Firefighters are working to extinguish the fire and rescue any occupants. The scene is chaotic with emergency vehicles and personnel moving quickly to address the situation.\", \"sources\": [\"E01\"]}], \"delete\": [\"m3\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo was posted on June 25, 2017, showing the scene of the fire with a firefighter standing on top of a fire truck.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A large fire broke out in a multi-story building at night, with multiple fire trucks and emergency responders on the scene. The building is surrounded by smoke and flames, and several fire trucks are extended with ladders to the upper floors. Firefighters are working to extinguish the fire and rescue any occupants. The scene is chaotic with emergency vehicles and personnel moving quickly to address the situation.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m3"]
+        },
+        "problems": [],
+        "tokens_after": 169
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 169,
+    "n_lines": 2,
+    "secs": 4.53
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo was posted on June 25, 2017, showing the scene of the fire with a firefighter standing on top of a fire truck.\", \"sources\": [\"E05\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A large fire broke out in a multi-story building at night, with multiple fire trucks and emergency responders on the scene. The building is surrounded by smoke and flames, and several fire trucks are extended with ladders to the upper floors. Firefighters are working to extinguish the fire and rescue any occupants. The scene is chaotic with emergency vehicles and personnel moving quickly to address the situation.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo was posted on June 25, 2017, showing the scene of the fire with a firefighter standing on top of a fire truck.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A large fire broke out in a multi-story building at night, with multiple fire trucks and emergency responders on the scene. The building is surrounded by smoke and flames, and several fire trucks are extended with ladders to the upper floors. Firefighters are working to extinguish the fire and rescue any occupants. The scene is chaotic with emergency vehicles and personnel moving quickly to address the situation.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 232
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 232,
+    "n_lines": 3,
+    "secs": 4.23
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo was posted on July 21, 2017, showing the scene of the fire with a firefighter standing on top of a fire truck.\", \"sources\": [\"E06\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A large fire broke out in a multi-story building at night, with multiple fire trucks and emergency responders on the scene. The building is surrounded by smoke and flames, and several fire trucks are extended with ladders to the upper floors. Firefighters are working to extinguish the fire and rescue any occupants. The scene is chaotic with emergency vehicles and personnel moving quickly to address the situation.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo was posted on July 21, 2017, showing the scene of the fire with a firefighter standing on top of a fire truck.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A large fire broke out in a multi-story building at night, with multiple fire trucks and emergency responders on the scene. The building is surrounded by smoke and flames, and several fire trucks are extended with ladders to the upper floors. Firefighters are working to extinguish the fire and rescue any occupants. The scene is chaotic with emergency vehicles and personnel moving quickly to address the situation.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 295
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 295,
+    "n_lines": 4,
+    "secs": 4.6
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo was posted on August 23, 2017, showing the scene of the fire with a firefighter standing on top of a fire truck.\", \"sources\": [\"E07\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A large fire broke out in a multi-story building at night, with multiple fire trucks and emergency responders on the scene. The building is surrounded by smoke and flames, and several fire trucks are extended with ladders to the upper floors. Firefighters are working to extinguish the fire and rescue any occupants. The scene is chaotic with emergency vehicles and personnel moving quickly to address the situation.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo was posted on August 23, 2017, showing the scene of the fire with a firefighter standing on top of a fire truck.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A large fire broke out in a multi-story building at night, with multiple fire trucks and emergency responders on the scene. The building is surrounded by smoke and flames, and several fire trucks are extended with ladders to the upper floors. Firefighters are working to extinguish the fire and rescue any occupants. The scene is chaotic with emergency vehicles and personnel moving quickly to address the situation.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 358
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 358,
+    "n_lines": 5,
+    "secs": 4.59
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo was posted on August 28, 2017, showing the scene of the fire with a firefighter standing on top of a fire truck.\", \"sources\": [\"E08\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A large fire broke out in a multi-story building at night, with multiple fire trucks and emergency responders on the scene. The building is surrounded by smoke and flames, and several fire trucks are extended with ladders to the upper floors. Firefighters are working to extinguish the fire and rescue any occupants. The scene is chaotic with emergency vehicles and personnel moving quickly to address the situation.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo was posted on August 28, 2017, showing the scene of the fire with a firefighter standing on top of a fire truck.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A large fire broke out in a multi-story building at night, with multiple fire trucks and emergency responders on the scene. The building is surrounded by smoke and flames, and several fire trucks are extended with ladders to the upper floors. Firefighters are working to extinguish the fire and rescue any occupants. The scene is chaotic with emergency vehicles and personnel moving quickly to address the situation.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 421
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 421,
+    "n_lines": 6,
+    "secs": 4.27
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo was posted on September 6, 2017, showing the scene of the fire with a firefighter standing on top of a fire truck.\", \"sources\": [\"E09\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A large fire broke out in a multi-story building at night, with multiple fire trucks and emergency responders on the scene. The building is surrounded by smoke and flames, and several fire trucks are extended with ladders to the upper floors. Firefighters are working to extinguish the fire and rescue any occupants. The scene is chaotic with emergency vehicles and personnel moving quickly to address the situation.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo was posted on September 6, 2017, showing the scene of the fire with a firefighter standing on top of a fire truck.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A large fire broke out in a multi-story building at night, with multiple fire trucks and emergency responders on the scene. The building is surrounded by smoke and flames, and several fire trucks are extended with ladders to the upper floors. Firefighters are working to extinguish the fire and rescue any occupants. The scene is chaotic with emergency vehicles and personnel moving quickly to address the situation.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 483
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 483,
+    "n_lines": 7,
+    "secs": 4.26
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo was posted on September 8, 2017, showing the scene of the fire with a firefighter standing on top of a fire truck.\", \"sources\": [\"E10\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A large fire broke out in a multi-story building at night, with multiple fire trucks and emergency responders on the scene. The building is surrounded by smoke and flames, and several fire trucks are extended with ladders to the upper floors. Firefighters are working to extinguish the fire and rescue any occupants. The scene is chaotic with emergency vehicles and personnel moving quickly to address the situation.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo was posted on September 8, 2017, showing the scene of the fire with a firefighter standing on top of a fire truck.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A large fire broke out in a multi-story building at night, with multiple fire trucks and emergency responders on the scene. The building is surrounded by smoke and flames, and several fire trucks are extended with ladders to the upper floors. Firefighters are working to extinguish the fire and rescue any occupants. The scene is chaotic with emergency vehicles and personnel moving quickly to address the situation.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 546
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo was posted on September 8, 2017, showing the scene of the fire with a firefighter standing on top of a fire truck.\", \"sources\": [\"E10\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A large fire broke out in a multi-story building at night, with multiple fire trucks and emergency responders on the scene. The building is surrounded by smoke and flames, and several fire trucks are extended with ladders to the upper floors. Firefighters are working to extinguish the fire and rescue any occupants. The scene is chaotic with emergency vehicles and personnel moving quickly to address the situation.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo was posted on September 8, 2017, showing the scene of the fire with a firefighter standing on top of a fire truck.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A large fire broke out in a multi-story building at night, with multiple fire trucks and emergency responders on the scene. The building is surrounded by smoke and flames, and several fire trucks are extended with ladders to the upper floors. Firefighters are working to extinguish the fire and rescue any occupants. The scene is chaotic with emergency vehicles and personnel moving quickly to address the situation.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 546
+      }
+    ],
+    "eviction_policy": "oldest",
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m1",
+        "text": "A large fire broke out in a multi-story building at night, with multiple fire trucks and emergency responders on the scene. The building is surrounded by smoke and flames, and several fire trucks are extended with ladders to the upper floors. Firefighters are working to extinguish the fire and rescue any occupants. The scene is chaotic with emergency vehicles and personnel moving quickly to address the situation.",
+        "sources": ["E01"]
+      }
+    ],
+    "tokens": 440,
+    "n_lines": 7,
+    "secs": 9.27
+  }
+]

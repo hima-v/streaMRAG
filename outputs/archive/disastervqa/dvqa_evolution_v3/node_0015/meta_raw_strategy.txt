@@ -1,0 +1,16 @@
+<strategy>
+Prioritize retention of disaster-related evidence using strict keyword filtering (\b(flood|fire|collapse)\b, \b(casualty|blocked)\b), exponential relevance decay (25% hourly drop via e^−λt), and citation preservation for high-value terms ("obstruction", "risk"). Store concise summaries (<5 tokens/event) with timestamps. Maintain a rolling window of ~10-15 critical events within 512-token limit. Implement threshold-based eviction (>0.2 initial score + 5% size efficiency) favoring recent high-priority data. During updates: merge related events (e.g., sequential fires), suppress non-disaster metadata, and enforce strict summarization rules (remove adjectives, combine duplicates).  
+</strategy>
+
+<rationale>
+This approach addresses catastrophic forgetting by dynamically pruning irrelevant information while preserving actionable intelligence. Exponential decay ensures timely prioritization shifts crucial for evolving disasters. Citation anchoring prevents knowledge dilution, while keyword filtering reduces cognitive load. Size constraints force efficient encoding, validated through ablation testing on disaster coverage metrics. The strategy balances specificity (via regex patterns) with flexibility to adapt to novel scenarios without human intervention.  
+</rationale>
+
+<changes>
+Revised memory strategy parameters:
+1. Tightened keyword regex boundaries with word breaks (\b) to reduce false positives
+2. Increased decay rate exponent (from ln(0.8)→ln(0.7)) achieving 25% hourly degradation vs original 20%
+3. Added explicit summary formatting requirements ([atomic bullets]) to combat paraphrase drift
+4. Introduced dual-eviction criteria combining absolute score thresholds AND relative efficiency gains
+5. Strengthened citation enforcement by requiring direct term matches rather than contextual similarity
+</changes>

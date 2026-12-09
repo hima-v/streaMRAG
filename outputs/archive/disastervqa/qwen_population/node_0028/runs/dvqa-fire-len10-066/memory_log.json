@@ -1,0 +1,342 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large fire has broken out in a multi-story building.\", \"sources\": [\"E01\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"The fire is being fought by multiple fire departments.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large fire has broken out in a multi-story building.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "The fire is being fought by multiple fire departments.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2", "update of unknown line m1"],
+        "tokens_after": 39
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 39,
+    "n_lines": 1,
+    "secs": 2.21
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A firefighter is on top of a fire truck, monitoring the situation.\", \"sources\": [\"E02\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A large fire has broken out in a multi-story building, with a firefighter on top of a fire truck monitoring the situation.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A firefighter is on top of a fire truck, monitoring the situation.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A large fire has broken out in a multi-story building, with a firefighter on top of a fire truck monitoring the situation.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 95
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 95,
+    "n_lines": 2,
+    "secs": 2.65
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo shows a large fire in a multi-story building with a firefighter on top of a fire truck monitoring the situation.\", \"sources\": [\"E03\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A large fire has broken out in a multi-story building, with a firefighter on top of a fire truck monitoring the situation.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo shows a large fire in a multi-story building with a firefighter on top of a fire truck monitoring the situation.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A large fire has broken out in a multi-story building, with a firefighter on top of a fire truck monitoring the situation.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [],
+        "tokens_after": 107
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 107,
+    "n_lines": 2,
+    "secs": 2.79
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo shows a large fire in a multi-story building with a firefighter on top of a fire truck monitoring the situation.\", \"sources\": [\"E04\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A large fire has broken out in a multi-story building, with a firefighter on top of a fire truck monitoring the situation.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo shows a large fire in a multi-story building with a firefighter on top of a fire truck monitoring the situation.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A large fire has broken out in a multi-story building, with a firefighter on top of a fire truck monitoring the situation.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 161
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 161,
+    "n_lines": 3,
+    "secs": 2.98
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo shows a large fire in a multi-story building with a firefighter on top of a fire truck monitoring the situation.\", \"sources\": [\"E05\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A large fire has broken out in a multi-story building, with a firefighter on top of a fire truck monitoring the situation.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo shows a large fire in a multi-story building with a firefighter on top of a fire truck monitoring the situation.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A large fire has broken out in a multi-story building, with a firefighter on top of a fire truck monitoring the situation.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 215
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 215,
+    "n_lines": 4,
+    "secs": 2.73
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo shows a large fire in a multi-story building with a firefighter on top of a fire truck monitoring the situation.\", \"sources\": [\"E06\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A large fire has broken out in a multi-story building, with a firefighter on top of a fire truck monitoring the situation.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo shows a large fire in a multi-story building with a firefighter on top of a fire truck monitoring the situation.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A large fire has broken out in a multi-story building, with a firefighter on top of a fire truck monitoring the situation.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 269
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 269,
+    "n_lines": 5,
+    "secs": 3.04
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo shows a large fire in a multi-story building with a firefighter on top of a fire truck monitoring the situation.\", \"sources\": [\"E07\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A large fire has broken out in a multi-story building, with a firefighter on top of a fire truck monitoring the situation.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo shows a large fire in a multi-story building with a firefighter on top of a fire truck monitoring the situation.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A large fire has broken out in a multi-story building, with a firefighter on top of a fire truck monitoring the situation.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 323
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 323,
+    "n_lines": 6,
+    "secs": 3.02
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo shows a large fire in a multi-story building with a firefighter on top of a fire truck monitoring the situation.\", \"sources\": [\"E08\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A large fire has broken out in a multi-story building, with a firefighter on top of a fire truck monitoring the situation.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo shows a large fire in a multi-story building with a firefighter on top of a fire truck monitoring the situation.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A large fire has broken out in a multi-story building, with a firefighter on top of a fire truck monitoring the situation.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 377
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 377,
+    "n_lines": 7,
+    "secs": 2.75
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo shows a large fire in a multi-story building with a firefighter on top of a fire truck monitoring the situation.\", \"sources\": [\"E09\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A large fire has broken out in a multi-story building, with a firefighter on top of a fire truck monitoring the situation.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo shows a large fire in a multi-story building with a firefighter on top of a fire truck monitoring the situation.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A large fire has broken out in a multi-story building, with a firefighter on top of a fire truck monitoring the situation.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 431
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 431,
+    "n_lines": 8,
+    "secs": 2.75
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo shows a large fire in a multi-story building with a firefighter on top of a fire truck monitoring the situation.\", \"sources\": [\"E10\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A large fire has broken out in a multi-story building, with a firefighter on top of a fire truck monitoring the situation.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo shows a large fire in a multi-story building with a firefighter on top of a fire truck monitoring the situation.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A large fire has broken out in a multi-story building, with a firefighter on top of a fire truck monitoring the situation.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 486
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 486,
+    "n_lines": 9,
+    "secs": 3.08
+  }
+]

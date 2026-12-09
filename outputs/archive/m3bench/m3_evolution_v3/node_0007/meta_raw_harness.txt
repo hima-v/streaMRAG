@@ -1,0 +1,17 @@
+<harness>
+"Optimize the memory strategy by prioritizing multi-modal, temporally dense content (e.g., unique objects, spatial relationships, precise locations) while abstracting generic details. For each frame, extract **structured triples** (object, relation, context) capturing high-value facts (e.g., 'wooden wardrobe', 'left of'), distinguishing attributes ('black top' vs. 'navy cardigan'), and narrative cues (actions like 'pouring liquid'). Retain temporally dense elements such as sequential events ('after heating the soup') and time-aligned observations ('visible at timestamp X'). Store contextual metadata (timestamps, room names) alongside triples for event resolution. Use a hierarchical structure: base layer stores atomic facts, higher layers link related concepts (e.g., ['person_X', 'wears', 'black_top'] linked to ['person_Y', 'wears', 'navy_cardigan']). Implement dynamic token pruning using entropy-based scoring—discard triples with lowest relevance scores when exceeding the 512-token limit. Maintain temporal adjacency constraints: only prune triples if their absence won’t invalidate subsequent query dependencies. Cross-reference citations via timestamp/event IDs to resolve ambiguous references."
+</harness>
+<rationale>
+Key modifications address observed limitations in prior implementations:
+
+1. **Enhanced Temporal Context**: Explicit inclusion of timestamps and sequence tracking enables accurate disambiguation of overlapping events (e.g., resolving "yellow object" conflicts based on timing). This improves handling of multi-timestamp queries where earlier events inform later answers.
+
+2. **Attribute Preservation**: Mandating retention of distinguishing features (e.g., clothing colors/sizes) ensures accuracy for comparative queries ("which woman wore black?").
+
+3. **Hierarchical Linking**: Structuring triples into semantic hierarchies allows efficient knowledge composition without redundant token expenditure—a critical optimization for limited budgets.
+
+4. **Pruning Strategy**: Replacing vague "low-value" criteria with entropy-based scoring prevents over-pruning of potentially relevant but less frequent triples (e.g., secondary characters/objects needed for later queries).
+
+5. **Contextual Metadata Storage**: Embedding room IDs/timestamps within triples avoids inference gaps seen in original examples (e.g., determining "kitchen" vs. "living room" contexts implicitly).
+
+These changes align with empirical failures (e.g., misidentifying appliances due to missing location tags) while maintaining computational efficiency through selective abstraction.

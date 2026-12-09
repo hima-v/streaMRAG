@@ -1,0 +1,11 @@
+<strategy>
+Implement adaptive tiered memory optimization balancing immediacy and durability. Apply three-phase processing: 1) Metadata-first ingestion preserving geotags/casualty counts/hazard categories, 2) Context-aware summarization limiting entries to 4 lines while enforcing protected fields, 3) Conflict resolution protocol maintaining multi-version storage for disputed information until consensus (>2 agreements). Prioritize deletion targets using weighted criteria: aesthetic redundancy > low-frequency patterns > obsolete temporal anchors. Enable dynamic threshold adjustment tracking eviction rationale frequencies. For conflict situations, preserve original timestamps while allowing version differentiation. Automate token economy enforcement through hierarchical parsing separating structured vs narrative components.
+</strategy>
+
+<rationale>
+This approach optimizes recall of actionable intelligence while maintaining operational flexibility. Metadata protection ensures persistent availability of verification-critical elements like coordinates and incident classification. Multi-version preservation prevents knowledge degradation from premature reconciliation attempts common in disaster scenarios where information evolves rapidly. Tiered eviction protects tactical data (e.g., structural collapses) versus expendable environmental descriptions. Dynamic adaptation learns from deletion patterns to better align retention policies with emerging needs. Version control maintains forensic integrity despite resource limitations, crucial when conflicting reports emerge simultaneously from different feeds.
+</rationale>
+
+<changes>
+Modified conflict handling from single-version overwrite to multi-version preservation until consensus forms. Enhanced metadata prioritization algorithm incorporating both keyword frequency and temporal proximity metrics. Added explicit token accounting mechanism tied to summary length rather than raw character count. Introduced iterative refinement loop analyzing deletion logs quarterly to optimize discard criteria weights. Strengthened version tagging system with embedded provenance markers for audit trails. Integrated semantic conflict detection threshold (<3 agreement triggers parallel storage) based on empirical failure pattern analysis.
+</changes>

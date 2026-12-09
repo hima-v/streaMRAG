@@ -1,0 +1,21 @@
+<strategy>  
+Prioritize retaining semantically rich, temporally anchored memories within the 512-token limit using time-decay-weighted eviction. New entries replace lower-relevance historical data based on timestamp proximity to current context windows. For each incoming item:  
+1. **Time Decay**: Older entries (>X% of session duration ago) receive reduced weight unless reinforced by semantic repetition.  
+2. **Summarization**: Condense verbose/repetitive content (e.g., redundant spatial descriptors) while preserving critical metadata (object IDs, timestamps).  
+3. **Budget Enforcement**: If adding an item exceeds limits, iteratively remove oldest/summary-redundant entries until compliant.  
+4. **Citation Integrity**: Map condensed summaries to original source identifiers (e.g., `m13[src E13]` retains linkability despite compression).  
+Example: A verbose "robot camera keyframe" description becomes "Keyframe capturing kitchen scene at 14:00" if repeated across multiple steps.  
+</strategy>  
+
+<rationale>  
+Current failures stem from unconstrained FIFO evictions causing loss of mid-session contextual anchors (e.g., room layouts described early but forgotten post-later interactions). Time-decay ensures progressive pruning of obsolete details (e.g., transient environmental states) while preserving evergreen elements (e.g., persistent landmarks). Summarization reduces redundancy—critical when handling ~20+ hourly keyframes—as seen in `m3r-bedroom_03`, where compressing repeated temporal markers freed capacity for essential spatial relationships. Citation preservation maintains audit trails despite condensation, addressing cases like `m3r-kitchen_03` where misattributed references caused invalidations. Token efficiency gains enable marginal expansion of retained context depth without violating budgets.  
+</rationale>  
+
+<changes>  
+1. Added weighted eviction policy favoring recent > semantic memories via timestamp thresholds (e.g., discard >75% aged entries if unrepeated).  
+2. Implemented automatic summarization triggers for duplicate phrasing patterns detected via n-gram analysis.  
+3. Introduced dual-bucket structure: volatile (recent <10% session age) vs durable (high-semantic-value) memories.  
+4. Enhanced budget enforcement with incremental deletion passes targeting lowest-weighted items first.  
+5. Formalized citation mapping to survive summarization through embedded source tags (`[src E#]`).  
+Testing adjustments: Reduced summary aggressiveness in multi-source scenes (e.g., office/kitchen transitions) to preserve cross-context linkages.  
+</changes>

@@ -1,0 +1,11 @@
+<strategy>
+Extract structured triples (object, relation, context) emphasizing semantic specificity (e.g., "pendulum clock on a stand" > "standing clock"), retaining spatial relations ("left of"), distinguishing attributes ("black top"), and temporally dense events ("throwing expired ingredients"). Store facts hierarchically: concrete observations first, then inferred narratives. Dynamically prune low-value summaries when nearing 512 tokens, prioritizing action verbs, unusual objects, and conflicting contexts. Tag entries with timestamps (e.g., "[src E19@26m]") for timeline alignment. Link cross-stream citations for persistent entities (e.g., "[src E18, E19]"). Maintain ≤75% token usage pre-pruning to prevent cascading loss.
+</strategy>
+
+<rationale>
+This strategy optimizes memory efficiency by encoding high-information triples that capture discriminative details (unique objects, precise locations) and narrative-critical elements (actions, interactions). Structured formats reduce redundancy compared to free text. Temporal anchoring enables accurate query-resolution against specific frames, while cross-stream linking resolves entity continuity across disjoint scenes. Dynamic pruning preserves essential information within budget constraints, avoiding premature abstraction of novel content.
+</rationale>
+
+<changes>
+Prioritized semantic specificity and action-based retention criteria per guidelines. Added explicit timestamp formatting ([src E##@Xm]) and cross-stream dependency notation ([src E#, E#]). Restricted stored examples to triple-like structures matching evaluation cases (e.g., "espresso_machine", "on_counter_left_of_stove").
+</changes>

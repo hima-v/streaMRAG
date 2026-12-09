@@ -1,0 +1,15 @@
+<strategy>
+Prioritize retaining actionable details critical for disaster response (casualties, hazards, infrastructure impacts) while pruning low-value descriptive content. Evict entries based on recency-weighted relevance: timestamp-tagged metadata determines temporal significance, favoring newer evidence unless contradicted by overwhelming consensus. Version-conflict updates preserve original timestamps for traceability. Enforce ≤4-line summaries per entry, explicitly protecting structured fields (dates, locations, hazard types). Track deletion decisions to adaptively refine prioritization heuristics. Maintain multi-version memories for unresolved contradictions until sufficient corroborating evidence emerges.
+</strategy>
+
+<rationale>
+This strategy emerged from failure patterns showing excessive loss of critical details during aggressive evictions. By anchoring retention to operational query needs (vs generic description reduction), it ensures mission-critical data survives within constraints. Timestamp-based weighting prevents arbitrary removal of older-but-relevant events, while version-tracking maintains evidentiary integrity despite spatial-temporal conflicts. Structured field protection addresses specific failures in losing precise identifiers needed for follow-up queries. Iterative policy refinement closes gaps where current implementations fail to balance brevity with comprehensiveness.
+</rationale>
+
+<changes>
+1. Explicitly protected structured fields (dates, locations) in summaries
+2. Added version-marked conflict preservation instead of simple overwrite
+3. Introduced multi-version retention for disputed claims requiring verification
+4. Specified actionable detail retention criteria (casualty numbers, hazard maps)
+5. Formalized iterative policy adaptation mechanism using deletion logs
+</changes>

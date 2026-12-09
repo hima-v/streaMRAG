@@ -1,0 +1,10 @@
+<harness>
+Improve the memory strategy by explicitly specifying criteria for retaining/deleting entries based on semantic importance rather than rigid rules. Prioritize factual elements critical for answering downstream tasks (disaster type, location severity, unique identifiers) while allowing contextual details if they resolve ambiguities. Summarize descriptions hierarchically, keeping only highest-value information. Implement dynamic validation using LLM inference to assess relevance before storage/delete operations. Add constraints to limit cumulative token growth rate (<1% per step increase) via progressive summarization. Retain diverse examples across different disasters even if individually low priority.
+</harness>
+<rationale>
+Current failures stem from premature deletion of critical evidence (e.g., removing flood vehicle submersion data affecting multiple questions) and inadequate handling of ambiguous cases requiring contextual nuance. New approach adds: 
+1) Semantic scoring system weighting disaster-specific keywords vs generic descriptors
+2) Dynamic conflict resolution mechanism comparing stored evidence against new inputs
+3) Token efficiency guardrails preventing exponential growth
+4) Contextual preservation layer maintaining relationships between related events
+This balances specificity with economy, enabling better tradeoffs between detail retention and memory capacity.

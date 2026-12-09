@@ -1,0 +1,16 @@
+<strategy>
+Prioritize hierarchical storage of disaster-specific visual attributes (e.g., "submerged vehicles" vs. "building collapse") while maintaining <70% dissimilarity thresholds for merges. Use structured EVT tags ([type, severity, location]) to enable fast keyword querying. Cap descriptive prose to preserve 80% budget for actionable triples like "[X] + [Y]" patterns. Implement three-tier pruning: duplicates → least-referenced → oldest entries. Cache last 3 events separately. Store cross-event inferences in compressed format for implicit reasoning.
+</strategy>
+
+<rationale>
+Balances specificity with efficiency through strict formatting rules. Structured tagging enables precise recall without free-text parsing overhead. Quantitative allocation ensures critical details remain accessible even at scale. Adaptive pruning prevents catastrophic forgetting while preserving frequently used knowledge. Cross-event correlation logging supports transitive inference where direct evidence is unavailable.
+</rationale>
+
+<changes>
+Added explicit mention of:
+1. Semantic similarity threshold (<70%) for merge decisions
+2. Quantified budget distribution percentages (80/20 split)
+3. Reference-counting mechanism (>3 mentions preservation)
+4. Compression format specification for inferred correlations
+Removed redundant phrasing about "plain-text instructions" since context already established this constraint.
+</changes>

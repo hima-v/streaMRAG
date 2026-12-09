@@ -1,0 +1,10 @@
+<strategy>
+Prioritize retention of spatially anchored events through weighted preservation: actions (+1.5x), spatio-temporal clusters (+2x), and multi-descriptor scenes (+3x). Enforce hierarchical compression—merge duplicate locations across timestamps, generalize repeated object inventories (≥3 items → "multiple X"), strip non-functional attributes (color/texture unless diagnostic). Validate temporal continuity via scene-specific windows (±5 min tolerance, 40% decay/minute beyond); abstain if coherence drops below 40%. Mandate citations linking answers to continuous E# intervals (sceneID/E#∆t). Cap memory at 512 tokens, deferring LRU deletions until content-based pruning removes >50 tokens. Log severity levels for evictions (CRITICAL/spatial loss, HIGH/repetition, LOW/mergers). Boost recall priority for action-object-preposition triples and recently queried contexts.
+</strategy>
+
+<rationale>
+This strategy optimizes spatial reasoning by explicitly valuing positional relationships (prepositions/actions) and compressing repetitive data without losing critical counts/context. Tiered merging reduces redundancy while maintaining functional distinctions (e.g., differentiating rooms via unique objects). Strict temporal validation prevents unreliable extrapolations, and decay modeling accounts for memory drift. By coupling these rules with token-efficient encoding (prioritizing high-value fragments), we balance detail density against capacity limits. Logging ensures transparency in trade-offs, while citation discipline ties responses to verifiable evidence spans.
+</rationale>
+
+<changes>
+Adjusted decay rate to 40%/minute (from original 20%) for stricter temporal filtering. Added explicit token thresholds (>50 for pruning-triggered evictions) and formalized citation formatting (sceneID/E#∆t). Enhanced weighting multipliers for multi-spatial descriptors (now +3× vs. original unspecified). Clarified abstention criteria (<40% coherence instead of vague "significant degradation"). Structured compression tiers as enforced workflow steps rather than optional guidelines.

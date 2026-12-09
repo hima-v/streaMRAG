@@ -1,0 +1,1098 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 61,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 61,
+    "n_lines": 1,
+    "secs": 2.19
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in the middle of the room, capturing a view of the floor and a wall with a faucet. There is a television on a stand in the foreground.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing a view of the floor and a wall with a faucet. There is a television on a stand in the foreground.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 123,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 123,
+    "n_lines": 2,
+    "secs": 2.08
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in the middle of the room, capturing a view of the floor and a wall with a faucet. There is a television on a stand in the foreground.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing a view of the floor and a wall with a faucet. There is a television on a stand in the foreground.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in the middle of the room, capturing a view of the floor and a wall with a faucet. There is a television on a stand in the foreground."
+        ],
+        "tokens_after": 123,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in the middle of the room, capturing a view of the floor and a wall with a faucet. There is a television on a stand in the foreground.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing a view of the floor and a wall with a faucet. There is a television on a stand in the foreground.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in the middle of the room, capturing a view of the floor and a wall with a faucet. There is a television on a stand in the foreground."
+        ],
+        "tokens_after": 123,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 123,
+    "n_lines": 2,
+    "secs": 4.16
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window."
+        ],
+        "tokens_after": 123,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window."
+        ],
+        "tokens_after": 123,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 123,
+    "n_lines": 2,
+    "secs": 4.27
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in the middle of the room, capturing a view of the floor and a wall with a faucet. There is a television on a stand in the foreground.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing a view of the floor and a wall with a faucet. There is a television on a stand in the foreground.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in the middle of the room, capturing a view of the floor and a wall with a faucet. There is a television on a stand in the foreground."
+        ],
+        "tokens_after": 123,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in the middle of the room, capturing a view of the floor and a wall with a faucet. There is a television on a stand in the foreground.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing a view of the floor and a wall with a faucet. There is a television on a stand in the foreground.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in the middle of the room, capturing a view of the floor and a wall with a faucet. There is a television on a stand in the foreground."
+        ],
+        "tokens_after": 123,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 123,
+    "n_lines": 2,
+    "secs": 4.3
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window."
+        ],
+        "tokens_after": 123,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window."
+        ],
+        "tokens_after": 123,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 123,
+    "n_lines": 2,
+    "secs": 4.3
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window."
+        ],
+        "tokens_after": 123,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in the middle of the room, capturing a view of the floor and a wall with a faucet. There is a television on a stand in the foreground.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing a view of the floor and a wall with a faucet. There is a television on a stand in the foreground.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in the middle of the room, capturing a view of the floor and a wall with a faucet. There is a television on a stand in the foreground."
+        ],
+        "tokens_after": 123,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 123,
+    "n_lines": 2,
+    "secs": 4.19
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window."
+        ],
+        "tokens_after": 123,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window."
+        ],
+        "tokens_after": 123,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 123,
+    "n_lines": 2,
+    "secs": 4.4
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 184,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 184,
+    "n_lines": 3,
+    "secs": 2.2
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window."
+        ],
+        "tokens_after": 184,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window."
+        ],
+        "tokens_after": 184,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 184,
+    "n_lines": 3,
+    "secs": 4.33
+  },
+  {
+    "item_id": "E11",
+    "step": 11,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window."
+        ],
+        "tokens_after": 184,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window."
+        ],
+        "tokens_after": 184,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 184,
+    "n_lines": 3,
+    "secs": 4.66
+  },
+  {
+    "item_id": "E12",
+    "step": 12,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window."
+        ],
+        "tokens_after": 184,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window."
+        ],
+        "tokens_after": 184,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 184,
+    "n_lines": 3,
+    "secs": 4.43
+  },
+  {
+    "item_id": "E13",
+    "step": 13,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are standing at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window."
+        ],
+        "tokens_after": 184,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are standing at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are standing at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are standing at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window."
+        ],
+        "tokens_after": 184,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 184,
+    "n_lines": 3,
+    "secs": 4.71
+  },
+  {
+    "item_id": "E14",
+    "step": 14,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window."
+        ],
+        "tokens_after": 184,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window."
+        ],
+        "tokens_after": 184,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 184,
+    "n_lines": 3,
+    "secs": 4.39
+  },
+  {
+    "item_id": "E15",
+    "step": 15,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window."
+        ],
+        "tokens_after": 184,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window."
+        ],
+        "tokens_after": 184,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 184,
+    "n_lines": 3,
+    "secs": 4.58
+  },
+  {
+    "item_id": "E16",
+    "step": 16,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person is standing in front of a metal shelving unit, reaching for a piece of paper. The unit has a stack of books, a notebook, and a pen on top. The room is well-lit with natural light coming through the window.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person is standing in front of a metal shelving unit, reaching for a piece of paper. The unit has a stack of books, a notebook, and a pen on top. The room is well-lit with natural light coming through the window.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 259,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 259,
+    "n_lines": 4,
+    "secs": 2.53
+  },
+  {
+    "item_id": "E17",
+    "step": 17,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window."
+        ],
+        "tokens_after": 259,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window."
+        ],
+        "tokens_after": 259,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 259,
+    "n_lines": 4,
+    "secs": 4.44
+  },
+  {
+    "item_id": "E18",
+    "step": 18,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in the middle of the room, capturing a view of the floor and a wall with a faucet. There is a television on a stand in the foreground.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing a view of the floor and a wall with a faucet. There is a television on a stand in the foreground.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in the middle of the room, capturing a view of the floor and a wall with a faucet. There is a television on a stand in the foreground."
+        ],
+        "tokens_after": 259,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in the middle of the room, capturing a view of the floor and a wall with a faucet. There is a television on a stand in the foreground.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing a view of the floor and a wall with a faucet. There is a television on a stand in the foreground.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in the middle of the room, capturing a view of the floor and a wall with a faucet. There is a television on a stand in the foreground."
+        ],
+        "tokens_after": 259,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 259,
+    "n_lines": 4,
+    "secs": 4.33
+  },
+  {
+    "item_id": "E19",
+    "step": 19,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.\", \"sources\": [\"E19\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window."
+        ],
+        "tokens_after": 259,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.\", \"sources\": [\"E19\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window."
+        ],
+        "tokens_after": 259,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 259,
+    "n_lines": 4,
+    "secs": 4.36
+  },
+  {
+    "item_id": "E20",
+    "step": 20,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.\", \"sources\": [\"E20\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.",
+              "sources": ["E20"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window."
+        ],
+        "tokens_after": 259,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.\", \"sources\": [\"E20\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.",
+              "sources": ["E20"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window."
+        ],
+        "tokens_after": 259,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 259,
+    "n_lines": 4,
+    "secs": 4.5
+  },
+  {
+    "item_id": "E21",
+    "step": 21,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.\", \"sources\": [\"E21\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.",
+              "sources": ["E21"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window."
+        ],
+        "tokens_after": 259,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.\", \"sources\": [\"E21\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window.",
+              "sources": ["E21"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Two individuals are sitting at a table with a laptop and papers. There is a printer and a broom nearby. The room is well-lit with natural light coming through the window."
+        ],
+        "tokens_after": 259,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 259,
+    "n_lines": 4,
+    "secs": 4.37
+  },
+  {
+    "item_id": "E22",
+    "step": 22,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in the middle of the room, capturing a view of the floor and a wall with a faucet. There is a television on a stand in the foreground.\", \"sources\": [\"E22\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing a view of the floor and a wall with a faucet. There is a television on a stand in the foreground.",
+              "sources": ["E22"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in the middle of the room, capturing a view of the floor and a wall with a faucet. There is a television on a stand in the foreground."
+        ],
+        "tokens_after": 259,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in the middle of the room, capturing a view of the floor and a wall with a faucet. There is a television on a stand in the foreground.\", \"sources\": [\"E22\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in the middle of the room, capturing a view of the floor and a wall with a faucet. There is a television on a stand in the foreground.",
+              "sources": ["E22"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in the middle of the room, capturing a view of the floor and a wall with a faucet. There is a television on a stand in the foreground."
+        ],
+        "tokens_after": 259,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 259,
+    "n_lines": 4,
+    "secs": 4.46
+  }
+]

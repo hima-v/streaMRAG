@@ -1,0 +1,15 @@
+<strategy>  
+Implement hypergranular memory storage with hierarchical key-value pairs prioritizing quantitative metrics (e.g., severity scores, coordinates) over descriptive summaries. Use dynamic key normalization (e.g., "sys_affected") mapped via schema templates to reduce redundancy. Store multi-modal embeddings alongside textual data for semantic similarity searches. Maintain a 512-token rolling budget, evicting low-priority memories based on adaptive scoring (severity × frequency − recency decay). Enforce schema validation pre-storage to ensure type consistency and structural integrity. Compress verbose text fields with Huffman encoding while preserving critical metadata.  
+</strategy>  
+
+<rationale>  
+This strategy balances precision and efficiency by structuring memories atomistically, enabling rapid lookup and contextual inference. Schema-driven normalization minimizes token waste, while adaptive scoring ensures high-impact events persist despite memory limits. Multi-modal embeddings allow latent connections between disparate events (e.g., floods linked to earthquakes). Strict validation prevents corrupt data propagation, crucial for safety-critical decisions. Token budget governance ensures operational continuity without manual intervention.  
+</rationale>  
+
+<changes>  
+- Added explicit mention of semantic cross-linking via embeddings to address implicit pattern discovery needs.  
+- Specified Huffman coding application scope (unstructured text >200 chars) to align with token hygiene protocols.  
+- Clarified eviction policy thresholds (retain ≥2 high-severity entries) absent in initial outline.  
+- Emphasized schema enforcement rigor to block non-compliant writes (e.g., rejecting "casualties":"many").  
+- Integrated timestamped confidence scores into metadata structure for auditability.  
+</changes>

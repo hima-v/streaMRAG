@@ -1,0 +1,551 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Wildfire - Fallen trees - Burning\", \"sources\": [\"E01\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Earthquake - Collapsed bridges - Partially blocked\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Wildfire - Fallen trees - Burning",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Earthquake - Collapsed bridges - Partially blocked",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2", "update of unknown line m1"],
+        "tokens_after": 35,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 35,
+    "n_lines": 1,
+    "secs": 2.28
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Wildfire - Fallen trees - Burning\", \"sources\": [\"E02\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Wildfire - Fallen trees - Burning\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Wildfire - Fallen trees - Burning",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Wildfire - Fallen trees - Burning",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2", "duplicate add rejected: Wildfire - Fallen trees - Burning"],
+        "tokens_after": 35,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Firefighters on the roof of a fire truck\", \"sources\": [\"E02\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Wildfire - Fallen trees - Burning\", \"sources\": [\"E01\"]}], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Firefighters on the roof of a fire truck",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Wildfire - Fallen trees - Burning",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 72,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "tokens": 72,
+    "n_lines": 2,
+    "secs": 4.52
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Explosion - Damaged vehicles - Burning\", \"sources\": [\"E03\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Wildfire - Fallen trees - Burning\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Explosion - Damaged vehicles - Burning",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Wildfire - Fallen trees - Burning",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [],
+        "tokens_after": 70,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 70,
+    "n_lines": 2,
+    "secs": 2.23
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Explosion - Damaged vehicles - Burning\", \"sources\": [\"E04\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Wildfire - Fallen trees - Burning\", \"sources\": [\"E01\"]}], \"delete\": [\"m3\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Explosion - Damaged vehicles - Burning",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Wildfire - Fallen trees - Burning",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m3"]
+        },
+        "problems": [],
+        "tokens_after": 70,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 70,
+    "n_lines": 2,
+    "secs": 2.22
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Building collapse - Collapsed commercial warehouse with bricks - Burning\", \"sources\": [\"E05\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Wildfire - Fallen trees - Burning\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Building collapse - Collapsed commercial warehouse with bricks - Burning",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Wildfire - Fallen trees - Burning",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 108,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 108,
+    "n_lines": 3,
+    "secs": 2.03
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Building collapse - Collapsed commercial warehouse with bricks - Burning\", \"sources\": [\"E06\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Wildfire - Fallen trees - Burning\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Building collapse - Collapsed commercial warehouse with bricks - Burning",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Wildfire - Fallen trees - Burning",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [
+          "delete of unknown line m2",
+          "duplicate add rejected: Building collapse - Collapsed commercial warehouse with bricks - Burning"
+        ],
+        "tokens_after": 108,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Building collapse - Collapsed commercial warehouse with bricks - Burning\", \"sources\": [\"E06\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Wildfire - Fallen trees - Burning\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Building collapse - Collapsed commercial warehouse with bricks - Burning",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Wildfire - Fallen trees - Burning",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [
+          "delete of unknown line m2",
+          "duplicate add rejected: Building collapse - Collapsed commercial warehouse with bricks - Burning"
+        ],
+        "tokens_after": 108,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 108,
+    "n_lines": 3,
+    "secs": 4.67
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Building collapse - Collapsed commercial warehouse with bricks - Burning\", \"sources\": [\"E07\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Wildfire - Fallen trees - Burning\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Building collapse - Collapsed commercial warehouse with bricks - Burning",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Wildfire - Fallen trees - Burning",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [
+          "delete of unknown line m2",
+          "duplicate add rejected: Building collapse - Collapsed commercial warehouse with bricks - Burning"
+        ],
+        "tokens_after": 108,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Building collapse - Collapsed commercial warehouse with bricks - Burning\", \"sources\": [\"E07\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Wildfire - Fallen trees - Burning\", \"sources\": [\"E01\"]}], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Building collapse - Collapsed commercial warehouse with bricks - Burning",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Wildfire - Fallen trees - Burning",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Building collapse - Collapsed commercial warehouse with bricks - Burning"
+        ],
+        "tokens_after": 108,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 108,
+    "n_lines": 3,
+    "secs": 4.55
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Explosion - Damaged vehicles - Burning\", \"sources\": [\"E08\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Wildfire - Fallen trees - Burning\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Explosion - Damaged vehicles - Burning",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Wildfire - Fallen trees - Burning",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [
+          "delete of unknown line m2",
+          "duplicate add rejected: Explosion - Damaged vehicles - Burning"
+        ],
+        "tokens_after": 108,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Explosion - Damaged vehicles - Burning\", \"sources\": [\"E08\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Wildfire - Fallen trees - Burning\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Explosion - Damaged vehicles - Burning",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Wildfire - Fallen trees - Burning",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [
+          "delete of unknown line m2",
+          "duplicate add rejected: Explosion - Damaged vehicles - Burning"
+        ],
+        "tokens_after": 108,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 108,
+    "n_lines": 3,
+    "secs": 3.93
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Explosion - Damaged vehicles - Burning\", \"sources\": [\"E09\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Wildfire - Fallen trees - Burning\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Explosion - Damaged vehicles - Burning",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Wildfire - Fallen trees - Burning",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [
+          "delete of unknown line m2",
+          "duplicate add rejected: Explosion - Damaged vehicles - Burning"
+        ],
+        "tokens_after": 108,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Explosion - Damaged vehicles - Burning\", \"sources\": [\"E09\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Wildfire - Fallen trees - Burning\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Explosion - Damaged vehicles - Burning",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Wildfire - Fallen trees - Burning",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [
+          "delete of unknown line m2",
+          "duplicate add rejected: Explosion - Damaged vehicles - Burning"
+        ],
+        "tokens_after": 108,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 108,
+    "n_lines": 3,
+    "secs": 3.89
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Explosion - Damaged vehicles - Burning\", \"sources\": [\"E10\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Wildfire - Fallen trees - Burning\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Explosion - Damaged vehicles - Burning",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Wildfire - Fallen trees - Burning",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [
+          "delete of unknown line m2",
+          "duplicate add rejected: Explosion - Damaged vehicles - Burning"
+        ],
+        "tokens_after": 108,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Explosion - Damaged vehicles - Burning\", \"sources\": [\"E10\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Wildfire - Fallen trees - Burning\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Explosion - Damaged vehicles - Burning",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Wildfire - Fallen trees - Burning",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [
+          "delete of unknown line m2",
+          "duplicate add rejected: Explosion - Damaged vehicles - Burning"
+        ],
+        "tokens_after": 108,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 108,
+    "n_lines": 3,
+    "secs": 4.4
+  }
+]

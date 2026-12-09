@@ -1,0 +1,28 @@
+<strategy>
+For each new evidence item, extract **only** visually distinct elements directly observable in the image using precise descriptors (e.g., "floodwater submerging vehicles" instead of "severe flooding"). Structure memories into five categories:  
+1. *Visual Context*: Spatial relationships between objects/buildings, structural states (intact/collapsed/submerged), and environmental conditions (burning/waterlogged).  
+2. *Disaster-Specific Attributes*: Quantified damage metrics (number of collapsed structures, depth of submersion), hazard intensities (flame heights, wind speeds), and causal mechanisms (debris scattering patterns).  
+3. *Temporal Markers*: Post timestamps converted to relative timelines, explicit date indications in scenes (e.g., license plates showing 2020 models).  
+4. *Causal Inferences*: Observable cause-effect links (e.g., broken pipes → flooded basement).  
+5. *Human Activity Indicators*: Presence of emergency responders, civilians interacting with hazards, rescue operations in progress.  
+
+Enforce strict retention policies:  
+- Max **1 memory/event-type** (flood/fire/earthquake) and 2 cross-disaster spatial relationships.  
+- Delete duplicates unless contradicted; prioritize recent conflicting updates.  
+- Retain platform/user metadata only if timestamps resolve ambiguity.  
+- Aggregate co-located observations into quantified summaries (e.g., "3 cars overturned") if spatially clustered.  
+Maintain versioned histories (m1/m2) to track revisions without data loss. Limit token use via hierarchical merging and selective detail preservation. During updates, merge similar reports hierarchically: aggregate multiple references to "fallen structures" into summarized counts if spatially co-located. Replace outdated memories entirely if contradictions exist beyond minor details.  
+</strategy>
+
+<rationale>
+This revised strategy introduces Human Activity Indicators (category 5) to prioritize understanding human interactions during disasters, which was previously unaddressed. It tightens retention limits to 1 memory per disaster type (vs. original 2) and enforces spatial co-location requirements for aggregated summaries (e.g., "3 cars overturned" only applies to clustered vehicles), reducing vague generalizations. Temporal markers now emphasize both explicit dates and contextual clues like clothing or technology. Memory growth is constrained through aggressive duplication removal—recent entries override earlier ones unless contradictions arise—and hierarchical merging minimizes redundant descriptions. Versioned histories allow tracking changes while adhering to strict token budgets (<512 total), balancing granularity with efficiency.
+</rationale>
+
+<changes>
+1. Introduced fifth category: Human Activity Indicators.  
+2. Reduced max memories/event-type from 2 to 1.  
+3. Added spatial co-location requirement for aggregated summaries.  
+4. Explicitly defined duplicate resolution favoring recent entries.  
+5. Strengthened temporal markers with implicit indicators (clothing, tech).  
+6. Mandated full replacement of outdated memories for major contradictions.  
+7. Emphasized minimalist descriptor usage (precise visual terms).

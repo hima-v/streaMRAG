@@ -1,0 +1,931 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting on a bed, one holding a phone and the other holding a book. There is a wooden wardrobe and a table with a clock in the background. The room appears to be a bedroom.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting on a bed, one holding a phone and the other holding a book. There is a wooden wardrobe and a table with a clock in the background. The room appears to be a bedroom.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 68,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 68,
+    "n_lines": 1,
+    "secs": 3.79
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a black jacket is holding a phone and a tablet, while another woman in a white hoodie is sitting on a bed and holding a phone. They are in a bedroom with a wooden wardrobe and a table with a clock in the background. The room appears to be a bedroom.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a black jacket is holding a phone and a tablet, while another woman in a white hoodie is sitting on a bed and holding a phone. They are in a bedroom with a wooden wardrobe and a table with a clock in the background. The room appears to be a bedroom.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 153,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 153,
+    "n_lines": 2,
+    "secs": 2.63
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white hoodie is sitting on a bed and holding a tablet. Another woman in a black jacket is holding a phone. They are in a bedroom with a wooden wardrobe and a table with a clock in the background. The room appears to be a bedroom.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white hoodie is sitting on a bed and holding a tablet. Another woman in a black jacket is holding a phone. They are in a bedroom with a wooden wardrobe and a table with a clock in the background. The room appears to be a bedroom.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 234,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 234,
+    "n_lines": 3,
+    "secs": 2.56
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white hoodie is sitting on a bed and holding a tablet. Another woman in a black jacket is holding a phone. They are in a bedroom with a wooden wardrobe and a table with a clock in the background. The room appears to be a bedroom.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white hoodie is sitting on a bed and holding a tablet. Another woman in a black jacket is holding a phone. They are in a bedroom with a wooden wardrobe and a table with a clock in the background. The room appears to be a bedroom.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman in a white hoodie is sitting on a bed and holding a tablet. Another woman in a black jacket is holding a phone. They are in a bedroom with a wooden wardrobe and a table with a clock in the background. The room appears to be a bedroom."
+        ],
+        "tokens_after": 234,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white hoodie is sitting on a bed and holding a tablet. Another woman in a black jacket is holding a phone. They are in a bedroom with a wooden wardrobe and a table with a clock in the background. The room appears to be a bedroom.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white hoodie is sitting on a bed and holding a tablet. Another woman in a black jacket is holding a phone. They are in a bedroom with a wooden wardrobe and a table with a clock in the background. The room appears to be a bedroom.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman in a white hoodie is sitting on a bed and holding a tablet. Another woman in a black jacket is holding a phone. They are in a bedroom with a wooden wardrobe and a table with a clock in the background. The room appears to be a bedroom."
+        ],
+        "tokens_after": 234,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 234,
+    "n_lines": 3,
+    "secs": 5.24
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white hoodie is sitting on a bed and holding a tablet. Another woman in a black jacket is holding a phone. They are in a bedroom with a wooden wardrobe and a table with a clock in the background. The room appears to be a bedroom.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white hoodie is sitting on a bed and holding a tablet. Another woman in a black jacket is holding a phone. They are in a bedroom with a wooden wardrobe and a table with a clock in the background. The room appears to be a bedroom.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman in a white hoodie is sitting on a bed and holding a tablet. Another woman in a black jacket is holding a phone. They are in a bedroom with a wooden wardrobe and a table with a clock in the background. The room appears to be a bedroom."
+        ],
+        "tokens_after": 234,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a white hoodie is sitting on a bed and holding a tablet. Another woman in a black jacket is holding a phone. They are in a bedroom with a wooden wardrobe and a table with a clock in the background. The room appears to be a bedroom.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a white hoodie is sitting on a bed and holding a tablet. Another woman in a black jacket is holding a phone. They are in a bedroom with a wooden wardrobe and a table with a clock in the background. The room appears to be a bedroom.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman in a white hoodie is sitting on a bed and holding a tablet. Another woman in a black jacket is holding a phone. They are in a bedroom with a wooden wardrobe and a table with a clock in the background. The room appears to be a bedroom."
+        ],
+        "tokens_after": 234,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 234,
+    "n_lines": 3,
+    "secs": 5.31
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person wearing black gloves is typing on a MacBook Pro laptop on a bed with a checkered blanket. The laptop screen shows a Chinese error message. The room appears to be a bedroom with a wooden wardrobe and a table with a clock in the background.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person wearing black gloves is typing on a MacBook Pro laptop on a bed with a checkered blanket. The laptop screen shows a Chinese error message. The room appears to be a bedroom with a wooden wardrobe and a table with a clock in the background.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 312,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 312,
+    "n_lines": 4,
+    "secs": 2.53
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a black jacket is standing in front of a wooden wardrobe, holding a phone. She is looking at her reflection in the mirror. There is a table with a clock and a box on it, and a bed with clothes on it. The room appears to be a bedroom.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a black jacket is standing in front of a wooden wardrobe, holding a phone. She is looking at her reflection in the mirror. There is a table with a clock and a box on it, and a bed with clothes on it. The room appears to be a bedroom.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 396,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 396,
+    "n_lines": 5,
+    "secs": 2.74
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a black jacket is standing in front of a wooden wardrobe, holding a phone. She is looking at her reflection in the mirror. There is a table with a clock and a box on it, and a bed with clothes on it. The room appears to be a bedroom.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a black jacket is standing in front of a wooden wardrobe, holding a phone. She is looking at her reflection in the mirror. There is a table with a clock and a box on it, and a bed with clothes on it. The room appears to be a bedroom.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman in a black jacket is standing in front of a wooden wardrobe, holding a phone. She is looking at her reflection in the mirror. There is a table with a clock and a box on it, and a bed with clothes on it. The room appears to be a bedroom."
+        ],
+        "tokens_after": 396,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a black jacket is standing in front of a wooden wardrobe, holding a phone. She is looking at her reflection in the mirror. There is a table with a clock and a box on it, and a bed with clothes on it. The room appears to be a bedroom.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a black jacket is standing in front of a wooden wardrobe, holding a phone. She is looking at her reflection in the mirror. There is a table with a clock and a box on it, and a bed with clothes on it. The room appears to be a bedroom.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman in a black jacket is standing in front of a wooden wardrobe, holding a phone. She is looking at her reflection in the mirror. There is a table with a clock and a box on it, and a bed with clothes on it. The room appears to be a bedroom."
+        ],
+        "tokens_after": 396,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 396,
+    "n_lines": 5,
+    "secs": 5.96
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in a room with a wooden door and a curtain. The camera is focused on a person sitting on a bed, wearing a black jacket and blue pants. The room appears to be a bedroom with a wooden wardrobe and a table with a clock in the background. There is a checkered blanket on the bed. The person is holding a phone and appears to be typing on it. The room has a warm, cozy atmosphere.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in a room with a wooden door and a curtain. The camera is focused on a person sitting on a bed, wearing a black jacket and blue pants. The room appears to be a bedroom with a wooden wardrobe and a table with a clock in the background. There is a checkered blanket on the bed. The person is holding a phone and appears to be typing on it. The room has a warm, cozy atmosphere.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 513,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in a doorway, capturing a view of a wall with a wooden door and a curtain. The camera is likely recording a hallway or a corridor.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in a doorway, capturing a view of a wall with a wooden door and a curtain. The camera is likely recording a hallway or a corridor.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 454,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 454,
+    "n_lines": 6,
+    "secs": 6.01
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in a doorway, capturing a view of a wall with a wooden door and a curtain. The camera is likely recording a hallway or a corridor.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in a doorway, capturing a view of a wall with a wooden door and a curtain. The camera is likely recording a hallway or a corridor.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in a doorway, capturing a view of a wall with a wooden door and a curtain. The camera is likely recording a hallway or a corridor."
+        ],
+        "tokens_after": 454,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in a doorway, capturing a view of a wall with a wooden door and a curtain. The camera is likely recording a hallway or a corridor.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in a doorway, capturing a view of a wall with a wooden door and a curtain. The camera is likely recording a hallway or a corridor.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in a doorway, capturing a view of a wall with a wooden door and a curtain. The camera is likely recording a hallway or a corridor."
+        ],
+        "tokens_after": 454,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 454,
+    "n_lines": 6,
+    "secs": 4.41
+  },
+  {
+    "item_id": "E11",
+    "step": 11,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in a doorway, capturing a view of a wall with a wooden door and a curtain. The camera is likely recording a hallway or a corridor.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in a doorway, capturing a view of a wall with a wooden door and a curtain. The camera is likely recording a hallway or a corridor.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in a doorway, capturing a view of a wall with a wooden door and a curtain. The camera is likely recording a hallway or a corridor."
+        ],
+        "tokens_after": 454,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in a doorway, capturing a view of a wall with a wooden door and a curtain. The camera is likely recording a hallway or a corridor.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in a doorway, capturing a view of a wall with a wooden door and a curtain. The camera is likely recording a hallway or a corridor.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in a doorway, capturing a view of a wall with a wooden door and a curtain. The camera is likely recording a hallway or a corridor."
+        ],
+        "tokens_after": 454,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 454,
+    "n_lines": 6,
+    "secs": 4.42
+  },
+  {
+    "item_id": "E12",
+    "step": 12,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a black jacket is standing in front of a wooden wardrobe, holding a phone. She is looking at her reflection in the mirror. There is a table with a clock and a box on it, and a bed with clothes on it. The room appears to be a bedroom.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a black jacket is standing in front of a wooden wardrobe, holding a phone. She is looking at her reflection in the mirror. There is a table with a clock and a box on it, and a bed with clothes on it. The room appears to be a bedroom.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman in a black jacket is standing in front of a wooden wardrobe, holding a phone. She is looking at her reflection in the mirror. There is a table with a clock and a box on it, and a bed with clothes on it. The room appears to be a bedroom."
+        ],
+        "tokens_after": 454,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A woman in a black jacket is standing in front of a wooden wardrobe, holding a phone. She is looking at her reflection in the mirror. There is a table with a clock and a box on it, and a bed with clothes on it. The room appears to be a bedroom.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A woman in a black jacket is standing in front of a wooden wardrobe, holding a phone. She is looking at her reflection in the mirror. There is a table with a clock and a box on it, and a bed with clothes on it. The room appears to be a bedroom.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A woman in a black jacket is standing in front of a wooden wardrobe, holding a phone. She is looking at her reflection in the mirror. There is a table with a clock and a box on it, and a bed with clothes on it. The room appears to be a bedroom."
+        ],
+        "tokens_after": 454,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 454,
+    "n_lines": 6,
+    "secs": 5.63
+  },
+  {
+    "item_id": "E13",
+    "step": 13,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in a doorway, capturing a view of a wall with a wooden door and a curtain. The camera is likely recording a hallway or a corridor.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in a doorway, capturing a view of a wall with a wooden door and a curtain. The camera is likely recording a hallway or a corridor.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in a doorway, capturing a view of a wall with a wooden door and a curtain. The camera is likely recording a hallway or a corridor."
+        ],
+        "tokens_after": 454,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two women are standing in a doorway, both holding phones. One woman is wearing a black jacket and the other is wearing a blue jacket. The room appears to be a hallway or corridor with a wooden door and a curtain. The women are looking at their phones and seem to be engaged in a conversation.\", \"sources\": [\"E13\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two women are standing in a doorway, both holding phones. One woman is wearing a black jacket and the other is wearing a blue jacket. The room appears to be a hallway or corridor with a wooden door and a curtain. The women are looking at their phones and seem to be engaged in a conversation.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 539,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m1",
+        "text": "Two people are sitting on a bed, one holding a phone and the other holding a book. There is a wooden wardrobe and a table with a clock in the background. The room appears to be a bedroom.",
+        "sources": ["E01"]
+      }
+    ],
+    "tokens": 471,
+    "n_lines": 6,
+    "secs": 5.1
+  },
+  {
+    "item_id": "E14",
+    "step": 14,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person wearing black gloves is typing on a MacBook Pro laptop on a bed with a checkered blanket. The laptop screen shows a Chinese error message. The room appears to be a bedroom with a wooden wardrobe and a table with a clock in the background.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person wearing black gloves is typing on a MacBook Pro laptop on a bed with a checkered blanket. The laptop screen shows a Chinese error message. The room appears to be a bedroom with a wooden wardrobe and a table with a clock in the background.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A person wearing black gloves is typing on a MacBook Pro laptop on a bed with a checkered blanket. The laptop screen shows a Chinese error message. The room appears to be a bedroom with a wooden wardrobe and a table with a clock in the background."
+        ],
+        "tokens_after": 471,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person wearing black gloves is typing on a MacBook Pro laptop on a bed with a checkered blanket. The laptop screen shows a Chinese error message. The room appears to be a bedroom with a wooden wardrobe and a table with a clock in the background.\", \"sources\": [\"E14\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person wearing black gloves is typing on a MacBook Pro laptop on a bed with a checkered blanket. The laptop screen shows a Chinese error message. The room appears to be a bedroom with a wooden wardrobe and a table with a clock in the background.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A person wearing black gloves is typing on a MacBook Pro laptop on a bed with a checkered blanket. The laptop screen shows a Chinese error message. The room appears to be a bedroom with a wooden wardrobe and a table with a clock in the background."
+        ],
+        "tokens_after": 471,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 471,
+    "n_lines": 6,
+    "secs": 5.37
+  },
+  {
+    "item_id": "E15",
+    "step": 15,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in a doorway, capturing a view of a wall with a wooden door and a curtain. The camera is likely recording a hallway or a corridor.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in a doorway, capturing a view of a wall with a wooden door and a curtain. The camera is likely recording a hallway or a corridor.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in a doorway, capturing a view of a wall with a wooden door and a curtain. The camera is likely recording a hallway or a corridor."
+        ],
+        "tokens_after": 471,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera is positioned in a doorway, capturing a view of a wall with a wooden door and a curtain. The camera is likely recording a hallway or a corridor.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera is positioned in a doorway, capturing a view of a wall with a wooden door and a curtain. The camera is likely recording a hallway or a corridor.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A robot camera is positioned in a doorway, capturing a view of a wall with a wooden door and a curtain. The camera is likely recording a hallway or a corridor."
+        ],
+        "tokens_after": 471,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 471,
+    "n_lines": 6,
+    "secs": 4.35
+  },
+  {
+    "item_id": "E16",
+    "step": 16,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person wearing black gloves is holding a glass in a kitchen setting. The person is wearing a gray sweater and a blue wristband. The background includes a white counter with a red stripe and a wall with a light switch and a socket. There is a blue sign with white text on the wall. The person appears to be preparing a drink or a meal.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person wearing black gloves is holding a glass in a kitchen setting. The person is wearing a gray sweater and a blue wristband. The background includes a white counter with a red stripe and a wall with a light switch and a socket. There is a blue sign with white text on the wall. The person appears to be preparing a drink or a meal.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 567,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person wearing black gloves is holding a glass in a kitchen setting. The person is wearing a gray sweater and a blue wristband. The background includes a white counter and a red cabinet. There is a blue sign with white text on the counter. The person appears to be preparing a drink or serving a drink.\", \"sources\": [\"E16\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person wearing black gloves is holding a glass in a kitchen setting. The person is wearing a gray sweater and a blue wristband. The background includes a white counter and a red cabinet. There is a blue sign with white text on the counter. The person appears to be preparing a drink or serving a drink.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 558,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m2",
+        "text": "A woman in a black jacket is holding a phone and a tablet, while another woman in a white hoodie is sitting on a bed and holding a phone. They are in a bedroom with a wooden wardrobe and a table with a clock in the background. The room appears to be a bedroom.",
+        "sources": ["E02"]
+      }
+    ],
+    "tokens": 473,
+    "n_lines": 6,
+    "secs": 6.22
+  },
+  {
+    "item_id": "E17",
+    "step": 17,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A kitchen scene with a coffee machine, a pan on a stove, and a box of tea on the counter. A sign with Chinese text is visible on the wall. The room appears to be a kitchen with a white countertop and a wooden door in the background.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A kitchen scene with a coffee machine, a pan on a stove, and a box of tea on the counter. A sign with Chinese text is visible on the wall. The room appears to be a kitchen with a white countertop and a wooden door in the background.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 551,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A kitchen scene with a coffee machine, a frying pan on a stove, and a carton of milk on the counter. There is a sign on the wall with Chinese text. The room appears to be a kitchen with a white countertop and a wooden door in the background.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A kitchen scene with a coffee machine, a frying pan on a stove, and a carton of milk on the counter. There is a sign on the wall with Chinese text. The room appears to be a kitchen with a white countertop and a wooden door in the background.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 553,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m3",
+        "text": "A woman in a white hoodie is sitting on a bed and holding a tablet. Another woman in a black jacket is holding a phone. They are in a bedroom with a wooden wardrobe and a table with a clock in the background. The room appears to be a bedroom.",
+        "sources": ["E03"]
+      }
+    ],
+    "tokens": 472,
+    "n_lines": 6,
+    "secs": 5.56
+  },
+  {
+    "item_id": "E18",
+    "step": 18,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person wearing black gloves is washing a yellow sponge in a kitchen sink. There is a steel wool on the counter next to the sink, and a blue bottle on the counter. The room appears to be a kitchen with a white countertop and a wooden door in the background.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person wearing black gloves is washing a yellow sponge in a kitchen sink. There is a steel wool on the counter next to the sink, and a blue bottle on the counter. The room appears to be a kitchen with a white countertop and a wooden door in the background.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 553,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person wearing black gloves is washing a yellow sponge in a kitchen sink. There is a steel wool on the counter and a blue bottle in the background. The room appears to be a kitchen with a white countertop and a wooden door in the background.\", \"sources\": [\"E18\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person wearing black gloves is washing a yellow sponge in a kitchen sink. There is a steel wool on the counter and a blue bottle in the background. The room appears to be a kitchen with a white countertop and a wooden door in the background.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 548,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m4",
+        "text": "A person wearing black gloves is typing on a MacBook Pro laptop on a bed with a checkered blanket. The laptop screen shows a Chinese error message. The room appears to be a bedroom with a wooden wardrobe and a table with a clock in the background.",
+        "sources": ["E06"]
+      }
+    ],
+    "tokens": 470,
+    "n_lines": 6,
+    "secs": 5.52
+  },
+  {
+    "item_id": "E19",
+    "step": 19,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting on a bed in a bedroom, both holding phones. They are looking at their phones and seem to be engaged in a conversation. There is a laptop on the bed, a glass of milk, and a carton of milk on the counter. The room appears to be a bedroom with a wooden wardrobe and a table with a clock and a box on it. The room also has a bed with clothes on it. The room has red curtains and a white wall. There is a sign on the wall with Chinese text.\", \"sources\": [\"E19\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting on a bed in a bedroom, both holding phones. They are looking at their phones and seem to be engaged in a conversation. There is a laptop on the bed, a glass of milk, and a carton of milk on the counter. The room appears to be a bedroom with a wooden wardrobe and a table with a clock and a box on it. The room also has a bed with clothes on it. The room has red curtains and a white wall. There is a sign on the wall with Chinese text.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 604,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"E19: Two people are sitting on a bed in a bedroom, both holding phones. They are looking at their phones and seem to be engaged in a conversation. There is a laptop on the bed, a glass of milk, and a carton of milk on the table. The room appears to be a bedroom with a wooden wardrobe and a table with a clock and a box. The curtains are red and the floor is wooden.\", \"sources\": [\"E19\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "E19: Two people are sitting on a bed in a bedroom, both holding phones. They are looking at their phones and seem to be engaged in a conversation. There is a laptop on the bed, a glass of milk, and a carton of milk on the table. The room appears to be a bedroom with a wooden wardrobe and a table with a clock and a box. The curtains are red and the floor is wooden.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 584,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m5",
+        "text": "A woman in a black jacket is standing in front of a wooden wardrobe, holding a phone. She is looking at her reflection in the mirror. There is a table with a clock and a box on it, and a bed with clothes on it. The room appears to be a bedroom.",
+        "sources": ["E07"]
+      }
+    ],
+    "tokens": 500,
+    "n_lines": 6,
+    "secs": 8.07
+  }
+]

@@ -1,0 +1,428 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Flooded campsite with submerged RVs and trees.\", \"sources\": [\"E01\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Flooded campsite with submerged RVs and trees.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Flooded campsite with submerged RVs and trees.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Flooded campsite with submerged RVs and trees.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2", "update of unknown line m1"],
+        "tokens_after": 38,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 38,
+    "n_lines": 1,
+    "secs": 2.55
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Street flooded with moving vehicles\", \"sources\": [\"E02\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Flooded campsite with submerged RVs and trees\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Street flooded with moving vehicles",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Flooded campsite with submerged RVs and trees",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 69,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 69,
+    "n_lines": 2,
+    "secs": 2.56
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Flooded street with submerged vehicles and debris\", \"sources\": [\"E03\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Flooded campsite with submerged RVs and trees\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Flooded street with submerged vehicles and debris",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Flooded campsite with submerged RVs and trees",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [],
+        "tokens_after": 72,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 72,
+    "n_lines": 2,
+    "secs": 2.25
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Flooded street with submerged vehicles and debris\", \"sources\": [\"E04\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Flooded campsite with submerged RVs and trees\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Flooded street with submerged vehicles and debris",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Flooded campsite with submerged RVs and trees",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [
+          "delete of unknown line m2",
+          "duplicate add rejected: Flooded street with submerged vehicles and debris"
+        ],
+        "tokens_after": 72,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"People wading through floodwater\", \"sources\": [\"E04\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Flooded campsite with submerged RVs and trees\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "People wading through floodwater",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Flooded campsite with submerged RVs and trees",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 105,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "tokens": 105,
+    "n_lines": 3,
+    "secs": 4.65
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Man wading through floodwater, holding a rope\", \"sources\": [\"E05\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Flooded campsite with submerged RVs and trees\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Man wading through floodwater, holding a rope",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Flooded campsite with submerged RVs and trees",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 142,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 142,
+    "n_lines": 4,
+    "secs": 2.39
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"People wading through floodwater, social media photo (Twitter), posted 2015-12-04 03:38 UTC\", \"sources\": [\"E06\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Flooded campsite with submerged RVs and trees, social media photo (Twitter), posted 2015-10-08 23:05 UTC\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "People wading through floodwater, social media photo (Twitter), posted 2015-12-04 03:38 UTC",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Flooded campsite with submerged RVs and trees, social media photo (Twitter), posted 2015-10-08 23:05 UTC",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 227,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 227,
+    "n_lines": 5,
+    "secs": 3.38
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"People wading through floodwater, social media photo (Twitter), posted 2015-12-04 04:24 UTC.\", \"sources\": [\"E07\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Flooded campsite with submerged RVs and trees, social media photo (Twitter), posted 2015-10-08 23:05 UTC.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "People wading through floodwater, social media photo (Twitter), posted 2015-12-04 04:24 UTC.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Flooded campsite with submerged RVs and trees, social media photo (Twitter), posted 2015-10-08 23:05 UTC.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 288,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 288,
+    "n_lines": 6,
+    "secs": 3.32
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Train station flooded with submerged trains and debris\", \"sources\": [\"E08\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Flooded campsite with submerged RVs and trees\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Train station flooded with submerged trains and debris",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Flooded campsite with submerged RVs and trees",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 296,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 296,
+    "n_lines": 7,
+    "secs": 2.38
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"People wading through floodwater, carrying children and personal belongings in buckets\", \"sources\": [\"E09\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Flooded campsite with submerged RVs and trees\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "People wading through floodwater, carrying children and personal belongings in buckets",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Flooded campsite with submerged RVs and trees",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 337,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 337,
+    "n_lines": 8,
+    "secs": 2.31
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"People wading through floodwater, carrying children and personal belongings in buckets\", \"sources\": [\"E10\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Flooded campsite with submerged RVs and trees\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "People wading through floodwater, carrying children and personal belongings in buckets",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Flooded campsite with submerged RVs and trees",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [
+          "delete of unknown line m2",
+          "duplicate add rejected: People wading through floodwater, carrying children and personal belongings in buckets"
+        ],
+        "tokens_after": 337,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"People wading through floodwater, carrying personal belongings in buckets\", \"sources\": [\"E10\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Flooded campsite with submerged RVs and trees\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "People wading through floodwater, carrying personal belongings in buckets",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Flooded campsite with submerged RVs and trees",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 377,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "tokens": 377,
+    "n_lines": 9,
+    "secs": 4.45
+  }
+]

@@ -1,0 +1,17 @@
+<strategy>
+Prioritize semantic density through weighted retention rules (×1.5 for prepositions/actions, ×3 for multi-descriptor fragments). Implement three-tier compression: merge spatial duplicates, consolidate object lists, strip non-defining attributes. Allocate 3x token capacity to complex spatial configurations. Enforce temporal validity checks (<40% coherence triggers abstention) and 20%/minute decay beyond ±5 minutes. Require precise citations with scene IDs/timestamps and object permanence validation. Use multi-modal preferences for action+description combinations. Scene-specific compression applies granularity adjustments (kitchens -20%, offices filter decor, bedrooms keep furniture). Maintain 512-token limit with LRU eviction post-content pruning. Log evictions by severity.
+</strategy>
+
+<rationale>
+This strategy emphasizes retaining critical contextual details while systematically compressing redundant information. Dynamic weighting ensures meaningful spatial relationships persist despite constraints, with special handling for environments requiring different granularities. Temporal controls prevent outdated data contamination, while strict citation requirements enforce traceability. Multi-modal integration improves interpretation accuracy for complex scenarios.
+</rationale>
+
+<changes>
+Added explicit multi-modal preference hierarchy  
+Enhanced temporal decay mechanics with hour-based penalties  
+Introduced viewpoint consistency requirements  
+Refined scene-specific compression parameters  
+Strengthened object permanence validation mandates  
+Updated token allocation rules for spatial complexity tiers  
+Improved eviction logging specificity
+</changes>

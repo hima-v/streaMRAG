@@ -1,0 +1,11 @@
+<strategy>
+Prioritized hierarchical memory system storing high-value information using nested tags [[[primary_disaster]][[secondary_disaster]][[specific_impact]]]. Implements three-tier retention policy: structural damage/infrastructure criticality (50% threshold + severity score 0.8), evacuation status priority, and contextual descriptors limited to 30% token budget. Uses adaptive compression (15%-25%) for lower-priority content with exact preservation of critical metrics. Temporal decay follows sqrt_time_weighted(30d) with min 7-day retention. Enforces real-time token accounting against 512-token limit through aggressive eviction triggers (≥85%, ≥92%). Validation reserves 5% capacity for hash-based integrity checks. Updates strictly ordered: check limits → compress → archive expired entries.
+</strategy>
+
+<rationale>
+Balances storage constraints with evidentiary needs via metric-driven prioritization. High-severity infrastructure impacts receive guaranteed retention while context data undergoes lossy compression. Dynamic thresholds enable efficient handling of disaster timelines - early stages preserve raw spatial details later compressed as situations stabilize. Cryptographic validation ensures forensic reliability without bloating operational memory. Token-efficient structure allows ~9 concurrent scene captures at maximum budget. Strategic compression ratios maintain semantic fidelity where needed while reducing redundant visual descriptions elsewhere.
+</rationale>
+
+<changes>
+Modified compression logic to retain exact values for critical metrics per specification. Adjusted temporal parameters to match sqrt_time_weighted half-life requirement. Clarified eviction order precedence matching provided implementation details. Added explicit mention of token-budget percent constraint application. Streamlined validation framework description focusing on operational implications rather than technical specifics.
+</changes>

@@ -1,0 +1,1022 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Person A is holding a plastic bag in the kitchen, standing in front of a kitchen island with a red base and white countertop. Person B is standing nearby, possibly assisting or conversing with Person A.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Person A is holding a plastic bag in the kitchen, standing in front of a kitchen island with a red base and white countertop. Person B is standing nearby, possibly assisting or conversing with Person A.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 66,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two individuals in a modern kitchen setting. One person is standing in front of a kitchen island, holding a plastic bag, while the other person is standing nearby, possibly assisting or conversing with the first person. The kitchen island has a red base and a white countertop. On the island, there is a plastic bag with various items inside. In the background, there is a couch with a backpack on it, and a trash can is visible on the floor.",
+      "secs": 2.67
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 66,
+    "n_lines": 1,
+    "secs": 4.53
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Person A is holding a plastic bag in the kitchen, standing in front of a kitchen island with a red base and white countertop. Person B is standing nearby, possibly assisting or conversing with Person A.\", \"sources\": [\"E01\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Person A is holding a plastic bag in the kitchen, standing in front of a kitchen island with a red base and white countertop. Person B is standing nearby, possibly assisting or conversing with Person A.\", \"sources\": [\"E01\", \"E02\"]}], \"delete\": [\"m1\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Person A is holding a plastic bag in the kitchen, standing in front of a kitchen island with a red base and white countertop. Person B is standing nearby, possibly assisting or conversing with Person A.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Person A is holding a plastic bag in the kitchen, standing in front of a kitchen island with a red base and white countertop. Person B is standing nearby, possibly assisting or conversing with Person A.",
+              "sources": ["E01", "E02"]
+            }
+          ],
+          "delete": ["m1"]
+        },
+        "problems": ["update of unknown line m1"],
+        "tokens_after": 66,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two individuals in a modern, well-lit room. One person is standing at a table, holding a plastic bag, while the other is standing next to them, possibly assisting or conversing. The table is white with a red base, and there is a smartphone on it. In the background, there is a kitchen area with a stainless steel sink and a refrigerator. The room has a contemporary design with striped wallpaper and a couch with a backpack on it. The",
+      "secs": 2.59
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 66,
+    "n_lines": 1,
+    "secs": 6.16
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Person A is holding a plastic bag in the kitchen, standing in front of a kitchen island with a red base and white countertop. Person B is standing nearby, possibly assisting or conversing with Person A.\", \"sources\": [\"E01\"]}], \"update\": [{\"id\": \"m2\", \"text\": \"Person A is holding a plastic bag in the kitchen, standing in front of a kitchen island with a red base and white countertop. Person B is standing nearby, possibly assisting or conversing with Person A.\", \"sources\": [\"E01\"]}], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Person A is holding a plastic bag in the kitchen, standing in front of a kitchen island with a red base and white countertop. Person B is standing nearby, possibly assisting or conversing with Person A.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m2",
+              "text": "Person A is holding a plastic bag in the kitchen, standing in front of a kitchen island with a red base and white countertop. Person B is standing nearby, possibly assisting or conversing with Person A.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Person A is holding a plastic bag in the kitchen, standing in front of a kitchen island with a red base and white countertop. Person B is standing nearby, possibly assisting or conversing with Person A."
+        ],
+        "tokens_after": 66,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Person A is holding a plastic bag in the kitchen, standing in front of a kitchen island with a red base and white countertop. Person B is standing nearby, possibly assisting or conversing with Person A.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Person A is holding a plastic bag in the kitchen, standing in front of a kitchen island with a red base and white countertop. Person B is standing nearby, possibly assisting or conversing with Person A.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Person A is holding a plastic bag in the kitchen, standing in front of a kitchen island with a red base and white countertop. Person B is standing nearby, possibly assisting or conversing with Person A."
+        ],
+        "tokens_after": 66,
+        "duplicates_rejected": 1
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two individuals in a kitchen setting. They are standing at a white countertop, with one person holding a plastic bag and the other reaching into it. The kitchen has a modern design with a white and red countertop, a gray sofa, and a white wall with a striped pattern. There is a backpack on the sofa and a phone on the countertop. The room is well-lit, and the overall color scheme is neutral with some pops of color from the",
+      "secs": 2.59
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 66,
+    "n_lines": 1,
+    "secs": 7.87
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Person A is cutting something on a cutting board in the kitchen.\", \"sources\": [\"E04\"]}], \"update\": [{\"id\": \"m2\", \"text\": \"Person A is cutting something on a cutting board in the kitchen.\", \"sources\": [\"E04\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Person A is cutting something on a cutting board in the kitchen.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m2",
+              "text": "Person A is cutting something on a cutting board in the kitchen.",
+              "sources": ["E04"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["update of unknown line m2"],
+        "tokens_after": 37,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two individuals in a kitchen. One person is standing at a counter, cutting something on a cutting board. The kitchen has a modern design with white countertops, a red island, and stainless steel appliances. There is a sink visible in the background. The floor is tiled with light-colored tiles. The overall scene appears to be a domestic kitchen setting.",
+      "secs": 2.02
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 37,
+    "n_lines": 1,
+    "secs": 4.03
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Person A is cutting something on a cutting board in the kitchen.\", \"sources\": [\"E04\"]}], \"update\": [{\"id\": \"m3\", \"text\": \"Person A is cutting something on a cutting board in the kitchen. (E04)\", \"sources\": [\"E04\"]}], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Person A is cutting something on a cutting board in the kitchen.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m3",
+              "text": "Person A is cutting something on a cutting board in the kitchen. (E04)",
+              "sources": ["E04"]
+            }
+          ],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 79,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two individuals in a kitchen. One person is standing at the sink, washing dishes, while the other is standing nearby, watching. The kitchen has a white countertop and a stainless steel sink. There are plastic bags and dishes visible on the countertop. The person at the sink is wearing a white jacket with a black and white pattern, and the other person is wearing a white jacket with a blue and white pattern. The kitchen has a modern design with white walls",
+      "secs": 2.58
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 79,
+    "n_lines": 2,
+    "secs": 4.66
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Person A is wearing a jacket with the text 'Yllo PeLa Tooba FiSoSOHero' and has long hair tied in a ponytail.\", \"sources\": [\"E06\"]}], \"update\": [{\"id\": \"m3\", \"text\": \"Person A is cutting something on a cutting board in the kitchen.\", \"sources\": [\"E04\"]}], \"delete\": [\"m4\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Person A is wearing a jacket with the text 'Yllo PeLa Tooba FiSoSOHero' and has long hair tied in a ponytail.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m3",
+              "text": "Person A is cutting something on a cutting board in the kitchen.",
+              "sources": ["E04"]
+            }
+          ],
+          "delete": ["m4"]
+        },
+        "problems": [],
+        "tokens_after": 94,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "Item E06 shows a scene with two individuals in a room. One person is wearing a jacket with the text \"Yllo PeLa Tooba FiSoSOHero\" and has long hair tied in a ponytail. The other person is partially visible. The room has red walls and a glass partition. There is a red object on a table or counter. The text on the jacket is the only readable text in the image.",
+      "secs": 2.41
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 94,
+    "n_lines": 2,
+    "secs": 4.89
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Person A is wearing a jacket with the text 'Yllo PeLa Tooba FiSoSOHero' and has long hair tied in a ponytail.\", \"sources\": [\"E05\"]}], \"update\": [{\"id\": \"m3\", \"text\": \"Person A is cutting something on a cutting board in the kitchen.\", \"sources\": [\"E04\"]}], \"delete\": [\"m5\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Person A is wearing a jacket with the text 'Yllo PeLa Tooba FiSoSOHero' and has long hair tied in a ponytail.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m3",
+              "text": "Person A is cutting something on a cutting board in the kitchen.",
+              "sources": ["E04"]
+            }
+          ],
+          "delete": ["m5"]
+        },
+        "problems": [],
+        "tokens_after": 94,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "Item E07 shows a plain, light-colored wall with a smooth texture. There is no visible text or any other objects in the image. The wall occupies the entire frame, and there are no discernible colors or quantities to describe.",
+      "secs": 1.43
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 94,
+    "n_lines": 2,
+    "secs": 3.91
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Person A is wearing a black glove.\", \"sources\": [\"E08\"]}], \"update\": [{\"id\": \"m6\", \"text\": \"Person A is wearing a jacket with the text 'Yllo PeLa Tooba FiSoSOHero' and has long hair tied in a ponytail. Person A is wearing a black glove.\", \"sources\": [\"E08\"]}], \"delete\": [\"m3\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Person A is wearing a black glove.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m6",
+              "text": "Person A is wearing a jacket with the text 'Yllo PeLa Tooba FiSoSOHero' and has long hair tied in a ponytail. Person A is wearing a black glove.",
+              "sources": ["E08"]
+            }
+          ],
+          "delete": ["m3"]
+        },
+        "problems": [],
+        "tokens_after": 116,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows the inside of a refrigerator with a person's hand reaching in from the right side. The refrigerator door is open, revealing a shelf with two containers of yogurt and a box of cereal. The person's hand is wearing a black glove. The background includes a blue wall and a red door frame. The scene is well-lit, and the colors are predominantly white, blue, and red. The text on the cereal box is not legible.",
+      "secs": 2.51
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 116,
+    "n_lines": 2,
+    "secs": 5.06
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Person A is holding a blue object near the kitchen island.\", \"sources\": [\"E09\"]}], \"update\": [{\"id\": \"m7\", \"text\": \"Person A is wearing a black glove.\", \"sources\": [\"E09\"]}], \"delete\": [\"m6\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Person A is holding a blue object near the kitchen island.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m7",
+              "text": "Person A is wearing a black glove.",
+              "sources": ["E09"]
+            }
+          ],
+          "delete": ["m6"]
+        },
+        "problems": [],
+        "tokens_after": 87,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two individuals in a kitchen setting. One person is standing near a kitchen island, holding a blue object, possibly a container or a bottle. The other person is standing further back, facing away from the camera. On the kitchen island, there is a white plastic bag, some small items, and a white container. The kitchen has a modern design with a white countertop, a stainless steel sink, and a couch in the background. The room is well-lit",
+      "secs": 2.59
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 87,
+    "n_lines": 2,
+    "secs": 4.45
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Person A is holding a blue object near the kitchen island.\", \"sources\": [\"E10\"]}], \"update\": [{\"id\": \"m8\", \"text\": \"Person A is holding a blue object near the kitchen island.\", \"sources\": [\"E10\"]}], \"delete\": [\"m7\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Person A is holding a blue object near the kitchen island.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m8",
+              "text": "Person A is holding a blue object near the kitchen island.",
+              "sources": ["E10"]
+            }
+          ],
+          "delete": ["m7"]
+        },
+        "problems": ["duplicate add rejected: Person A is holding a blue object near the kitchen island."],
+        "tokens_after": 55,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Person A is holding a blue object near the kitchen island.\", \"sources\": [\"E10\"]}, {\"text\": \"The kitchen has a white countertop, red cabinets, and a red island.\", \"sources\": [\"E10\"]}, {\"text\": \"There is a plastic bag on the counter, a bottle, and a small box.\", \"sources\": [\"E10\"]}, {\"text\": \"The room has a red and white color scheme, with a striped curtain and a light fixture on the ceiling.\", \"sources\": [\"E10\"]}, {\"text\": \"The text in the image is not readable.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Person A is holding a blue object near the kitchen island.",
+              "sources": ["E10"]
+            },
+            {
+              "text": "The kitchen has a white countertop, red cabinets, and a red island.",
+              "sources": ["E10"]
+            },
+            {
+              "text": "There is a plastic bag on the counter, a bottle, and a small box.",
+              "sources": ["E10"]
+            },
+            {
+              "text": "The room has a red and white color scheme, with a striped curtain and a light fixture on the ceiling.",
+              "sources": ["E10"]
+            },
+            {
+              "text": "The text in the image is not readable.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": ["duplicate add rejected: Person A is holding a blue object near the kitchen island."],
+        "tokens_after": 251,
+        "duplicates_rejected": 1
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two people in a modern kitchen setting. One person is standing near the counter, holding a phone, while the other is walking towards the counter. The kitchen has a white countertop, red cabinets, and a red island. There is a plastic bag on the counter, a bottle, and a small box. The room has a red and white color scheme, with a striped curtain and a light fixture on the ceiling. The text in the image is not readable.",
+      "secs": 2.58
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 251,
+    "n_lines": 6,
+    "secs": 8.57
+  },
+  {
+    "item_id": "E11",
+    "step": 11,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Person B is wearing a beige hoodie and reaching out to a table.\", \"sources\": [\"E11\"]}, {\"text\": \"Person C is sitting at the table wearing a white coat.\", \"sources\": [\"E11\"]}, {\"text\": \"On the table, there are two smartphones, a bottle, a pen, and a glass container.\", \"sources\": [\"E11\"]}, {\"text\": \"The room has a couch in the background and shelves with various items.\", \"sources\": [\"E11\"]}, {\"text\": \"The walls are decorated with striped wallpaper.\", \"sources\": [\"E11\"]}, {\"text\": \"The image does not contain any readable text.\", \"sources\": [\"E11\"]}], \"update\": [{\"id\": \"m11\", \"text\": \"The room has a red and white color scheme, with a striped curtain and a light fixture on the ceiling.\", \"sources\": [\"E10\"]}], \"delete\": [\"m10\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Person B is wearing a beige hoodie and reaching out to a table.",
+              "sources": ["E11"]
+            },
+            {
+              "text": "Person C is sitting at the table wearing a white coat.",
+              "sources": ["E11"]
+            },
+            {
+              "text": "On the table, there are two smartphones, a bottle, a pen, and a glass container.",
+              "sources": ["E11"]
+            },
+            {
+              "text": "The room has a couch in the background and shelves with various items.",
+              "sources": ["E11"]
+            },
+            {
+              "text": "The walls are decorated with striped wallpaper.",
+              "sources": ["E11"]
+            },
+            {
+              "text": "The image does not contain any readable text.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m11",
+              "text": "The room has a red and white color scheme, with a striped curtain and a light fixture on the ceiling.",
+              "sources": ["E10"]
+            }
+          ],
+          "delete": ["m10"]
+        },
+        "problems": [],
+        "tokens_after": 439,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two individuals in a room. One person is wearing a beige hoodie and is reaching out to a table, while the other person is wearing a white coat and is sitting at the table. On the table, there are two smartphones, a bottle, a pen, and a glass container. The room has a couch in the background, and there are shelves with various items on them. The walls are decorated with striped wallpaper. The image does not contain any readable text.",
+      "secs": 2.58
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 439,
+    "n_lines": 11,
+    "secs": 8.14
+  },
+  {
+    "item_id": "E12",
+    "step": 12,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Person A is wearing a black glove.\", \"sources\": [\"E12\"]}, {\"text\": \"Person A is holding a blue object near the kitchen island.\", \"sources\": [\"E12\"]}, {\"text\": \"The kitchen has a white countertop, red cabinets, and a red island.\", \"sources\": [\"E12\"]}, {\"text\": \"The room has a red and white color scheme, with a striped curtain and a light fixture on the ceiling.\", \"sources\": [\"E12\"]}, {\"text\": \"The text in the image is not readable.\", \"sources\": [\"E12\"]}, {\"text\": \"Person B is wearing a beige hoodie and reaching out to a table.\", \"sources\": [\"E12\"]}, {\"text\": \"Person C is sitting at the table wearing a white coat.\", \"sources\": [\"E12\"]}, {\"text\": \"On the table, there are two smartphones, a bottle, a pen, and a glass container.\", \"sources\": [\"E12\"]}, {\"text\": \"The room has a couch in the background and shelves with various items.\", \"sources\": [\"E12\"]}, {\"text\": \"The walls are decorated with striped wallpaper.\", \"sources\": [\"E12\"]}, {\"text\": \"The image does not contain any readable text.\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Person A is wearing a black glove.",
+              "sources": ["E12"]
+            },
+            {
+              "text": "Person A is holding a blue object near the kitchen island.",
+              "sources": ["E12"]
+            },
+            {
+              "text": "The kitchen has a white countertop, red cabinets, and a red island.",
+              "sources": ["E12"]
+            },
+            {
+              "text": "The room has a red and white color scheme, with a striped curtain and a light fixture on the ceiling.",
+              "sources": ["E12"]
+            },
+            {
+              "text": "The text in the image is not readable.",
+              "sources": ["E12"]
+            },
+            {
+              "text": "Person B is wearing a beige hoodie and reaching out to a table.",
+              "sources": ["E12"]
+            },
+            {
+              "text": "Person C is sitting at the table wearing a white coat.",
+              "sources": ["E12"]
+            },
+            {
+              "text": "On the table, there are two smartphones, a bottle, a pen, and a glass container.",
+              "sources": ["E12"]
+            },
+            {
+              "text": "The room has a couch in the background and shelves with various items.",
+              "sources": ["E12"]
+            },
+            {
+              "text": "The walls are decorated with striped wallpaper.",
+              "sources": ["E12"]
+            },
+            {
+              "text": "The image does not contain any readable text.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Person A is wearing a black glove.",
+          "duplicate add rejected: Person A is holding a blue object near the kitchen island.",
+          "duplicate add rejected: The kitchen has a white countertop, red cabinets, and a red island.",
+          "duplicate add rejected: The room has a red and white color scheme, with a striped curtain and a light fixture on the ceiling.",
+          "duplicate add rejected: The text in the image is not readable.",
+          "duplicate add rejected: Person B is wearing a beige hoodie and reaching out to a table.",
+          "duplicate add rejected: Person C is sitting at the table wearing a white coat.",
+          "duplicate add rejected: On the table, there are two smartphones, a bottle, a pen, and a glass container.",
+          "duplicate add rejected: The room has a couch in the background and shelves with various items.",
+          "duplicate add rejected: The walls are decorated with striped wallpaper.",
+          "duplicate add rejected: The image does not contain any readable text."
+        ],
+        "tokens_after": 439,
+        "duplicates_rejected": 11
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Person A is wearing a black glove.\", \"sources\": [\"E12\"]}, {\"text\": \"Person A is holding a blue object near the kitchen island.\", \"sources\": [\"E12\"]}, {\"text\": \"The kitchen has a white countertop, red cabinets, and a red island.\", \"sources\": [\"E12\"]}, {\"text\": \"The room has a red and white color scheme, with a striped curtain and a light fixture on the ceiling.\", \"sources\": [\"E12\"]}, {\"text\": \"The room has a couch in the background and shelves with various items.\", \"sources\": [\"E12\"]}, {\"text\": \"The walls are decorated with striped wallpaper.\", \"sources\": [\"E12\"]}, {\"text\": \"The image does not contain any readable text.\", \"sources\": [\"E12\"]}, {\"text\": \"The image shows two individuals in a room, one wearing a beige hoodie and the other in a white jacket with a 'VIP' logo.\", \"sources\": [\"E12\"]}, {\"text\": \"They are standing at a white table, with one person holding a smartphone and the other reaching for a pen.\", \"sources\": [\"E12\"]}, {\"text\": \"The room has a modern design with a red cabinet, a couch, and a window with striped curtains.\", \"sources\": [\"E12\"]}, {\"text\": \"On the table, there is a notebook, a smartphone, and a bottle.\", \"sources\": [\"E12\"]}, {\"text\": \"The text 'VIP' is visible on the\", \"sources\": [\"E12\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Person A is wearing a black glove.",
+              "sources": ["E12"]
+            },
+            {
+              "text": "Person A is holding a blue object near the kitchen island.",
+              "sources": ["E12"]
+            },
+            {
+              "text": "The kitchen has a white countertop, red cabinets, and a red island.",
+              "sources": ["E12"]
+            },
+            {
+              "text": "The room has a red and white color scheme, with a striped curtain and a light fixture on the ceiling.",
+              "sources": ["E12"]
+            },
+            {
+              "text": "The room has a couch in the background and shelves with various items.",
+              "sources": ["E12"]
+            },
+            {
+              "text": "The walls are decorated with striped wallpaper.",
+              "sources": ["E12"]
+            },
+            {
+              "text": "The image does not contain any readable text.",
+              "sources": ["E12"]
+            },
+            {
+              "text": "The image shows two individuals in a room, one wearing a beige hoodie and the other in a white jacket with a 'VIP' logo.",
+              "sources": ["E12"]
+            },
+            {
+              "text": "They are standing at a white table, with one person holding a smartphone and the other reaching for a pen.",
+              "sources": ["E12"]
+            },
+            {
+              "text": "The room has a modern design with a red cabinet, a couch, and a window with striped curtains.",
+              "sources": ["E12"]
+            },
+            {
+              "text": "On the table, there is a notebook, a smartphone, and a bottle.",
+              "sources": ["E12"]
+            },
+            {
+              "text": "The text 'VIP' is visible on the",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: Person A is wearing a black glove.",
+          "duplicate add rejected: Person A is holding a blue object near the kitchen island.",
+          "duplicate add rejected: The kitchen has a white countertop, red cabinets, and a red island.",
+          "duplicate add rejected: The room has a red and white color scheme, with a striped curtain and a light fixture on the ceiling.",
+          "duplicate add rejected: The room has a couch in the background and shelves with various items.",
+          "duplicate add rejected: The walls are decorated with striped wallpaper.",
+          "duplicate add rejected: The image does not contain any readable text."
+        ],
+        "tokens_after": 664,
+        "duplicates_rejected": 7
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two individuals in a room, one wearing a beige hoodie and the other in a white jacket with a \"VIP\" logo. They are standing at a white table, with one person holding a smartphone and the other reaching for a pen. The room has a modern design with a red cabinet, a couch, and a window with striped curtains. On the table, there is a notebook, a smartphone, and a bottle. The text \"VIP\" is visible on the",
+      "secs": 2.58
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 18,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m7",
+        "text": "Person A is wearing a black glove.",
+        "sources": ["E08", "E09"]
+      },
+      {
+        "id": "m8",
+        "text": "Person A is holding a blue object near the kitchen island.",
+        "sources": ["E09"]
+      },
+      {
+        "id": "m9",
+        "text": "The kitchen has a white countertop, red cabinets, and a red island.",
+        "sources": ["E10"]
+      },
+      {
+        "id": "m11",
+        "text": "The room has a red and white color scheme, with a striped curtain and a light fixture on the ceiling.",
+        "sources": ["E10"]
+      }
+    ],
+    "tokens": 489,
+    "n_lines": 12,
+    "secs": 20.07
+  },
+  {
+    "item_id": "E13",
+    "step": 13,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Person A is holding a tablet and using it in a kitchen or office setting.\", \"sources\": [\"E13\"]}], \"update\": [{\"id\": \"m12\", \"text\": \"The room has a couch in the background and shelves with various items.\", \"sources\": [\"E11\"]}], \"delete\": [\"m17\", \"m18\", \"m21\", \"m22\", \"m23\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Person A is holding a tablet and using it in a kitchen or office setting.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m12",
+              "text": "The room has a couch in the background and shelves with various items.",
+              "sources": ["E11"]
+            }
+          ],
+          "delete": ["m17", "m18", "m21", "m22", "m23"]
+        },
+        "problems": [],
+        "tokens_after": 362,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two individuals in a room. One person is holding a tablet and appears to be using it, while the other person is standing nearby, holding a smartphone. They are in a kitchen or office setting with a table, chairs, a couch, and various items on shelves. The room has a modern design with a mix of neutral and colorful tones. There is a red decorative item hanging on the wall, and a pen and a notebook are on the table. The text",
+      "secs": 2.58
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 362,
+    "n_lines": 8,
+    "secs": 5.39
+  },
+  {
+    "item_id": "E14",
+    "step": 14,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Person A is holding a tablet and using it in a kitchen or office setting.\", \"sources\": [\"E13\"]}], \"update\": [{\"id\": \"m16\", \"text\": \"The room has a couch in the background and shelves with various items.\", \"sources\": [\"E10\", \"E11\"]}], \"delete\": [\"m12\", \"m13\", \"m14\", \"m15\", \"m19\", \"m20\", \"m24\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Person A is holding a tablet and using it in a kitchen or office setting.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m16",
+              "text": "The room has a couch in the background and shelves with various items.",
+              "sources": ["E10", "E11"]
+            }
+          ],
+          "delete": ["m12", "m13", "m14", "m15", "m19", "m20", "m24"]
+        },
+        "problems": [],
+        "tokens_after": 99,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two individuals in a room. One person is standing and holding a smartphone, while the other is sitting at a table, writing on a piece of paper. The room has a couch, a table with various items including a water bottle, a pen, and a notebook. The walls are light-colored, and there is a window with curtains. The overall scene appears to be a casual, indoor setting.",
+      "secs": 2.29
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 99,
+    "n_lines": 2,
+    "secs": 5.42
+  },
+  {
+    "item_id": "E15",
+    "step": 15,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A white surface with a green and black object, possibly a bag or container, placed on it. There are some dark stains and a circular mark on the surface, suggesting a spill or some form of liquid residue. The text on the object is not fully legible, but it appears to be in a non-English script. The overall scene is indoors, and the lighting is dim.\", \"sources\": [\"E15\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A white surface with a green and black object, possibly a bag or container, placed on it. There are some dark stains and a circular mark on the surface, suggesting a spill or some form of liquid residue. The text on the object is not fully legible, but it appears to be in a non-English script. The overall scene is indoors, and the lighting is dim.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 202,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a white surface with a green and black object, possibly a bag or container, placed on it. There are some dark stains and a circular mark on the surface, suggesting a spill or some form of liquid residue. The text on the object is not fully legible, but it appears to be in a non-English script. The overall scene is indoors, and the lighting is dim.",
+      "secs": 2.24
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 202,
+    "n_lines": 3,
+    "secs": 5.02
+  },
+  {
+    "item_id": "E16",
+    "step": 16,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Person A is holding a tablet and using it in a kitchen or office setting.\", \"sources\": [\"m25\"]}], \"update\": [{\"id\": \"m25\", \"text\": \"Person A is holding a tablet and using it in a kitchen setting.\", \"sources\": [\"E16\"]}], \"delete\": [\"m26\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Person A is holding a tablet and using it in a kitchen or office setting.",
+              "sources": ["m25"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m25",
+              "text": "Person A is holding a tablet and using it in a kitchen setting.",
+              "sources": ["E16"]
+            }
+          ],
+          "delete": ["m26"]
+        },
+        "problems": ["add without valid sources"],
+        "tokens_after": 116,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a kitchen scene with three individuals. One person is standing at the stove, another is washing dishes at the sink, and the third is standing near the counter. The kitchen features red and white cabinets, a stainless steel stove, and a modern design. There are several bottles on the counter, and a refrigerator is visible on the left side. The text on the person's jacket is partially visible, reading \"Vlo... To Fis...\". The overall scene appears",
+      "secs": 2.58
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 116,
+    "n_lines": 2,
+    "secs": 4.79
+  },
+  {
+    "item_id": "E17",
+    "step": 17,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Person A is holding a tablet and using it in a kitchen setting.\", \"sources\": [\"E17\"]}], \"update\": [{\"id\": \"m25\", \"text\": \"Person A is holding a tablet and using it in a kitchen setting with a modern design featuring white countertops, a red island, and stainless steel appliances.\", \"sources\": [\"E17\"]}], \"delete\": [\"m16\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Person A is holding a tablet and using it in a kitchen setting.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m25",
+              "text": "Person A is holding a tablet and using it in a kitchen setting with a modern design featuring white countertops, a red island, and stainless steel appliances.",
+              "sources": ["E17"]
+            }
+          ],
+          "delete": ["m16"]
+        },
+        "problems": [],
+        "tokens_after": 134,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a kitchen scene with two individuals. One person is standing near a refrigerator, while the other is standing at a counter. The kitchen has a modern design with white countertops, a red island, and stainless steel appliances. There is a cutting board, a knife, and a jar on the counter. The refrigerator has a red decorative item hanging on it. The room also features a chair with a red cushion and a small table with a remote control. The walls are painted",
+      "secs": 2.58
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 134,
+    "n_lines": 2,
+    "secs": 5.09
+  },
+  {
+    "item_id": "E18",
+    "step": 18,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Person A is washing dishes in a kitchen sink with two basins. The sink is made of stainless steel and is located on a countertop. On the countertop, there is a roll of paper towels, a knife, a green bottle, and a black sponge. The water is running from the faucet, and there is soap suds in the sink.\", \"sources\": [\"E18\"]}], \"update\": [{\"id\": \"m27\", \"text\": \"Person A is washing dishes in a kitchen sink with two basins. The sink is made of stainless steel and is located on a countertop. On the countertop, there is a roll of paper towels, a knife, a green bottle, and a black sponge. The water is running from the faucet, and there is soap suds in the sink.\", \"sources\": [\"E18\"]}], \"delete\": [\"m25\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Person A is washing dishes in a kitchen sink with two basins. The sink is made of stainless steel and is located on a countertop. On the countertop, there is a roll of paper towels, a knife, a green bottle, and a black sponge. The water is running from the faucet, and there is soap suds in the sink.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m27",
+              "text": "Person A is washing dishes in a kitchen sink with two basins. The sink is made of stainless steel and is located on a countertop. On the countertop, there is a roll of paper towels, a knife, a green bottle, and a black sponge. The water is running from the faucet, and there is soap suds in the sink.",
+              "sources": ["E18"]
+            }
+          ],
+          "delete": ["m25"]
+        },
+        "problems": [
+          "duplicate add rejected: Person A is washing dishes in a kitchen sink with two basins. The sink is made of stainless steel and is located on a countertop. On the countertop, there is a roll of paper towels, a knife, a green bottle, and a black sponge. The water is running from the faucet, and there is soap suds in the sink."
+        ],
+        "tokens_after": 118,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Person A is washing dishes in the kitchen sink.\", \"sources\": [\"E18\"]}, {\"text\": \"The sink is made of stainless steel and is located on a countertop.\", \"sources\": [\"E18\"]}, {\"text\": \"There is a roll of paper towels, a knife, a green bottle, and a black sponge on the countertop.\", \"sources\": [\"E18\"]}, {\"text\": \"The water is running from the faucet, and there is soap suds in the sink.\", \"sources\": [\"E18\"]}, {\"text\": \"The scene appears to be taking place in a kitchen.\", \"sources\": [\"E18\"]}]}, {\"update\": [{\"id\": \"m25\", \"text\": \"Person A is holding a tablet and using it in a kitchen setting with a modern design featuring white countertops, a red island, and stainless steel appliances. (E18)\", \"sources\": [\"E13\", \"E16\", \"E17\", \"E18\"]}]}}, {\"delete\": [\"m27\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Person A is washing dishes in the kitchen sink.",
+              "sources": ["E18"]
+            },
+            {
+              "text": "The sink is made of stainless steel and is located on a countertop.",
+              "sources": ["E18"]
+            },
+            {
+              "text": "There is a roll of paper towels, a knife, a green bottle, and a black sponge on the countertop.",
+              "sources": ["E18"]
+            },
+            {
+              "text": "The water is running from the faucet, and there is soap suds in the sink.",
+              "sources": ["E18"]
+            },
+            {
+              "text": "The scene appears to be taking place in a kitchen.",
+              "sources": ["E18"]
+            }
+          ]
+        },
+        "problems": [],
+        "tokens_after": 340,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a kitchen sink with two basins. A person wearing black gloves is washing dishes. The sink is made of stainless steel and is located on a countertop. On the countertop, there is a roll of paper towels, a knife, a green bottle, and a black sponge. The water is running from the faucet, and there is soap suds in the sink. The scene appears to be taking place in a kitchen.",
+      "secs": 2.44
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "tokens": 340,
+    "n_lines": 7,
+    "secs": 13.44
+  },
+  {
+    "item_id": "E19",
+    "step": 19,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Person B is holding a remote control and a small object in a room with a modern design featuring white walls and a white ceiling.\", \"sources\": [\"E19\"]}], \"update\": [{\"id\": \"m25\", \"text\": \"Person A is holding a tablet and using it in a kitchen setting with a modern design featuring white countertops, a red island, and stainless steel appliances.\", \"sources\": [\"E13\", \"E16\", \"E17\"]}], \"delete\": [\"m27\", \"m28\", \"m29\", \"m30\", \"m31\", \"m32\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Person B is holding a remote control and a small object in a room with a modern design featuring white walls and a white ceiling.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m25",
+              "text": "Person A is holding a tablet and using it in a kitchen setting with a modern design featuring white countertops, a red island, and stainless steel appliances.",
+              "sources": ["E13", "E16", "E17"]
+            }
+          ],
+          "delete": ["m27", "m28", "m29", "m30", "m31", "m32"]
+        },
+        "problems": [],
+        "tokens_after": 146,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two people standing in a room. One person is holding a remote control, and the other is holding a small object. The room contains a brown sofa, a white table, a green chair, and a white shelf with various items on it. There is a basketball hanging on the wall, and a red decorative item is hanging on the wall as well. The room has a modern design with white walls and a white ceiling. The table has a purple tissue box on",
+      "secs": 2.59
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 146,
+    "n_lines": 2,
+    "secs": 6.38
+  }
+]

@@ -1,0 +1,11 @@
+<strategy>
+Prioritize multi-modal, temporally dense facts via structured triples (object, relation, context) emphasizing unique objects, spatial relations, attribute distinctions, and narrative actions. Abstract generic details. Encode triples hierarchically: base layer for atomic facts, higher layers for concept linkages (e.g., clothing-item-to-person associations). Embed timestamps/events as context. Dynamically prune low-relevance triples using entropy scoring upon hitting 512-token limits, preserving critical temporal/spatial dependencies (e.g., sequential events marked as "after"). Cross-reference citations via timestamps/event IDs to resolve ambiguities. Track causal/temporal links explicitly for inference across gaps. Redundantly retain core-path elements (recurring objects/actions).
+</strategy>
+
+<rationale>
+This strategy ensures efficient retention of critical information while adhering to strict token constraints. By structuring knowledge hierarchically, the system maintains coherence across complex scenes. Dynamic pruning prevents redundancy without losing essential context, while timestamp-based cross-referencing enables precise contextual retrieval. Explicit tracking of causality and redundant core elements supports accurate inference even when faced with incomplete data.
+</rationale>
+
+<changes>
+Adopted hierarchical triple encoding for better contextual reasoning. Introduced entropy-based pruning to optimize memory usage. Added emphasis on tracking temporal/causal relationships through structured annotations rather than implicit inferences.
+</changes>

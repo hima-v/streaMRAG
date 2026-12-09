@@ -1,0 +1,27 @@
+<harness>
+Improve the memory strategy.
+
+MEMORY STRATEGY:
+Prioritize retaining unique visual details critical for answering downstream questions while aggressively pruning redundant information. For each new evidence item, extract only distinctive elements directly observable in the image (e.g., "floodwater submerging vehicles" vs. generic descriptions like "a flooded area"). Use structured encoding: store spatial relationships ("building X behind car Y"), temporal clues (time-stamped posts indicating sequence), and domain-specific attributes (e.g., "commercial building" vs. "residential"). Implement hard deletion rules: remove duplicate claims (e.g., repeated mentions of "buildings submerged") unless updated with conflicting info. Allocate fixed slots per event type (e.g., max 2 memories per disaster category) to enforce brevity. When updating, merge related observations into single entries (e.g., combine multiple references to "fallen trees" into quantified summaries if visible in subsequent images). Discard low-value metadata (social media platform tags) unless relevant to provenance disputes. During updates, explicitly overwrite prior incomplete records if newer evidence resolves ambiguities. Add strict token counting during storage: reject entries exceeding 50 tokens or 5 lines. Enforce uniqueness checks against existing memories before insertion, rejecting duplicates even with minor wording changes. Include timestamps and spatial metadata (e.g., "foreground," "background") in encoded entries. Limit total memories to 10 per stream regardless of event diversity.
+
+EVALUATION LOG:
+[Same as original]
+
+</harness>
+
+<rationale>
+Revised constraints address core limitations revealed in evaluation failures:
+
+1. **Token Efficiency**: Added line/token limits (≤50 tokens/line, ≤5 lines/memory) to prevent bloat. Original examples showed repetitive phrasing consuming excessive space despite minimal content variation.
+
+2. **Uniqueness Enforcement**: Explicit duplicate rejection prevents identical claims with slight rewording (e.g., "A social media photo..." variants occupying 7/8 memories in hurricane/flood streams).
+
+3. **Temporal/Spatial Context**: Mandated inclusion of timestamps and positional data improves contextual accuracy for time-sensitive queries (e.g., earthquake debris analysis requiring date validation).
+
+4. **Event Diversity Control**: Fixed-slot allocation forces prioritization between distinct disasters rather than allowing unrelated events to consume shared memory budgets.
+
+These changes directly target observed issues:
+- Prevents wasteful repetition of identical claims
+- Ensures actionable detail retention over decorative metadata
+- Creates capacity for meaningful distinctions between similar events
+- Maintains compliance with token budget requirements

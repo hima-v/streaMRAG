@@ -1,0 +1,342 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large building is on fire at night, with multiple fire trucks and emergency responders present. The building has several fire escapes and is surrounded by smoke.\", \"sources\": [\"E01\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"...\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large building is on fire at night, with multiple fire trucks and emergency responders present. The building has several fire escapes and is surrounded by smoke.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "...",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2", "update of unknown line m1"],
+        "tokens_after": 57
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 57,
+    "n_lines": 1,
+    "secs": 2.46
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A firefighter is standing on top of a fire truck, observing the fire.\", \"sources\": [\"E02\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A large building is on fire at night, with multiple fire trucks and emergency responders present. The building has several fire escapes and is surrounded by smoke.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A firefighter is standing on top of a fire truck, observing the fire.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A large building is on fire at night, with multiple fire trucks and emergency responders present. The building has several fire escapes and is surrounded by smoke.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 100
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 100,
+    "n_lines": 2,
+    "secs": 2.84
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A car is on fire in the foreground, surrounded by debris and smoke.\", \"sources\": [\"E03\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A large building is on fire at night, with multiple fire trucks and emergency responders present. The building has several fire escapes and is surrounded by smoke.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A car is on fire in the foreground, surrounded by debris and smoke.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A large building is on fire at night, with multiple fire trucks and emergency responders present. The building has several fire escapes and is surrounded by smoke.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [],
+        "tokens_after": 99
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 99,
+    "n_lines": 2,
+    "secs": 2.69
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A car is on fire in the foreground, surrounded by debris and smoke.\", \"sources\": [\"E04\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A large building is on fire at night, with multiple fire trucks and emergency responders present. The building has several fire escapes and is surrounded by smoke.\", \"sources\": [\"E01\"]}], \"delete\": [\"m3\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A car is on fire in the foreground, surrounded by debris and smoke.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A large building is on fire at night, with multiple fire trucks and emergency responders present. The building has several fire escapes and is surrounded by smoke.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m3"]
+        },
+        "problems": [],
+        "tokens_after": 99
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 99,
+    "n_lines": 2,
+    "secs": 2.84
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A car is on fire in the foreground, surrounded by debris and smoke.\", \"sources\": [\"E05\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A large building is on fire at night, with multiple fire trucks and emergency responders present. The building has several fire escapes and is surrounded by smoke.\", \"sources\": [\"E01\"]}], \"delete\": [\"m4\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A car is on fire in the foreground, surrounded by debris and smoke.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A large building is on fire at night, with multiple fire trucks and emergency responders present. The building has several fire escapes and is surrounded by smoke.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m4"]
+        },
+        "problems": [],
+        "tokens_after": 99
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 99,
+    "n_lines": 2,
+    "secs": 2.6
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A two-story building is on fire, with flames visible through the windows and black smoke billowing out.\", \"sources\": [\"E06\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A large building is on fire at night, with multiple fire trucks and emergency responders present. The building has several fire escapes and is surrounded by smoke.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A two-story building is on fire, with flames visible through the windows and black smoke billowing out.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A large building is on fire at night, with multiple fire trucks and emergency responders present. The building has several fire escapes and is surrounded by smoke.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 147
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 147,
+    "n_lines": 3,
+    "secs": 3.03
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large building is on fire at night, with multiple fire trucks and emergency responders present. The building has several fire escapes and is surrounded by smoke.\", \"sources\": [\"E07\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A large building is on fire at night, with multiple fire trucks and emergency responders present. The building has several fire escapes and is surrounded by smoke.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large building is on fire at night, with multiple fire trucks and emergency responders present. The building has several fire escapes and is surrounded by smoke.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A large building is on fire at night, with multiple fire trucks and emergency responders present. The building has several fire escapes and is surrounded by smoke.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 204
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 204,
+    "n_lines": 4,
+    "secs": 3.24
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo shows a large building on fire at night, with multiple fire trucks and emergency responders present. The building has several fire escapes and is surrounded by smoke.\", \"sources\": [\"E08\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A large building is on fire at night, with multiple fire trucks and emergency responders present. The building has several fire escapes and is surrounded by smoke.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo shows a large building on fire at night, with multiple fire trucks and emergency responders present. The building has several fire escapes and is surrounded by smoke.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A large building is on fire at night, with multiple fire trucks and emergency responders present. The building has several fire escapes and is surrounded by smoke.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 265
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 265,
+    "n_lines": 5,
+    "secs": 3.06
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo shows a large building on fire at night, with multiple fire trucks and emergency responders present. The building has several fire escapes and is surrounded by smoke.\", \"sources\": [\"E09\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A large building is on fire at night, with multiple fire trucks and emergency responders present. The building has several fire escapes and is surrounded by smoke.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo shows a large building on fire at night, with multiple fire trucks and emergency responders present. The building has several fire escapes and is surrounded by smoke.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A large building is on fire at night, with multiple fire trucks and emergency responders present. The building has several fire escapes and is surrounded by smoke.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 326
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 326,
+    "n_lines": 6,
+    "secs": 3.07
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo shows a large building on fire at night, with multiple fire trucks and emergency responders present. The building has several fire escapes and is surrounded by smoke.\", \"sources\": [\"E10\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A large building is on fire at night, with multiple fire trucks and emergency responders present. The building has several fire escapes and is surrounded by smoke.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo shows a large building on fire at night, with multiple fire trucks and emergency responders present. The building has several fire escapes and is surrounded by smoke.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A large building is on fire at night, with multiple fire trucks and emergency responders present. The building has several fire escapes and is surrounded by smoke.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 388
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 388,
+    "n_lines": 7,
+    "secs": 3.4
+  }
+]

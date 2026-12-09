@@ -1,0 +1,5 @@
+Extract and structure memories around **three core components**:  
+1. **Disaster Type** (mandatory, exact labels like "Wildfire", "Earthquake"),  
+2. **Critical Objects/Hazards** (specific entities: "fallen trees", "collapsed bridges"),  
+3. **Environmental Conditions** (states: "burning", "partially blocked").  
+Format memories as triples: `DisasterType - Object/Hazard - Condition`, linked to sources (e.g., `[src E01]`). Prioritize atomic, actionable details over context (omit timestamps/platforms unless relevant). Overwrite vague/generic entries (e.g., replace "Building collapse" with specifics like "Collapsed commercial warehouse with bricks"). Strictly cap memory at ≤512 tokens (prioritize conciseness: ≤2 phrases per entry). Incrementally update memories using "replace" logic to retain high-value data. Discard entries missing at least one query-relevant component (type/object/condition). Use precise terminology (avoid abstractions like "many people"; prefer counts: "two individuals"). Validate each entry: Does it resolve plausible downstream questions? Retain only those that do.

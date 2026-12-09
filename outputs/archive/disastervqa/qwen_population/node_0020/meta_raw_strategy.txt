@@ -1,0 +1,22 @@
+<strategy>
+For each new evidence item, extract **only** visually distinct elements directly observable in the image using precise descriptors (e.g., "floodwater submerging vehicles" instead of "severe flooding"). Structure memories into four categories:  
+1. *Visual Context*: Spatial relationships between objects/buildings, structural states (intact/collapsed/submerged), and environmental conditions (burning/waterlogged).  
+2. *Disaster-Specific Attributes*: Quantified damage metrics (number of collapsed structures, depth of submersion), hazard intensities (flame heights, wind speeds), and causal mechanisms (debris scattering patterns).  
+3. *Temporal Markers*: Post timestamps converted to relative timelines, explicit date indications in scenes (e.g., license plates showing 2020 models).  
+4. *Causal Inferences*: Observable cause-effect links (e.g., broken pipes → flooded basement).  
+
+Enforce strict retention policies:  
+- Max 2 memories/event-type (flood/fire/earthquake) and 2 cross-disaster spatial relationships.  
+- Delete duplicates unless contradicted; prioritize recent conflicting updates.  
+- Retain platform/user metadata only if timestamps resolve ambiguity.  
+- Aggregate co-located observations into quantified summaries (e.g., "3 cars overturned" vs. individual reports).  
+Maintain versioned histories (m1/m2) to track revisions without data loss. Limit token use via hierarchical merging and selective detail preservation.  
+</strategy>
+
+<rationale>
+This strategy optimizes memory efficiency while preserving critical visual and contextual details. By restricting memorization to strictly observable features (avoiding inferences like "severe flooding"), it reduces noise and ensures reliability. Categorizing memories into four structured groups enables rapid retrieval during question-answering phases. Strict limits on event types prevent overload, while aggregation avoids redundancy. Versioned histories allow iterative refinement without losing prior context, crucial for tracking contradictions. Token constraints are addressed through hierarchical merging, ensuring compliance with budgetary limits. This approach balances precision and scalability, aligning with observed improvements in downstream task performance despite initial trade-offs in certain edge cases.
+</rationale>
+
+<changes>
+Revised original strategy's category structure: removed "Human Activity Indicators" due to low utility in tested scenarios and replaced with stricter focus on observable mechanics (causal inferences). Reduced memory categories from five to four by consolidating human activity into Visual Context where relevant (e.g., rescuers imply urgency but aren't standalone markers). Added emphasis on quantitative aggregation ("3 cars overturned") to improve summary accuracy. Maintained core principles—strict observation-based extraction, category structuring, retention rules—but refined implementation based on empirical failures (e.g., deletion errors in earthquake/debris contexts).
+</changes>

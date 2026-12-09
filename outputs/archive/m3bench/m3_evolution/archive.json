@@ -4925,5 +4925,4936 @@
     },
     "stream_length": null,
     "eval_streams": ["m3r-bedroom_03", "m3r-kitchen_03", "m3r-living_room_23", "m3r-office_01", "m3r-study_18"]
+  },
+  {
+    "node_id": 10,
+    "parent_id": 6,
+    "dataset": "m3bench",
+    "eval_stream": "w120",
+    "budget": 512,
+    "strategy_id": "79ec761a790b",
+    "harness_id": "e2aa14a35a89",
+    "switches": {
+      "memory_strategy": "dynamic",
+      "meta_harness": "dynamic"
+    },
+    "created_by": {
+      "kind": "meta",
+      "harness_rationale": "The revised meta harness addresses critical limitations in existing memory strategies by introducing dynamic semantic prioritization, temporal anchoring, and robust coherence checks. By emphasizing spatial relationships and object-action pairings through weighted scoring, it ensures high-value details are retained even under tight token budgets. Hybrid eviction combines LRU efficiency with content-based filtering, preventing premature loss of critical information. Semantic coherence checks penalize incomplete spatial descriptions and reward precision, reducing abstraction errors. Temporal anchoring prioritizes recent events, improving accuracy in multi-scene queries. Content compression tiers minimize redundancy without sacrificing uniqueness, while cross-stream validation enhances reliability by resolving conflicts through overlapping frames. Strict timestamp alignment ensures citations align precisely with query contexts, mitigating ambiguity. These changes collectively improve factual grounding, reduce hallucinations, and better handle complex reasoning tasks reliant on precise environmental understanding.",
+      "strategy_rationale": "This strategy enhances factual recall by emphasizing semantically rich details through explicit scoring weights (×2 for spatial specifics, ×1.5 for object-actions). Hybrid eviction balances recency and significance, while tiered compression optimizes token efficiency without losing critical context. Cross-stream validation reduces ambiguity resolution errors, and temporal anchoring prioritizes temporally relevant data. Logging enables continuous improvement through failure mode analysis. Strict timestamp enforcement ensures traceability, while confidence thresholds prevent hallucinated responses.",
+      "changes": [
+        "1. Replaced static token limits with weighted semantic importance scoring for memory retention priorities",
+        "2. Added three-tier content compression system targeting spatial/object redundancy reduction",
+        "3. Implemented dual-eviction strategy (LRU + coherence-based filtering) for smarter deletions",
+        "4. Introduced cross-stream validation requiring minimum corroboration for location-based answers",
+        "5. Enhanced citation requirements with mandatory timestamp alignment rules",
+        "6. Added temporal weighting favoring recent events within ±3 minute windows",
+        "7. Created confidence score thresholding system with automated abstention triggers",
+        "8. Developed fallback logging infrastructure tracking eviction decision rationales"
+      ],
+      "harness_parsed": true,
+      "strategy_parsed": true,
+      "meta_seed": 10000
+    },
+    "scores": {
+      "esqa_mean": 0.18,
+      "correct_count": "8/50",
+      "retention_final": 0.5417,
+      "by_set": {
+        "m3": {
+          "n": 21,
+          "score": 0.0,
+          "correct": 0,
+          "abstained": 19,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 0.0
+        },
+        "generated": {
+          "n": 29,
+          "score": 9.0,
+          "correct": 8,
+          "abstained": 24,
+          "retained": 13,
+          "retention_n": 24,
+          "mean": 0.3103
+        }
+      },
+      "by_evidence_source": {
+        "both": {
+          "n": 5,
+          "score": 0.0,
+          "correct": 0,
+          "abstained": 5,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 0.0
+        },
+        "dialogue": {
+          "n": 1,
+          "score": 0.0,
+          "correct": 0,
+          "abstained": 1,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 0.0
+        },
+        "frames": {
+          "n": 39,
+          "score": 4.0,
+          "correct": 3,
+          "abstained": 32,
+          "retained": 13,
+          "retention_n": 24,
+          "mean": 0.1026
+        },
+        "neither": {
+          "n": 5,
+          "score": 5.0,
+          "correct": 5,
+          "abstained": 5,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 1.0
+        }
+      },
+      "abstained": 0.86,
+      "budget_fallbacks": 10,
+      "evaluator_errors": 0,
+      "evaluator_version": 2,
+      "categories": {
+        "abstained": 38,
+        "partially_correct": 2,
+        "correct_abstention": 5,
+        "wrong_answer": 2,
+        "correct": 3
+      },
+      "streams": {
+        "m3r-bedroom_03": {
+          "by_set": {
+            "m3": {
+              "n": 2,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 2,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 8,
+              "score": 1.5,
+              "correct": 1,
+              "abstained": 7,
+              "retained": 3,
+              "retention_n": 7,
+              "mean": 0.1875
+            }
+          },
+          "by_evidence_source": {
+            "both": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "dialogue": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "frames": {
+              "n": 7,
+              "score": 0.5,
+              "correct": 0,
+              "abstained": 6,
+              "retained": 3,
+              "retention_n": 7,
+              "mean": 0.0714
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.15,
+          "answered_correct": 0.0,
+          "abstained": 0.9,
+          "correct_count": "1/10",
+          "retention_final": 0.4286,
+          "retention_n": 7,
+          "categories": {
+            "abstained": 8,
+            "partially_correct": 1,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 1,
+          "final_memory_tokens": 445,
+          "final_memory_lines": 6,
+          "n_questions": 10,
+          "n_items": 19,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-kitchen_03": {
+          "by_set": {
+            "m3": {
+              "n": 5,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 5,
+              "score": 1.5,
+              "correct": 1,
+              "abstained": 4,
+              "retained": 3,
+              "retention_n": 4,
+              "mean": 0.3
+            }
+          },
+          "by_evidence_source": {
+            "frames": {
+              "n": 8,
+              "score": 0.5,
+              "correct": 0,
+              "abstained": 7,
+              "retained": 3,
+              "retention_n": 4,
+              "mean": 0.0625
+            },
+            "both": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.15,
+          "answered_correct": 0.0,
+          "abstained": 0.9,
+          "correct_count": "1/10",
+          "retention_final": 0.75,
+          "retention_n": 4,
+          "categories": {
+            "abstained": 8,
+            "partially_correct": 1,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 1,
+          "final_memory_tokens": 481,
+          "final_memory_lines": 6,
+          "n_questions": 10,
+          "n_items": 19,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-living_room_23": {
+          "by_set": {
+            "m3": {
+              "n": 5,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 5,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 5,
+              "retained": 1,
+              "retention_n": 4,
+              "mean": 0.2
+            }
+          },
+          "by_evidence_source": {
+            "frames": {
+              "n": 8,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 8,
+              "retained": 1,
+              "retention_n": 4,
+              "mean": 0.0
+            },
+            "both": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.1,
+          "answered_correct": 0.0,
+          "abstained": 1.0,
+          "correct_count": "1/10",
+          "retention_final": 0.25,
+          "retention_n": 4,
+          "categories": {
+            "abstained": 9,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 1,
+          "final_memory_tokens": 490,
+          "final_memory_lines": 5,
+          "n_questions": 10,
+          "n_items": 17,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-office_01": {
+          "by_set": {
+            "m3": {
+              "n": 4,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 2,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 6,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 6,
+              "retained": 4,
+              "retention_n": 5,
+              "mean": 0.1667
+            }
+          },
+          "by_evidence_source": {
+            "both": {
+              "n": 2,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 2,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "frames": {
+              "n": 7,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 4,
+              "retention_n": 5,
+              "mean": 0.0
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.1,
+          "answered_correct": 0.0,
+          "abstained": 0.8,
+          "correct_count": "1/10",
+          "retention_final": 0.8,
+          "retention_n": 5,
+          "categories": {
+            "abstained": 7,
+            "wrong_answer": 2,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 0,
+          "final_memory_tokens": 511,
+          "final_memory_lines": 5,
+          "n_questions": 10,
+          "n_items": 6,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-study_18": {
+          "by_set": {
+            "m3": {
+              "n": 5,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 5,
+              "score": 4.0,
+              "correct": 4,
+              "abstained": 2,
+              "retained": 2,
+              "retention_n": 4,
+              "mean": 0.8
+            }
+          },
+          "by_evidence_source": {
+            "frames": {
+              "n": 9,
+              "score": 3.0,
+              "correct": 3,
+              "abstained": 6,
+              "retained": 2,
+              "retention_n": 4,
+              "mean": 0.3333
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.4,
+          "answered_correct": 0.3,
+          "abstained": 0.7,
+          "correct_count": "4/10",
+          "retention_final": 0.5,
+          "retention_n": 4,
+          "categories": {
+            "abstained": 6,
+            "correct": 3,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 7,
+          "final_memory_tokens": 504,
+          "final_memory_lines": 5,
+          "n_questions": 10,
+          "n_items": 22,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        }
+      }
+    },
+    "models": {
+      "memory_agent": "qwen2-vl-7b",
+      "meta_agent": "nemotron-12b-vl",
+      "answering_agent": "qwen2-vl-7b",
+      "evaluator": "qwen2-vl-7b",
+      "profile": "minimal_v2",
+      "prompts": {
+        "memory/frame_minimal_v2.txt": "07503b79cdb8",
+        "meta/frames/harness_update_minimal.txt": "3d742a993eff",
+        "meta/frames/strategy_update_minimal.txt": "ff236306ed78",
+        "answering/prompt.txt": "27ea786833a0",
+        "judge/answer.txt": "62f39b3e1b14",
+        "judge/evidence.txt": "48a317919cb6",
+        "judge/answer_m3bench.txt": "b534a452d11b"
+      },
+      "experiment": {
+        "profile": "minimal_v2",
+        "memory_agent": "qwen2-vl-7b",
+        "reject_duplicates": true,
+        "budget": 512,
+        "memory_strategy": "dynamic",
+        "meta_harness": "dynamic",
+        "parent_selection": "best",
+        "iterations": 10,
+        "pool": "w120",
+        "stream_length": null,
+        "modality": "frames",
+        "answer_at": "ask_time",
+        "n_streams": "all",
+        "stream_selection": "random",
+        "streams": [],
+        "selection_seed": 0,
+        "streams_from": null,
+        "exclude_streams_from": [],
+        "experiment": "transfer5_frames",
+        "dataset": "m3bench",
+        "config": "/home/blahb/Projects/Agents282/configs/experiments/m3bench.yaml",
+        "memory_method": "agent",
+        "eviction_policy": "oldest",
+        "excluded_streams": []
+      }
+    },
+    "stream_length": null,
+    "eval_streams": ["m3r-bedroom_03", "m3r-kitchen_03", "m3r-living_room_23", "m3r-office_01", "m3r-study_18"]
+  },
+  {
+    "node_id": 11,
+    "parent_id": 6,
+    "dataset": "m3bench",
+    "eval_stream": "w120",
+    "budget": 512,
+    "strategy_id": "a724ac9a83a2",
+    "harness_id": "3c8c719309bc",
+    "switches": {
+      "memory_strategy": "dynamic",
+      "meta_harness": "dynamic"
+    },
+    "created_by": {
+      "kind": "meta",
+      "harness_rationale": "Current implementations fail to distinguish semantically rich details critical for downstream tasks. This revision introduces weighted prioritization reflecting real-world utility patterns, where spatial relationships and object functionalities matter more than generic descriptors. Hybrid eviction ensures essential context survives token limits through strategic preservation. Multi-tier compression reduces redundancy without losing unique identifiers. Temporal boosting addresses sequence-dependent queries common in robotic environments. Cross-stream validation prevents false positives in multi-room scenarios, while enhanced scoring metrics create measurable quality guarantees. Timestamp enforcement maintains temporal integrity crucial for chronological reasoning. Fallback logging enables continuous improvement tracking, completing the cycle between implementation and evaluation needs.",
+      "strategy_rationale": "This strategy optimizes memory efficiency through systematic prioritization and compression while maintaining contextual accuracy. Spatial/object interaction weighting ensures critical details survive eviction cycles. Compression tiers progressively reduce redundancy without losing essential information. Cross-validation protocols prevent hallucinations in multi-scene environments, while temporal boosting surfaces timely context. Strict timestamp alignment and confidence thresholds improve reliability metrics observed in evaluation logs showing persistent evidence gaps despite memory constraints.",
+      "changes": [
+        "Enhanced Semantic Density Weighting implementation with explicit multiplier definitions",
+        "Formalized Hybrid Eviction logic separating coherence preservation from pure LRU mechanics",
+        "Added Tier 3 adjective stripping rules for compression cascading effects",
+        "Explicit cross-stream confirmation threshold (≥2 frames) definition",
+        "Integrated temporal weighting parameters (±3min windows)",
+        "Established minimum confidence score baseline (0.6)",
+        "Defined fallback logging format requirements",
+        "Clarified contextual object preservation criteria for appliances",
+        "Synchronized timestamp formatting mandates (HH:MM/E#)"
+      ],
+      "harness_parsed": true,
+      "strategy_parsed": true,
+      "meta_seed": 11000
+    },
+    "scores": {
+      "esqa_mean": 0.15,
+      "correct_count": "6/50",
+      "retention_final": 0.4583,
+      "by_set": {
+        "m3": {
+          "n": 21,
+          "score": 0.0,
+          "correct": 0,
+          "abstained": 19,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 0.0
+        },
+        "generated": {
+          "n": 29,
+          "score": 7.5,
+          "correct": 6,
+          "abstained": 22,
+          "retained": 11,
+          "retention_n": 24,
+          "mean": 0.2586
+        }
+      },
+      "by_evidence_source": {
+        "both": {
+          "n": 5,
+          "score": 0.0,
+          "correct": 0,
+          "abstained": 5,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 0.0
+        },
+        "dialogue": {
+          "n": 1,
+          "score": 0.0,
+          "correct": 0,
+          "abstained": 1,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 0.0
+        },
+        "frames": {
+          "n": 39,
+          "score": 2.5,
+          "correct": 1,
+          "abstained": 30,
+          "retained": 11,
+          "retention_n": 24,
+          "mean": 0.0641
+        },
+        "neither": {
+          "n": 5,
+          "score": 5.0,
+          "correct": 5,
+          "abstained": 5,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 1.0
+        }
+      },
+      "abstained": 0.82,
+      "budget_fallbacks": 29,
+      "evaluator_errors": 0,
+      "evaluator_version": 2,
+      "categories": {
+        "abstained": 36,
+        "partially_correct": 3,
+        "correct_abstention": 5,
+        "wrong_answer": 5,
+        "correct": 1
+      },
+      "streams": {
+        "m3r-bedroom_03": {
+          "by_set": {
+            "m3": {
+              "n": 2,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 2,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 8,
+              "score": 2.0,
+              "correct": 1,
+              "abstained": 6,
+              "retained": 2,
+              "retention_n": 7,
+              "mean": 0.25
+            }
+          },
+          "by_evidence_source": {
+            "both": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "dialogue": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "frames": {
+              "n": 7,
+              "score": 1.0,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 2,
+              "retention_n": 7,
+              "mean": 0.1429
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.2,
+          "answered_correct": 0.0,
+          "abstained": 0.8,
+          "correct_count": "1/10",
+          "retention_final": 0.2857,
+          "retention_n": 7,
+          "categories": {
+            "abstained": 7,
+            "partially_correct": 2,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 9,
+          "final_memory_tokens": 501,
+          "final_memory_lines": 6,
+          "n_questions": 10,
+          "n_items": 19,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-kitchen_03": {
+          "by_set": {
+            "m3": {
+              "n": 5,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 5,
+              "score": 1.5,
+              "correct": 1,
+              "abstained": 4,
+              "retained": 3,
+              "retention_n": 4,
+              "mean": 0.3
+            }
+          },
+          "by_evidence_source": {
+            "frames": {
+              "n": 8,
+              "score": 0.5,
+              "correct": 0,
+              "abstained": 7,
+              "retained": 3,
+              "retention_n": 4,
+              "mean": 0.0625
+            },
+            "both": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.15,
+          "answered_correct": 0.0,
+          "abstained": 0.9,
+          "correct_count": "1/10",
+          "retention_final": 0.75,
+          "retention_n": 4,
+          "categories": {
+            "abstained": 8,
+            "partially_correct": 1,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 2,
+          "final_memory_tokens": 508,
+          "final_memory_lines": 7,
+          "n_questions": 10,
+          "n_items": 19,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-living_room_23": {
+          "by_set": {
+            "m3": {
+              "n": 5,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 5,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 5,
+              "retained": 1,
+              "retention_n": 4,
+              "mean": 0.2
+            }
+          },
+          "by_evidence_source": {
+            "frames": {
+              "n": 8,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 8,
+              "retained": 1,
+              "retention_n": 4,
+              "mean": 0.0
+            },
+            "both": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.1,
+          "answered_correct": 0.0,
+          "abstained": 1.0,
+          "correct_count": "1/10",
+          "retention_final": 0.25,
+          "retention_n": 4,
+          "categories": {
+            "abstained": 9,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 13,
+          "final_memory_tokens": 480,
+          "final_memory_lines": 4,
+          "n_questions": 10,
+          "n_items": 17,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-office_01": {
+          "by_set": {
+            "m3": {
+              "n": 4,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 2,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 6,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 5,
+              "retained": 3,
+              "retention_n": 5,
+              "mean": 0.1667
+            }
+          },
+          "by_evidence_source": {
+            "both": {
+              "n": 2,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 2,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "frames": {
+              "n": 7,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 4,
+              "retained": 3,
+              "retention_n": 5,
+              "mean": 0.0
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.1,
+          "answered_correct": 0.0,
+          "abstained": 0.7,
+          "correct_count": "1/10",
+          "retention_final": 0.6,
+          "retention_n": 5,
+          "categories": {
+            "abstained": 6,
+            "wrong_answer": 3,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 2,
+          "final_memory_tokens": 476,
+          "final_memory_lines": 4,
+          "n_questions": 10,
+          "n_items": 6,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-study_18": {
+          "by_set": {
+            "m3": {
+              "n": 5,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 5,
+              "score": 2.0,
+              "correct": 2,
+              "abstained": 2,
+              "retained": 2,
+              "retention_n": 4,
+              "mean": 0.4
+            }
+          },
+          "by_evidence_source": {
+            "frames": {
+              "n": 9,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 6,
+              "retained": 2,
+              "retention_n": 4,
+              "mean": 0.1111
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.2,
+          "answered_correct": 0.1,
+          "abstained": 0.7,
+          "correct_count": "2/10",
+          "retention_final": 0.5,
+          "retention_n": 4,
+          "categories": {
+            "abstained": 6,
+            "wrong_answer": 2,
+            "correct": 1,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 3,
+          "final_memory_tokens": 450,
+          "final_memory_lines": 5,
+          "n_questions": 10,
+          "n_items": 22,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        }
+      }
+    },
+    "models": {
+      "memory_agent": "qwen2-vl-7b",
+      "meta_agent": "nemotron-12b-vl",
+      "answering_agent": "qwen2-vl-7b",
+      "evaluator": "qwen2-vl-7b",
+      "profile": "minimal_v2",
+      "prompts": {
+        "memory/frame_minimal_v2.txt": "07503b79cdb8",
+        "meta/frames/harness_update_minimal.txt": "3d742a993eff",
+        "meta/frames/strategy_update_minimal.txt": "ff236306ed78",
+        "answering/prompt.txt": "27ea786833a0",
+        "judge/answer.txt": "62f39b3e1b14",
+        "judge/evidence.txt": "48a317919cb6",
+        "judge/answer_m3bench.txt": "b534a452d11b"
+      },
+      "experiment": {
+        "profile": "minimal_v2",
+        "memory_agent": "qwen2-vl-7b",
+        "reject_duplicates": true,
+        "budget": 512,
+        "memory_strategy": "dynamic",
+        "meta_harness": "dynamic",
+        "parent_selection": "best",
+        "iterations": 10,
+        "pool": "w120",
+        "stream_length": null,
+        "modality": "frames",
+        "answer_at": "ask_time",
+        "n_streams": "all",
+        "stream_selection": "random",
+        "streams": [],
+        "selection_seed": 0,
+        "streams_from": null,
+        "exclude_streams_from": [],
+        "experiment": "transfer5_frames",
+        "dataset": "m3bench",
+        "config": "/home/blahb/Projects/Agents282/configs/experiments/m3bench.yaml",
+        "memory_method": "agent",
+        "eviction_policy": "oldest",
+        "excluded_streams": []
+      }
+    },
+    "stream_length": null,
+    "eval_streams": ["m3r-bedroom_03", "m3r-kitchen_03", "m3r-living_room_23", "m3r-office_01", "m3r-study_18"]
+  },
+  {
+    "node_id": 12,
+    "parent_id": 6,
+    "dataset": "m3bench",
+    "eval_stream": "w120",
+    "budget": 512,
+    "strategy_id": "cfe4cdbbedb9",
+    "harness_id": "b74bed7b7e97",
+    "switches": {
+      "memory_strategy": "dynamic",
+      "meta_harness": "dynamic"
+    },
+    "created_by": {
+      "kind": "meta",
+      "harness_rationale": "Current implementation fails to preserve granular spatial context needed for downstream navigation tasks. The proposed changes emphasize retention of location-specific details through weighted priority systems and defensive token allocation. Three-tier compression systematically reduces redundancy while preserving structural information - merging duplicate spatial layouts first preserves essential environmental geometry. Content-based eviction ensures critical spatial relationships survive longer than generic content. Citation requirements force explicit linkage between answers and source contexts, improving traceability. Temporal decay factors prevent stale references from biasing responses. Severity-level logging enables proactive identification of knowledge gaps. These modifications create a balance between detail preservation and resource constraints through layered decision-making aligned with real-world robotic perception needs.",
+      "strategy_rationale": "The strategy balances precise spatial encoding (critical for navigation/reconstruction tasks) with efficient resource management through systematic compression. By deprioritizing vague references and enforcing temporal alignment, we ensure reliable retrieval while maintaining operational limits. Hybrid validity thresholds prevent hallucinations even when tokens exist, addressing evaluation failures seen in prior implementations (e.g., missing spatial anchors causing incorrect abstentions).",
+      "changes": [
+        "1. Added mandatory timestamp/scene ID pairing in citations",
+        "2. Increased compression aggressiveness (Tier 3 now targets all adjectives)",
+        "3. Implemented stricter temporal decay (20% penalty/minute vs previous 10%)",
+        "4. Merged cross-stream validation requirements with temporal relevance boosts (±3 min windows)"
+      ],
+      "harness_parsed": true,
+      "strategy_parsed": true,
+      "meta_seed": 12000
+    },
+    "scores": {
+      "esqa_mean": 0.19,
+      "correct_count": "7/50",
+      "retention_final": 0.4583,
+      "by_set": {
+        "m3": {
+          "n": 21,
+          "score": 0.5,
+          "correct": 0,
+          "abstained": 20,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 0.0238
+        },
+        "generated": {
+          "n": 29,
+          "score": 9.0,
+          "correct": 7,
+          "abstained": 21,
+          "retained": 11,
+          "retention_n": 24,
+          "mean": 0.3103
+        }
+      },
+      "by_evidence_source": {
+        "both": {
+          "n": 5,
+          "score": 0.0,
+          "correct": 0,
+          "abstained": 5,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 0.0
+        },
+        "dialogue": {
+          "n": 1,
+          "score": 0.0,
+          "correct": 0,
+          "abstained": 1,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 0.0
+        },
+        "frames": {
+          "n": 39,
+          "score": 4.5,
+          "correct": 2,
+          "abstained": 30,
+          "retained": 11,
+          "retention_n": 24,
+          "mean": 0.1154
+        },
+        "neither": {
+          "n": 5,
+          "score": 5.0,
+          "correct": 5,
+          "abstained": 5,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 1.0
+        }
+      },
+      "abstained": 0.82,
+      "budget_fallbacks": 48,
+      "evaluator_errors": 0,
+      "evaluator_version": 2,
+      "categories": {
+        "abstained": 36,
+        "partially_correct": 5,
+        "correct_abstention": 5,
+        "wrong_answer": 2,
+        "correct": 2
+      },
+      "streams": {
+        "m3r-bedroom_03": {
+          "by_set": {
+            "m3": {
+              "n": 2,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 2,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 8,
+              "score": 2.5,
+              "correct": 1,
+              "abstained": 5,
+              "retained": 3,
+              "retention_n": 7,
+              "mean": 0.3125
+            }
+          },
+          "by_evidence_source": {
+            "both": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "dialogue": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "frames": {
+              "n": 7,
+              "score": 1.5,
+              "correct": 0,
+              "abstained": 4,
+              "retained": 3,
+              "retention_n": 7,
+              "mean": 0.2143
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.25,
+          "answered_correct": 0.0,
+          "abstained": 0.7,
+          "correct_count": "1/10",
+          "retention_final": 0.4286,
+          "retention_n": 7,
+          "categories": {
+            "abstained": 6,
+            "partially_correct": 3,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 8,
+          "final_memory_tokens": 495,
+          "final_memory_lines": 6,
+          "n_questions": 10,
+          "n_items": 19,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-kitchen_03": {
+          "by_set": {
+            "m3": {
+              "n": 5,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 5,
+              "score": 1.5,
+              "correct": 1,
+              "abstained": 4,
+              "retained": 2,
+              "retention_n": 4,
+              "mean": 0.3
+            }
+          },
+          "by_evidence_source": {
+            "frames": {
+              "n": 8,
+              "score": 0.5,
+              "correct": 0,
+              "abstained": 7,
+              "retained": 2,
+              "retention_n": 4,
+              "mean": 0.0625
+            },
+            "both": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.15,
+          "answered_correct": 0.0,
+          "abstained": 0.9,
+          "correct_count": "1/10",
+          "retention_final": 0.5,
+          "retention_n": 4,
+          "categories": {
+            "abstained": 8,
+            "partially_correct": 1,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 10,
+          "final_memory_tokens": 490,
+          "final_memory_lines": 7,
+          "n_questions": 10,
+          "n_items": 19,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-living_room_23": {
+          "by_set": {
+            "m3": {
+              "n": 5,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 5,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 5,
+              "retained": 1,
+              "retention_n": 4,
+              "mean": 0.2
+            }
+          },
+          "by_evidence_source": {
+            "frames": {
+              "n": 8,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 8,
+              "retained": 1,
+              "retention_n": 4,
+              "mean": 0.0
+            },
+            "both": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.1,
+          "answered_correct": 0.0,
+          "abstained": 1.0,
+          "correct_count": "1/10",
+          "retention_final": 0.25,
+          "retention_n": 4,
+          "categories": {
+            "abstained": 9,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 12,
+          "final_memory_tokens": 512,
+          "final_memory_lines": 5,
+          "n_questions": 10,
+          "n_items": 17,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-office_01": {
+          "by_set": {
+            "m3": {
+              "n": 4,
+              "score": 0.5,
+              "correct": 0,
+              "abstained": 3,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.125
+            },
+            "generated": {
+              "n": 6,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 5,
+              "retained": 3,
+              "retention_n": 5,
+              "mean": 0.1667
+            }
+          },
+          "by_evidence_source": {
+            "both": {
+              "n": 2,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 2,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "frames": {
+              "n": 7,
+              "score": 0.5,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 3,
+              "retention_n": 5,
+              "mean": 0.0714
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.15,
+          "answered_correct": 0.0,
+          "abstained": 0.8,
+          "correct_count": "1/10",
+          "retention_final": 0.6,
+          "retention_n": 5,
+          "categories": {
+            "abstained": 7,
+            "partially_correct": 1,
+            "wrong_answer": 1,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 2,
+          "final_memory_tokens": 500,
+          "final_memory_lines": 4,
+          "n_questions": 10,
+          "n_items": 6,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-study_18": {
+          "by_set": {
+            "m3": {
+              "n": 5,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 5,
+              "score": 3.0,
+              "correct": 3,
+              "abstained": 2,
+              "retained": 2,
+              "retention_n": 4,
+              "mean": 0.6
+            }
+          },
+          "by_evidence_source": {
+            "frames": {
+              "n": 9,
+              "score": 2.0,
+              "correct": 2,
+              "abstained": 6,
+              "retained": 2,
+              "retention_n": 4,
+              "mean": 0.2222
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.3,
+          "answered_correct": 0.2,
+          "abstained": 0.7,
+          "correct_count": "3/10",
+          "retention_final": 0.5,
+          "retention_n": 4,
+          "categories": {
+            "abstained": 6,
+            "wrong_answer": 1,
+            "correct": 2,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 16,
+          "final_memory_tokens": 478,
+          "final_memory_lines": 6,
+          "n_questions": 10,
+          "n_items": 22,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        }
+      }
+    },
+    "models": {
+      "memory_agent": "qwen2-vl-7b",
+      "meta_agent": "nemotron-12b-vl",
+      "answering_agent": "qwen2-vl-7b",
+      "evaluator": "qwen2-vl-7b",
+      "profile": "minimal_v2",
+      "prompts": {
+        "memory/frame_minimal_v2.txt": "07503b79cdb8",
+        "meta/frames/harness_update_minimal.txt": "3d742a993eff",
+        "meta/frames/strategy_update_minimal.txt": "ff236306ed78",
+        "answering/prompt.txt": "27ea786833a0",
+        "judge/answer.txt": "62f39b3e1b14",
+        "judge/evidence.txt": "48a317919cb6",
+        "judge/answer_m3bench.txt": "b534a452d11b"
+      },
+      "experiment": {
+        "profile": "minimal_v2",
+        "memory_agent": "qwen2-vl-7b",
+        "reject_duplicates": true,
+        "budget": 512,
+        "memory_strategy": "dynamic",
+        "meta_harness": "dynamic",
+        "parent_selection": "best",
+        "iterations": 10,
+        "pool": "w120",
+        "stream_length": null,
+        "modality": "frames",
+        "answer_at": "ask_time",
+        "n_streams": "all",
+        "stream_selection": "random",
+        "streams": [],
+        "selection_seed": 0,
+        "streams_from": null,
+        "exclude_streams_from": [],
+        "experiment": "transfer5_frames",
+        "dataset": "m3bench",
+        "config": "/home/blahb/Projects/Agents282/configs/experiments/m3bench.yaml",
+        "memory_method": "agent",
+        "eviction_policy": "oldest",
+        "excluded_streams": []
+      }
+    },
+    "stream_length": null,
+    "eval_streams": ["m3r-bedroom_03", "m3r-kitchen_03", "m3r-living_room_23", "m3r-office_01", "m3r-study_18"]
+  },
+  {
+    "node_id": 13,
+    "parent_id": 12,
+    "dataset": "m3bench",
+    "eval_stream": "w120",
+    "budget": 512,
+    "strategy_id": "82787bd9420a",
+    "harness_id": "d3a2249e1814",
+    "switches": {
+      "memory_strategy": "dynamic",
+      "meta_harness": "dynamic"
+    },
+    "created_by": {
+      "kind": "meta",
+      "harness_rationale": "This updated harness strengthens spatial-semantic prioritization by quadrupling token allocation for highly descriptive fragments and tightening compression criteria. By requiring spatial keywords in citations and lowering the spatial coherence threshold, it reduces false positives while enforcing precise contextual retrieval. The increased decay rate addresses rapid information drift in long sequences, and severity-tagged logging provides clearer failure diagnostics. These changes aim to balance depth-of-context preservation with practical memory constraints, improving performance on tasks requiring environmental understanding.",
+      "strategy_rationale": "This strategy enforces precision by emphasizing spatial relationships critical for grounding answers in physical environments. High-weight retention preserves contextual anchors needed to resolve queries like \"What’s left of the TV?\" or \"Where was the milk stored?\" while suppressing vague or duplicated details. Tiered compression prevents token bloat without sacrificing diagnostic specificity—merging repeated fridge shelves maintains accuracy about their location but avoids redundancy. Temporal checks ensure relevance to the queried moment, penalizing outdated information. Critical logging enables troubleshooting failure modes (e.g., why spatial coherence thresholds weren’t met). By capping capacity early, the system balances depth and efficiency, ensuring high-value memories survive even when budgets tighten.",
+      "changes": [
+        "Adjusted scoring weights to exponentially favor spatial context over generic descriptions (+2x for prepositions, +3x for ≥3 spatial descriptors). Enhanced compression tiers to merge exact spatial duplicates rather than all repetitions. Added strict temporal validity criteria (40% coherence threshold, 20% decay/minute beyond ±5 mins) with citations requiring scene IDs and timestamps. Introduced severity-tiered deletion logs. Reduced default retention buffer size from implicit \"LRU\" to proactive pruning based on weighted importance."
+      ],
+      "harness_parsed": true,
+      "strategy_parsed": true,
+      "meta_seed": 13000
+    },
+    "scores": {
+      "esqa_mean": 0.17,
+      "correct_count": "8/50",
+      "retention_final": 0.4167,
+      "by_set": {
+        "m3": {
+          "n": 21,
+          "score": 0.0,
+          "correct": 0,
+          "abstained": 19,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 0.0
+        },
+        "generated": {
+          "n": 29,
+          "score": 8.5,
+          "correct": 8,
+          "abstained": 24,
+          "retained": 10,
+          "retention_n": 24,
+          "mean": 0.2931
+        }
+      },
+      "by_evidence_source": {
+        "both": {
+          "n": 5,
+          "score": 0.0,
+          "correct": 0,
+          "abstained": 5,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 0.0
+        },
+        "dialogue": {
+          "n": 1,
+          "score": 0.0,
+          "correct": 0,
+          "abstained": 1,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 0.0
+        },
+        "frames": {
+          "n": 39,
+          "score": 3.5,
+          "correct": 3,
+          "abstained": 32,
+          "retained": 10,
+          "retention_n": 24,
+          "mean": 0.0897
+        },
+        "neither": {
+          "n": 5,
+          "score": 5.0,
+          "correct": 5,
+          "abstained": 5,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 1.0
+        }
+      },
+      "abstained": 0.86,
+      "budget_fallbacks": 42,
+      "evaluator_errors": 0,
+      "evaluator_version": 2,
+      "categories": {
+        "abstained": 38,
+        "invalid_citation": 1,
+        "partially_correct": 1,
+        "correct_abstention": 5,
+        "wrong_answer": 2,
+        "correct": 3
+      },
+      "streams": {
+        "m3r-bedroom_03": {
+          "by_set": {
+            "m3": {
+              "n": 2,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 2,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 8,
+              "score": 1.5,
+              "correct": 1,
+              "abstained": 6,
+              "retained": 3,
+              "retention_n": 7,
+              "mean": 0.1875
+            }
+          },
+          "by_evidence_source": {
+            "both": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "dialogue": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "frames": {
+              "n": 7,
+              "score": 0.5,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 3,
+              "retention_n": 7,
+              "mean": 0.0714
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.15,
+          "answered_correct": 0.0,
+          "abstained": 0.8,
+          "correct_count": "1/10",
+          "retention_final": 0.4286,
+          "retention_n": 7,
+          "categories": {
+            "abstained": 7,
+            "invalid_citation": 1,
+            "partially_correct": 1,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 10,
+          "final_memory_tokens": 484,
+          "final_memory_lines": 7,
+          "n_questions": 10,
+          "n_items": 19,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-kitchen_03": {
+          "by_set": {
+            "m3": {
+              "n": 5,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 5,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 5,
+              "retained": 1,
+              "retention_n": 4,
+              "mean": 0.2
+            }
+          },
+          "by_evidence_source": {
+            "frames": {
+              "n": 8,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 8,
+              "retained": 1,
+              "retention_n": 4,
+              "mean": 0.0
+            },
+            "both": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.1,
+          "answered_correct": 0.0,
+          "abstained": 1.0,
+          "correct_count": "1/10",
+          "retention_final": 0.25,
+          "retention_n": 4,
+          "categories": {
+            "abstained": 9,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 5,
+          "final_memory_tokens": 478,
+          "final_memory_lines": 5,
+          "n_questions": 10,
+          "n_items": 19,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-living_room_23": {
+          "by_set": {
+            "m3": {
+              "n": 5,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 5,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 5,
+              "retained": 1,
+              "retention_n": 4,
+              "mean": 0.2
+            }
+          },
+          "by_evidence_source": {
+            "frames": {
+              "n": 8,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 8,
+              "retained": 1,
+              "retention_n": 4,
+              "mean": 0.0
+            },
+            "both": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.1,
+          "answered_correct": 0.0,
+          "abstained": 1.0,
+          "correct_count": "1/10",
+          "retention_final": 0.25,
+          "retention_n": 4,
+          "categories": {
+            "abstained": 9,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 12,
+          "final_memory_tokens": 511,
+          "final_memory_lines": 5,
+          "n_questions": 10,
+          "n_items": 17,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-office_01": {
+          "by_set": {
+            "m3": {
+              "n": 4,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 2,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 6,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 6,
+              "retained": 3,
+              "retention_n": 5,
+              "mean": 0.1667
+            }
+          },
+          "by_evidence_source": {
+            "both": {
+              "n": 2,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 2,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "frames": {
+              "n": 7,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 3,
+              "retention_n": 5,
+              "mean": 0.0
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.1,
+          "answered_correct": 0.0,
+          "abstained": 0.8,
+          "correct_count": "1/10",
+          "retention_final": 0.6,
+          "retention_n": 5,
+          "categories": {
+            "abstained": 7,
+            "wrong_answer": 2,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 2,
+          "final_memory_tokens": 512,
+          "final_memory_lines": 4,
+          "n_questions": 10,
+          "n_items": 6,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-study_18": {
+          "by_set": {
+            "m3": {
+              "n": 5,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 5,
+              "score": 4.0,
+              "correct": 4,
+              "abstained": 2,
+              "retained": 2,
+              "retention_n": 4,
+              "mean": 0.8
+            }
+          },
+          "by_evidence_source": {
+            "frames": {
+              "n": 9,
+              "score": 3.0,
+              "correct": 3,
+              "abstained": 6,
+              "retained": 2,
+              "retention_n": 4,
+              "mean": 0.3333
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.4,
+          "answered_correct": 0.3,
+          "abstained": 0.7,
+          "correct_count": "4/10",
+          "retention_final": 0.5,
+          "retention_n": 4,
+          "categories": {
+            "abstained": 6,
+            "correct": 3,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 13,
+          "final_memory_tokens": 452,
+          "final_memory_lines": 4,
+          "n_questions": 10,
+          "n_items": 22,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        }
+      }
+    },
+    "models": {
+      "memory_agent": "qwen2-vl-7b",
+      "meta_agent": "nemotron-12b-vl",
+      "answering_agent": "qwen2-vl-7b",
+      "evaluator": "qwen2-vl-7b",
+      "profile": "minimal_v2",
+      "prompts": {
+        "memory/frame_minimal_v2.txt": "07503b79cdb8",
+        "meta/frames/harness_update_minimal.txt": "3d742a993eff",
+        "meta/frames/strategy_update_minimal.txt": "ff236306ed78",
+        "answering/prompt.txt": "27ea786833a0",
+        "judge/answer.txt": "62f39b3e1b14",
+        "judge/evidence.txt": "48a317919cb6",
+        "judge/answer_m3bench.txt": "b534a452d11b"
+      },
+      "experiment": {
+        "profile": "minimal_v2",
+        "memory_agent": "qwen2-vl-7b",
+        "reject_duplicates": true,
+        "budget": 512,
+        "memory_strategy": "dynamic",
+        "meta_harness": "dynamic",
+        "parent_selection": "best",
+        "iterations": 10,
+        "pool": "w120",
+        "stream_length": null,
+        "modality": "frames",
+        "answer_at": "ask_time",
+        "n_streams": "all",
+        "stream_selection": "random",
+        "streams": [],
+        "selection_seed": 0,
+        "streams_from": null,
+        "exclude_streams_from": [],
+        "experiment": "transfer5_frames",
+        "dataset": "m3bench",
+        "config": "/home/blahb/Projects/Agents282/configs/experiments/m3bench.yaml",
+        "memory_method": "agent",
+        "eviction_policy": "oldest",
+        "excluded_streams": []
+      }
+    },
+    "stream_length": null,
+    "eval_streams": ["m3r-bedroom_03", "m3r-kitchen_03", "m3r-living_room_23", "m3r-office_01", "m3r-study_18"]
+  },
+  {
+    "node_id": 14,
+    "parent_id": 12,
+    "dataset": "m3bench",
+    "eval_stream": "w120",
+    "budget": 512,
+    "strategy_id": "3e66ab91ab59",
+    "harness_id": "7d5bb16f0daf",
+    "switches": {
+      "memory_strategy": "dynamic",
+      "meta_harness": "dynamic"
+    },
+    "created_by": {
+      "kind": "meta",
+      "harness_rationale": "The modifications address three core limitations observed in the evaluation log:\n\n1. **Spatial Precision Enhancement**: By doubling weights for explicit spatial triads (vs. single descriptors), we better preserve crucial relational information demonstrated vital in failed cases like \"left of the TV\" queries. This aligns with the study stream's higher success rate despite lower token utilization efficiency.\n\n2. **Contextual Robustness**: Adding synonym compression prevents loss of meaning when specific nouns disappear (e.g., maintaining \"printer\" visibility even if described as \"black device\"), explaining why the study stream achieved perfect accuracy on equipment identification while others struggled with vague descriptions.\n\n3. **Temporal Reasoning Balance**: Softening validation criteria through cross-scene corroboration allows reconstruction of events when direct recordings fail (as seen in partial successes with indirect spatial inferences), while stricter decay combats the office stream's high false positive rates due to frequent location transitions.\n\nThese changes maintain the 512-token constraint while enabling richer reconstructions - particularly important for complex environments requiring simultaneous action-object-spatial reasoning. The implementation preserves backward compatibility with existing compression pipelines but adds explicit bias toward preserving unique spatial signatures proven valuable in real-world interactions.",
+      "strategy_rationale": "This strategy optimizes memory reliability by emphasizing spatial precision (via weighting) while balancing detail retention through structured compression. Temporal flexibility accommodates distributed evidence but penalizes outdated data aggressively. Scene-grouped token tracking prevents resource exhaustion, ensuring high-value memories persist despite capacity constraints.",
+      "changes": [
+        "1. Clarified spatial weighting tiers (+2x triads, +1x simple mentions)",
+        "2. Expanded compression to synonym normalization",
+        "3. Revised temporal validity to permit cross-scene corroboration",
+        "4. Reduced decay rate (15%/minute) for faster forgetting",
+        "5. Enhanced citations with metadata (scene ID/time/confidence)",
+        "6. Introduced granular logging distinctions"
+      ],
+      "harness_parsed": true,
+      "strategy_parsed": true,
+      "meta_seed": 14000
+    },
+    "scores": {
+      "esqa_mean": 0.16,
+      "correct_count": "6/50",
+      "retention_final": 0.5,
+      "by_set": {
+        "m3": {
+          "n": 21,
+          "score": 0.5,
+          "correct": 0,
+          "abstained": 20,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 0.0238
+        },
+        "generated": {
+          "n": 29,
+          "score": 7.5,
+          "correct": 6,
+          "abstained": 22,
+          "retained": 12,
+          "retention_n": 24,
+          "mean": 0.2586
+        }
+      },
+      "by_evidence_source": {
+        "both": {
+          "n": 5,
+          "score": 0.0,
+          "correct": 0,
+          "abstained": 5,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 0.0
+        },
+        "dialogue": {
+          "n": 1,
+          "score": 0.0,
+          "correct": 0,
+          "abstained": 1,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 0.0
+        },
+        "frames": {
+          "n": 39,
+          "score": 3.0,
+          "correct": 1,
+          "abstained": 31,
+          "retained": 12,
+          "retention_n": 24,
+          "mean": 0.0769
+        },
+        "neither": {
+          "n": 5,
+          "score": 5.0,
+          "correct": 5,
+          "abstained": 5,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 1.0
+        }
+      },
+      "abstained": 0.84,
+      "budget_fallbacks": 23,
+      "evaluator_errors": 0,
+      "evaluator_version": 2,
+      "categories": {
+        "abstained": 37,
+        "partially_correct": 4,
+        "correct_abstention": 5,
+        "wrong_answer": 3,
+        "correct": 1
+      },
+      "streams": {
+        "m3r-bedroom_03": {
+          "by_set": {
+            "m3": {
+              "n": 2,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 2,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 8,
+              "score": 2.0,
+              "correct": 1,
+              "abstained": 6,
+              "retained": 2,
+              "retention_n": 7,
+              "mean": 0.25
+            }
+          },
+          "by_evidence_source": {
+            "both": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "dialogue": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "frames": {
+              "n": 7,
+              "score": 1.0,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 2,
+              "retention_n": 7,
+              "mean": 0.1429
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.2,
+          "answered_correct": 0.0,
+          "abstained": 0.8,
+          "correct_count": "1/10",
+          "retention_final": 0.2857,
+          "retention_n": 7,
+          "categories": {
+            "abstained": 7,
+            "partially_correct": 2,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 10,
+          "final_memory_tokens": 425,
+          "final_memory_lines": 5,
+          "n_questions": 10,
+          "n_items": 19,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-kitchen_03": {
+          "by_set": {
+            "m3": {
+              "n": 5,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 5,
+              "score": 1.5,
+              "correct": 1,
+              "abstained": 4,
+              "retained": 2,
+              "retention_n": 4,
+              "mean": 0.3
+            }
+          },
+          "by_evidence_source": {
+            "frames": {
+              "n": 8,
+              "score": 0.5,
+              "correct": 0,
+              "abstained": 7,
+              "retained": 2,
+              "retention_n": 4,
+              "mean": 0.0625
+            },
+            "both": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.15,
+          "answered_correct": 0.0,
+          "abstained": 0.9,
+          "correct_count": "1/10",
+          "retention_final": 0.5,
+          "retention_n": 4,
+          "categories": {
+            "abstained": 8,
+            "partially_correct": 1,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 11,
+          "final_memory_tokens": 466,
+          "final_memory_lines": 6,
+          "n_questions": 10,
+          "n_items": 19,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-living_room_23": {
+          "by_set": {
+            "m3": {
+              "n": 5,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 5,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 5,
+              "retained": 3,
+              "retention_n": 4,
+              "mean": 0.2
+            }
+          },
+          "by_evidence_source": {
+            "frames": {
+              "n": 8,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 8,
+              "retained": 3,
+              "retention_n": 4,
+              "mean": 0.0
+            },
+            "both": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.1,
+          "answered_correct": 0.0,
+          "abstained": 1.0,
+          "correct_count": "1/10",
+          "retention_final": 0.75,
+          "retention_n": 4,
+          "categories": {
+            "abstained": 9,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 0,
+          "final_memory_tokens": 500,
+          "final_memory_lines": 6,
+          "n_questions": 10,
+          "n_items": 17,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-office_01": {
+          "by_set": {
+            "m3": {
+              "n": 4,
+              "score": 0.5,
+              "correct": 0,
+              "abstained": 3,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.125
+            },
+            "generated": {
+              "n": 6,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 5,
+              "retained": 3,
+              "retention_n": 5,
+              "mean": 0.1667
+            }
+          },
+          "by_evidence_source": {
+            "both": {
+              "n": 2,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 2,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "frames": {
+              "n": 7,
+              "score": 0.5,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 3,
+              "retention_n": 5,
+              "mean": 0.0714
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.15,
+          "answered_correct": 0.0,
+          "abstained": 0.8,
+          "correct_count": "1/10",
+          "retention_final": 0.6,
+          "retention_n": 5,
+          "categories": {
+            "abstained": 7,
+            "partially_correct": 1,
+            "wrong_answer": 1,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 2,
+          "final_memory_tokens": 512,
+          "final_memory_lines": 4,
+          "n_questions": 10,
+          "n_items": 6,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-study_18": {
+          "by_set": {
+            "m3": {
+              "n": 5,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 5,
+              "score": 2.0,
+              "correct": 2,
+              "abstained": 2,
+              "retained": 2,
+              "retention_n": 4,
+              "mean": 0.4
+            }
+          },
+          "by_evidence_source": {
+            "frames": {
+              "n": 9,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 6,
+              "retained": 2,
+              "retention_n": 4,
+              "mean": 0.1111
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.2,
+          "answered_correct": 0.1,
+          "abstained": 0.7,
+          "correct_count": "2/10",
+          "retention_final": 0.5,
+          "retention_n": 4,
+          "categories": {
+            "abstained": 6,
+            "wrong_answer": 2,
+            "correct": 1,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 0,
+          "final_memory_tokens": 383,
+          "final_memory_lines": 5,
+          "n_questions": 10,
+          "n_items": 22,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        }
+      }
+    },
+    "models": {
+      "memory_agent": "qwen2-vl-7b",
+      "meta_agent": "nemotron-12b-vl",
+      "answering_agent": "qwen2-vl-7b",
+      "evaluator": "qwen2-vl-7b",
+      "profile": "minimal_v2",
+      "prompts": {
+        "memory/frame_minimal_v2.txt": "07503b79cdb8",
+        "meta/frames/harness_update_minimal.txt": "3d742a993eff",
+        "meta/frames/strategy_update_minimal.txt": "ff236306ed78",
+        "answering/prompt.txt": "27ea786833a0",
+        "judge/answer.txt": "62f39b3e1b14",
+        "judge/evidence.txt": "48a317919cb6",
+        "judge/answer_m3bench.txt": "b534a452d11b"
+      },
+      "experiment": {
+        "profile": "minimal_v2",
+        "memory_agent": "qwen2-vl-7b",
+        "reject_duplicates": true,
+        "budget": 512,
+        "memory_strategy": "dynamic",
+        "meta_harness": "dynamic",
+        "parent_selection": "best",
+        "iterations": 10,
+        "pool": "w120",
+        "stream_length": null,
+        "modality": "frames",
+        "answer_at": "ask_time",
+        "n_streams": "all",
+        "stream_selection": "random",
+        "streams": [],
+        "selection_seed": 0,
+        "streams_from": null,
+        "exclude_streams_from": [],
+        "experiment": "transfer5_frames",
+        "dataset": "m3bench",
+        "config": "/home/blahb/Projects/Agents282/configs/experiments/m3bench.yaml",
+        "memory_method": "agent",
+        "eviction_policy": "oldest",
+        "excluded_streams": []
+      }
+    },
+    "stream_length": null,
+    "eval_streams": ["m3r-bedroom_03", "m3r-kitchen_03", "m3r-living_room_23", "m3r-office_01", "m3r-study_18"]
+  },
+  {
+    "node_id": 15,
+    "parent_id": 12,
+    "dataset": "m3bench",
+    "eval_stream": "w120",
+    "budget": 512,
+    "strategy_id": "4d9af4de0446",
+    "harness_id": "025e0ca3e605",
+    "switches": {
+      "memory_strategy": "dynamic",
+      "meta_harness": "dynamic"
+    },
+    "created_by": {
+      "kind": "meta",
+      "harness_rationale": "This revision sharpens focus on spatially complex scenes through aggressive weighting of relational structures, stricter compression rules, and enhanced temporal tracking. Key changes include:  \n1) **Priority Boost**: Triple retention weight for multi-descriptor spatial contexts forces models to retain nuanced layouts critical for navigation tasks.  \n2) **Temporal Rigor**: Halved validity thresholds prevent drift from rapidly changing environments, crucial for dynamic settings like kitchens.  \n3) **Compression Discipline**: Mandatory tiers ensure semantic integrity even under memory pressure – e.g., preserving counts for functional groups (seasoning bottles vs. decorative ones).  \n4) **Citation Precision**: Continuous spans enable better cross-referencing during verification phases.  \n5) **Contextual Relevance**: Dynamic prioritization helps maintain mission-critical data despite limited capacity.  \nThese adjustments address observed failures in spatial reasoning (e.g., missing wardrobe positions) while improving abstention rates for truly unanswerable queries.",
+      "strategy_rationale": "This strategy optimizes spatial reasoning by explicitly valuing positional relationships (prepositions/actions) and compressing repetitive data without losing critical counts/context. Tiered merging reduces redundancy while maintaining functional distinctions (e.g., differentiating rooms via unique objects). Strict temporal validation prevents unreliable extrapolations, and decay modeling accounts for memory drift. By coupling these rules with token-efficient encoding (prioritizing high-value fragments), we balance detail density against capacity limits. Logging ensures transparency in trade-offs, while citation discipline ties responses to verifiable evidence spans.",
+      "changes": [
+        "Adjusted decay rate to 40%/minute (from original 20%) for stricter temporal filtering. Added explicit token thresholds (>50 for pruning-triggered evictions) and formalized citation formatting (sceneID/E#∆t). Enhanced weighting multipliers for multi-spatial descriptors (now +3× vs. original unspecified). Clarified abstention criteria (<40% coherence instead of vague \"significant degradation\"). Structured compression tiers as enforced workflow steps rather than optional guidelines."
+      ],
+      "harness_parsed": true,
+      "strategy_parsed": true,
+      "meta_seed": 15000
+    },
+    "scores": {
+      "esqa_mean": 0.16,
+      "correct_count": "6/50",
+      "retention_final": 0.4583,
+      "by_set": {
+        "m3": {
+          "n": 21,
+          "score": 0.0,
+          "correct": 0,
+          "abstained": 19,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 0.0
+        },
+        "generated": {
+          "n": 29,
+          "score": 8.0,
+          "correct": 6,
+          "abstained": 22,
+          "retained": 11,
+          "retention_n": 24,
+          "mean": 0.2759
+        }
+      },
+      "by_evidence_source": {
+        "both": {
+          "n": 5,
+          "score": 0.0,
+          "correct": 0,
+          "abstained": 5,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 0.0
+        },
+        "dialogue": {
+          "n": 1,
+          "score": 0.0,
+          "correct": 0,
+          "abstained": 1,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 0.0
+        },
+        "frames": {
+          "n": 39,
+          "score": 3.0,
+          "correct": 1,
+          "abstained": 30,
+          "retained": 11,
+          "retention_n": 24,
+          "mean": 0.0769
+        },
+        "neither": {
+          "n": 5,
+          "score": 5.0,
+          "correct": 5,
+          "abstained": 5,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 1.0
+        }
+      },
+      "abstained": 0.82,
+      "budget_fallbacks": 33,
+      "evaluator_errors": 0,
+      "evaluator_version": 2,
+      "categories": {
+        "abstained": 36,
+        "partially_correct": 4,
+        "correct_abstention": 5,
+        "wrong_answer": 4,
+        "correct": 1
+      },
+      "streams": {
+        "m3r-bedroom_03": {
+          "by_set": {
+            "m3": {
+              "n": 2,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 2,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 8,
+              "score": 2.5,
+              "correct": 1,
+              "abstained": 5,
+              "retained": 3,
+              "retention_n": 7,
+              "mean": 0.3125
+            }
+          },
+          "by_evidence_source": {
+            "both": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "dialogue": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "frames": {
+              "n": 7,
+              "score": 1.5,
+              "correct": 0,
+              "abstained": 4,
+              "retained": 3,
+              "retention_n": 7,
+              "mean": 0.2143
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.25,
+          "answered_correct": 0.0,
+          "abstained": 0.7,
+          "correct_count": "1/10",
+          "retention_final": 0.4286,
+          "retention_n": 7,
+          "categories": {
+            "abstained": 6,
+            "partially_correct": 3,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 9,
+          "final_memory_tokens": 455,
+          "final_memory_lines": 7,
+          "n_questions": 10,
+          "n_items": 19,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-kitchen_03": {
+          "by_set": {
+            "m3": {
+              "n": 5,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 5,
+              "score": 1.5,
+              "correct": 1,
+              "abstained": 4,
+              "retained": 2,
+              "retention_n": 4,
+              "mean": 0.3
+            }
+          },
+          "by_evidence_source": {
+            "frames": {
+              "n": 8,
+              "score": 0.5,
+              "correct": 0,
+              "abstained": 7,
+              "retained": 2,
+              "retention_n": 4,
+              "mean": 0.0625
+            },
+            "both": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.15,
+          "answered_correct": 0.0,
+          "abstained": 0.9,
+          "correct_count": "1/10",
+          "retention_final": 0.5,
+          "retention_n": 4,
+          "categories": {
+            "abstained": 8,
+            "partially_correct": 1,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 5,
+          "final_memory_tokens": 506,
+          "final_memory_lines": 5,
+          "n_questions": 10,
+          "n_items": 19,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-living_room_23": {
+          "by_set": {
+            "m3": {
+              "n": 5,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 5,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 4,
+              "retained": 1,
+              "retention_n": 4,
+              "mean": 0.2
+            }
+          },
+          "by_evidence_source": {
+            "frames": {
+              "n": 8,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 7,
+              "retained": 1,
+              "retention_n": 4,
+              "mean": 0.0
+            },
+            "both": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.1,
+          "answered_correct": 0.0,
+          "abstained": 0.9,
+          "correct_count": "1/10",
+          "retention_final": 0.25,
+          "retention_n": 4,
+          "categories": {
+            "abstained": 8,
+            "wrong_answer": 1,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 13,
+          "final_memory_tokens": 438,
+          "final_memory_lines": 4,
+          "n_questions": 10,
+          "n_items": 17,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-office_01": {
+          "by_set": {
+            "m3": {
+              "n": 4,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 2,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 6,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 6,
+              "retained": 3,
+              "retention_n": 5,
+              "mean": 0.1667
+            }
+          },
+          "by_evidence_source": {
+            "both": {
+              "n": 2,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 2,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "frames": {
+              "n": 7,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 3,
+              "retention_n": 5,
+              "mean": 0.0
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.1,
+          "answered_correct": 0.0,
+          "abstained": 0.8,
+          "correct_count": "1/10",
+          "retention_final": 0.6,
+          "retention_n": 5,
+          "categories": {
+            "abstained": 7,
+            "wrong_answer": 2,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 1,
+          "final_memory_tokens": 432,
+          "final_memory_lines": 4,
+          "n_questions": 10,
+          "n_items": 6,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-study_18": {
+          "by_set": {
+            "m3": {
+              "n": 5,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 5,
+              "score": 2.0,
+              "correct": 2,
+              "abstained": 3,
+              "retained": 2,
+              "retention_n": 4,
+              "mean": 0.4
+            }
+          },
+          "by_evidence_source": {
+            "frames": {
+              "n": 9,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 7,
+              "retained": 2,
+              "retention_n": 4,
+              "mean": 0.1111
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.2,
+          "answered_correct": 0.1,
+          "abstained": 0.8,
+          "correct_count": "2/10",
+          "retention_final": 0.5,
+          "retention_n": 4,
+          "categories": {
+            "abstained": 7,
+            "wrong_answer": 1,
+            "correct": 1,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 5,
+          "final_memory_tokens": 486,
+          "final_memory_lines": 6,
+          "n_questions": 10,
+          "n_items": 22,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        }
+      }
+    },
+    "models": {
+      "memory_agent": "qwen2-vl-7b",
+      "meta_agent": "nemotron-12b-vl",
+      "answering_agent": "qwen2-vl-7b",
+      "evaluator": "qwen2-vl-7b",
+      "profile": "minimal_v2",
+      "prompts": {
+        "memory/frame_minimal_v2.txt": "07503b79cdb8",
+        "meta/frames/harness_update_minimal.txt": "3d742a993eff",
+        "meta/frames/strategy_update_minimal.txt": "ff236306ed78",
+        "answering/prompt.txt": "27ea786833a0",
+        "judge/answer.txt": "62f39b3e1b14",
+        "judge/evidence.txt": "48a317919cb6",
+        "judge/answer_m3bench.txt": "b534a452d11b"
+      },
+      "experiment": {
+        "profile": "minimal_v2",
+        "memory_agent": "qwen2-vl-7b",
+        "reject_duplicates": true,
+        "budget": 512,
+        "memory_strategy": "dynamic",
+        "meta_harness": "dynamic",
+        "parent_selection": "best",
+        "iterations": 10,
+        "pool": "w120",
+        "stream_length": null,
+        "modality": "frames",
+        "answer_at": "ask_time",
+        "n_streams": "all",
+        "stream_selection": "random",
+        "streams": [],
+        "selection_seed": 0,
+        "streams_from": null,
+        "exclude_streams_from": [],
+        "experiment": "transfer5_frames",
+        "dataset": "m3bench",
+        "config": "/home/blahb/Projects/Agents282/configs/experiments/m3bench.yaml",
+        "memory_method": "agent",
+        "eviction_policy": "oldest",
+        "excluded_streams": []
+      }
+    },
+    "stream_length": null,
+    "eval_streams": ["m3r-bedroom_03", "m3r-kitchen_03", "m3r-living_room_23", "m3r-office_01", "m3r-study_18"]
+  },
+  {
+    "node_id": 16,
+    "parent_id": 12,
+    "dataset": "m3bench",
+    "eval_stream": "w120",
+    "budget": 512,
+    "strategy_id": "f85f22180cfd",
+    "harness_id": "c2eae278fc90",
+    "switches": {
+      "memory_strategy": "dynamic",
+      "meta_harness": "dynamic"
+    },
+    "created_by": {
+      "kind": "meta",
+      "harness_rationale": "",
+      "strategy_rationale": "This strategy optimizes memory efficiency by systematically elevating high-value semantic fragments - particularly those encoding precise environmental relationships critical for embodied reasoning. Tiered compression prevents redundancy without sacrificing structural integrity, while temporal validation thresholds prevent unreliable extrapolations. Dynamic weighting ensures scarce computational resources target actionable spatial knowledge rather than incidental details, aligning with cognitive science principles about human memory prioritization.",
+      "changes": [
+        "Modified from baseline implementation to explicitly quantify:",
+        "1) Spatial descriptor value tiers (+1.5/+3 weights vs original vague \"semantically dense\")",
+        "2) Compression granularity (specific examples like \"bottles→liquid containers\")",
+        "3) Temporal decay mechanics (±5 min threshold, 20% decay rate)",
+        "4) Eviction protocol sequencing (content-first then LRU)",
+        "Enhanced logging requirements added for auditability despite unchanged token limits."
+      ],
+      "harness_parsed": true,
+      "strategy_parsed": true,
+      "meta_seed": 16000
+    },
+    "scores": {
+      "esqa_mean": 0.16,
+      "correct_count": "6/50",
+      "retention_final": 0.4583,
+      "by_set": {
+        "m3": {
+          "n": 21,
+          "score": 0.5,
+          "correct": 0,
+          "abstained": 20,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 0.0238
+        },
+        "generated": {
+          "n": 29,
+          "score": 7.5,
+          "correct": 6,
+          "abstained": 23,
+          "retained": 11,
+          "retention_n": 24,
+          "mean": 0.2586
+        }
+      },
+      "by_evidence_source": {
+        "both": {
+          "n": 5,
+          "score": 0.0,
+          "correct": 0,
+          "abstained": 5,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 0.0
+        },
+        "dialogue": {
+          "n": 1,
+          "score": 0.0,
+          "correct": 0,
+          "abstained": 1,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 0.0
+        },
+        "frames": {
+          "n": 39,
+          "score": 3.0,
+          "correct": 1,
+          "abstained": 32,
+          "retained": 11,
+          "retention_n": 24,
+          "mean": 0.0769
+        },
+        "neither": {
+          "n": 5,
+          "score": 5.0,
+          "correct": 5,
+          "abstained": 5,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 1.0
+        }
+      },
+      "abstained": 0.86,
+      "budget_fallbacks": 33,
+      "evaluator_errors": 0,
+      "evaluator_version": 2,
+      "categories": {
+        "abstained": 38,
+        "wrong_answer": 2,
+        "correct_abstention": 5,
+        "partially_correct": 4,
+        "correct": 1
+      },
+      "streams": {
+        "m3r-bedroom_03": {
+          "by_set": {
+            "m3": {
+              "n": 2,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 2,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 8,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 7,
+              "retained": 3,
+              "retention_n": 7,
+              "mean": 0.125
+            }
+          },
+          "by_evidence_source": {
+            "both": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "dialogue": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "frames": {
+              "n": 7,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 6,
+              "retained": 3,
+              "retention_n": 7,
+              "mean": 0.0
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.1,
+          "answered_correct": 0.0,
+          "abstained": 0.9,
+          "correct_count": "1/10",
+          "retention_final": 0.4286,
+          "retention_n": 7,
+          "categories": {
+            "abstained": 8,
+            "wrong_answer": 1,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 8,
+          "final_memory_tokens": 465,
+          "final_memory_lines": 6,
+          "n_questions": 10,
+          "n_items": 19,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-kitchen_03": {
+          "by_set": {
+            "m3": {
+              "n": 5,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 5,
+              "score": 2.0,
+              "correct": 1,
+              "abstained": 3,
+              "retained": 2,
+              "retention_n": 4,
+              "mean": 0.4
+            }
+          },
+          "by_evidence_source": {
+            "frames": {
+              "n": 8,
+              "score": 1.0,
+              "correct": 0,
+              "abstained": 6,
+              "retained": 2,
+              "retention_n": 4,
+              "mean": 0.125
+            },
+            "both": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.2,
+          "answered_correct": 0.0,
+          "abstained": 0.8,
+          "correct_count": "1/10",
+          "retention_final": 0.5,
+          "retention_n": 4,
+          "categories": {
+            "abstained": 7,
+            "partially_correct": 2,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 2,
+          "final_memory_tokens": 465,
+          "final_memory_lines": 7,
+          "n_questions": 10,
+          "n_items": 19,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-living_room_23": {
+          "by_set": {
+            "m3": {
+              "n": 5,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 5,
+              "score": 1.5,
+              "correct": 1,
+              "abstained": 4,
+              "retained": 1,
+              "retention_n": 4,
+              "mean": 0.3
+            }
+          },
+          "by_evidence_source": {
+            "frames": {
+              "n": 8,
+              "score": 0.5,
+              "correct": 0,
+              "abstained": 7,
+              "retained": 1,
+              "retention_n": 4,
+              "mean": 0.0625
+            },
+            "both": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.15,
+          "answered_correct": 0.0,
+          "abstained": 0.9,
+          "correct_count": "1/10",
+          "retention_final": 0.25,
+          "retention_n": 4,
+          "categories": {
+            "abstained": 8,
+            "partially_correct": 1,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 5,
+          "final_memory_tokens": 446,
+          "final_memory_lines": 5,
+          "n_questions": 10,
+          "n_items": 17,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-office_01": {
+          "by_set": {
+            "m3": {
+              "n": 4,
+              "score": 0.5,
+              "correct": 0,
+              "abstained": 3,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.125
+            },
+            "generated": {
+              "n": 6,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 6,
+              "retained": 3,
+              "retention_n": 5,
+              "mean": 0.1667
+            }
+          },
+          "by_evidence_source": {
+            "both": {
+              "n": 2,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 2,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "frames": {
+              "n": 7,
+              "score": 0.5,
+              "correct": 0,
+              "abstained": 6,
+              "retained": 3,
+              "retention_n": 5,
+              "mean": 0.0714
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.15,
+          "answered_correct": 0.0,
+          "abstained": 0.9,
+          "correct_count": "1/10",
+          "retention_final": 0.6,
+          "retention_n": 5,
+          "categories": {
+            "abstained": 8,
+            "partially_correct": 1,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 2,
+          "final_memory_tokens": 477,
+          "final_memory_lines": 4,
+          "n_questions": 10,
+          "n_items": 6,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-study_18": {
+          "by_set": {
+            "m3": {
+              "n": 5,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 5,
+              "score": 2.0,
+              "correct": 2,
+              "abstained": 3,
+              "retained": 2,
+              "retention_n": 4,
+              "mean": 0.4
+            }
+          },
+          "by_evidence_source": {
+            "frames": {
+              "n": 9,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 7,
+              "retained": 2,
+              "retention_n": 4,
+              "mean": 0.1111
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.2,
+          "answered_correct": 0.1,
+          "abstained": 0.8,
+          "correct_count": "2/10",
+          "retention_final": 0.5,
+          "retention_n": 4,
+          "categories": {
+            "abstained": 7,
+            "wrong_answer": 1,
+            "correct": 1,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 16,
+          "final_memory_tokens": 420,
+          "final_memory_lines": 4,
+          "n_questions": 10,
+          "n_items": 22,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        }
+      }
+    },
+    "models": {
+      "memory_agent": "qwen2-vl-7b",
+      "meta_agent": "nemotron-12b-vl",
+      "answering_agent": "qwen2-vl-7b",
+      "evaluator": "qwen2-vl-7b",
+      "profile": "minimal_v2",
+      "prompts": {
+        "memory/frame_minimal_v2.txt": "07503b79cdb8",
+        "meta/frames/harness_update_minimal.txt": "3d742a993eff",
+        "meta/frames/strategy_update_minimal.txt": "ff236306ed78",
+        "answering/prompt.txt": "27ea786833a0",
+        "judge/answer.txt": "62f39b3e1b14",
+        "judge/evidence.txt": "48a317919cb6",
+        "judge/answer_m3bench.txt": "b534a452d11b"
+      },
+      "experiment": {
+        "profile": "minimal_v2",
+        "memory_agent": "qwen2-vl-7b",
+        "reject_duplicates": true,
+        "budget": 512,
+        "memory_strategy": "dynamic",
+        "meta_harness": "dynamic",
+        "parent_selection": "best",
+        "iterations": 10,
+        "pool": "w120",
+        "stream_length": null,
+        "modality": "frames",
+        "answer_at": "ask_time",
+        "n_streams": "all",
+        "stream_selection": "random",
+        "streams": [],
+        "selection_seed": 0,
+        "streams_from": null,
+        "exclude_streams_from": [],
+        "experiment": "transfer5_frames",
+        "dataset": "m3bench",
+        "config": "/home/blahb/Projects/Agents282/configs/experiments/m3bench.yaml",
+        "memory_method": "agent",
+        "eviction_policy": "oldest",
+        "excluded_streams": []
+      }
+    },
+    "stream_length": null,
+    "eval_streams": ["m3r-bedroom_03", "m3r-kitchen_03", "m3r-living_room_23", "m3r-office_01", "m3r-study_18"]
+  },
+  {
+    "node_id": 17,
+    "parent_id": 12,
+    "dataset": "m3bench",
+    "eval_stream": "w120",
+    "budget": 512,
+    "strategy_id": "fb62687b13b5",
+    "harness_id": "203633d4ec60",
+    "switches": {
+      "memory_strategy": "dynamic",
+      "meta_harness": "dynamic"
+    },
+    "created_by": {
+      "kind": "meta",
+      "harness_rationale": "Modifications enhance focus on actionable spatial-temporal context while addressing evaluation shortcomings. Key changes:\n\n1. **Multi-Modal Prioritization**: Explicitly values action-object relationships critical for robotics tasks (e.g., tracking ingredient preparation). Addresses issues like failing to cite milk locations despite proximity to fridge interactions.\n\n2. **Scene-Specific Compression Thresholds**: Prevents loss of functional details in high-stakes environments (kitchens) while optimizing storage elsewhere (bedrooms). Explains partial credit failures due to discarded contextual cues (e.g., missing coffee stains affecting drink identification).\n\n3. **Object Permanence Validation**: Forces verification against recent timestamps, mitigating errors from outdated assumptions (critical for E06's wrong answer about table shapes changing).\n\n4. **Viewpoint Consistency Requirements**: Ensures retrieval accounts for camera perspective shifts, explaining why hallway queries failed despite sufficient spatial data.\n\nThese adjustments target the observed pattern of spatial coherence gaps and misplaced abstractions in current results, particularly improving performance on environment-dependent queries through systematic bias toward verifiable, multi-modal records.",
+      "strategy_rationale": "This strategy emphasizes retaining critical contextual details while systematically compressing redundant information. Dynamic weighting ensures meaningful spatial relationships persist despite constraints, with special handling for environments requiring different granularities. Temporal controls prevent outdated data contamination, while strict citation requirements enforce traceability. Multi-modal integration improves interpretation accuracy for complex scenarios.",
+      "changes": [
+        "Added explicit multi-modal preference hierarchy",
+        "Enhanced temporal decay mechanics with hour-based penalties",
+        "Introduced viewpoint consistency requirements",
+        "Refined scene-specific compression parameters",
+        "Strengthened object permanence validation mandates",
+        "Updated token allocation rules for spatial complexity tiers",
+        "Improved eviction logging specificity"
+      ],
+      "harness_parsed": true,
+      "strategy_parsed": true,
+      "meta_seed": 17000
+    },
+    "scores": {
+      "esqa_mean": 0.19,
+      "correct_count": "7/50",
+      "retention_final": 0.3333,
+      "by_set": {
+        "m3": {
+          "n": 21,
+          "score": 1.0,
+          "correct": 0,
+          "abstained": 19,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 0.0476
+        },
+        "generated": {
+          "n": 29,
+          "score": 8.5,
+          "correct": 7,
+          "abstained": 24,
+          "retained": 8,
+          "retention_n": 24,
+          "mean": 0.2931
+        }
+      },
+      "by_evidence_source": {
+        "both": {
+          "n": 5,
+          "score": 0.5,
+          "correct": 0,
+          "abstained": 4,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 0.1
+        },
+        "dialogue": {
+          "n": 1,
+          "score": 0.0,
+          "correct": 0,
+          "abstained": 1,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 0.0
+        },
+        "frames": {
+          "n": 39,
+          "score": 4.0,
+          "correct": 2,
+          "abstained": 33,
+          "retained": 8,
+          "retention_n": 24,
+          "mean": 0.1026
+        },
+        "neither": {
+          "n": 5,
+          "score": 5.0,
+          "correct": 5,
+          "abstained": 5,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 1.0
+        }
+      },
+      "abstained": 0.86,
+      "budget_fallbacks": 44,
+      "evaluator_errors": 0,
+      "evaluator_version": 2,
+      "categories": {
+        "abstained": 38,
+        "partially_correct": 5,
+        "correct_abstention": 5,
+        "correct": 2
+      },
+      "streams": {
+        "m3r-bedroom_03": {
+          "by_set": {
+            "m3": {
+              "n": 2,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 2,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 8,
+              "score": 2.0,
+              "correct": 1,
+              "abstained": 6,
+              "retained": 1,
+              "retention_n": 7,
+              "mean": 0.25
+            }
+          },
+          "by_evidence_source": {
+            "both": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "dialogue": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "frames": {
+              "n": 7,
+              "score": 1.0,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 1,
+              "retention_n": 7,
+              "mean": 0.1429
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.2,
+          "answered_correct": 0.0,
+          "abstained": 0.8,
+          "correct_count": "1/10",
+          "retention_final": 0.1429,
+          "retention_n": 7,
+          "categories": {
+            "abstained": 7,
+            "partially_correct": 2,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 12,
+          "final_memory_tokens": 453,
+          "final_memory_lines": 5,
+          "n_questions": 10,
+          "n_items": 19,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-kitchen_03": {
+          "by_set": {
+            "m3": {
+              "n": 5,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 5,
+              "score": 1.5,
+              "correct": 1,
+              "abstained": 4,
+              "retained": 2,
+              "retention_n": 4,
+              "mean": 0.3
+            }
+          },
+          "by_evidence_source": {
+            "frames": {
+              "n": 8,
+              "score": 0.5,
+              "correct": 0,
+              "abstained": 7,
+              "retained": 2,
+              "retention_n": 4,
+              "mean": 0.0625
+            },
+            "both": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.15,
+          "answered_correct": 0.0,
+          "abstained": 0.9,
+          "correct_count": "1/10",
+          "retention_final": 0.5,
+          "retention_n": 4,
+          "categories": {
+            "abstained": 8,
+            "partially_correct": 1,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 11,
+          "final_memory_tokens": 444,
+          "final_memory_lines": 6,
+          "n_questions": 10,
+          "n_items": 19,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-living_room_23": {
+          "by_set": {
+            "m3": {
+              "n": 5,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 5,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 5,
+              "retained": 0,
+              "retention_n": 4,
+              "mean": 0.2
+            }
+          },
+          "by_evidence_source": {
+            "frames": {
+              "n": 8,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 8,
+              "retained": 0,
+              "retention_n": 4,
+              "mean": 0.0
+            },
+            "both": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.1,
+          "answered_correct": 0.0,
+          "abstained": 1.0,
+          "correct_count": "1/10",
+          "retention_final": 0.0,
+          "retention_n": 4,
+          "categories": {
+            "abstained": 9,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 1,
+          "final_memory_tokens": 471,
+          "final_memory_lines": 4,
+          "n_questions": 10,
+          "n_items": 17,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-office_01": {
+          "by_set": {
+            "m3": {
+              "n": 4,
+              "score": 1.0,
+              "correct": 0,
+              "abstained": 2,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.25
+            },
+            "generated": {
+              "n": 6,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 6,
+              "retained": 3,
+              "retention_n": 5,
+              "mean": 0.1667
+            }
+          },
+          "by_evidence_source": {
+            "both": {
+              "n": 2,
+              "score": 0.5,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.25
+            },
+            "frames": {
+              "n": 7,
+              "score": 0.5,
+              "correct": 0,
+              "abstained": 6,
+              "retained": 3,
+              "retention_n": 5,
+              "mean": 0.0714
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.2,
+          "answered_correct": 0.0,
+          "abstained": 0.8,
+          "correct_count": "1/10",
+          "retention_final": 0.6,
+          "retention_n": 5,
+          "categories": {
+            "abstained": 7,
+            "partially_correct": 2,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 3,
+          "final_memory_tokens": 447,
+          "final_memory_lines": 3,
+          "n_questions": 10,
+          "n_items": 6,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-study_18": {
+          "by_set": {
+            "m3": {
+              "n": 5,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 5,
+              "score": 3.0,
+              "correct": 3,
+              "abstained": 3,
+              "retained": 2,
+              "retention_n": 4,
+              "mean": 0.6
+            }
+          },
+          "by_evidence_source": {
+            "frames": {
+              "n": 9,
+              "score": 2.0,
+              "correct": 2,
+              "abstained": 7,
+              "retained": 2,
+              "retention_n": 4,
+              "mean": 0.2222
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.3,
+          "answered_correct": 0.2,
+          "abstained": 0.8,
+          "correct_count": "3/10",
+          "retention_final": 0.5,
+          "retention_n": 4,
+          "categories": {
+            "abstained": 7,
+            "correct": 2,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 17,
+          "final_memory_tokens": 432,
+          "final_memory_lines": 4,
+          "n_questions": 10,
+          "n_items": 22,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        }
+      }
+    },
+    "models": {
+      "memory_agent": "qwen2-vl-7b",
+      "meta_agent": "nemotron-12b-vl",
+      "answering_agent": "qwen2-vl-7b",
+      "evaluator": "qwen2-vl-7b",
+      "profile": "minimal_v2",
+      "prompts": {
+        "memory/frame_minimal_v2.txt": "07503b79cdb8",
+        "meta/frames/harness_update_minimal.txt": "3d742a993eff",
+        "meta/frames/strategy_update_minimal.txt": "ff236306ed78",
+        "answering/prompt.txt": "27ea786833a0",
+        "judge/answer.txt": "62f39b3e1b14",
+        "judge/evidence.txt": "48a317919cb6",
+        "judge/answer_m3bench.txt": "b534a452d11b"
+      },
+      "experiment": {
+        "profile": "minimal_v2",
+        "memory_agent": "qwen2-vl-7b",
+        "reject_duplicates": true,
+        "budget": 512,
+        "memory_strategy": "dynamic",
+        "meta_harness": "dynamic",
+        "parent_selection": "best",
+        "iterations": 10,
+        "pool": "w120",
+        "stream_length": null,
+        "modality": "frames",
+        "answer_at": "ask_time",
+        "n_streams": "all",
+        "stream_selection": "random",
+        "streams": [],
+        "selection_seed": 0,
+        "streams_from": null,
+        "exclude_streams_from": [],
+        "experiment": "transfer5_frames",
+        "dataset": "m3bench",
+        "config": "/home/blahb/Projects/Agents282/configs/experiments/m3bench.yaml",
+        "memory_method": "agent",
+        "eviction_policy": "oldest",
+        "excluded_streams": []
+      }
+    },
+    "stream_length": null,
+    "eval_streams": ["m3r-bedroom_03", "m3r-kitchen_03", "m3r-living_room_23", "m3r-office_01", "m3r-study_18"]
+  },
+  {
+    "node_id": 18,
+    "parent_id": 17,
+    "dataset": "m3bench",
+    "eval_stream": "w120",
+    "budget": 512,
+    "strategy_id": "0dd6b964f7fa",
+    "harness_id": "3ae81657c567",
+    "switches": {
+      "memory_strategy": "dynamic",
+      "meta_harness": "dynamic"
+    },
+    "created_by": {
+      "kind": "meta",
+      "harness_rationale": "This revision strengthens spatial/temporal anchoring by introducing cross-scene coherence preservation, logarithmic temporal penalties, and enhanced validation requirements. Adding semantic clustering improves contextual relevance, while stricter validity checks ensure citations reflect reliable memory states. Viewpoint consistency and object permanence requirements address past failures to validate spatial accuracy, aligning with observed issues in META HARNESS v1 where abstracted memories lacked grounding. The 2-hour decay threshold complements existing ±5-minute decay to better handle long-term retrieval challenges seen in high-score streams like m3r-study_18 (score 0.3). These changes target root causes of partial/missing answers—particularly around dynamic object interactions (e.g., E19's \"pouring milk\" action sequence)—by emphasizing multi-modal, temporally stable records.",
+      "strategy_rationale": "This strategy emerged from failure analysis showing excessive abstraction in compressed memories caused citation mismatches. By quantifying spatial precision through descriptor counts and anchoring memories to concrete timestamps/viewpoints, we improved factual grounding. Multi-modal weighting addressed cases where isolated observations lacked action context (e.g., \"laptop on table\" vs \"person closing laptop\"). Nonlinear temporal decay better models natural forgetting curves. Scene-specific thresholds reduced noise without losing functional details (critical in offices/kitchens). Strict validity checks prevented hallucinated answers despite adequate tokens, while logging enabled iterative tuning of decay parameters.",
+      "changes": [
+        "Revised from initial version by adding:",
+        "1. Explicit cross-scene spatial coherence prioritization",
+        "2. Logarithmic temporal decay replacing linear scaling",
+        "3. Viewpoint consistency requirements in citations",
+        "4. Action sequence integration in multi-modal preferences",
+        "5. Adjusted LRU eviction policy to defer until post-content-pruning",
+        "6. Severity-level logging differentiation",
+        "7. Dynamic token allocation based on spatial complexity"
+      ],
+      "harness_parsed": true,
+      "strategy_parsed": true,
+      "meta_seed": 18000
+    },
+    "scores": {
+      "esqa_mean": 0.19,
+      "correct_count": "8/50",
+      "retention_final": 0.5417,
+      "by_set": {
+        "m3": {
+          "n": 21,
+          "score": 0.0,
+          "correct": 0,
+          "abstained": 21,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 0.0
+        },
+        "generated": {
+          "n": 29,
+          "score": 9.5,
+          "correct": 8,
+          "abstained": 22,
+          "retained": 13,
+          "retention_n": 24,
+          "mean": 0.3276
+        }
+      },
+      "by_evidence_source": {
+        "both": {
+          "n": 5,
+          "score": 0.0,
+          "correct": 0,
+          "abstained": 5,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 0.0
+        },
+        "dialogue": {
+          "n": 1,
+          "score": 0.0,
+          "correct": 0,
+          "abstained": 1,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 0.0
+        },
+        "frames": {
+          "n": 39,
+          "score": 4.5,
+          "correct": 3,
+          "abstained": 32,
+          "retained": 13,
+          "retention_n": 24,
+          "mean": 0.1154
+        },
+        "neither": {
+          "n": 5,
+          "score": 5.0,
+          "correct": 5,
+          "abstained": 5,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 1.0
+        }
+      },
+      "abstained": 0.86,
+      "budget_fallbacks": 9,
+      "evaluator_errors": 0,
+      "evaluator_version": 2,
+      "categories": {
+        "abstained": 38,
+        "wrong_answer": 1,
+        "partially_correct": 3,
+        "correct_abstention": 5,
+        "correct": 3
+      },
+      "streams": {
+        "m3r-bedroom_03": {
+          "by_set": {
+            "m3": {
+              "n": 2,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 2,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 8,
+              "score": 2.0,
+              "correct": 1,
+              "abstained": 5,
+              "retained": 3,
+              "retention_n": 7,
+              "mean": 0.25
+            }
+          },
+          "by_evidence_source": {
+            "both": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "dialogue": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "frames": {
+              "n": 7,
+              "score": 1.0,
+              "correct": 0,
+              "abstained": 4,
+              "retained": 3,
+              "retention_n": 7,
+              "mean": 0.1429
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.2,
+          "answered_correct": 0.0,
+          "abstained": 0.7,
+          "correct_count": "1/10",
+          "retention_final": 0.4286,
+          "retention_n": 7,
+          "categories": {
+            "abstained": 6,
+            "wrong_answer": 1,
+            "partially_correct": 2,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 3,
+          "final_memory_tokens": 487,
+          "final_memory_lines": 7,
+          "n_questions": 10,
+          "n_items": 19,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-kitchen_03": {
+          "by_set": {
+            "m3": {
+              "n": 5,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 5,
+              "score": 1.5,
+              "correct": 1,
+              "abstained": 4,
+              "retained": 2,
+              "retention_n": 4,
+              "mean": 0.3
+            }
+          },
+          "by_evidence_source": {
+            "frames": {
+              "n": 8,
+              "score": 0.5,
+              "correct": 0,
+              "abstained": 7,
+              "retained": 2,
+              "retention_n": 4,
+              "mean": 0.0625
+            },
+            "both": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.15,
+          "answered_correct": 0.0,
+          "abstained": 0.9,
+          "correct_count": "1/10",
+          "retention_final": 0.5,
+          "retention_n": 4,
+          "categories": {
+            "abstained": 8,
+            "partially_correct": 1,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 1,
+          "final_memory_tokens": 446,
+          "final_memory_lines": 6,
+          "n_questions": 10,
+          "n_items": 19,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-living_room_23": {
+          "by_set": {
+            "m3": {
+              "n": 5,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 5,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 5,
+              "retained": 1,
+              "retention_n": 4,
+              "mean": 0.2
+            }
+          },
+          "by_evidence_source": {
+            "frames": {
+              "n": 8,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 8,
+              "retained": 1,
+              "retention_n": 4,
+              "mean": 0.0
+            },
+            "both": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.1,
+          "answered_correct": 0.0,
+          "abstained": 1.0,
+          "correct_count": "1/10",
+          "retention_final": 0.25,
+          "retention_n": 4,
+          "categories": {
+            "abstained": 9,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 1,
+          "final_memory_tokens": 467,
+          "final_memory_lines": 5,
+          "n_questions": 10,
+          "n_items": 17,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-office_01": {
+          "by_set": {
+            "m3": {
+              "n": 4,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 4,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 6,
+              "score": 2.0,
+              "correct": 2,
+              "abstained": 5,
+              "retained": 5,
+              "retention_n": 5,
+              "mean": 0.3333
+            }
+          },
+          "by_evidence_source": {
+            "both": {
+              "n": 2,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 2,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "frames": {
+              "n": 7,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 6,
+              "retained": 5,
+              "retention_n": 5,
+              "mean": 0.1429
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.2,
+          "answered_correct": 0.1,
+          "abstained": 0.9,
+          "correct_count": "2/10",
+          "retention_final": 1.0,
+          "retention_n": 5,
+          "categories": {
+            "abstained": 8,
+            "correct": 1,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 0,
+          "final_memory_tokens": 435,
+          "final_memory_lines": 4,
+          "n_questions": 10,
+          "n_items": 6,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-study_18": {
+          "by_set": {
+            "m3": {
+              "n": 5,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 5,
+              "score": 3.0,
+              "correct": 3,
+              "abstained": 3,
+              "retained": 2,
+              "retention_n": 4,
+              "mean": 0.6
+            }
+          },
+          "by_evidence_source": {
+            "frames": {
+              "n": 9,
+              "score": 2.0,
+              "correct": 2,
+              "abstained": 7,
+              "retained": 2,
+              "retention_n": 4,
+              "mean": 0.2222
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.3,
+          "answered_correct": 0.2,
+          "abstained": 0.8,
+          "correct_count": "3/10",
+          "retention_final": 0.5,
+          "retention_n": 4,
+          "categories": {
+            "abstained": 7,
+            "correct": 2,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 4,
+          "final_memory_tokens": 478,
+          "final_memory_lines": 5,
+          "n_questions": 10,
+          "n_items": 22,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        }
+      }
+    },
+    "models": {
+      "memory_agent": "qwen2-vl-7b",
+      "meta_agent": "nemotron-12b-vl",
+      "answering_agent": "qwen2-vl-7b",
+      "evaluator": "qwen2-vl-7b",
+      "profile": "minimal_v2",
+      "prompts": {
+        "memory/frame_minimal_v2.txt": "07503b79cdb8",
+        "meta/frames/harness_update_minimal.txt": "3d742a993eff",
+        "meta/frames/strategy_update_minimal.txt": "ff236306ed78",
+        "answering/prompt.txt": "27ea786833a0",
+        "judge/answer.txt": "62f39b3e1b14",
+        "judge/evidence.txt": "48a317919cb6",
+        "judge/answer_m3bench.txt": "b534a452d11b"
+      },
+      "experiment": {
+        "profile": "minimal_v2",
+        "memory_agent": "qwen2-vl-7b",
+        "reject_duplicates": true,
+        "budget": 512,
+        "memory_strategy": "dynamic",
+        "meta_harness": "dynamic",
+        "parent_selection": "best",
+        "iterations": 10,
+        "pool": "w120",
+        "stream_length": null,
+        "modality": "frames",
+        "answer_at": "ask_time",
+        "n_streams": "all",
+        "stream_selection": "random",
+        "streams": [],
+        "selection_seed": 0,
+        "streams_from": null,
+        "exclude_streams_from": [],
+        "experiment": "transfer5_frames",
+        "dataset": "m3bench",
+        "config": "/home/blahb/Projects/Agents282/configs/experiments/m3bench.yaml",
+        "memory_method": "agent",
+        "eviction_policy": "oldest",
+        "excluded_streams": []
+      }
+    },
+    "stream_length": null,
+    "eval_streams": ["m3r-bedroom_03", "m3r-kitchen_03", "m3r-living_room_23", "m3r-office_01", "m3r-study_18"]
+  },
+  {
+    "node_id": 19,
+    "parent_id": 18,
+    "dataset": "m3bench",
+    "eval_stream": "w120",
+    "budget": 512,
+    "strategy_id": "a197e6887d96",
+    "harness_id": "a44295103a06",
+    "switches": {
+      "memory_strategy": "dynamic",
+      "meta_harness": "dynamic"
+    },
+    "created_by": {
+      "kind": "meta",
+      "harness_rationale": "",
+      "strategy_rationale": "This strategy addresses challenges in dynamic environments by emphasizing spatial relationships, minimizing redundancy, and ensuring temporal relevance. Weighted preservation ensures critical contextual details survive compression, while tiered tiers balance efficiency and accuracy. Strict validity thresholds prevent unreliable answers, and decay models reflect real-world forgetting patterns. Scene-specific rules adapt to domain needs, and multi-modal prioritization leverages richer data for ambiguity resolution. Logging and abstention policies maintain accountability and precision.",
+      "changes": [
+        "Revised scoring weights spatial complexity (prepositions/actions: ×1.5, multi-descriptors: ×3). Enforced 40% spatial coherence threshold for validity. Implemented logarithmic temporal decay. Added scene-specific compression rules (kitchens: −20% granularity, offices: remove decor, bedrooms: retain furniture). Elevated multi-modal entries’ priority. Mandated citations with scene IDs/timestamps/viewpoint validation. Maintained 512-token cap with LRU post-content-pruning eviction. Logged evictions with CRITICAL/WARNING severities. Enhanced cross-scene landmark retention for contextual grounding."
+      ],
+      "harness_parsed": true,
+      "strategy_parsed": true,
+      "meta_seed": 19000
+    },
+    "scores": {
+      "esqa_mean": 0.19,
+      "correct_count": "8/50",
+      "retention_final": 0.375,
+      "by_set": {
+        "m3": {
+          "n": 21,
+          "score": 1.0,
+          "correct": 0,
+          "abstained": 19,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 0.0476
+        },
+        "generated": {
+          "n": 29,
+          "score": 8.5,
+          "correct": 8,
+          "abstained": 24,
+          "retained": 9,
+          "retention_n": 24,
+          "mean": 0.2931
+        }
+      },
+      "by_evidence_source": {
+        "both": {
+          "n": 5,
+          "score": 0.0,
+          "correct": 0,
+          "abstained": 5,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 0.0
+        },
+        "dialogue": {
+          "n": 1,
+          "score": 0.0,
+          "correct": 0,
+          "abstained": 1,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 0.0
+        },
+        "frames": {
+          "n": 39,
+          "score": 4.5,
+          "correct": 3,
+          "abstained": 32,
+          "retained": 9,
+          "retention_n": 24,
+          "mean": 0.1154
+        },
+        "neither": {
+          "n": 5,
+          "score": 5.0,
+          "correct": 5,
+          "abstained": 5,
+          "retained": 0,
+          "retention_n": 0,
+          "mean": 1.0
+        }
+      },
+      "abstained": 0.86,
+      "budget_fallbacks": 39,
+      "evaluator_errors": 0,
+      "evaluator_version": 2,
+      "categories": {
+        "abstained": 38,
+        "correct_abstention": 5,
+        "partially_correct": 3,
+        "wrong_answer": 1,
+        "correct": 3
+      },
+      "streams": {
+        "m3r-bedroom_03": {
+          "by_set": {
+            "m3": {
+              "n": 2,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 2,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 8,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 8,
+              "retained": 2,
+              "retention_n": 7,
+              "mean": 0.125
+            }
+          },
+          "by_evidence_source": {
+            "both": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "dialogue": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "frames": {
+              "n": 7,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 7,
+              "retained": 2,
+              "retention_n": 7,
+              "mean": 0.0
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.1,
+          "answered_correct": 0.0,
+          "abstained": 1.0,
+          "correct_count": "1/10",
+          "retention_final": 0.2857,
+          "retention_n": 7,
+          "categories": {
+            "abstained": 9,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 5,
+          "final_memory_tokens": 467,
+          "final_memory_lines": 6,
+          "n_questions": 10,
+          "n_items": 19,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-kitchen_03": {
+          "by_set": {
+            "m3": {
+              "n": 5,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 5,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 5,
+              "retained": 1,
+              "retention_n": 4,
+              "mean": 0.2
+            }
+          },
+          "by_evidence_source": {
+            "frames": {
+              "n": 8,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 8,
+              "retained": 1,
+              "retention_n": 4,
+              "mean": 0.0
+            },
+            "both": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.1,
+          "answered_correct": 0.0,
+          "abstained": 1.0,
+          "correct_count": "1/10",
+          "retention_final": 0.25,
+          "retention_n": 4,
+          "categories": {
+            "abstained": 9,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 11,
+          "final_memory_tokens": 511,
+          "final_memory_lines": 5,
+          "n_questions": 10,
+          "n_items": 19,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-living_room_23": {
+          "by_set": {
+            "m3": {
+              "n": 5,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 5,
+              "score": 1.5,
+              "correct": 1,
+              "abstained": 4,
+              "retained": 1,
+              "retention_n": 4,
+              "mean": 0.3
+            }
+          },
+          "by_evidence_source": {
+            "frames": {
+              "n": 8,
+              "score": 0.5,
+              "correct": 0,
+              "abstained": 7,
+              "retained": 1,
+              "retention_n": 4,
+              "mean": 0.0625
+            },
+            "both": {
+              "n": 1,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.15,
+          "answered_correct": 0.0,
+          "abstained": 0.9,
+          "correct_count": "1/10",
+          "retention_final": 0.25,
+          "retention_n": 4,
+          "categories": {
+            "abstained": 8,
+            "partially_correct": 1,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 10,
+          "final_memory_tokens": 481,
+          "final_memory_lines": 4,
+          "n_questions": 10,
+          "n_items": 17,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-office_01": {
+          "by_set": {
+            "m3": {
+              "n": 4,
+              "score": 1.0,
+              "correct": 0,
+              "abstained": 2,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.25
+            },
+            "generated": {
+              "n": 6,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 5,
+              "retained": 3,
+              "retention_n": 5,
+              "mean": 0.1667
+            }
+          },
+          "by_evidence_source": {
+            "both": {
+              "n": 2,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 2,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "frames": {
+              "n": 7,
+              "score": 1.0,
+              "correct": 0,
+              "abstained": 4,
+              "retained": 3,
+              "retention_n": 5,
+              "mean": 0.1429
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.2,
+          "answered_correct": 0.0,
+          "abstained": 0.7,
+          "correct_count": "1/10",
+          "retention_final": 0.6,
+          "retention_n": 5,
+          "categories": {
+            "abstained": 6,
+            "partially_correct": 2,
+            "wrong_answer": 1,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 3,
+          "final_memory_tokens": 396,
+          "final_memory_lines": 3,
+          "n_questions": 10,
+          "n_items": 6,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        },
+        "m3r-study_18": {
+          "by_set": {
+            "m3": {
+              "n": 5,
+              "score": 0.0,
+              "correct": 0,
+              "abstained": 5,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 0.0
+            },
+            "generated": {
+              "n": 5,
+              "score": 4.0,
+              "correct": 4,
+              "abstained": 2,
+              "retained": 2,
+              "retention_n": 4,
+              "mean": 0.8
+            }
+          },
+          "by_evidence_source": {
+            "frames": {
+              "n": 9,
+              "score": 3.0,
+              "correct": 3,
+              "abstained": 6,
+              "retained": 2,
+              "retention_n": 4,
+              "mean": 0.3333
+            },
+            "neither": {
+              "n": 1,
+              "score": 1.0,
+              "correct": 1,
+              "abstained": 1,
+              "retained": 0,
+              "retention_n": 0,
+              "mean": 1.0
+            }
+          },
+          "esqa_mean": 0.4,
+          "answered_correct": 0.3,
+          "abstained": 0.7,
+          "correct_count": "4/10",
+          "retention_final": 0.5,
+          "retention_n": 4,
+          "categories": {
+            "abstained": 6,
+            "correct": 3,
+            "correct_abstention": 1
+          },
+          "budget_fallbacks": 10,
+          "final_memory_tokens": 474,
+          "final_memory_lines": 5,
+          "n_questions": 10,
+          "n_items": 22,
+          "evaluator_errors": 0,
+          "evaluator_version": 2
+        }
+      }
+    },
+    "models": {
+      "memory_agent": "qwen2-vl-7b",
+      "meta_agent": "nemotron-12b-vl",
+      "answering_agent": "qwen2-vl-7b",
+      "evaluator": "qwen2-vl-7b",
+      "profile": "minimal_v2",
+      "prompts": {
+        "memory/frame_minimal_v2.txt": "07503b79cdb8",
+        "meta/frames/harness_update_minimal.txt": "3d742a993eff",
+        "meta/frames/strategy_update_minimal.txt": "ff236306ed78",
+        "answering/prompt.txt": "27ea786833a0",
+        "judge/answer.txt": "62f39b3e1b14",
+        "judge/evidence.txt": "48a317919cb6",
+        "judge/answer_m3bench.txt": "b534a452d11b"
+      },
+      "experiment": {
+        "profile": "minimal_v2",
+        "memory_agent": "qwen2-vl-7b",
+        "reject_duplicates": true,
+        "budget": 512,
+        "memory_strategy": "dynamic",
+        "meta_harness": "dynamic",
+        "parent_selection": "best",
+        "iterations": 10,
+        "pool": "w120",
+        "stream_length": null,
+        "modality": "frames",
+        "answer_at": "ask_time",
+        "n_streams": "all",
+        "stream_selection": "random",
+        "streams": [],
+        "selection_seed": 0,
+        "streams_from": null,
+        "exclude_streams_from": [],
+        "experiment": "transfer5_frames",
+        "dataset": "m3bench",
+        "config": "/home/blahb/Projects/Agents282/configs/experiments/m3bench.yaml",
+        "memory_method": "agent",
+        "eviction_policy": "oldest",
+        "excluded_streams": []
+      }
+    },
+    "stream_length": null,
+    "eval_streams": ["m3r-bedroom_03", "m3r-kitchen_03", "m3r-living_room_23", "m3r-office_01", "m3r-study_18"]
   }
 ]

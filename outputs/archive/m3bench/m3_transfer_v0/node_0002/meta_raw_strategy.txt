@@ -1,0 +1,7 @@
+<strategy>  
+Prioritize high-integrity evidence using structural damage/infrastructure criticality (>50% impact/0.8 severity), then evacuation status, followed by contextual descriptors (<30% token usage). Use hierarchical compression ([[[disaster]][[sub-disaster]][[impact]]) with severe events compressed 20x/summary mode and moderate events 10x. Retain entries via token-budget-sensitive eviction (85%→aggressive comp, 92%→partial preservation) and linear hybrid decay (25d half-life, min 7d retention). Validate entries via SHA256-hashed reservations (5% cap). Store max 8 memories across 9 steps within 512-token limit.  
+
+</strategy>
+
+<rationale>  
+This strategy optimizes limited-capacity memory systems by combining priority-based filtering with adaptive compression. By focusing computational resources on structurally significant elements and critical infrastructure components, we maintain actionable context while minimizing redundant storage. The tiered approach ensures emergency response teams access vital safety-critical information even at reduced fidelity levels. Compression ratios balance semantic preservation against space constraints, with differential treatment for event severity maintaining diagnostic utility where needed most. Cryptographic validation safeguards integrity without consuming excessive capacity. This architecture supports real-time decision making in dynamic environments while ensuring compliance with operational bandwidth limitations.

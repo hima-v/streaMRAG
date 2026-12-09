@@ -1,0 +1,15 @@
+<strategy>
+Retain explicit disaster types (e.g., flood/wildfire), geographic locations, event severities, and unique identifiers (vehicle models, building names). Hierarchically summarize descriptions, prioritizing highest-value facts (critical for downstream tasks) while discarding redundancy (e.g., repeated "overcast skies"). Use dynamic LLM validation to assess relevance against potential question categories pre-storage, evicting low-relevance details first. Limit token growth to <1% per step via aggressive summarization. Preserve diverse disaster examples despite individual entry priorities. Avoid verbatim storage; generalize specifics (e.g., "flooded streets" vs. named roads unless critical).
+</strategy>
+
+<rationale>
+This strategy addresses prior failures by enforcing content-based prioritization over rigid rules. Dynamic LLM validation ensures retained data aligns with likely query needs, resolving conflicts like ambiguous disaster classifications. Token efficiency prevents overflow issues observed in earthquake/flood streams. Hierarchical summarization maintains structural coherence, while diversity preservation safeguards rare but diagnostically valuable examples (e.g., wildfire responder presence).
+</rationale>
+
+<changes>
+1. Added hierarchical summarization framework to maintain information hierarchy
+2. Implemented LLM-driven dynamic validation for adaptive relevance scoring
+3. Introduced strict token budget enforcement (-1% maximum growth)
+4. Enhanced unique identifier tracking (vehicles/buildings)
+5. Refined deletion policy: remove lowest-relevance contextual details first
+</changes>

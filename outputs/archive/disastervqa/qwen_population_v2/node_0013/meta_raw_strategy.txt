@@ -1,0 +1,19 @@
+<strategy>
+Prioritize multi-modal evidence containing identifiable landmarks or objects (e.g., infrastructure, vehicles) and actionable numerical/categorical details (e.g., counts, labels) using `mX [source]: [specific detail]` format. Enforce ≤512 tokens via:  
+1) Deduplicate semantically similar entries (Jaccard index on keywords).  
+2) Evict non-critical content first: generic descriptions → replace with specific landmarks; text-only if multimodal alternatives exist; oldest entries first. Retain structural collapses, critical infrastructure impacts, rescue operations.  
+3) Validate pre-commit: template checks, keyword uniqueness, specificity thresholds (>3-word phrases preferred). Contextual tiers: critical infrastructure > rescue ops > general destruction.  
+Avoid vague terms ("destroyed" → "steel beams sheared"). Fallback triggers: budget overflow (≥512 tokens), irrelevance flags.  
+</strategy>  
+
+<rationale>  
+Aligns with observed performance gaps in handling ambiguous queries (e.g., Q01 hurricane mislabeling due to missing citations). Explicit landmark prioritization improves recall for location-based questions (Q04 earthquake debris materials), while numeric/actionable details enhance supportability (Q06 fire responder presence). Token efficiency prevents overflow-induced data loss (e.g., Q05 fire vehicle types dropped without landmarks). Strict formatting ensures compatibility with downstream analysis tools requiring structured metadata.  
+</rationale>  
+
+<changes>  
+1) Added contextual tier hierarchy for eviction decisions (critical infrastructure/rescue ops).  
+2) Clarified substitution rules (e.g., "crowd" → "injured civilian cluster", "vague" → "specific landmark/object").  
+3) Specified fallback triggers (budget overflow ≥512 tokens, irrelevance flags).  
+4) Integrated precision metrics (3+ word phrases required) into deduplication/scoring.  
+5) Removed redundant phrasing while preserving token constraints (<512 tokens enforced via merged eviction criteria).  
+</changes>

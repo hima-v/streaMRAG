@@ -1,0 +1,15 @@
+<strategy>
+Prioritize encoding multi-modal, temporally dense facts through structured triples (object, relation, context) focusing on unique objects ("wooden wardrobe"), spatial relations ("left of"), distinguishing attributes ("black top" vs. "navy cardigan"), and narrative actions ("pouring liquid"). Abstract generic details (e.g., "white walls"). Store triples hierarchically: base layer retains atomic facts, higher layers link concepts (e.g., linking clothing items to persons). Include timestamps and room names as context. Apply dynamic pruning using entropy-based scoring to discard least relevant triples when nearing the 512-token limit, preserving critical temporal/spatial dependencies (e.g., sequential events like "after heating the soup"). Cross-reference citations via timestamps/event IDs to ensure coherence.
+</strategy>
+
+<rationale>
+This strategy emphasizes retaining actionable, distinctive information crucial for answering specific queries about object locations, interactions, and timelines. By structuring memories as triples with explicit contexts, the system enables efficient retrieval of connected entities. Temporal density ensures events and states persisting across frames remain accessible, while attribute differentiation resolves ambiguities (e.g., identifying characters by clothing). Pruning focuses on non-critical generics, maintaining capacity for high-value data. Hierarchical organization supports inference without verbose descriptions, aligning with evaluation outcomes where correct answers required precise object-relationship recall.
+</rationale>
+
+<changes>
+- Explicitly defined triple structure with mandatory object, relation, context components  
+- Added emphasis on cross-referencing timestamps/event IDs for ambiguity resolution  
+- Clarified hierarchical abstraction levels (atomic → conceptual linkages)  
+- Specified pruning criteria: preserve triples essential for downstream dependencies  
+- Removed redundant examples to concisely articulate core principles within word limit
+</changes>

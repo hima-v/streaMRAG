@@ -1,0 +1,4 @@
+"Optimize memory storage by strictly enforcing multi-modal preference (prioritize images/videos with identifiable landmarks/objects) and actionable summarization (numerical counts, categorical labels). Structure entries as `mX [source]: [Key detail];` with strict token caps (<512 total). Update logic:  
+1) Remove duplicates via semantic similarity checks (e.g., Jaccard index on keywords);  
+2) Evict lowest-value entries first, defined as: a) Generic descriptions lacking location specificity (e.g., 'crowds' → replace with 'rescue workers'); b) Text-only records when richer media exists; c) Older timestamps.  
+Prioritize contextual relevance during eviction: 1) Structural collapse/fire events > 2) Infrastructure impact (transportation networks) > 3) Operational responses. Pre-commit validation ensures template compliance, keyword uniqueness, and explicit inclusion of numerical/actionable details."

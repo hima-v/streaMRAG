@@ -1,0 +1,16 @@
+<strategy>
+Dynamic precision scaling replaces rigid thresholds, using NLP-derived confidence intervals (±X km based on verb specificity) and semantic coherence checks. Relevance scoring combines cosine similarity, temporal urgency, and geospatial clustering, adjusted by conflict penalties. Adaptive decay modulates forgetting rates using historical event variance. Indexes now include causal/probabilistic links for query context expansion. Validators enforce triadic structure (location/time/object), entity connectivity, and timeline conflicts. Utility-weighted recency governs evictions, preserving critical high-confidence memories while allowing controlled imprecision for dynamic contexts.
+</strategy>
+
+<rationale>
+The updated strategy enhances adaptability through context-sensitive precision handling, improved relevance ranking, and smarter resource allocation. Dynamic thresholds accommodate ambiguous descriptions ("near") versus precise reports, while conflict detection reduces contradictory information. Hierarchical scoring ensures actionable insights prioritize urgent/high-density data. Modular validation prevents unreliable entries, and utility-based evictions balance completeness with practical constraints. These changes address observed failures in citation reliability and evidence retention.
+</rationale>
+
+<changes>
+1. Static thresholds replaced with dynamic NLP-driven confidence intervals (±X km) tied to verb specificity, supported by semantic consistency checks.
+2. Introduced hierarchical relevance scoring (αβγ-weighted formula) incorporating temporal clustering, hazard co-occurrence, and contradiction penalties.
+3. Implemented adaptive λ(t) decay mechanism adjusting forgetting rates using historical event variance analysis.
+4. Expanded indexing with causal/probabilistic relationship graphs for contextual query resolution.
+5. Added modular validation pipeline enforcing triadic structure, entity connectivity, and timeline integrity.
+6. Revised eviction policy using utility-weighted recency metric combining retrieval likelihood and memory age.
+</changes>

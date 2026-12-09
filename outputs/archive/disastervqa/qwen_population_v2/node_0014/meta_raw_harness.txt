@@ -1,0 +1,14 @@
+<harness>
+"Optimize the memory strategy by prioritizing multi-modal, high-evidence content (e.g., images/videos with clear landmarks/objects) and retaining only actionable summaries (e.g., object counts, key events) while enforcing strict token limits. Use structured templates (e.g., `mX [source]: Key details...`) to ensure concise storage. For each update, compare new content against existing memory to avoid redundancy. If eviction occurs, favor retaining contextually critical information (e.g., disaster-specific features like structural collapse, fire sources). Additionally, implement dynamic token allocation based on content complexity: allocate more tokens to multi-modal entries (up to 3× baseline) and fewer to text-only summaries. Explicitly flag entries requiring cross-verification during retrieval queries to improve citation reliability."
+</harness>
+
+<rationale>
+The revised harness adds three critical refinements to address prior shortcomings:
+
+1. **Dynamic Token Allocation**: Multi-modal entries receive priority bandwidth (up to 3× baseline) to capture granular details like vehicle types or debris composition, which single-token allocations previously truncated. Text-heavy entries get compressed further to maintain balance within the 512-token cap.
+
+2. **Cross-Verification Flags**: Entries containing conflicting claims (e.g., ambiguous debris materials) or unverified metadata (e.g., unclear timestamps) are marked for retrieval-phase validation. This mitigates issues like citing non-existent photo IDs (e.g., E10 wildfire case) or misattributing evidence (e.g., conflating "chaotic crowds" with specific materials).
+
+3. **Structural Template Enhancements**: Templates now mandate inclusion of *disaster taxonomy tags* (e.g., `#wildfire`, `#flood`) alongside spatial descriptors, enabling faster semantic filtering during query resolution. Example: `"m7 #wildfire: Flames consuming a pine forest..."` instead of generic descriptions.
+
+This balances precision and capacity while directly addressing failure modes observed across hurricanes/floods (geospatial specificity), earthquakes (material identification), fires (equipment counts), and wildfires (cross-verification gaps). Dynamic allocation ensures critical multimodal evidence persists despite strict limits, reducing both invalid citations and evidence omissions."

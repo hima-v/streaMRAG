@@ -1,0 +1,429 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A group of firefighters and emergency medical technicians are gathered outside a multi-story building. The building has several fire trucks and ladders set up, indicating a fire emergency. The firefighters are wearing yellow and orange uniforms and helmets. There is an American flag visible in the scene. The time is 03:14 UTC on February 25, 2017.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A group of firefighters and emergency medical technicians are gathered outside a multi-story building. The building has several fire trucks and ladders set up, indicating a fire emergency. The firefighters are wearing yellow and orange uniforms and helmets. There is an American flag visible in the scene. The time is 03:14 UTC on February 25, 2017.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 107,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 107,
+    "n_lines": 1,
+    "secs": 3.09
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A firefighter is standing on top of a fire truck, looking at a large fire in a building. The fire truck has the text 'E-14' on it. The time is 19:00 UTC on May 13, 2017.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A firefighter is standing on top of a fire truck, looking at a large fire in a building. The fire truck has the text 'E-14' on it. The time is 19:00 UTC on May 13, 2017.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 192,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 192,
+    "n_lines": 2,
+    "secs": 2.65
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large explosion has occurred, with a vehicle on fire and debris scattered around. There is a black smoke plume rising into the sky. The time is 13:57 UTC on June 1, 2017.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large explosion has occurred, with a vehicle on fire and debris scattered around. There is a black smoke plume rising into the sky. The time is 13:57 UTC on June 1, 2017.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 267,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 267,
+    "n_lines": 3,
+    "secs": 2.31
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large fire is burning on top of a building, with fire trucks and firefighters present. The building has signs for 'EZ Pay' and 'MetroPOS'. The time is 00:20 UTC on June 25, 2017.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large fire is burning on top of a building, with fire trucks and firefighters present. The building has signs for 'EZ Pay' and 'MetroPOS'. The time is 00:20 UTC on June 25, 2017.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 351,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 351,
+    "n_lines": 4,
+    "secs": 2.6
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large fire is burning on top of a building, with fire trucks and firefighters present. The building has signs for 'EZ Pay' and 'MetroPOS'. The time is 00:20 UTC on June 25, 2017.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large fire is burning on top of a building, with fire trucks and firefighters present. The building has signs for 'EZ Pay' and 'MetroPOS'. The time is 00:20 UTC on June 25, 2017.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A large fire is burning on top of a building, with fire trucks and firefighters present. The building has signs for 'EZ Pay' and 'MetroPOS'. The time is 00:20 UTC on June 25, 2017."
+        ],
+        "tokens_after": 351,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large fire is burning on top of a building, with fire trucks and firefighters present. The building has signs for 'EZ Pay' and 'MetroPOS'. The time is 00:20 UTC on June 25, 2017.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large fire is burning on top of a building, with fire trucks and firefighters present. The building has signs for 'EZ Pay' and 'MetroPOS'. The time is 00:20 UTC on June 25, 2017.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A large fire is burning on top of a building, with fire trucks and firefighters present. The building has signs for 'EZ Pay' and 'MetroPOS'. The time is 00:20 UTC on June 25, 2017."
+        ],
+        "tokens_after": 351,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 351,
+    "n_lines": 4,
+    "secs": 4.83
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large fire is burning on the roof of a two-story building. The building has a red roof and white walls. There is a blue car parked in front of the building. The time is 00:43 UTC on July 21, 2017.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large fire is burning on the roof of a two-story building. The building has a red roof and white walls. There is a blue car parked in front of the building. The time is 00:43 UTC on July 21, 2017.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 436,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 436,
+    "n_lines": 5,
+    "secs": 2.79
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large fire is burning on the roof of a two-story building. The building has a red roof and white walls. There is a blue car parked in front of the building. The time is 00:43 UTC on July 21, 2017.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large fire is burning on the roof of a two-story building. The building has a red roof and white walls. There is a blue car parked in front of the building. The time is 00:43 UTC on July 21, 2017.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A large fire is burning on the roof of a two-story building. The building has a red roof and white walls. There is a blue car parked in front of the building. The time is 00:43 UTC on July 21, 2017."
+        ],
+        "tokens_after": 436,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large fire is burning on the roof of a two-story building. The building has a red roof and white walls. There is a blue car parked in front of the building. The time is 00:43 UTC on July 21, 2017.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large fire is burning on the roof of a two-story building. The building has a red roof and white walls. There is a blue car parked in front of the building. The time is 00:43 UTC on July 21, 2017.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A large fire is burning on the roof of a two-story building. The building has a red roof and white walls. There is a blue car parked in front of the building. The time is 00:43 UTC on July 21, 2017."
+        ],
+        "tokens_after": 436,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 436,
+    "n_lines": 5,
+    "secs": 5.59
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large explosion has occurred, with a vehicle on fire and debris scattered around. There is a black smoke plume rising into the sky. The time is 13:57 UTC on June 1, 2017.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large explosion has occurred, with a vehicle on fire and debris scattered around. There is a black smoke plume rising into the sky. The time is 13:57 UTC on June 1, 2017.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A large explosion has occurred, with a vehicle on fire and debris scattered around. There is a black smoke plume rising into the sky. The time is 13:57 UTC on June 1, 2017."
+        ],
+        "tokens_after": 436,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large explosion has occurred, with a vehicle on fire and debris scattered around. There is a black smoke plume rising into the sky. The time is 13:57 UTC on June 1, 2017.\", \"sources\": [\"E03\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large explosion has occurred, with a vehicle on fire and debris scattered around. There is a black smoke plume rising into the sky. The time is 13:57 UTC on June 1, 2017.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A large explosion has occurred, with a vehicle on fire and debris scattered around. There is a black smoke plume rising into the sky. The time is 13:57 UTC on June 1, 2017."
+        ],
+        "tokens_after": 436,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 436,
+    "n_lines": 5,
+    "secs": 4.52
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large fire is burning on the roof of a building. The building has a red roof and white walls. There is a blue car parked in front of the building. The time is 00:43 UTC on July 21, 2017.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large fire is burning on the roof of a building. The building has a red roof and white walls. There is a blue car parked in front of the building. The time is 00:43 UTC on July 21, 2017.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 519,
+        "duplicates_rejected": 0
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large fire is burning on the roof of a building. The building has a red roof and white walls. There is a blue car parked in front of the building. The time is 00:43 UTC on July 21, 2017.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large fire is burning on the roof of a building. The building has a red roof and white walls. There is a blue car parked in front of the building. The time is 00:43 UTC on July 21, 2017.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 519,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m1",
+        "text": "A group of firefighters and emergency medical technicians are gathered outside a multi-story building. The building has several fire trucks and ladders set up, indicating a fire emergency. The firefighters are wearing yellow and orange uniforms and helmets. There is an American flag visible in the scene. The time is 03:14 UTC on February 25, 2017.",
+        "sources": ["E01"]
+      }
+    ],
+    "tokens": 412,
+    "n_lines": 5,
+    "secs": 4.87
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large fire is burning on the roof of a building. The building has a red roof and white walls. There is a blue car parked in front of the building. The time is 00:43 UTC on July 21, 2017.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large fire is burning on the roof of a building. The building has a red roof and white walls. There is a blue car parked in front of the building. The time is 00:43 UTC on July 21, 2017.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A large fire is burning on the roof of a building. The building has a red roof and white walls. There is a blue car parked in front of the building. The time is 00:43 UTC on July 21, 2017."
+        ],
+        "tokens_after": 412,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large fire is burning in an industrial area, with black smoke rising into the sky. The fire is near a building with a white roof and a blue car parked in front of it. The time is 03:41 UTC on September 8, 2017.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large fire is burning in an industrial area, with black smoke rising into the sky. The fire is near a building with a white roof and a blue car parked in front of it. The time is 03:41 UTC on September 8, 2017.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 498,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 1,
+    "tokens": 498,
+    "n_lines": 6,
+    "secs": 5.51
+  }
+]

@@ -1,0 +1,406 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo from 2017-09-21 04:40 UTC shows a night scene with a partially collapsed building.\", \"sources\": [\"E01\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"...\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo from 2017-09-21 04:40 UTC shows a night scene with a partially collapsed building.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "...",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2", "update of unknown line m1"],
+        "tokens_after": 60
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 60,
+    "n_lines": 1,
+    "secs": 2.24
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A black car is parked on a cracked road with a large crack in the asphalt.\", \"sources\": [\"E02\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A social media photo from 2017-09-21 04:40 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.\", \"sources\": [\"E01\", \"E02\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A black car is parked on a cracked road with a large crack in the asphalt.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A social media photo from 2017-09-21 04:40 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.",
+              "sources": ["E01", "E02"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 142
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 142,
+    "n_lines": 2,
+    "secs": 3.46
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo from 2017-09-21 06:18 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.\", \"sources\": [\"E03\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A social media photo from 2017-09-21 04:40 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo from 2017-09-21 06:18 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A social media photo from 2017-09-21 04:40 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [],
+        "tokens_after": 174
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 174,
+    "n_lines": 2,
+    "secs": 4.2
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo from 2017-09-21 06:50 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.\", \"sources\": [\"E04\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A social media photo from 2017-09-21 04:40 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.\", \"sources\": [\"E01\"]}], \"delete\": [\"m3\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo from 2017-09-21 06:50 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A social media photo from 2017-09-21 04:40 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m3"]
+        },
+        "problems": [],
+        "tokens_after": 174
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 174,
+    "n_lines": 2,
+    "secs": 4.21
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo from 2017-09-21 07:14 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.\", \"sources\": [\"E05\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A social media photo from 2017-09-21 04:40 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo from 2017-09-21 07:14 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A social media photo from 2017-09-21 04:40 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 250
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 250,
+    "n_lines": 3,
+    "secs": 3.81
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo from 2017-09-21 07:16 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.\", \"sources\": [\"E06\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A social media photo from 2017-09-21 04:40 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo from 2017-09-21 07:16 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A social media photo from 2017-09-21 04:40 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 326
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 326,
+    "n_lines": 4,
+    "secs": 4.24
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo from 2017-09-21 08:35 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.\", \"sources\": [\"E07\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A social media photo from 2017-09-21 04:40 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo from 2017-09-21 08:35 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A social media photo from 2017-09-21 04:40 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 402
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 402,
+    "n_lines": 5,
+    "secs": 4.08
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo from 2017-09-21 08:44 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.\", \"sources\": [\"E08\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A social media photo from 2017-09-21 04:40 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo from 2017-09-21 08:44 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A social media photo from 2017-09-21 04:40 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 478
+      }
+    ],
+    "eviction_policy": "oldest",
+    "tokens": 478,
+    "n_lines": 6,
+    "secs": 4.0
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo from 2017-09-21 10:33 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.\", \"sources\": [\"E09\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A social media photo from 2017-09-21 04:40 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo from 2017-09-21 10:33 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A social media photo from 2017-09-21 04:40 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 554
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo from 2017-09-21 10:33 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.\", \"sources\": [\"E09\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A social media photo from 2017-09-21 04:40 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo from 2017-09-21 10:33 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A social media photo from 2017-09-21 04:40 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2"],
+        "tokens_after": 554
+      }
+    ],
+    "eviction_policy": "oldest",
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m1",
+        "text": "A social media photo from 2017-09-21 04:40 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.",
+        "sources": ["E01", "E02"]
+      }
+    ],
+    "tokens": 456,
+    "n_lines": 6,
+    "secs": 8.72
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo from 2017-09-21 10:48 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.\", \"sources\": [\"E10\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A social media photo from 2017-09-21 06:50 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo from 2017-09-21 10:48 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A social media photo from 2017-09-21 06:50 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2", "update of unknown line m1"],
+        "tokens_after": 533
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A social media photo from 2017-09-21 10:48 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.\", \"sources\": [\"E10\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"A social media photo from 2017-09-21 06:50 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A social media photo from 2017-09-21 10:48 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "A social media photo from 2017-09-21 06:50 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["delete of unknown line m2", "update of unknown line m1"],
+        "tokens_after": 533
+      }
+    ],
+    "eviction_policy": "oldest",
+    "fallback": "budget_evict_oldest",
+    "evicted": [
+      {
+        "id": "m4",
+        "text": "A social media photo from 2017-09-21 06:50 UTC shows a night scene with a partially collapsed building and a black car parked on a cracked road with a large crack in the asphalt.",
+        "sources": ["E04"]
+      }
+    ],
+    "tokens": 457,
+    "n_lines": 6,
+    "secs": 8.36
+  }
+]

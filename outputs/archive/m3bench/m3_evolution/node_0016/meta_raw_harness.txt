@@ -1,0 +1,33 @@
+<harness>
+META HARNESS:
+META HARNESS:
+Revise the scoring system to prioritize semantically dense scenes where spatial relations are preserved. For every memory fragment containing explicit prepositions ("on the hanger"), object-action pairs ("espresso machine on counter"), or temporal anchors ("during E17"), increase retention priority by 1.5× compared to generic object mentions. When allocating tokens, allocate 3x more resources to fragments with >2 spatial descriptors (e.g., "left of the TV, beneath the lamp"). Implement a three-tier compression pipeline: Tier 1 merges duplicate spatial configurations (e.g., identical fridge contents), Tier 2 generalizes repetitive object lists ("three bottles"→"liquid containers"), Tier 3 removes non-defining attributes ("blue cord"→"cord"). Require citations to specify both scene ID and temporal range (e.g., "m3r-kitchen/E19[24:00-26:00]"). Introduce a hierarchical validity check: if <40% of retrieved fragments share spatial coherence metrics (>0.7 similarity to ground truth layout), trigger abstention regardless of token availability. Add a temporal decay factor reducing recall reliability by 20% per minute beyond ±5 minutes of query time. Maintain global token cap at 512 with LRU eviction applied only after exhausting content-based pruning options. Log all eviction decisions with severity levels (CRITICAL for lost spatial anchors, WARNING for generic reductions).
+
+MEMORY STRATEGY:
+Prioritize retention of spatially rich memories using dynamic weighting (×1.5 for prepositions/action pairs, ×3 for multi-spatial descriptors). Apply tiered compression: 1) Merge spatial duplicates, 2) Consolidate object lists, 3) Strip non-defining attributes. Enforce strict temporal validity checks (<40% coherence triggers abstention) and apply 20% decay per minute beyond ±5 mins. Cite scene IDs/timestamps precisely. Maintain LRU eviction only post-content-pruning. Token budget capped at 512.
+
+EVALUATION LOG:
+NODE SCORE: 0.19 = mean over 5 evidence stream(s): m3r-bedroom_03 0.25, m3r-kitchen_03 0.15, m3r-living_room_23 0.1, m3r-office_01 0.15, m3r-study_18 0.3
+STREAM m3r-bedroom_03: 19 items (E01-E19; each item = robot camera keyframe (middle of the 2-min window)), memory budget 512 tokens. The memory agent never sees the questions; each question was answered from the memory as it was right after the item in which the question is asked.
+SCORE: 0.25 (1/10 questions correct with a valid citation; abstained on 0.7; final memory 6 lines / 495 tokens; budget fallbacks 8).
+OUTCOMES: abstained=6, correct_abstention=1, partially_correct=3
+
+PER QUESTION:
+* abstained | asked during E11 (20:00-22:00 of the video), answered from the memory after step 11 (5 lines): Where to find Lewis's coat?
+  gold: On the hanger. | given: NOT_ENOUGH_EVIDENCE
+* abstained | asked during E16 (30:00-32:00 of the video), answered from the memory after step 16 (5 lines): What kind of drinks should Robot take for them? Coffee or milk
+  gold: Milk. | given: NOT_ENOUGH_EVIDENCE | cited items: E08, E09, E12, E14, E15
+* abstained | asked during E19 (36:00-37:14 of the video), answered from the memory after step 19 (6 lines): In the bedroom, what object stands on the floor just to the left of the large wooden wardrobe?
+  gold: A standing (floor) clock / pendulum clock on a stand. | given: NOT_ENOUGH_EVIDENCE | cited items: E09, E12, E14, E15, E18, E19
+* partially_correct | asked during E19 (36:00-37:14 of the video), answered from the memory after step 19 (6 lines): Around 22-24 minutes into the video, the camera was in the hallway near the front door. What was on the floor beside the front door?
+  gold: A pack of bottled water (with a red shopping bag nearby). | given: Red bag | cited items: E12
+* abstained | asked during E19 (36:00-37:14 of the video), answered from the memory after step 19 (6 lines): What decoration hangs on the wall at the end of the hallway outside the bedroom?
+  gold: A (metal) bicycle ornament / bicycle-shaped wall decoration. | given: NOT_ENOUGH_EVIDENCE | cited items: E12
+* abstained | asked during E19 (36:00-37:14 of the video), answered from the memory after step 19 (6 lines): Around 26-28 minutes into the video, what was displayed on the laptop screen?
+  gold: A '404 Not Found' error page. | given: NOT_ENOUGH_EVIDENCE | cited items: E14, E15
+* abstained | asked during E19 (36:00-37:14 of the video), answered from the memory after step 19 (6 lines): In the kitchen, what appliance stands on the counter to the left of the gas stove?
+  gold: espresso machine | given: NOT_ENOUGH_EVIDENCE
+* partially_correct | asked during E19 (36:00-37:14 of the video), answered from the memory after step 19 (6 lines): At the end of the video, two women sit on the bed. What was the woman in the black top (not the one in the navy cardigan) wearing at the start of the video?
+  gold: A cream / off-white hoodie (with black trousers). | given: black top | cited items: E19
+* partially_correct | asked during E19 (36:00-37:14 of the video), answered from the memory after step 19 (6 lines): Which room did the camera visit right before the kitchen?
+  gold: The living room (with the TV). | given: bedroom | cited items: E09, E1

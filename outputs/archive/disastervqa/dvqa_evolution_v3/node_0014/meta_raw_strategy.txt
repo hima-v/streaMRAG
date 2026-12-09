@@ -1,0 +1,11 @@
+<strategy>
+Prioritize retaining evidence tied to critical disaster indicators (e.g., obstructions, hazards, impacted infrastructure) via dynamic scoring based on query relevance likelihood. Pre-filter inputs using regex patterns targeting disaster-specific terms (e.g., \b(flood|fire|collapse)\b, \b(obstructed|blocked|burnt)\b). Retain citations linking to high-value queries (keywords like "obstruction," "casualty"). Decay relevance scores exponentially (20% per hour). Evict lowest-score entries first when exceeding 512 tokens, except those above a threshold (≥0.3). Summarize entries concisely (bullet points with citations) to conserve space. Validate deletions against synthetic test sets pre-deployment.
+</strategy>
+
+<rationale>
+This strategy enhances efficiency by focusing on actionable disaster intelligence while managing computational constraints. Explicit keyword filtering reduces noise early, ensuring only relevant contextual details persist. Dynamic scoring with exponential decay adapts to recency, prioritizing timely information without manual intervention. Token-aware evictions balance capacity limits with quality thresholds, minimizing data loss of high-stakes insights. Citations ensure traceability, while validation protocols prevent errors from premature deletions.
+</rationale>
+
+<changes>
+Added explicit regex-based preprocessing to discard non-disaster metadata before processing. Implemented priority decay using continuous-time exponential functions (`score_t = score₀ × e^(-λ×Δt)` where λ≈0.231/hour) instead of fixed percentages. Expanded summary format requirements to enforce bullet-point lists with embedded citations. Increased deletion threshold flexibility (now allowing ≥0.3 score overrides age rules). Enhanced evaluation metrics to include token savings ratios and decay-triggered evictions tracking.
+</changes>

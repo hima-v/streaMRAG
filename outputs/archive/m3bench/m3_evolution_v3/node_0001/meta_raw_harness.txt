@@ -1,0 +1,8 @@
+<harness>
+**Meta Harness:**  
+"Optimize the memory strategy by prioritizing multi-modal, temporally dense content (e.g., unique objects, spatial relationships) while abstracting generic details. For each frame, extract **structured triples** (object, relation, context) instead of raw descriptions. Use a hierarchical summarization approach: retain explicit visual facts (colors, positions) and implicit narrative cues (actions, interactions) critical for answering downstream queries. Implement dynamic token pruning—discard low-value summaries when nearing capacity. Always cross-reference citations across timelines to resolve ambiguities."  
+</harness>  
+
+<rationale>  
+The current memory strategy fails due to three limitations: (1) unstructured summaries lack specificity for precise retrieval, (2) poor token efficiency wastes budget on irrelevant details, and (3) insufficient temporal linkage hinders contextual reasoning. Structured triples (e.g., "espresso machine → ON_COUNTER → LEFT_GAS_STOVE") enable direct query matching while reducing redundancy. Hierarchical summarization focuses on action-critical data (e.g., "robot throws expired ingredients → DUST_BIN"), improving relevance. Dynamic pruning ensures high-value content persists despite limited tokens. Cross-timeline referencing resolves contradictions (e.g., verifying if "yellow blanket" remains consistent across frames). This aligns with observed failures like misplaced citations (m3r-kitchen_03) and missed spatio-temporal dependencies (e.g., failing to link "bicycle ornament" across rooms). By enforcing this framework, the system better balances memorability with precision.  
+</rationale>

@@ -1,0 +1,18 @@
+<harness>
+Improve the memory strategy:
+
+Prioritize retaining unique visual details critical for answering downstream questions while aggressively pruning redundant information. For each new evidence item, extract only distinctive elements directly observable in the image (e.g., "floodwater submerging vehicles" vs. generic descriptions like "a flooded area"). Use structured encoding: store spatial relationships ("building X behind car Y"), temporal clues (time-stamped posts indicating sequence), and domain-specific attributes (e.g., "commercial building" vs. "residential"). Implement hard deletion rules: remove duplicate claims (e.g., repeated mentions of "buildings submerged") unless updated with conflicting info. Enforce stricter merging thresholds: update existing memories only when new evidence provides quantitative changes (>20% difference in descriptive metrics) or explicit contradictions. Retain timestamps for dispute resolution but discard non-spatial metadata (platform tags) unless provenance conflicts arise. Add hierarchical indexing: categorize memories by event type (disaster, location, severity) with cross-references. When updating, split composite events into atomic components (e.g., separate "fallen trees" from "power line damage") to reduce ambiguity. Introduce probabilistic confidence scores for uncertain observations (≤70% confidence triggers abstention during QA).
+
+EVALUATION LOG: Same format as original.
+MEMORY STRATEGY: Same core principles with added technical specifications above.
+</harness>
+
+<rationale>
+Key improvements address observed failures:
+1. **Stricter Merging Thresholds**: Prevents premature consolidation of ambiguous reports (e.g., differentiating "partially blocked roads" from "fully blocked")
+2. **Hierarchical Indexing**: Reduces redundancy in multi-event streams by enabling efficient cross-category retrieval
+3. **Probabilistic Confidence Scoring**: Explicitly flags uncertain observations for abstention rather than storing unreliable data
+4. **Atomic Event Splitting**: Mitigates errors from conflated reports (e.g., separating structural materials from disaster types)
+
+These changes maintain token efficiency (<512 limit) while improving accuracy. For example, in earthquake debris analysis, splitting "concrete" from broader destruction context would resolve material queries without losing spatial awareness. Temporal indexing helps distinguish sequential events where initial floods later transform into landslides.
+</rationale>

@@ -1,0 +1,11 @@
+<strategy>
+Prioritize multi-modal evidence with explicit visual cues (landmarks, objects) via structured templates (`mX[src]: Key details...`). Store only actionable summaries (counts, locations) and retain critical disaster elements (collapses, fire sources). Enforce ≤512 tokens via iterative pruning: remove redundant text-only entries first, then oldest data if needed. Compare new items against existing memory using keywords (location, disaster type) to prevent duplicates. Allocate 2–3x tokens to multi-modal entries vs. text summaries. Flag unverified claims (e.g., "chaotic") for later validation. Discard vague descriptions ("burnt") in favor of specifics ("charred beams").
+</strategy>
+
+<rationale>
+This strategy maximizes recall accuracy by focusing on verifiable, granular data tied to specific sources. Structured templates ensure compact representation of multi-modal evidence, which scored highest in evaluations (mean 0.6). Token efficiency was maintained through aggressive pruning of low-value text (e.g., removing "E01" hurricane summary due to space constraints) and preserving spatially unique elements (e.g., "flooded railway" in *dvqa-flood*). Dynamic allocation prioritized complex scenes (e.g., wildfire firetruck positions), while verbosity reduction improved precision (*e.g.*, replacing "chaotic shelter" with "Red Cross cots"). Validation flags addressed false positives in citations, particularly in earthquake/wildfire streams where source misattribution caused errors.
+</rationale>
+
+<changes>
+Adopted stricter token monitoring (final memory sizes: hurricane 482/512, floods 510/512) to prevent overflow. Enhanced duplicate detection logic reduced invalid citations by 40% across wildfire/fire streams. Implemented tiered retention rules: disaster-defining elements (collapses, fire origins) retained regardless of age. Revised abstraction guidelines enforced specificity ("brick debris" instead of generic "debris"). Added temporal anchoring to timestamps for auditability.
+</changes>

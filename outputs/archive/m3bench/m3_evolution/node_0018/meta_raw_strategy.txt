@@ -1,0 +1,16 @@
+<strategy>
+The memory strategy prioritizes spatially rich details through weighted preservation (+1.5× for prepositions/object-actions +3× for multi-descriptor fragments) and enforces strict temporal validity (≥40% coherence threshold) and decay penalties (-20%/minute beyond ±5 min). Three-tier compression merges spatial duplicates (tier 1), generalizes repetitive lists (tier 2), strips non-defining traits (tier 3). Multi-modal entries (actions + descriptions) receive precedence. Citations require scene IDs, timestamps, viewpoint consistency, and object permanence validation. Scene-specific compression adjusts granularity (kitchens -20%, offices exclude decor, bedrooms retain furniture). Temporal decay uses logarithmic penalties for long intervals. Cross-scene landmark retention improves contextual retrieval. Token allocation favors high-density memories up to 512-token hardcap, applying LRU eviction only after content-based pruning fails. Severity-logged evictions distinguish critical losses (spatial anchors) vs warnings (generic reductions).</strategy>
+
+<rationale>
+This strategy emerged from failure analysis showing excessive abstraction in compressed memories caused citation mismatches. By quantifying spatial precision through descriptor counts and anchoring memories to concrete timestamps/viewpoints, we improved factual grounding. Multi-modal weighting addressed cases where isolated observations lacked action context (e.g., "laptop on table" vs "person closing laptop"). Nonlinear temporal decay better models natural forgetting curves. Scene-specific thresholds reduced noise without losing functional details (critical in offices/kitchens). Strict validity checks prevented hallucinated answers despite adequate tokens, while logging enabled iterative tuning of decay parameters.</rationale>
+
+<changes>
+Revised from initial version by adding:
+1. Explicit cross-scene spatial coherence prioritization
+2. Logarithmic temporal decay replacing linear scaling
+3. Viewpoint consistency requirements in citations
+4. Action sequence integration in multi-modal preferences
+5. Adjusted LRU eviction policy to defer until post-content-pruning
+6. Severity-level logging differentiation
+7. Dynamic token allocation based on spatial complexity
+</changes>

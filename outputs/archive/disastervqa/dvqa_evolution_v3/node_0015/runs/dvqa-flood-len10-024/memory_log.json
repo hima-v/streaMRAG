@@ -1,0 +1,396 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Flooded area with submerged RVs, high water level, overcast sky, earthy tones\", \"sources\": [\"E01\"]}], \"update\": [{\"id\": \"E01\", \"text\": \"Flooded area with submerged RVs, high water level, overcast sky\", \"sources\": [\"E01\"]}], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Flooded area with submerged RVs, high water level, overcast sky, earthy tones",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [
+            {
+              "id": "E01",
+              "text": "Flooded area with submerged RVs, high water level, overcast sky",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": []
+        },
+        "problems": ["update of unknown line E01"],
+        "tokens_after": 46,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a flooded area with several recreational vehicles (RVs) partially submerged in muddy water. The scene is surrounded by trees and vegetation. The water level is high, covering the lower parts of the RVs and the ground around them. The sky is overcast, suggesting recent or ongoing rainfall. There is no readable text in the image. The overall color palette is dominated by earthy tones of brown and green, with the water appearing murky. The quantity of vehicles is",
+      "secs": 2.79
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 46,
+    "n_lines": 1,
+    "secs": 4.98
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Flooded street with vehicles navigating through water. Overcast sky, brown, murky water.\", \"sources\": [\"E02\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Flooded area with submerged RVs, high water level, overcast sky, earthy tones.\", \"sources\": [\"E01\"]}], \"delete\": [\"m1\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Flooded street with vehicles navigating through water. Overcast sky, brown, murky water.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Flooded area with submerged RVs, high water level, overcast sky, earthy tones.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m1"]
+        },
+        "problems": ["update of unknown line m1"],
+        "tokens_after": 46,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a flooded street with several vehicles, including a minivan, navigating through the water. The street is lined with buildings and shops, and there are umbrellas visible, suggesting it might be raining. The water is brown and murky, indicating possible pollution or recent rainfall. The sky is overcast, and the overall scene appears to be in an urban area. There is no readable text in the image.",
+      "secs": 2.5
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 46,
+    "n_lines": 1,
+    "secs": 4.78
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Flooded area with muddy water, partially submerged car, scattered objects, rising water.\", \"sources\": [\"E03\"]}], \"update\": [{\"id\": \"m2\", \"text\": \"Flooded street with vehicles navigating through water. Overcast sky, brown, murky water.\", \"sources\": [\"E02\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Flooded area with muddy water, partially submerged car, scattered objects, rising water.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m2",
+              "text": "Flooded street with vehicles navigating through water. Overcast sky, brown, murky water.",
+              "sources": ["E02"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": ["update of unknown line m2"],
+        "tokens_after": 45,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a flooded area with muddy water covering the ground. A partially submerged car is visible in the water, and there are some scattered objects, including a piece of paper. The area is next to a building with balconies and a metal roof structure. The water is brown and appears to be rising, indicating a flood situation. There is no readable text in the image.",
+      "secs": 2.14
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 45,
+    "n_lines": 1,
+    "secs": 4.34
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Flooded street with people walking through waist-deep water, wearing traditional Indian attire. Urban area with buildings, trees, and shops visible. Water is brown and murky, indicating possible contamination. Overcast sky suggests recent or ongoing rainfall.\", \"sources\": [\"E04\"]}]}, {\"update\": [{\"id\": \"m3\", \"text\": \"Flooded area with muddy water, partially submerged car, scattered objects, rising water. People walking through waist-deep water, wearing traditional Indian attire. Urban area with buildings, trees, and shops visible. Water is brown and murky, indicating possible contamination. Overcast sky suggests recent or ongoing rainfall.\", \"sources\": [\"E04\", \"m3\"]}]}, {\"delete\": [\"m3\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Flooded street with people walking through waist-deep water, wearing traditional Indian attire. Urban area with buildings, trees, and shops visible. Water is brown and murky, indicating possible contamination. Overcast sky suggests recent or ongoing rainfall.",
+              "sources": ["E04"]
+            }
+          ]
+        },
+        "problems": [],
+        "tokens_after": 120,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a group of people walking through a flooded street. The water is up to their waists, and they are wearing various types of clothing, including traditional Indian attire. The scene appears to be in an urban area with buildings, trees, and shops visible in the background. The water is brown and murky, indicating it may be contaminated. The sky is overcast, suggesting recent or ongoing rainfall. There is no readable text in the image.",
+      "secs": 2.59
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 120,
+    "n_lines": 2,
+    "secs": 6.72
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Person in muddy water holding a rope, wearing a white shirt. Small boat or raft visible.\", \"sources\": [\"E05\"]}], \"update\": [{\"id\": \"m3\", \"text\": \"Flooded area with muddy water, partially submerged car, scattered objects, rising water. Person in muddy water holding a rope, wearing a white shirt. Small boat or raft visible.\", \"sources\": [\"E03\", \"E05\"]}], \"delete\": [\"m4\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Person in muddy water holding a rope, wearing a white shirt. Small boat or raft visible.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m3",
+              "text": "Flooded area with muddy water, partially submerged car, scattered objects, rising water. Person in muddy water holding a rope, wearing a white shirt. Small boat or raft visible.",
+              "sources": ["E03", "E05"]
+            }
+          ],
+          "delete": ["m4"]
+        },
+        "problems": [],
+        "tokens_after": 134,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a person in a body of water, holding onto a long, thick rope. The water appears to be muddy and brown. The person is wearing a white shirt. There is a small boat or raft partially visible in the water behind the person. The scene is likely taking place in a flood or a river. The water is calm, with gentle ripples. There is no readable text in the image.",
+      "secs": 2.51
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 134,
+    "n_lines": 2,
+    "secs": 5.35
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Flooded street with muddy water up to people's waists, wading through. Damaged buildings on both sides. Casual clothing, recent or ongoing flood.\", \"sources\": [\"E06\"]}], \"update\": [{\"id\": \"m3\", \"text\": \"Flooded area with muddy water, partially submerged car, scattered objects, rising water. Person in muddy water holding a rope, wearing a white shirt. Small boat or raft visible.\", \"sources\": [\"E03\", \"E05\"]}], \"delete\": [\"m5\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Flooded street with muddy water up to people's waists, wading through. Damaged buildings on both sides. Casual clothing, recent or ongoing flood.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m3",
+              "text": "Flooded area with muddy water, partially submerged car, scattered objects, rising water. Person in muddy water holding a rope, wearing a white shirt. Small boat or raft visible.",
+              "sources": ["E03", "E05"]
+            }
+          ],
+          "delete": ["m5"]
+        },
+        "problems": [],
+        "tokens_after": 148,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a group of people walking through a flooded street. The water is up to their waists, and they are wading through the muddy, brown water. The street is lined with buildings on both sides, and some of the structures appear to be damaged or destroyed. The people are wearing casual clothing, and the scene suggests a recent or ongoing flood. The overall color palette is dominated by earthy tones, with the water being a muddy brown and the buildings a mix",
+      "secs": 2.52
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 148,
+    "n_lines": 2,
+    "secs": 5.73
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Military personnel in camouflage uniforms and life jackets transport people in a boat through a flooded area.\", \"sources\": [\"E07\"]}], \"update\": [{\"id\": \"m6\", \"text\": \"Flooded street with muddy water up to people's waists, wading through. Damaged buildings on both sides. Casual clothing, recent or ongoing flood. Military personnel in camouflage uniforms and life jackets transport people in a boat through a flooded area.\", \"sources\": [\"E06\", \"E07\"]}], \"delete\": [\"m3\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Military personnel in camouflage uniforms and life jackets transport people in a boat through a flooded area.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m6",
+              "text": "Flooded street with muddy water up to people's waists, wading through. Damaged buildings on both sides. Casual clothing, recent or ongoing flood. Military personnel in camouflage uniforms and life jackets transport people in a boat through a flooded area.",
+              "sources": ["E06", "E07"]
+            }
+          ],
+          "delete": ["m3"]
+        },
+        "problems": [],
+        "tokens_after": 150,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a group of people being transported in a boat by military personnel. The scene appears to be taking place in a flooded area, with water reaching up to the boat's sides. The military personnel are wearing camouflage uniforms and life jackets, while the people in the boat are dressed in casual clothing. The background includes trees and other vegetation, indicating a natural setting. The water is brown and murky, suggesting it may be contaminated or dirty. The overall scene conveys a sense",
+      "secs": 2.43
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 150,
+    "n_lines": 2,
+    "secs": 5.61
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Flooded railway yard with blue and white train carriages on elevated tracks. Water up to tracks, scattered objects floating.\", \"sources\": [\"E08\"]}], \"update\": [{\"id\": \"m6\", \"text\": \"Flooded street with muddy water up to people's waists, wading through. Damaged buildings on both sides. Casual clothing, recent or ongoing flood. Military personnel in camouflage uniforms and life jackets transport people in a boat through a flooded area.\", \"sources\": [\"E06\", \"E07\"]}], \"delete\": [\"m7\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Flooded railway yard with blue and white train carriages on elevated tracks. Water up to tracks, scattered objects floating.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m6",
+              "text": "Flooded street with muddy water up to people's waists, wading through. Damaged buildings on both sides. Casual clothing, recent or ongoing flood. Military personnel in camouflage uniforms and life jackets transport people in a boat through a flooded area.",
+              "sources": ["E06", "E07"]
+            }
+          ],
+          "delete": ["m7"]
+        },
+        "problems": [],
+        "tokens_after": 154,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a flooded railway yard with multiple blue and white train carriages parked on elevated tracks. The water is up to the tracks, and there are some scattered objects floating on the water's surface. The sky is overcast, and there are buildings and trees in the background. The scene appears to be in a rural or semi-urban area.",
+      "secs": 2.2
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 154,
+    "n_lines": 2,
+    "secs": 5.54
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"People walking through floodwaters, carrying items like a baby in a basin, a suitcase, and other belongings. Water up to ankles, using makeshift boats to navigate.\", \"sources\": [\"E09\"]}], \"update\": [{\"id\": \"m6\", \"text\": \"Flooded street with muddy water up to people's waists, wading through. Damaged buildings on both sides. Casual clothing, recent or ongoing flood. Military personnel in camouflage uniforms and life jackets transport people in a boat through a flooded area.\", \"sources\": [\"E06\", \"E07\"]}], \"delete\": [\"m8\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "People walking through floodwaters, carrying items like a baby in a basin, a suitcase, and other belongings. Water up to ankles, using makeshift boats to navigate.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m6",
+              "text": "Flooded street with muddy water up to people's waists, wading through. Damaged buildings on both sides. Casual clothing, recent or ongoing flood. Military personnel in camouflage uniforms and life jackets transport people in a boat through a flooded area.",
+              "sources": ["E06", "E07"]
+            }
+          ],
+          "delete": ["m8"]
+        },
+        "problems": [],
+        "tokens_after": 166,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a group of people walking through floodwaters, carrying items such as a baby in a basin, a suitcase, and other belongings. The scene appears to be in an urban area with buildings and trees in the background. The water is up to the ankles of the people, and some are using makeshift boats to navigate through the flood. The colors are muted due to the wet environment, and there is no readable text in the image. The quantity of people and items is",
+      "secs": 2.54
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 166,
+    "n_lines": 2,
+    "secs": 6.09
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Flooded street with a partially submerged car. People standing on the right side, some holding umbrellas. High water level covering most of the street and reaching the bottom of the bridge. Overcast sky, suggesting recent or ongoing rain. Surroundings include a bridge with a black and white striped barrier and a wall with graffiti. Brownish water, indicating possible dirt or debris. No readable text.\", \"sources\": [\"E10\"]}]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Flooded street with a partially submerged car. People standing on the right side, some holding umbrellas. High water level covering most of the street and reaching the bottom of the bridge. Overcast sky, suggesting recent or ongoing rain. Surroundings include a bridge with a black and white striped barrier and a wall with graffiti. Brownish water, indicating possible dirt or debris. No readable text.",
+              "sources": ["E10"]
+            }
+          ]
+        },
+        "problems": [],
+        "tokens_after": 278,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a flooded street with a partially submerged car. There are people standing on the right side of the image, some holding umbrellas. The water level is high, covering most of the street and reaching the bottom of the bridge. The sky appears overcast, suggesting recent or ongoing rain. The surroundings include a bridge with a black and white striped barrier and a wall with some graffiti. The water is brownish, indicating possible dirt or debris. There is no readable text",
+      "secs": 2.48
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 278,
+    "n_lines": 3,
+    "secs": 5.07
+  }
+]

@@ -1,0 +1,12 @@
+<strategy>  
+For each evidence item (video frame), extract structured triples (object, relation, context) capturing high-value visual facts (e.g., "wooden wardrobe", "left of") and narrative cues (e.g., "holding remote"). Retain temporally dense elements like actions ("throwing expired ingredients"), spatial relations ("to the left of the stove"), and distinguishing attributes (e.g., "black top" vs. "navy cardigan"). Discard generic descriptors (e.g., "white walls") unless paired with unique identifiers. Prioritize multi-modal data (objects + locations + temporal markers) and use a hierarchical structure: store base facts first, then layered inferences. Apply dynamic token pruning—remove low-priority summaries when approaching the 512-token limit. Cross-reference timestamps/events to maintain coherence across updates. Example: After seeing a kitchen scene with a stove and espresso machine, encode ["espresso_machine", "on_counter_left_of_stove"] rather than full sentences.</strategy>
+
+<rationale>  
+The current strategy struggles due to insufficient abstraction of generic details (e.g., retaining redundant wall/floor descriptions) and inadequate handling of temporal/spatial hierarchies. Structured triples would enable efficient retrieval of specific object-relations-contexts via keywords (e.g., querying "kitchen"+"counter" retrieves all relevant appliances). Temporal density tracking ensures critical events (e.g., "expired ingredients thrown") aren’t diluted by static environment details. Dynamic pruning aligns with observed successes in longer streams (m3r-bedroom retained action-driven memories better). Cross-referencing aids resolving ambiguous references (e.g., differentiating multiple bedrooms). This reduces noise, preserves query-critical data, and optimizes token usage within constraints.</rationale>
+
+<changes>  
+1. Replace free-form descriptions with structured triples focusing on object-relation-context units.  
+2. Add metadata tags (temporal/event IDs) to link related entries.  
+3. Implement stricter filtering: remove non-unique environmental details unless tied to specific actions/objects.  
+4. Introduce semantic grouping (e.g., cluster all kitchen-related entities under shared context tags).  
+5. Enhance temporal indexing by noting event durations (e.g., "visible from 20:00-22:00").</changes>

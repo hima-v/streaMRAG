@@ -1,0 +1,20 @@
+<harness>
+Revise the scoring system to prioritize semantically dense scenes where spatial relations are preserved. For every memory fragment containing explicit prepositions ("on the hanger"), object-action pairs ("espresso machine on counter"), or temporal anchors ("during E17"), increase retention priority by 1.5× compared to generic object mentions. When allocating tokens, allocate 3x more resources to fragments with >2 spatial descriptors (e.g., "left of the TV, beneath the lamp"). Implement a three-tier compression pipeline: Tier 1 merges duplicate spatial configurations (e.g., identical fridge contents), Tier 2 generalizes repetitive object lists ("three bottles"→"liquid containers"), Tier 3 removes non-defining attributes ("blue cord"→"cord"). Require citations to specify both scene ID and temporal range (e.g., "m3r-kitchen/E19[24:00-26:00]"). Introduce a hierarchical validity check: if <40% of retrieved fragments share spatial coherence metrics (>0.7 similarity to ground truth layout), trigger abstention regardless of token availability. Add a temporal decay factor reducing recall reliability by 20% per minute beyond ±5 minutes of query time. Maintain global token cap at 512 with LRU eviction applied only after exhausting content-based pruning options. Log all eviction decisions with severity levels (CRITICAL for lost spatial anchors, WARNING for generic reductions).
+
+Add explicit preference for **multi-modal** memory entries combining visual descriptions with **action sequences** (e.g., "robot arm pouring milk into fridge → cooling compartment") when resolving ambiguous queries. Penalize citations referencing objects mentioned in fewer than 3 prior steps unless explicitly anchored via spatial relations. Introduce **scene-specific compression thresholds**: for kitchens reduce object granularity by 20%, for offices preserve functional zones but drop decorative elements, for bedrooms retain furniture but discard transient items like clothes. Extend temporal decay to penalize references older than 2 hours by 30% confidence score reduction. Require citations to include both **object permanence validation** (e.g., "still present at E19[36:00]") and **viewpoint consistency** (camera angle relative to object position).
+
+</harness>
+
+<rationale>
+Modifications enhance focus on actionable spatial-temporal context while addressing evaluation shortcomings. Key changes:
+
+1. **Multi-Modal Prioritization**: Explicitly values action-object relationships critical for robotics tasks (e.g., tracking ingredient preparation). Addresses issues like failing to cite milk locations despite proximity to fridge interactions.
+
+2. **Scene-Specific Compression Thresholds**: Prevents loss of functional details in high-stakes environments (kitchens) while optimizing storage elsewhere (bedrooms). Explains partial credit failures due to discarded contextual cues (e.g., missing coffee stains affecting drink identification).
+
+3. **Object Permanence Validation**: Forces verification against recent timestamps, mitigating errors from outdated assumptions (critical for E06's wrong answer about table shapes changing).
+
+4. **Viewpoint Consistency Requirements**: Ensures retrieval accounts for camera perspective shifts, explaining why hallway queries failed despite sufficient spatial data.
+
+These adjustments target the observed pattern of spatial coherence gaps and misplaced abstractions in current results, particularly improving performance on environment-dependent queries through systematic bias toward verifiable, multi-modal records.
+</rationale>

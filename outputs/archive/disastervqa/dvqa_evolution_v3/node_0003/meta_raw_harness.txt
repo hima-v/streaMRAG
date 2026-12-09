@@ -1,0 +1,12 @@
+<harness>
+Improve the memory strategy.
+
+MEMORY STRATEGY:
+Update the memory with the new item, prioritizing retention of details directly relevant to potential future queries. When evicting entries during budget constraints, first remove items least likely to answer upcoming questions based on observed question patterns.
+
+EVALUATION LOG:
+[Same evaluation log as provided]
+</harness>
+
+<rationale>
+The original strategy retained arbitrary content without explicit relevance weighting. By adding "prioritizing retention of details directly relevant to potential future queries" and introducing eviction rules based on observed question patterns (e.g., preferring disaster-specific details like "flooded streets" over generic descriptions), the system would better align memory contents with common query types seen in previous failures. This addresses weaknesses where critical information was either missing (due to poor prioritization) or overwritten prematurely (like the falling tree evidence lost before Q6). The token limit handling remains unchanged but now focuses on strategic retention rather than simple FIFO replacement.

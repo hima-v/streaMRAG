@@ -1,0 +1,198 @@
+{
+  "node_id": 21,
+  "parent_id": 4,
+  "dataset": "disastervqa",
+  "eval_stream": "len10",
+  "budget": 512,
+  "strategy_id": "ac534dff6681",
+  "harness_id": "3ac7f40636c2",
+  "switches": {
+    "memory_strategy": "dynamic",
+    "meta_harness": "dynamic"
+  },
+  "created_by": {
+    "kind": "meta",
+    "harness_rationale": "Revised constraints address core limitations revealed in evaluation failures:\n\n1. **Token Efficiency**: Added line/token limits (\u226450 tokens/line, \u22645 lines/memory) to prevent bloat. Original examples showed repetitive phrasing consuming excessive space despite minimal content variation.\n\n2. **Uniqueness Enforcement**: Explicit duplicate rejection prevents identical claims with slight rewording (e.g., \"A social media photo...\" variants occupying 7/8 memories in hurricane/flood streams).\n\n3. **Temporal/Spatial Context**: Mandated inclusion of timestamps and positional data improves contextual accuracy for time-sensitive queries (e.g., earthquake debris analysis requiring date validation).\n\n4. **Event Diversity Control**: Fixed-slot allocation forces prioritization between distinct disasters rather than allowing unrelated events to consume shared memory budgets.\n\nThese changes directly target observed issues:\n- Prevents wasteful repetition of identical claims\n- Ensures actionable detail retention over decorative metadata\n- Creates capacity for meaningful distinctions between similar events\n- Maintains compliance with token budget requirements",
+    "strategy_rationale": "The strategy enforces precision by focusing on discriminative features crucial for QA accuracy (e.g., distinguishing \"partially/flood-blocked roads\"). Structured encoding enables efficient recall of relational data needed for spatial reasoning tasks. Hard deletion prevents redundancy-induced dilution, while slot limits force prioritization. Temporal coherence emerges naturally from chronological logging without explicit ordering mechanisms. Overwriting ensures latest accurate data persists. Token constraints prevent overflow-related omissions common in earlier implementations.",
+    "changes": [
+      "1. Added explicit directive to encode spatial hierarchies (\"power poles downed above highway Z\") for improved spatial reasoning support",
+      "2. Specified handling of conflict resolution via \"conflict markers\" rather than silent overwrites",
+      "3. Clarified disaster categorization granularity (explicit mention of \"disaster-type\")",
+      "4. Emphasized quantitative consolidation (\"X fallen trees\") versus previous vague merging examples",
+      "5. Explicitly tied platform tag retention solely to provenance verification needs",
+      "6. Strengthened duplication detection by requiring exact semantic matching beyond surface-level similarity"
+    ],
+    "harness_parsed": true,
+    "strategy_parsed": true,
+    "meta_seed": 21000
+  },
+  "scores": {
+    "esqa_mean": 0.12,
+    "correct_count": "3/25",
+    "retention_final": 0.64,
+    "abstained": 0.44,
+    "budget_fallbacks": 1,
+    "evaluator_errors": 0,
+    "evaluator_version": 2,
+    "categories": {
+      "correct": 3,
+      "invalid_citation": 3,
+      "abstained_evidence_missing": 4,
+      "unnecessary_abstention": 7,
+      "unsupported": 2,
+      "wrong_answer_evidence_in_memory": 4,
+      "wrong_answer_evidence_missing": 2
+    },
+    "streams": {
+      "dvqa-hurricane-len10-010": {
+        "esqa_mean": 0.2,
+        "answered_correct": 0.2,
+        "abstained": 0.6,
+        "correct_count": "1/5",
+        "retention_final": 0.4,
+        "categories": {
+          "correct": 1,
+          "invalid_citation": 1,
+          "abstained_evidence_missing": 2,
+          "unnecessary_abstention": 1
+        },
+        "budget_fallbacks": 0,
+        "final_memory_tokens": 172,
+        "final_memory_lines": 4,
+        "n_questions": 5,
+        "n_items": 10,
+        "evaluator_errors": 0,
+        "evaluator_version": 2
+      },
+      "dvqa-flood-len10-024": {
+        "esqa_mean": 0.0,
+        "answered_correct": 0.2,
+        "abstained": 0.2,
+        "correct_count": "0/5",
+        "retention_final": 0.8,
+        "categories": {
+          "invalid_citation": 1,
+          "unsupported": 1,
+          "unnecessary_abstention": 1,
+          "wrong_answer_evidence_in_memory": 2
+        },
+        "budget_fallbacks": 0,
+        "final_memory_tokens": 337,
+        "final_memory_lines": 8,
+        "n_questions": 5,
+        "n_items": 10,
+        "evaluator_errors": 0,
+        "evaluator_version": 2
+      },
+      "dvqa-earthquake-len10-054": {
+        "esqa_mean": 0.0,
+        "answered_correct": 0.0,
+        "abstained": 0.8,
+        "correct_count": "0/5",
+        "retention_final": 1.0,
+        "categories": {
+          "unnecessary_abstention": 4,
+          "wrong_answer_evidence_in_memory": 1
+        },
+        "budget_fallbacks": 0,
+        "final_memory_tokens": 425,
+        "final_memory_lines": 9,
+        "n_questions": 5,
+        "n_items": 10,
+        "evaluator_errors": 0,
+        "evaluator_version": 2
+      },
+      "dvqa-wildfire-len10-064": {
+        "esqa_mean": 0.4,
+        "answered_correct": 0.6,
+        "abstained": 0.0,
+        "correct_count": "2/5",
+        "retention_final": 0.8,
+        "categories": {
+          "wrong_answer_evidence_missing": 1,
+          "correct": 2,
+          "unsupported": 1,
+          "wrong_answer_evidence_in_memory": 1
+        },
+        "budget_fallbacks": 1,
+        "final_memory_tokens": 449,
+        "final_memory_lines": 7,
+        "n_questions": 5,
+        "n_items": 10,
+        "evaluator_errors": 0,
+        "evaluator_version": 2
+      },
+      "dvqa-fire-len10-066": {
+        "esqa_mean": 0.0,
+        "answered_correct": 0.2,
+        "abstained": 0.6,
+        "correct_count": "0/5",
+        "retention_final": 0.2,
+        "categories": {
+          "unnecessary_abstention": 1,
+          "abstained_evidence_missing": 2,
+          "wrong_answer_evidence_missing": 1,
+          "invalid_citation": 1
+        },
+        "budget_fallbacks": 0,
+        "final_memory_tokens": 232,
+        "final_memory_lines": 4,
+        "n_questions": 5,
+        "n_items": 10,
+        "evaluator_errors": 0,
+        "evaluator_version": 2
+      }
+    }
+  },
+  "models": {
+    "memory_agent": "qwen2-vl-7b",
+    "meta_agent": "nemotron-12b-vl",
+    "answering_agent": "qwen2-vl-7b",
+    "evaluator": "qwen2-vl-7b",
+    "profile": "minimal",
+    "prompts": {
+      "memory/frame_minimal.txt": "c38af5be727b",
+      "meta/frames/harness_update_minimal.txt": "3d742a993eff",
+      "meta/frames/strategy_update_minimal.txt": "ff236306ed78",
+      "answering/prompt.txt": "27ea786833a0",
+      "judge/answer.txt": "62f39b3e1b14",
+      "judge/evidence.txt": "48a317919cb6"
+    },
+    "experiment": {
+      "profile": "minimal",
+      "budget": 512,
+      "memory_strategy": "dynamic",
+      "meta_harness": "dynamic",
+      "parent_selection": "score_child_prop",
+      "iterations": 20,
+      "stream_selection": "list",
+      "selection_seed": 0,
+      "streams": [
+        "dvqa-hurricane-len10-010",
+        "dvqa-flood-len10-024",
+        "dvqa-earthquake-len10-054",
+        "dvqa-wildfire-len10-064",
+        "dvqa-fire-len10-066"
+      ],
+      "streams_from": "qwen_run1",
+      "exclude_streams_from": [],
+      "stream_length": 10,
+      "n_streams": 5,
+      "memory_agent": "qwen2-vl-7b",
+      "memory_method": "agent",
+      "experiment": "short5_qwen_population",
+      "dataset": "disastervqa",
+      "config": "/home/blahb/Projects/Agents282/configs/experiments/disastervqa.yaml",
+      "eviction_policy": "oldest",
+      "excluded_streams": []
+    }
+  },
+  "stream_length": 10,
+  "eval_streams": [
+    "dvqa-hurricane-len10-010",
+    "dvqa-flood-len10-024",
+    "dvqa-earthquake-len10-054",
+    "dvqa-wildfire-len10-064",
+    "dvqa-fire-len10-066"
+  ]
+}

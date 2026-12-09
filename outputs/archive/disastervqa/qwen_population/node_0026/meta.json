@@ -1,0 +1,192 @@
+{
+  "node_id": 26,
+  "parent_id": 19,
+  "dataset": "disastervqa",
+  "eval_stream": "len10",
+  "budget": 512,
+  "strategy_id": "ed920222987b",
+  "harness_id": "af65ed67cdd3",
+  "switches": {
+    "memory_strategy": "dynamic",
+    "meta_harness": "dynamic"
+  },
+  "created_by": {
+    "kind": "meta",
+    "harness_rationale": "The modified harness introduces three key improvements:\n\n1. **Enhanced Temporal Decay**: Replaced `sqrt_time_weighted` with exponential decay (`exp_time_weighted`) featuring shorter half-life (15 days vs original 30 days) and reduced minimum retention (3 days vs 7 days). This better handles rapid event evolution by accelerating natural forgetting of outdated details while preserving critical recent data.\n\n2. **Stricter Storage Optimization**:\n   - Reduced severe-event compression ratio (25\u219220%) to preserve higher-quality summaries\n   - Decreased moderate-event compression ratio (15\u219212%)\n   - Lowered hash reservation capacity (5%\u21923%) to maximize usable memory space\nThese changes increase available bandwidth for high-value entries while maintaining validation integrity.\n\n3. **Cost Efficiency**: Adjusted baseline storage cost from 12\u219210 tokens per entry reduces total memory footprint without compromising functionality, particularly beneficial when managing dense historical records like the 10-photo datasets shown.\n\nThese modifications directly address observed weaknesses in evidence preservation (particularly structural damage verification) and citation reliability while optimizing performance against real-world constraints demonstrated in the evaluation log's token usage patterns.",
+    "strategy_rationale": "This configuration balances precision and efficiency through layered evaluation criteria. Structural damage metrics ensure high-confidence visual data persists even if space constraints arise. Contextual descriptors receive preferential treatment below specified token ratios to maintain semantic richness. Adaptive compression prevents overflow while preserving essential details during severe events through exact value retention. Temporal weighting aligns with typical investigation timelines where immediate post-disaster context carries greater evidentiary weight. Cryptographic safeguards prevent data tampering, crucial for forensic applications. Buffer zone design allows graceful degradation before triggering costly compression measures.",
+    "changes": [
+      "Added explicit validation framework parameters including SHA-256 reserved capacity and incomplete entry flagging protocol. Enhanced temporal decay specification with precise half-life duration. Clarified priority ordering in adaptive eviction logic. Included current operational metrics (8 active memories/stored tokens) to demonstrate practical performance against theoretical maximum (512 tokens). Refined outcome categorization to include specific failure modes like evidence missing citations."
+    ],
+    "harness_parsed": true,
+    "strategy_parsed": true,
+    "meta_seed": 26000
+  },
+  "scores": {
+    "esqa_mean": 0.2,
+    "correct_count": "5/25",
+    "retention_final": 0.76,
+    "abstained": 0.56,
+    "budget_fallbacks": 1,
+    "evaluator_errors": 0,
+    "evaluator_version": 2,
+    "categories": {
+      "correct": 5,
+      "invalid_citation": 2,
+      "unnecessary_abstention": 11,
+      "wrong_answer_evidence_missing": 1,
+      "abstained_evidence_missing": 3,
+      "wrong_answer_evidence_in_memory": 2,
+      "unsupported": 1
+    },
+    "streams": {
+      "dvqa-hurricane-len10-010": {
+        "esqa_mean": 0.2,
+        "answered_correct": 0.2,
+        "abstained": 0.6,
+        "correct_count": "1/5",
+        "retention_final": 0.8,
+        "categories": {
+          "correct": 1,
+          "invalid_citation": 1,
+          "unnecessary_abstention": 3
+        },
+        "budget_fallbacks": 0,
+        "final_memory_tokens": 341,
+        "final_memory_lines": 8,
+        "n_questions": 5,
+        "n_items": 10,
+        "evaluator_errors": 0,
+        "evaluator_version": 2
+      },
+      "dvqa-flood-len10-024": {
+        "esqa_mean": 0.2,
+        "answered_correct": 0.2,
+        "abstained": 0.6,
+        "correct_count": "1/5",
+        "retention_final": 0.8,
+        "categories": {
+          "wrong_answer_evidence_missing": 1,
+          "correct": 1,
+          "unnecessary_abstention": 3
+        },
+        "budget_fallbacks": 0,
+        "final_memory_tokens": 465,
+        "final_memory_lines": 8,
+        "n_questions": 5,
+        "n_items": 10,
+        "evaluator_errors": 0,
+        "evaluator_version": 2
+      },
+      "dvqa-earthquake-len10-054": {
+        "esqa_mean": 0.0,
+        "answered_correct": 0.2,
+        "abstained": 0.6,
+        "correct_count": "0/5",
+        "retention_final": 0.6,
+        "categories": {
+          "abstained_evidence_missing": 1,
+          "invalid_citation": 1,
+          "wrong_answer_evidence_in_memory": 1,
+          "unnecessary_abstention": 2
+        },
+        "budget_fallbacks": 0,
+        "final_memory_tokens": 299,
+        "final_memory_lines": 4,
+        "n_questions": 5,
+        "n_items": 10,
+        "evaluator_errors": 0,
+        "evaluator_version": 2
+      },
+      "dvqa-wildfire-len10-064": {
+        "esqa_mean": 0.4,
+        "answered_correct": 0.6,
+        "abstained": 0.2,
+        "correct_count": "2/5",
+        "retention_final": 1.0,
+        "categories": {
+          "correct": 2,
+          "unnecessary_abstention": 1,
+          "unsupported": 1,
+          "wrong_answer_evidence_in_memory": 1
+        },
+        "budget_fallbacks": 0,
+        "final_memory_tokens": 412,
+        "final_memory_lines": 9,
+        "n_questions": 5,
+        "n_items": 10,
+        "evaluator_errors": 0,
+        "evaluator_version": 2
+      },
+      "dvqa-fire-len10-066": {
+        "esqa_mean": 0.2,
+        "answered_correct": 0.2,
+        "abstained": 0.8,
+        "correct_count": "1/5",
+        "retention_final": 0.6,
+        "categories": {
+          "abstained_evidence_missing": 2,
+          "unnecessary_abstention": 2,
+          "correct": 1
+        },
+        "budget_fallbacks": 1,
+        "final_memory_tokens": 440,
+        "final_memory_lines": 7,
+        "n_questions": 5,
+        "n_items": 10,
+        "evaluator_errors": 0,
+        "evaluator_version": 2
+      }
+    }
+  },
+  "models": {
+    "memory_agent": "qwen2-vl-7b",
+    "meta_agent": "nemotron-12b-vl",
+    "answering_agent": "qwen2-vl-7b",
+    "evaluator": "qwen2-vl-7b",
+    "profile": "minimal",
+    "prompts": {
+      "memory/frame_minimal.txt": "c38af5be727b",
+      "meta/frames/harness_update_minimal.txt": "3d742a993eff",
+      "meta/frames/strategy_update_minimal.txt": "ff236306ed78",
+      "answering/prompt.txt": "27ea786833a0",
+      "judge/answer.txt": "62f39b3e1b14",
+      "judge/evidence.txt": "48a317919cb6"
+    },
+    "experiment": {
+      "profile": "minimal",
+      "budget": 512,
+      "memory_strategy": "dynamic",
+      "meta_harness": "dynamic",
+      "parent_selection": "score_child_prop",
+      "iterations": 20,
+      "stream_selection": "list",
+      "selection_seed": 0,
+      "streams": [
+        "dvqa-hurricane-len10-010",
+        "dvqa-flood-len10-024",
+        "dvqa-earthquake-len10-054",
+        "dvqa-wildfire-len10-064",
+        "dvqa-fire-len10-066"
+      ],
+      "streams_from": "qwen_run1",
+      "exclude_streams_from": [],
+      "stream_length": 10,
+      "n_streams": 5,
+      "memory_agent": "qwen2-vl-7b",
+      "memory_method": "agent",
+      "experiment": "short5_qwen_population",
+      "dataset": "disastervqa",
+      "config": "/home/blahb/Projects/Agents282/configs/experiments/disastervqa.yaml",
+      "eviction_policy": "oldest",
+      "excluded_streams": []
+    }
+  },
+  "stream_length": 10,
+  "eval_streams": [
+    "dvqa-hurricane-len10-010",
+    "dvqa-flood-len10-024",
+    "dvqa-earthquake-len10-054",
+    "dvqa-wildfire-len10-064",
+    "dvqa-fire-len10-066"
+  ]
+}

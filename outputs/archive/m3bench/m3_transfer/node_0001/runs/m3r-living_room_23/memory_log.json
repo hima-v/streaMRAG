@@ -1,0 +1,1079 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Robot camera keyframe capturing kitchen scene at 14:00\", \"sources\": [\"E01\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Robot camera keyframe capturing kitchen scene at 14:00\", \"sources\": [\"E01\"]}], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Robot camera keyframe capturing kitchen scene at 14:00",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Robot camera keyframe capturing kitchen scene at 14:00",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": []
+        },
+        "problems": ["update of unknown line m1"],
+        "tokens_after": 38,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 38,
+    "n_lines": 1,
+    "secs": 2.34
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E02\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [
+          "delete of unknown line m2",
+          "duplicate add rejected: Robot camera keyframe (middle of the 2-min window)"
+        ],
+        "tokens_after": 37,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E02\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E01\"]}], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": []
+        },
+        "problems": ["duplicate add rejected: Robot camera keyframe (middle of the 2-min window)"],
+        "tokens_after": 37,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 37,
+    "n_lines": 1,
+    "secs": 4.64
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E03\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [
+          "delete of unknown line m2",
+          "duplicate add rejected: Robot camera keyframe (middle of the 2-min window)"
+        ],
+        "tokens_after": 37,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E03\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E01\"]}], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": []
+        },
+        "problems": ["duplicate add rejected: Robot camera keyframe (middle of the 2-min window)"],
+        "tokens_after": 37,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 37,
+    "n_lines": 1,
+    "secs": 4.6
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E04\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [
+          "delete of unknown line m2",
+          "duplicate add rejected: Robot camera keyframe (middle of the 2-min window)"
+        ],
+        "tokens_after": 37,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E04\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E01\"]}], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": []
+        },
+        "problems": ["duplicate add rejected: Robot camera keyframe (middle of the 2-min window)"],
+        "tokens_after": 37,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 37,
+    "n_lines": 1,
+    "secs": 4.62
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E05\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [
+          "delete of unknown line m2",
+          "duplicate add rejected: Robot camera keyframe (middle of the 2-min window)"
+        ],
+        "tokens_after": 37,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E05\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E01\"]}], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": []
+        },
+        "problems": ["duplicate add rejected: Robot camera keyframe (middle of the 2-min window)"],
+        "tokens_after": 37,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 37,
+    "n_lines": 1,
+    "secs": 4.63
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E06\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [
+          "delete of unknown line m2",
+          "duplicate add rejected: Robot camera keyframe (middle of the 2-min window)"
+        ],
+        "tokens_after": 37,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E06\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E01\"]}], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": []
+        },
+        "problems": ["duplicate add rejected: Robot camera keyframe (middle of the 2-min window)"],
+        "tokens_after": 37,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 37,
+    "n_lines": 1,
+    "secs": 4.61
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E07\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [
+          "delete of unknown line m2",
+          "duplicate add rejected: Robot camera keyframe (middle of the 2-min window)"
+        ],
+        "tokens_after": 37,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E07\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E01\"]}], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": []
+        },
+        "problems": ["duplicate add rejected: Robot camera keyframe (middle of the 2-min window)"],
+        "tokens_after": 37,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 37,
+    "n_lines": 1,
+    "secs": 4.62
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E08\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [
+          "delete of unknown line m2",
+          "duplicate add rejected: Robot camera keyframe (middle of the 2-min window)"
+        ],
+        "tokens_after": 37,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E08\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E01\"]}], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": []
+        },
+        "problems": ["duplicate add rejected: Robot camera keyframe (middle of the 2-min window)"],
+        "tokens_after": 37,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 37,
+    "n_lines": 1,
+    "secs": 4.63
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E09\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [
+          "delete of unknown line m2",
+          "duplicate add rejected: Robot camera keyframe (middle of the 2-min window)"
+        ],
+        "tokens_after": 37,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E09\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E01\"]}], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": []
+        },
+        "problems": ["duplicate add rejected: Robot camera keyframe (middle of the 2-min window)"],
+        "tokens_after": 37,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 37,
+    "n_lines": 1,
+    "secs": 4.62
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E10\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [
+          "delete of unknown line m2",
+          "duplicate add rejected: Robot camera keyframe (middle of the 2-min window)"
+        ],
+        "tokens_after": 37,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E10\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E01\"]}], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": []
+        },
+        "problems": ["duplicate add rejected: Robot camera keyframe (middle of the 2-min window)"],
+        "tokens_after": 37,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 37,
+    "n_lines": 1,
+    "secs": 4.63
+  },
+  {
+    "item_id": "E11",
+    "step": 11,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Robot camera keyframe (middle of the 2-min window, posted 20:00-22:00 of the video)\", \"sources\": [\"E11\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Robot camera keyframe (middle of the 2-min window, posted 20:00-22:00 of the video)\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Robot camera keyframe (middle of the 2-min window, posted 20:00-22:00 of the video)",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Robot camera keyframe (middle of the 2-min window, posted 20:00-22:00 of the video)",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [
+          "delete of unknown line m2",
+          "duplicate add rejected: Robot camera keyframe (middle of the 2-min window, posted 20:00-22:00 of the video)"
+        ],
+        "tokens_after": 54,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E11\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E01\"]}], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": []
+        },
+        "problems": ["duplicate add rejected: Robot camera keyframe (middle of the 2-min window)"],
+        "tokens_after": 37,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 37,
+    "n_lines": 1,
+    "secs": 5.48
+  },
+  {
+    "item_id": "E12",
+    "step": 12,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E12\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [
+          "delete of unknown line m2",
+          "duplicate add rejected: Robot camera keyframe (middle of the 2-min window)"
+        ],
+        "tokens_after": 37,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E12\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E01\"]}], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": []
+        },
+        "problems": ["duplicate add rejected: Robot camera keyframe (middle of the 2-min window)"],
+        "tokens_after": 37,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 37,
+    "n_lines": 1,
+    "secs": 4.56
+  },
+  {
+    "item_id": "E13",
+    "step": 13,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E13\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [
+          "delete of unknown line m2",
+          "duplicate add rejected: Robot camera keyframe (middle of the 2-min window)"
+        ],
+        "tokens_after": 37,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E13\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E01\"]}], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": []
+        },
+        "problems": ["duplicate add rejected: Robot camera keyframe (middle of the 2-min window)"],
+        "tokens_after": 37,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 37,
+    "n_lines": 1,
+    "secs": 4.56
+  },
+  {
+    "item_id": "E14",
+    "step": 14,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E14\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [
+          "delete of unknown line m2",
+          "duplicate add rejected: Robot camera keyframe (middle of the 2-min window)"
+        ],
+        "tokens_after": 37,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E14\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E01\"]}], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": []
+        },
+        "problems": ["duplicate add rejected: Robot camera keyframe (middle of the 2-min window)"],
+        "tokens_after": 37,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 37,
+    "n_lines": 1,
+    "secs": 4.56
+  },
+  {
+    "item_id": "E15",
+    "step": 15,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E15\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [
+          "delete of unknown line m2",
+          "duplicate add rejected: Robot camera keyframe (middle of the 2-min window)"
+        ],
+        "tokens_after": 37,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E15\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E01\"]}], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": []
+        },
+        "problems": ["duplicate add rejected: Robot camera keyframe (middle of the 2-min window)"],
+        "tokens_after": 37,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 37,
+    "n_lines": 1,
+    "secs": 4.56
+  },
+  {
+    "item_id": "E16",
+    "step": 16,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E16\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [
+          "delete of unknown line m2",
+          "duplicate add rejected: Robot camera keyframe (middle of the 2-min window)"
+        ],
+        "tokens_after": 37,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E16\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E01\"]}], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": []
+        },
+        "problems": ["duplicate add rejected: Robot camera keyframe (middle of the 2-min window)"],
+        "tokens_after": 37,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 37,
+    "n_lines": 1,
+    "secs": 4.56
+  },
+  {
+    "item_id": "E17",
+    "step": 17,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E17\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [
+          "delete of unknown line m2",
+          "duplicate add rejected: Robot camera keyframe (middle of the 2-min window)"
+        ],
+        "tokens_after": 37,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E17\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Robot camera keyframe (middle of the 2-min window)\", \"sources\": [\"E01\"]}], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Robot camera keyframe (middle of the 2-min window)",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": []
+        },
+        "problems": ["duplicate add rejected: Robot camera keyframe (middle of the 2-min window)"],
+        "tokens_after": 37,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 37,
+    "n_lines": 1,
+    "secs": 4.56
+  }
+]

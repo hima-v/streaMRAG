@@ -1,0 +1,15 @@
+<strategy>
+Prioritize retention of spatially detailed memories via weighted scoring (+2x for explicit spatial triads, +1x for standalone elements). Implement tiered compression: merge spatial duplicates, consolidate object lists, strip non-defining attributes. Use dynamic weighting (×1.5 for action-preposition pairs, ×3 for multi-spatial descriptions). Enforce temporal validity requiring ≥40% coherence or ≥3 corroborating fragments across scenes; apply 15% decay per minute beyond ±3-minute windows. Manage citations with scene IDs, timestamps, and confidence scores ([E19:0.8]). Track token usage per scene group separately. Log critical failures (unique object loss) versus generic term warnings.
+</strategy>
+
+<rationale>
+This strategy optimizes memory reliability by emphasizing spatial precision (via weighting) while balancing detail retention through structured compression. Temporal flexibility accommodates distributed evidence but penalizes outdated data aggressively. Scene-grouped token tracking prevents resource exhaustion, ensuring high-value memories persist despite capacity constraints.
+</rationale>
+
+<changes>
+1. Clarified spatial weighting tiers (+2x triads, +1x simple mentions)  
+2. Expanded compression to synonym normalization  
+3. Revised temporal validity to permit cross-scene corroboration  
+4. Reduced decay rate (15%/minute) for faster forgetting  
+5. Enhanced citations with metadata (scene ID/time/confidence)  
+6. Introduced granular logging distinctions

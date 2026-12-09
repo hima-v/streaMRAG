@@ -1,0 +1,14 @@
+<strategy>
+Enhanced memory management employs dynamic tag generation, dependency chains, hierarchical quantization, context-sensitive abbreviation rules, and token-efficient batch processing. Each evidence item triggers structured attribute extraction (e.g., disaster types, temporal markers) converted to standardized tags like [night_fire_scene]. Cross-event relationships are mapped bidirectionally to maintain narrative flow despite partial memory loss. Quantitative data uses range-based encoding (e.g., "2-3 persons") while preserving key metrics. Frequent terms earn abbreviated keys after ≥3 mentions. Large inputs are pre-split into batches at 450-token thresholds to prevent overflow-driven deletions. Strict chronology prioritizes retention of recent events, discarding complete old entries first. Validation filters implausible combinations (e.g., submarines in floods). Attributes follow nested schemas for clarity (e.g., impacts:{"railway":"partial"}). Metadata includes source IDs and contextual references for traceability.
+</strategy>
+
+<rationale>
+This approach minimizes redundancy through automated tag derivation while maintaining searchability via semantic links. Range encoding balances precision with brevity for uncertain quantities. Dynamic abbreviation optimizes space without losing meaning. Token threshold enforcement prevents catastrophic forgetting, though introduces potential fragmentation. Validation guards against incoherent associations but requires robust ontology definitions. Combined strategies address both capacity constraints and retrieval reliability tradeoffs critical for multimodal QA systems operating within strict memory budgets.
+</rationale>
+
+<changes>
+1. Replaced static schema with adaptive tag system reducing verbatim repetition
+2. Added event linkage mechanism to preserve cross-referential integrity
+3. Implemented value-range compression for ambiguous measurements
+4. Introduced frequency-triggered term abbreviation protocol
+5. Enabled input preprocessing to handle oversized additions gracefully

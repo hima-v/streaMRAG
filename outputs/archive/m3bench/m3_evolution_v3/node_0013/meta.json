@@ -1,0 +1,82 @@
+{
+  "node_id": 13,
+  "parent_id": 12,
+  "dataset": "m3bench",
+  "eval_stream": "w120",
+  "budget": 512,
+  "strategy_id": "2c0bc4cb7a19",
+  "harness_id": "f945d0951f34",
+  "switches": {
+    "memory_strategy": "dynamic",
+    "meta_harness": "dynamic"
+  },
+  "created_by": {
+    "kind": "meta",
+    "harness_rationale": "This revision sharpens focus on high-value, multi-modal data while improving structural rigor. Key updates:  \n1. **Explicit Attribute Handling**: Emphasizes distinctions (colors, materials) to reduce ambiguity in evaluations where partial credit occurred (e.g., distinguishing \"black top\" vs. \"cream hoodie\").  \n2. **Temporal Precision**: Strengthens tracking of time-based relationships (e.g., \"before/after\" sequences) to aid inference across sparse memory windows.  \n3. **Pruning Criteria**: Clarifies entropy thresholds to eliminate noise without losing dependency-critical nodes (e.g., kitchen tools linked to cooking steps).  \n4. **Causal Linkage**: Adds explicit cause-effect encoding to bridge gaps in episodic recall.  \nThese changes address observed failures (e.g., unanswered grocery costs, misplaced pen locations) by prioritizing spatio-temporal coherence and inferential readiness within token constraints.",
+    "strategy_rationale": "This strategy ensures efficient retention of critical information while adhering to strict token constraints. By structuring knowledge hierarchically, the system maintains coherence across complex scenes. Dynamic pruning prevents redundancy without losing essential context, while timestamp-based cross-referencing enables precise contextual retrieval. Explicit tracking of causality and redundant core elements supports accurate inference even when faced with incomplete data.",
+    "changes": [
+      "Adopted hierarchical triple encoding for better contextual reasoning. Introduced entropy-based pruning to optimize memory usage. Added emphasis on tracking temporal/causal relationships through structured annotations rather than implicit inferences."
+    ],
+    "harness_parsed": true,
+    "strategy_parsed": true,
+    "meta_seed": 13000
+  },
+  "scores": null,
+  "models": {
+    "memory_agent": "qwen2-vl-7b",
+    "meta_agent": "nemotron-12b-vl",
+    "answering_agent": "qwen2-vl-7b",
+    "evaluator": "qwen2-vl-7b",
+    "profile": "minimal_v3",
+    "prompts": {
+      "memory/perceive_minimal_v3.txt": "722dedd5875f",
+      "memory/frame_minimal_v3.txt": "96a727d7c99b",
+      "meta/frames/harness_update_minimal.txt": "3d742a993eff",
+      "meta/frames/strategy_update_minimal.txt": "ff236306ed78",
+      "answering/prompt.txt": "27ea786833a0",
+      "judge/answer.txt": "62f39b3e1b14",
+      "judge/evidence.txt": "48a317919cb6",
+      "judge/answer_m3bench.txt": "b534a452d11b"
+    },
+    "experiment": {
+      "profile": "minimal_v3",
+      "memory_agent": "qwen2-vl-7b",
+      "reject_duplicates": true,
+      "budget": 512,
+      "memory_strategy": "dynamic",
+      "meta_harness": "dynamic",
+      "parent_selection": "best",
+      "iterations": 20,
+      "pool": "w120",
+      "stream_length": null,
+      "modality": "frames",
+      "answer_at": "ask_time",
+      "n_streams": 5,
+      "stream_selection": "list",
+      "streams": [
+        "m3r-bedroom_03",
+        "m3r-kitchen_03",
+        "m3r-living_room_23",
+        "m3r-office_01",
+        "m3r-study_18"
+      ],
+      "selection_seed": 0,
+      "streams_from": "m3_evolution",
+      "exclude_streams_from": [],
+      "experiment": "transfer5_frames",
+      "dataset": "m3bench",
+      "config": "/home/blahb/Projects/Agents282/configs/experiments/m3bench.yaml",
+      "memory_method": "agent",
+      "eviction_policy": "oldest",
+      "excluded_streams": []
+    }
+  },
+  "stream_length": null,
+  "eval_streams": [
+    "m3r-bedroom_03",
+    "m3r-kitchen_03",
+    "m3r-living_room_23",
+    "m3r-office_01",
+    "m3r-study_18"
+  ]
+}

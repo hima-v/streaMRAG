@@ -1,0 +1,18 @@
+<strategy>  
+Extract and structure memories around **three core components**:  
+1. **Disaster Type** (mandatory, exact labels like "Wildfire", "Earthquake"),  
+2. **Critical Objects/Hazards** (specific entities: "fallen trees", "collapsed bridges"),  
+3. **Environmental Conditions** (states: "burning", "partially blocked").  
+Format memories as triples: `DisasterType - Object/Hazard - Condition`, linked to sources (e.g., `[src E01]`). Prioritize atomic, actionable details over context (omit timestamps/platforms unless relevant). Overwrite vague/generic entries (e.g., replace "Building collapse" with specifics like "Collapsed commercial warehouse with bricks"). Strictly cap memory at ≤512 tokens (prioritize conciseness: ≤2 phrases per entry). Incrementally update memories using "replace" logic to retain high-value data. Discard entries missing at least one query-relevant component (type/object/condition). Use precise terminology (avoid abstractions like "many people"; prefer counts: "two individuals"). Validate each entry: Does it resolve plausible downstream questions? Retain only those that do.  
+</strategy>  
+
+<rationale>  
+This strategy enforces specificity and structural clarity to optimize downstream utility. By mandating disaster types and separating objects/hazards from conditions, we create a standardized framework for rapid recall. Atomic formatting minimizes ambiguity, enabling direct mapping to question templates (e.g., "Are X present?" → check for X in memories). Source linking ensures traceability, while token limits force rigor in distillation. Updating rules prevent clutter but require careful pruning to avoid losing critical insights. Validation checks ensure only mission-critical data persists, reducing cognitive load during retrieval.  
+</rationale>  
+
+<changes>  
+1. Added "Disaster Type" as the first required field in all triples to enforce categorization consistency.  
+2. Replaced generic hazard descriptions (e.g., "damage") with observable nouns (e.g., "fallen trees", "collapsed bridges").  
+3. Implemented source tagging ([src E01]) in every memory line for auditability.  
+4. Refined overwriting criteria to prioritize specificity over recency, avoiding loss of unique details.  
+5. Strengthened validation gatekeeping to discard incomplete triples before storage, even if novel.

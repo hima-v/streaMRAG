@@ -1,0 +1,198 @@
+{
+  "node_id": 22,
+  "parent_id": 20,
+  "dataset": "disastervqa",
+  "eval_stream": "len10",
+  "budget": 512,
+  "strategy_id": "97be8bb06c90",
+  "harness_id": "259c73057180",
+  "switches": {
+    "memory_strategy": "dynamic",
+    "meta_harness": "dynamic"
+  },
+  "created_by": {
+    "kind": "meta",
+    "harness_rationale": "The updated strategy addresses critical weaknesses in the original design:  \n1. **Added Human Activity Tracking**: Disasters often involve dynamic human responses (rescues, evacuations). Explicitly tracking this ensures models can answer questions like \"Are emergency responders present?\" accurately.  \n2. **Stricter Memory Limits**: Reducing max memories per event-type to 1 forces aggressive pruning, eliminating redundant reports while retaining core information. This mitigates token bloat while preserving actionability.  \n3. **Enhanced Temporal Precision**: Combining explicit dates (e.g., license plates) with implicit markers (e.g., smartphone brands) improves timeline reconstruction during ambiguous scenarios.  \n4. **Conflict Resolution Rigor**: Prioritizing recent entries reduces noise from outdated reports, though this risks losing context\u2014we accept this trade-off for clarity in time-sensitive crises.  \n5. **Aggregation Specificity**: Requiring spatial clustering for summarization prevents misrepresentative generalizations (e.g., counting isolated incidents as bulk data).  \n\nThese changes aim to balance brevity with fidelity, reducing errors where previous strategies failed due to over-retention or poor categorization.",
+    "strategy_rationale": "This revised strategy introduces Human Activity Indicators (category 5) to prioritize understanding human interactions during disasters, which was previously unaddressed. It tightens retention limits to 1 memory per disaster type (vs. original 2) and enforces spatial co-location requirements for aggregated summaries (e.g., \"3 cars overturned\" only applies to clustered vehicles), reducing vague generalizations. Temporal markers now emphasize both explicit dates and contextual clues like clothing or technology. Memory growth is constrained through aggressive duplication removal\u2014recent entries override earlier ones unless contradictions arise\u2014and hierarchical merging minimizes redundant descriptions. Versioned histories allow tracking changes while adhering to strict token budgets (<512 total), balancing granularity with efficiency.",
+    "changes": [
+      "1. Introduced fifth category: Human Activity Indicators.",
+      "2. Reduced max memories/event-type from 2 to 1.",
+      "3. Added spatial co-location requirement for aggregated summaries.",
+      "4. Explicitly defined duplicate resolution favoring recent entries.",
+      "5. Strengthened temporal markers with implicit indicators (clothing, tech).",
+      "6. Mandated full replacement of outdated memories for major contradictions.",
+      "7. Emphasized minimalist descriptor usage (precise visual terms)."
+    ],
+    "harness_parsed": true,
+    "strategy_parsed": true,
+    "meta_seed": 22000
+  },
+  "scores": {
+    "esqa_mean": 0.16,
+    "correct_count": "4/25",
+    "retention_final": 0.6,
+    "abstained": 0.4,
+    "budget_fallbacks": 0,
+    "evaluator_errors": 0,
+    "evaluator_version": 2,
+    "categories": {
+      "wrong_answer_evidence_in_memory": 4,
+      "wrong_answer_evidence_missing": 2,
+      "invalid_citation": 4,
+      "correct": 4,
+      "abstained_evidence_missing": 4,
+      "unnecessary_abstention": 6,
+      "unsupported": 1
+    },
+    "streams": {
+      "dvqa-hurricane-len10-010": {
+        "esqa_mean": 0.2,
+        "answered_correct": 0.4,
+        "abstained": 0.0,
+        "correct_count": "1/5",
+        "retention_final": 0.4,
+        "categories": {
+          "wrong_answer_evidence_in_memory": 1,
+          "wrong_answer_evidence_missing": 2,
+          "invalid_citation": 1,
+          "correct": 1
+        },
+        "budget_fallbacks": 0,
+        "final_memory_tokens": 207,
+        "final_memory_lines": 5,
+        "n_questions": 5,
+        "n_items": 10,
+        "evaluator_errors": 0,
+        "evaluator_version": 2
+      },
+      "dvqa-flood-len10-024": {
+        "esqa_mean": 0.2,
+        "answered_correct": 0.2,
+        "abstained": 0.4,
+        "correct_count": "1/5",
+        "retention_final": 0.8,
+        "categories": {
+          "abstained_evidence_missing": 1,
+          "correct": 1,
+          "unnecessary_abstention": 1,
+          "wrong_answer_evidence_in_memory": 2
+        },
+        "budget_fallbacks": 0,
+        "final_memory_tokens": 302,
+        "final_memory_lines": 8,
+        "n_questions": 5,
+        "n_items": 10,
+        "evaluator_errors": 0,
+        "evaluator_version": 2
+      },
+      "dvqa-earthquake-len10-054": {
+        "esqa_mean": 0.2,
+        "answered_correct": 0.2,
+        "abstained": 0.8,
+        "correct_count": "1/5",
+        "retention_final": 1.0,
+        "categories": {
+          "unnecessary_abstention": 4,
+          "correct": 1
+        },
+        "budget_fallbacks": 0,
+        "final_memory_tokens": 415,
+        "final_memory_lines": 9,
+        "n_questions": 5,
+        "n_items": 10,
+        "evaluator_errors": 0,
+        "evaluator_version": 2
+      },
+      "dvqa-wildfire-len10-064": {
+        "esqa_mean": 0.2,
+        "answered_correct": 0.6,
+        "abstained": 0.0,
+        "correct_count": "1/5",
+        "retention_final": 0.6,
+        "categories": {
+          "correct": 1,
+          "invalid_citation": 2,
+          "unsupported": 1,
+          "wrong_answer_evidence_in_memory": 1
+        },
+        "budget_fallbacks": 0,
+        "final_memory_tokens": 361,
+        "final_memory_lines": 4,
+        "n_questions": 5,
+        "n_items": 10,
+        "evaluator_errors": 0,
+        "evaluator_version": 2
+      },
+      "dvqa-fire-len10-066": {
+        "esqa_mean": 0.0,
+        "answered_correct": 0.2,
+        "abstained": 0.8,
+        "correct_count": "0/5",
+        "retention_final": 0.2,
+        "categories": {
+          "unnecessary_abstention": 1,
+          "abstained_evidence_missing": 3,
+          "invalid_citation": 1
+        },
+        "budget_fallbacks": 0,
+        "final_memory_tokens": 169,
+        "final_memory_lines": 2,
+        "n_questions": 5,
+        "n_items": 10,
+        "evaluator_errors": 0,
+        "evaluator_version": 2
+      }
+    }
+  },
+  "models": {
+    "memory_agent": "qwen2-vl-7b",
+    "meta_agent": "nemotron-12b-vl",
+    "answering_agent": "qwen2-vl-7b",
+    "evaluator": "qwen2-vl-7b",
+    "profile": "minimal",
+    "prompts": {
+      "memory/frame_minimal.txt": "c38af5be727b",
+      "meta/frames/harness_update_minimal.txt": "3d742a993eff",
+      "meta/frames/strategy_update_minimal.txt": "ff236306ed78",
+      "answering/prompt.txt": "27ea786833a0",
+      "judge/answer.txt": "62f39b3e1b14",
+      "judge/evidence.txt": "48a317919cb6"
+    },
+    "experiment": {
+      "profile": "minimal",
+      "budget": 512,
+      "memory_strategy": "dynamic",
+      "meta_harness": "dynamic",
+      "parent_selection": "score_child_prop",
+      "iterations": 20,
+      "stream_selection": "list",
+      "selection_seed": 0,
+      "streams": [
+        "dvqa-hurricane-len10-010",
+        "dvqa-flood-len10-024",
+        "dvqa-earthquake-len10-054",
+        "dvqa-wildfire-len10-064",
+        "dvqa-fire-len10-066"
+      ],
+      "streams_from": "qwen_run1",
+      "exclude_streams_from": [],
+      "stream_length": 10,
+      "n_streams": 5,
+      "memory_agent": "qwen2-vl-7b",
+      "memory_method": "agent",
+      "experiment": "short5_qwen_population",
+      "dataset": "disastervqa",
+      "config": "/home/blahb/Projects/Agents282/configs/experiments/disastervqa.yaml",
+      "eviction_policy": "oldest",
+      "excluded_streams": []
+    }
+  },
+  "stream_length": 10,
+  "eval_streams": [
+    "dvqa-hurricane-len10-010",
+    "dvqa-flood-len10-024",
+    "dvqa-earthquake-len10-054",
+    "dvqa-wildfire-len10-064",
+    "dvqa-fire-len10-066"
+  ]
+}

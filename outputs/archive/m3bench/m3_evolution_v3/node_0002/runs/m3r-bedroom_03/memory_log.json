@@ -1,0 +1,763 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two people are sitting on a bed in a bedroom. One person is holding a smartphone and appears to be taking a photo or video of the other person, who is lying on the bed with a relaxed posture.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two people are sitting on a bed in a bedroom. One person is holding a smartphone and appears to be taking a photo or video of the other person, who is lying on the bed with a relaxed posture.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 66,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two people sitting on a bed in a bedroom. One person is holding a smartphone and appears to be taking a photo or video of the other person, who is lying on the bed with a relaxed posture. The room has a wooden wardrobe, a wooden headboard, and a small table with various items on it. The walls are painted white, and there is a door in the background. The overall scene suggests a casual, domestic setting.",
+      "secs": 2.56
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 66,
+    "n_lines": 1,
+    "secs": 4.34
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A robot camera captured a keyframe from the middle of the 2-minute window.\", \"sources\": [\"E02\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Two people are sitting on a bed in a bedroom. One person is holding a smartphone and appears to be taking a photo or video of the other person, who is lying on the bed with a relaxed posture.\", \"sources\": [\"E01\"]}], \"delete\": [\"E02\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A robot camera captured a keyframe from the middle of the 2-minute window.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Two people are sitting on a bed in a bedroom. One person is holding a smartphone and appears to be taking a photo or video of the other person, who is lying on the bed with a relaxed posture.",
+              "sources": ["E01"]
+            }
+          ],
+          "delete": ["E02"]
+        },
+        "problems": ["delete of unknown line E02"],
+        "tokens_after": 107,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two people in a bedroom. One person is standing and holding a phone and a small rectangular object, while the other person is sitting on a bed and holding a phone. The standing person is wearing a black and white striped shirt and black pants with white stripes, while the sitting person is wearing a white hoodie and black pants. The room has a wooden wardrobe, a wooden table with a clock, and a bed with a blue blanket. There is also a towel hanging",
+      "secs": 2.66
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 107,
+    "n_lines": 2,
+    "secs": 5.4
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A tablet device is visible in the image, held by one of the individuals.\", \"sources\": [\"E03\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Two people are sitting on a bed in a bedroom. One person is holding a tablet device and appears to be taking a photo or video of the other person, who is lying on the bed with a relaxed posture.\", \"sources\": [\"E03\", \"E01\"]}], \"delete\": [\"m2\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A tablet device is visible in the image, held by one of the individuals.",
+              "sources": ["E03"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Two people are sitting on a bed in a bedroom. One person is holding a tablet device and appears to be taking a photo or video of the other person, who is lying on the bed with a relaxed posture.",
+              "sources": ["E03", "E01"]
+            }
+          ],
+          "delete": ["m2"]
+        },
+        "problems": [],
+        "tokens_after": 126,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two individuals sitting on a bed in a bedroom. They are looking at a tablet device. The room has a wooden wardrobe, a table with a tablecloth, and a door leading to another room. The bed has a gray bedspread, and there are books and a notebook on the table. The room is well-lit, and the overall color scheme is neutral with wooden furniture.",
+      "secs": 2.3
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 126,
+    "n_lines": 2,
+    "secs": 5.19
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person is sitting on a bed in a bedroom, holding a tablet and using it.\", \"sources\": [\"E04\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Two people are sitting on a bed in a bedroom. One person is holding a tablet device and appears to be taking a photo or video of the other person, who is lying on the bed with a relaxed posture.\", \"sources\": [\"E03\"]}], \"delete\": [\"m3\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person is sitting on a bed in a bedroom, holding a tablet and using it.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Two people are sitting on a bed in a bedroom. One person is holding a tablet device and appears to be taking a photo or video of the other person, who is lying on the bed with a relaxed posture.",
+              "sources": ["E03"]
+            }
+          ],
+          "delete": ["m3"]
+        },
+        "problems": [],
+        "tokens_after": 128,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a person sitting on a bed in a bedroom. The person is holding a tablet and appears to be using it. The room has a wooden wardrobe, a small table with a book and a cup, and a clock on the wall. The bed has a wooden headboard, and the floor is wooden. The room is well-lit, and there is a door leading to another room. The colors in the room are neutral, with shades of brown and gray.",
+      "secs": 2.67
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 128,
+    "n_lines": 2,
+    "secs": 5.5
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A black object, possibly a tablet or a book, is being held by one of the individuals.\", \"sources\": [\"E05\"]}], \"update\": [{\"id\": \"m1\", \"text\": \"Two people are sitting on a bed in a bedroom. One person is holding a black object, possibly a tablet or a book, and appears to be taking a photo or video of the other person, who is lying on the bed with a relaxed posture.\", \"sources\": [\"E05\", \"m1\"]}], \"delete\": [\"m4\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A black object, possibly a tablet or a book, is being held by one of the individuals.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m1",
+              "text": "Two people are sitting on a bed in a bedroom. One person is holding a black object, possibly a tablet or a book, and appears to be taking a photo or video of the other person, who is lying on the bed with a relaxed posture.",
+              "sources": ["E05", "m1"]
+            }
+          ],
+          "delete": ["m4"]
+        },
+        "problems": ["update m1: undelivered sources dropped"],
+        "tokens_after": 157,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two individuals sitting on a bed in a bedroom. They are holding a black object, possibly a tablet or a book. The room has a wooden wardrobe, a small table with a tablecloth, and a clock on the wall. The bed has a gray blanket, and there is a small table with a book and a cup on it. The room is well-lit, and the overall color scheme is neutral with wooden furniture. There is no readable text in the",
+      "secs": 2.67
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 157,
+    "n_lines": 2,
+    "secs": 5.85
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A pair of hands wearing black gloves is typing on a MacBook Pro keyboard.\", \"sources\": [\"E06\"]}], \"update\": [{\"id\": \"m5\", \"text\": \"A black object, possibly a tablet or a book, is being held by one of the individuals.\", \"sources\": [\"E05\"]}], \"delete\": [\"m1\", \"m2\", \"m3\", \"m4\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A pair of hands wearing black gloves is typing on a MacBook Pro keyboard.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m5",
+              "text": "A black object, possibly a tablet or a book, is being held by one of the individuals.",
+              "sources": ["E05"]
+            }
+          ],
+          "delete": ["m1", "m2", "m3", "m4"]
+        },
+        "problems": ["delete of unknown line m2", "delete of unknown line m3", "delete of unknown line m4"],
+        "tokens_after": 84,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a pair of hands wearing black gloves typing on a MacBook Pro keyboard. The laptop is placed on a bed with a gray checkered blanket. The screen displays a message in Chinese, indicating a private connection issue. The keyboard is black with white lettering, and the trackpad is visible below the keyboard. The overall scene is indoors, likely in a bedroom.",
+      "secs": 2.18
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 84,
+    "n_lines": 2,
+    "secs": 4.67
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person is standing near a wooden wardrobe, holding a phone.\", \"sources\": [\"E07\"]}], \"update\": [{\"id\": \"m5\", \"text\": \"A black object, possibly a tablet or a book, is being held by one of the individuals.\", \"sources\": [\"E05\"]}], \"delete\": [\"m6\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person is standing near a wooden wardrobe, holding a phone.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m5",
+              "text": "A black object, possibly a tablet or a book, is being held by one of the individuals.",
+              "sources": ["E05"]
+            }
+          ],
+          "delete": ["m6"]
+        },
+        "problems": [],
+        "tokens_after": 83,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a room with a person standing near a wooden wardrobe, holding a phone. The room contains a bed with various items on it, including a jacket, a backpack, and a book. There is a small table with a box and a bottle on it, and a chair with a blanket draped over it. The walls are painted white, and there is a clock on the floor. The person is wearing a black and white jacket with the word \"TODAY\"",
+      "secs": 2.67
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 83,
+    "n_lines": 2,
+    "secs": 4.81
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person is standing in front of a wooden wardrobe, holding a remote control.\", \"sources\": [\"E08\"]}], \"update\": [{\"id\": \"m7\", \"text\": \"A person is standing near a wooden wardrobe, holding a remote control.\", \"sources\": [\"E08\"]}], \"delete\": [\"m5\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person is standing in front of a wooden wardrobe, holding a remote control.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m7",
+              "text": "A person is standing near a wooden wardrobe, holding a remote control.",
+              "sources": ["E08"]
+            }
+          ],
+          "delete": ["m5"]
+        },
+        "problems": [],
+        "tokens_after": 101,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a bedroom with two individuals. One person is standing in front of a wooden wardrobe, holding a remote control. The other person is standing near the open door, holding a phone. The room contains a bed with a blanket and a jacket on it, a small table with a box and a book, and a clock on the wall. The walls are painted white, and the floor is wooden. There is no readable text in the image.",
+      "secs": 2.57
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 101,
+    "n_lines": 2,
+    "secs": 4.6
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A curtain is partially covering a wall, possibly due to a breeze.\", \"sources\": [\"E09\"]}], \"update\": [{\"id\": \"m7\", \"text\": \"A person is standing near a wooden wardrobe, holding a remote control.\", \"sources\": [\"E07\", \"E08\"]}], \"delete\": [\"m8\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A curtain is partially covering a wall, possibly due to a breeze.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m7",
+              "text": "A person is standing near a wooden wardrobe, holding a remote control.",
+              "sources": ["E07", "E08"]
+            }
+          ],
+          "delete": ["m8"]
+        },
+        "problems": [],
+        "tokens_after": 97,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "Item E09 shows a close-up of a curtain partially covering a wall. The curtain is beige and appears to be in motion, possibly due to a breeze. The wall behind the curtain has a light, almost beige color and features some indistinct, dark markings or shadows. There is a wooden door with a metallic doorknob visible on the left side of the image. The overall scene suggests an indoor setting, possibly a room or hallway.",
+      "secs": 2.57
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 97,
+    "n_lines": 2,
+    "secs": 4.71
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A hallway with an open door leading to another room. The hallway has a wooden floor and white walls. There is a red door on the left side of the image.\", \"sources\": [\"E10\"]}], \"update\": [{\"id\": \"m7\", \"text\": \"A person is standing near a wooden wardrobe, holding a remote control. (middle of the 2-min window)\", \"sources\": [\"E07\", \"E08\"]}], \"delete\": [\"m9\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A hallway with an open door leading to another room. The hallway has a wooden floor and white walls. There is a red door on the left side of the image.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m7",
+              "text": "A person is standing near a wooden wardrobe, holding a remote control. (middle of the 2-min window)",
+              "sources": ["E07", "E08"]
+            }
+          ],
+          "delete": ["m9"]
+        },
+        "problems": [],
+        "tokens_after": 127,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a hallway with an open door leading to another room. The hallway has a wooden floor and white walls. There is a red door on the left side of the image. Inside the room, there is a person with long hair, partially visible. The room has a chandelier hanging from the ceiling and a red tablecloth on a table. The overall scene appears to be indoors, possibly in a residential setting.",
+      "secs": 2.42
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 127,
+    "n_lines": 2,
+    "secs": 5.27
+  },
+  {
+    "item_id": "E11",
+    "step": 11,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A hallway with a red door on the left and a white door on the right. The hallway has wooden flooring and a light fixture hanging from the ceiling. There is a bicycle hanging on the wall in the background. The walls are painted in a light color, and there is a light switch on the right wall. The hallway appears to be empty, with no visible people or objects in motion.\", \"sources\": [\"E11\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A hallway with a red door on the left and a white door on the right. The hallway has wooden flooring and a light fixture hanging from the ceiling. There is a bicycle hanging on the wall in the background. The walls are painted in a light color, and there is a light switch on the right wall. The hallway appears to be empty, with no visible people or objects in motion.",
+              "sources": ["E11"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 232,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a hallway with a red door on the left and a white door on the right. The hallway has wooden flooring and a light fixture hanging from the ceiling. There is a bicycle hanging on the wall in the background. The walls are painted in a light color, and there is a light switch on the right wall. The hallway appears to be empty, with no visible people or objects in motion. The image does not contain any readable text.",
+      "secs": 2.57
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 232,
+    "n_lines": 3,
+    "secs": 5.33
+  },
+  {
+    "item_id": "E12",
+    "step": 12,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person is standing in front of a bathroom door, wearing a black outfit and taking a photo or recording with a camera.\", \"sources\": [\"E12\"]}], \"update\": [{\"id\": \"m11\", \"text\": \"A hallway with a red door on the left and a white door on the right. The hallway has wooden flooring and a light fixture hanging from the ceiling. There is a bicycle hanging on the wall in the background. The walls are painted in a light color, and there is a light switch on the right wall. The hallway appears to be empty, with no visible people or objects in motion.\", \"sources\": [\"E11\"]}], \"delete\": [\"m10\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person is standing in front of a bathroom door, wearing a black outfit and taking a photo or recording with a camera.",
+              "sources": ["E12"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m11",
+              "text": "A hallway with a red door on the left and a white door on the right. The hallway has wooden flooring and a light fixture hanging from the ceiling. There is a bicycle hanging on the wall in the background. The walls are painted in a light color, and there is a light switch on the right wall. The hallway appears to be empty, with no visible people or objects in motion.",
+              "sources": ["E11"]
+            }
+          ],
+          "delete": ["m10"]
+        },
+        "problems": [],
+        "tokens_after": 223,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a hallway with a person standing in front of a bathroom door. The person is wearing a black outfit and appears to be taking a photo or recording with a camera. The bathroom is visible through the open door, with a toilet, sink, and various items on the counter. The hallway has a light blue wall on the left and a white wall on the right. There is a red bag on the floor near the left wall, and a red decorative item hanging on",
+      "secs": 2.67
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 223,
+    "n_lines": 3,
+    "secs": 6.65
+  },
+  {
+    "item_id": "E13",
+    "step": 13,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person is standing in a doorway, holding a white handbag.\", \"sources\": [\"E13\"]}], \"update\": [{\"id\": \"m11\", \"text\": \"A hallway with a red door on the left and a white door on the right. The hallway has wooden flooring and a light fixture hanging from the ceiling. There is a bicycle hanging on the wall in the background. The walls are painted in a light color, and there is a light switch on the right wall. The hallway appears to be empty, with no visible people or objects in motion.\", \"sources\": [\"E13\"]}], \"delete\": [\"m12\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person is standing in a doorway, holding a white handbag.",
+              "sources": ["E13"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m11",
+              "text": "A hallway with a red door on the left and a white door on the right. The hallway has wooden flooring and a light fixture hanging from the ceiling. There is a bicycle hanging on the wall in the background. The walls are painted in a light color, and there is a light switch on the right wall. The hallway appears to be empty, with no visible people or objects in motion.",
+              "sources": ["E13"]
+            }
+          ],
+          "delete": ["m12"]
+        },
+        "problems": [],
+        "tokens_after": 231,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two individuals standing in a doorway, both looking at their smartphones. One person is holding a white handbag. The room has wooden doors and a bed with a wooden headboard in the background. The walls are painted white. There is a visible door hinge and a small red sign on the door. The scene appears to be indoors, possibly in a residential setting.",
+      "secs": 2.2
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 231,
+    "n_lines": 3,
+    "secs": 5.89
+  },
+  {
+    "item_id": "E14",
+    "step": 14,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person is wearing black gloves and typing on a laptop keyboard.\", \"sources\": [\"E14\"]}], \"update\": [{\"id\": \"m13\", \"text\": \"A person is standing in a doorway, holding a white handbag.\", \"sources\": [\"E13\"]}], \"delete\": [\"m7\", \"m11\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person is wearing black gloves and typing on a laptop keyboard.",
+              "sources": ["E14"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m13",
+              "text": "A person is standing in a doorway, holding a white handbag.",
+              "sources": ["E13"]
+            }
+          ],
+          "delete": ["m7", "m11"]
+        },
+        "problems": [],
+        "tokens_after": 77,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a person wearing black gloves typing on a laptop keyboard. The laptop is placed on a bed with a gray checkered blanket. Next to the laptop, there is a white handbag. The screen of the laptop displays a \"404 Not Found\" error message. The background includes a wooden headboard and a beige pillow. The overall scene appears to be indoors, possibly in a bedroom.",
+      "secs": 2.35
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 77,
+    "n_lines": 2,
+    "secs": 4.52
+  },
+  {
+    "item_id": "E15",
+    "step": 15,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A living room with a television on the right side displaying a blue screen.\", \"sources\": [\"E15\"]}], \"update\": [{\"id\": \"m13\", \"text\": \"A person is standing in a doorway, holding a white handbag.\", \"sources\": [\"E13\"]}], \"delete\": [\"m14\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A living room with a television on the right side displaying a blue screen.",
+              "sources": ["E15"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m13",
+              "text": "A person is standing in a doorway, holding a white handbag.",
+              "sources": ["E13"]
+            }
+          ],
+          "delete": ["m14"]
+        },
+        "problems": [],
+        "tokens_after": 79,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a living room with a television on the right side displaying a blue screen. There is a wooden dresser with various items on top, including a statue and a box. A bed with a white bedspread is visible on the left side of the room. The floor is wooden, and there is a gray rug in front of the bed. The room appears to be well-lit with natural light coming from a window in the background.",
+      "secs": 2.52
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 79,
+    "n_lines": 2,
+    "secs": 4.57
+  },
+  {
+    "item_id": "E16",
+    "step": 16,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person is wearing a black glove and holding a blue wristband.\", \"sources\": [\"E16\"]}], \"update\": [{\"id\": \"m13\", \"text\": \"A person is standing in a doorway, holding a white handbag.\", \"sources\": [\"E13\"]}], \"delete\": [\"m15\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person is wearing a black glove and holding a blue wristband.",
+              "sources": ["E16"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m13",
+              "text": "A person is standing in a doorway, holding a white handbag.",
+              "sources": ["E13"]
+            }
+          ],
+          "delete": ["m15"]
+        },
+        "problems": [],
+        "tokens_after": 78,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a close-up of a person's hand wearing a black glove, holding a blue wristband. The hand is positioned near a white surface with a red strip. In the background, there are transparent glasses on a shelf. The scene appears to be indoors, possibly in a kitchen or laboratory setting. The colors are predominantly white, red, and blue. There is no readable text in the image.",
+      "secs": 2.35
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 78,
+    "n_lines": 2,
+    "secs": 4.38
+  },
+  {
+    "item_id": "E17",
+    "step": 17,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A kitchen scene with a countertop and a stove. On the countertop, there is a coffee machine, a black container, a glass container, and a red-handled pan with a box inside it. The stove has a black burner with a pot on it. The wall behind the stove has a sign with Chinese text. The scene is well-lit, and the colors are predominantly white, black, and red.\", \"sources\": [\"E17\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A kitchen scene with a countertop and a stove. On the countertop, there is a coffee machine, a black container, a glass container, and a red-handled pan with a box inside it. The stove has a black burner with a pot on it. The wall behind the stove has a sign with Chinese text. The scene is well-lit, and the colors are predominantly white, black, and red.",
+              "sources": ["E17"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 188,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a kitchen scene with a countertop and a stove. On the countertop, there is a coffee machine, a black container, a glass container, and a red-handled pan with a box inside it. The stove has a black burner with a pot on it. The wall behind the stove has a sign with Chinese text. The scene is well-lit, and the colors are predominantly white, black, and red. There is no readable text in the image",
+      "secs": 2.67
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 188,
+    "n_lines": 3,
+    "secs": 5.57
+  },
+  {
+    "item_id": "E18",
+    "step": 18,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A person is washing a yellow sponge in a stainless steel sink.\", \"sources\": [\"E18\"]}], \"update\": [{\"id\": \"m17\", \"text\": \"A kitchen scene with a countertop and a stove. On the countertop, there is a coffee machine, a black container, a glass container, and a red-handled pan with a box inside it. The stove has a black burner with a pot on it. The wall behind the stove has a sign with Chinese text. The scene is well-lit, and the colors are predominantly white, black, and red.\", \"sources\": [\"E17\"]}], \"delete\": [\"m16\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A person is washing a yellow sponge in a stainless steel sink.",
+              "sources": ["E18"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m17",
+              "text": "A kitchen scene with a countertop and a stove. On the countertop, there is a coffee machine, a black container, a glass container, and a red-handled pan with a box inside it. The stove has a black burner with a pot on it. The wall behind the stove has a sign with Chinese text. The scene is well-lit, and the colors are predominantly white, black, and red.",
+              "sources": ["E17"]
+            }
+          ],
+          "delete": ["m16"]
+        },
+        "problems": [],
+        "tokens_after": 187,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows a person wearing black gloves washing a yellow sponge in a stainless steel sink. The sink is located under a running water faucet. On the countertop next to the sink, there is a steel wool pad and a blue bottle. The scene appears to be taking place in a kitchen or utility area. The colors in the image include stainless steel, black gloves, yellow sponge, and blue bottle. There is no readable text in the image.",
+      "secs": 2.55
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 187,
+    "n_lines": 3,
+    "secs": 6.35
+  },
+  {
+    "item_id": "E19",
+    "step": 19,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"Two individuals are sitting on a bed in a bedroom, using their smartphones and engaged in a conversation.\", \"sources\": [\"E19\"]}], \"update\": [{\"id\": \"m13\", \"text\": \"A person is standing in a doorway, holding a white handbag.\", \"sources\": [\"E13\"]}], \"delete\": [\"m17\", \"m18\"]}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "Two individuals are sitting on a bed in a bedroom, using their smartphones and engaged in a conversation.",
+              "sources": ["E19"]
+            }
+          ],
+          "update": [
+            {
+              "id": "m13",
+              "text": "A person is standing in a doorway, holding a white handbag.",
+              "sources": ["E13"]
+            }
+          ],
+          "delete": ["m17", "m18"]
+        },
+        "problems": [],
+        "tokens_after": 84,
+        "duplicates_rejected": 0
+      }
+    ],
+    "perception": {
+      "observation": "The image shows two individuals sitting on a bed in a bedroom. They are both using their smartphones and appear to be engaged in a conversation. The room has a wooden floor, red curtains, and a bed with a white sheet. There is a laptop on the bed, a glass of milk, and some other items on the bed. The room is well-lit, and there is a window with a view of the outside.",
+      "secs": 2.45
+    },
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 84,
+    "n_lines": 2,
+    "secs": 4.8
+  }
+]

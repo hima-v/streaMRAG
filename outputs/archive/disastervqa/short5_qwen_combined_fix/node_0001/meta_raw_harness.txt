@@ -1,0 +1,23 @@
+<harness>
+**Meta Harness:**
+Improve the memory strategy by ensuring critical visual details (e.g., disaster types, obstructions, materials) are explicitly extracted and retained per photo, even when initial descriptions lack specificity. Prioritize storing structured summaries that directly answer potential questions during evaluation. Limit verbose contextual additions unless necessary.
+
+**Memory Strategy:**
+For each photo, generate a concise summary containing **all key elements relevant to possible downstream queries**, including disaster type, location, objects (vehicles, trees, buildings), conditions (flooded, collapsed, burning), and hazards (downed wires, debris). Store only summaries that unambiguously address at least one potential question. Retain multi-line entries if needed but compress redundancies.
+
+**Evaluation Log Metrics:**  
+Track accuracy, citation validity, and token efficiency separately for clarity. Use weighted scoring to penalize missing citations more heavily than token overflows.
+</harness>
+
+<rationale>
+**Key Improvements:**  
+1. **Explicit Detail Extraction:** Forces the model to identify *specific*, actionable data points (e.g., "fallen trees" instead of vague descriptors like "damaged area") that align with common query categories (disaster types, obstacles, materials). This reduces ambiguity in retrieval.  
+2. **Query-Specific Storage:** By mandating storage only for details likely to answer future questions (e.g., "floodwater" as an obstacle rather than generic timestamps), it minimizes irrelevant context while maximizing utility.  
+3. **Structured Summaries:** Encourages bullet-point-like precision (e.g., "Four emergency ladders deployed" vs. "Ladders visible"), improving recall performance without exceeding token limits.  
+4. **Token Efficiency:** Reduces redundant metadata (dates/poster names) unless directly tied to answers, freeing capacity for substantive content. For example, in wildfire/flood streams, focusing on hazards ("downed power lines," "bricks") prevents unnecessary abstentions.  
+
+**Expected Outcomes:**  
+- Fewer `invalid_citation` errors by anchoring answers to exact stored memories.  
+- Reduced `wrong_answer_evidence_in_memory` via stricter relevance filtering.  
+- Better use of token budgets by prioritizing high-value information over filler text.  
+This approach addresses root issues observed in prior failures (e.g., missing brick/concrete details in earthquake/dvqa-streams) while maintaining adaptability across diverse scenarios.

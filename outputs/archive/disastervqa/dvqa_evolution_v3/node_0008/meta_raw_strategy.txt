@@ -1,0 +1,15 @@
+<strategy>
+Prioritize retaining evidence linked to critical disaster indicators (hazards, obstructions, impacted infrastructure) using weighted scoring: Criticality (urgency/specificity × recency decay), Specificity (quantitative details), and temporal decay (exponential reduction with age). Discard aesthetic/contextual details (score 0). Use structured templates ("[ID]: {object} {state}") to compress information. Aggregate recurring events under unified tokens. During overflow (>512 tokens), evict lowest-scored entries first while maintaining a 10% buffer. Immediately purge conflicting/misleading citations. Validate by tracking token efficiency, recall rate, and false negatives.
+</strategy>
+
+<rationale>
+This strategy optimizes memory for actionable disaster response by focusing computational resources on verifiable, time-sensitive data. Weighted scoring ensures rapid decay of irrelevant details (e.g., aesthetics) while preserving quantified hazards and infrastructure impacts. Structured formatting reduces verbosity without losing precision, enabling storage of ~2x more critical data within the 512-token limit. Dynamic eviction rules prevent catastrophic forgetting during overflow, prioritizing real-time accuracy over exhaustive historical records. By aligning retention policies with evaluation metrics (token savings, recall rates), the system balances efficiency with reliability in high-stakes environments like disaster management workflows.
+</rationale>
+
+<changes>
+1. Reduced "weighted criteria" explanation to focus on core scoring logic rather than individual weight percentages.
+2. Simplified aggregation rule description for clarity while maintaining functionality equivalence.
+3. Explicitly stated operational goal (disaster response optimization) instead of generic memory principles.
+4. Removed redundant validation metric examples, keeping only essential implementation guidance.
+5. Condensed eviction protocol steps into concise priority-based directives matching original constraints.
+</changes>

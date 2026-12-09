@@ -1,0 +1,427 @@
+[
+  {
+    "item_id": "E01",
+    "step": 1,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large building is on fire, with multiple fire trucks and firefighters present. The building has several fire escapes and is surrounded by emergency vehicles. The scene is chaotic, with smoke and flames visible. The time is night.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large building is on fire, with multiple fire trucks and firefighters present. The building has several fire escapes and is surrounded by emergency vehicles. The scene is chaotic, with smoke and flames visible. The time is night.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 72,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 72,
+    "n_lines": 1,
+    "secs": 2.27
+  },
+  {
+    "item_id": "E02",
+    "step": 2,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A firefighter is standing on top of a fire truck, observing the fire. The fire is large and chaotic, with smoke and flames visible. Emergency vehicles are present, including a fire truck and a medic unit. The scene is at night.\", \"sources\": [\"E02\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A firefighter is standing on top of a fire truck, observing the fire. The fire is large and chaotic, with smoke and flames visible. Emergency vehicles are present, including a fire truck and a medic unit. The scene is at night.",
+              "sources": ["E02"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 148,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 148,
+    "n_lines": 2,
+    "secs": 2.42
+  },
+  {
+    "item_id": "E03",
+    "step": 3,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large building is on fire, with multiple fire trucks and firefighters present. The building has several fire escapes and is surrounded by emergency vehicles. The scene is chaotic, with smoke and flames visible. The time is night.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large building is on fire, with multiple fire trucks and firefighters present. The building has several fire escapes and is surrounded by emergency vehicles. The scene is chaotic, with smoke and flames visible. The time is night.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A large building is on fire, with multiple fire trucks and firefighters present. The building has several fire escapes and is surrounded by emergency vehicles. The scene is chaotic, with smoke and flames visible. The time is night."
+        ],
+        "tokens_after": 148,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large building is on fire, with multiple fire trucks and firefighters present. The building has several fire escapes and is surrounded by emergency vehicles. The scene is chaotic, with smoke and flames visible. The time is night.\", \"sources\": [\"E01\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large building is on fire, with multiple fire trucks and firefighters present. The building has several fire escapes and is surrounded by emergency vehicles. The scene is chaotic, with smoke and flames visible. The time is night.",
+              "sources": ["E01"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A large building is on fire, with multiple fire trucks and firefighters present. The building has several fire escapes and is surrounded by emergency vehicles. The scene is chaotic, with smoke and flames visible. The time is night."
+        ],
+        "tokens_after": 148,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 148,
+    "n_lines": 2,
+    "secs": 4.37
+  },
+  {
+    "item_id": "E04",
+    "step": 4,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large building is on fire, with multiple fire trucks and firefighters present. The building has several fire escapes and is surrounded by emergency vehicles. The scene is chaotic, with smoke and flames visible. The time is night.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large building is on fire, with multiple fire trucks and firefighters present. The building has several fire escapes and is surrounded by emergency vehicles. The scene is chaotic, with smoke and flames visible. The time is night.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A large building is on fire, with multiple fire trucks and firefighters present. The building has several fire escapes and is surrounded by emergency vehicles. The scene is chaotic, with smoke and flames visible. The time is night."
+        ],
+        "tokens_after": 148,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large building is on fire, with multiple fire trucks and firefighters present. The building has several fire escapes and is surrounded by emergency vehicles. The scene is chaotic, with smoke and flames visible. The time is night.\", \"sources\": [\"E04\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large building is on fire, with multiple fire trucks and firefighters present. The building has several fire escapes and is surrounded by emergency vehicles. The scene is chaotic, with smoke and flames visible. The time is night.",
+              "sources": ["E04"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A large building is on fire, with multiple fire trucks and firefighters present. The building has several fire escapes and is surrounded by emergency vehicles. The scene is chaotic, with smoke and flames visible. The time is night."
+        ],
+        "tokens_after": 148,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 148,
+    "n_lines": 2,
+    "secs": 4.67
+  },
+  {
+    "item_id": "E05",
+    "step": 5,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large building is on fire, with smoke visible. Emergency vehicles are present, including a fire truck and a medic unit. The scene is at night.\", \"sources\": [\"E05\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large building is on fire, with smoke visible. Emergency vehicles are present, including a fire truck and a medic unit. The scene is at night.",
+              "sources": ["E05"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 206,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 206,
+    "n_lines": 3,
+    "secs": 1.76
+  },
+  {
+    "item_id": "E06",
+    "step": 6,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large building is on fire, with black smoke and flames visible. Emergency vehicles, including a fire truck and a medic unit, are present. The scene is at night.\", \"sources\": [\"E06\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large building is on fire, with black smoke and flames visible. Emergency vehicles, including a fire truck and a medic unit, are present. The scene is at night.",
+              "sources": ["E06"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 268,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 268,
+    "n_lines": 4,
+    "secs": 2.13
+  },
+  {
+    "item_id": "E07",
+    "step": 7,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large building is on fire, with black smoke and flames visible. Emergency vehicles, including a fire truck and a medic unit, are present. The scene is at night.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large building is on fire, with black smoke and flames visible. Emergency vehicles, including a fire truck and a medic unit, are present. The scene is at night.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A large building is on fire, with black smoke and flames visible. Emergency vehicles, including a fire truck and a medic unit, are present. The scene is at night."
+        ],
+        "tokens_after": 268,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large building is on fire, with black smoke and flames visible. Emergency vehicles, including a fire truck and a medic unit, are present. The scene is at night.\", \"sources\": [\"E07\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large building is on fire, with black smoke and flames visible. Emergency vehicles, including a fire truck and a medic unit, are present. The scene is at night.",
+              "sources": ["E07"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A large building is on fire, with black smoke and flames visible. Emergency vehicles, including a fire truck and a medic unit, are present. The scene is at night."
+        ],
+        "tokens_after": 268,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 268,
+    "n_lines": 4,
+    "secs": 4.29
+  },
+  {
+    "item_id": "E08",
+    "step": 8,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large building is on fire, with smoke and flames visible. Emergency vehicles, including a fire truck and a medic unit, are present. The scene is at night.\", \"sources\": [\"E08\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large building is on fire, with smoke and flames visible. Emergency vehicles, including a fire truck and a medic unit, are present. The scene is at night.",
+              "sources": ["E08"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [],
+        "tokens_after": 329,
+        "duplicates_rejected": 0
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 0,
+    "tokens": 329,
+    "n_lines": 5,
+    "secs": 1.83
+  },
+  {
+    "item_id": "E09",
+    "step": 9,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large building is on fire, with black smoke and flames visible. Emergency vehicles, including a fire truck and a medic unit, are present. The scene is at night.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large building is on fire, with black smoke and flames visible. Emergency vehicles, including a fire truck and a medic unit, are present. The scene is at night.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A large building is on fire, with black smoke and flames visible. Emergency vehicles, including a fire truck and a medic unit, are present. The scene is at night."
+        ],
+        "tokens_after": 329,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large building is on fire, with black smoke and flames visible. Emergency vehicles, including a fire truck and a medic unit, are present. The scene is at night.\", \"sources\": [\"E09\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large building is on fire, with black smoke and flames visible. Emergency vehicles, including a fire truck and a medic unit, are present. The scene is at night.",
+              "sources": ["E09"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A large building is on fire, with black smoke and flames visible. Emergency vehicles, including a fire truck and a medic unit, are present. The scene is at night."
+        ],
+        "tokens_after": 329,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 329,
+    "n_lines": 5,
+    "secs": 3.76
+  },
+  {
+    "item_id": "E10",
+    "step": 10,
+    "attempts": [
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large building is on fire, with black smoke and flames visible. Emergency vehicles, including a fire truck and a medic unit, are present. The scene is at night.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large building is on fire, with black smoke and flames visible. Emergency vehicles, including a fire truck and a medic unit, are present. The scene is at night.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A large building is on fire, with black smoke and flames visible. Emergency vehicles, including a fire truck and a medic unit, are present. The scene is at night."
+        ],
+        "tokens_after": 329,
+        "duplicates_rejected": 1
+      },
+      {
+        "raw": [
+          "{\"add\": [{\"text\": \"A large building is on fire, with black smoke and flames visible. Emergency vehicles, including a fire truck and a medic unit, are present. The scene is at night.\", \"sources\": [\"E10\"]}], \"update\": [], \"delete\": []}"
+        ],
+        "valid_json": true,
+        "edits": {
+          "add": [
+            {
+              "text": "A large building is on fire, with black smoke and flames visible. Emergency vehicles, including a fire truck and a medic unit, are present. The scene is at night.",
+              "sources": ["E10"]
+            }
+          ],
+          "update": [],
+          "delete": []
+        },
+        "problems": [
+          "duplicate add rejected: A large building is on fire, with black smoke and flames visible. Emergency vehicles, including a fire truck and a medic unit, are present. The scene is at night."
+        ],
+        "tokens_after": 329,
+        "duplicates_rejected": 1
+      }
+    ],
+    "eviction_policy": "oldest",
+    "reject_duplicates": true,
+    "duplicates_rejected": 2,
+    "tokens": 329,
+    "n_lines": 5,
+    "secs": 4.3
+  }
+]
