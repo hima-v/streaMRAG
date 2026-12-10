@@ -1,4 +1,5 @@
 # streaMRAG: Self-Improving Memory Agents for Streaming Multimodal Evidence
+![streaMRAG pipeline](streamrag_pipeline.png)
 
 An AI agent watches a long stream of images or video, one frame at a time, and can keep only a small written memory (512 tokens). Later, someone asks questions about what happened. **Can the agent learn by itself what is worth remembering?**
 
