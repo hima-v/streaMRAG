@@ -1,0 +1,6 @@
+\subsection{Failure analysis}
+\paragraph{Answerable abstention.}
+M3-Bench abstained on 171/225 answerable evaluations (76.0\%), compared with 22/125 (17.6\%) on DisasterVQA. This was the largest component of the observed score gap. Across five fixed M3-Bench baselines, 26/45 answerable questions received zero credit under every method.
+
+\paragraph{Evidence in memory.}
+Of 120 annotated generated-question evaluations on M3-Bench, 61 retained a supporting source ID at the answer snapshot, and 33 of those 61 still abstained. In an office example, the two sampled frames show an orange container first on a table and later in a person's hands. FIFO and rolling summary retained both IDs, but the associated notes omitted the change in position.

@@ -1,0 +1,32 @@
+\paragraph{Abstention and answer correctness.}
+This retrospective comparison is separate from the paper's V3 worked example.
+In the earlier fixed-baseline archives, pooled ESQA across five methods
+was 0.292 on DisasterVQA and 0.210 on frames-only M3-Bench-Robot. The
+answerable-only scores were 0.292 and 0.122, respectively. Incorrect
+abstention on answerable evaluations rose from 22/125 (17.6\%) to 171/225
+(76.0\%). All 25 M3-Bench-Robot control evaluations correctly abstained.
+Full correctness among attempts, before citation and evidence checks,
+was 60/103 (58.3\%) versus 14/54 (25.9\%). Thus, encouraging more attempts
+alone would not necessarily close the gap. Of 45 distinct answerable
+M3-Bench-Robot questions, 26 received zero credit from every baseline.
+
+\paragraph{Source coverage and answer-bearing detail.}
+Of 120 annotated generated-question evaluations on M3-Bench-Robot,
+61 retained at least one annotated source ID at the answer snapshot,
+41 showed an annotated ID earlier but retained none at the answer
+snapshot, and 18 showed none in any saved snapshot through that point.
+Abstention occurred in 33/61 (54.1\%) evaluations with source coverage
+and 47/59 (79.7\%) without it. IDs establish provenance, while the notes
+can omit the required detail. The question \texttt{office\_01\_G03}
+asks whether the orange container was on the round table or in the
+yellow-jacketed person's hands first. E03 and E05 show the table and
+held states, respectively. In V2 \texttt{m3\_evolution} node 6, both
+IDs survived in generic office descriptions that omitted the position
+change. The answerer returned \texttt{NOT\_ENOUGH\_EVIDENCE}.
+
+\paragraph{Implication for feedback.}
+The reviewed M3-Bench-Robot V2 logs give outcomes, cited items when
+present, and final memory. They omit annotated source histories and
+the relevant note text at the actual answer snapshot. An offline
+preview illustrates how this context could help diagnose failures.
+Its effect on evolutionary performance has not been tested.

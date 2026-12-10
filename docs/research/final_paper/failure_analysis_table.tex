@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Metric & DisasterVQA & M3-Robot \\
+\midrule
+Pooled ESQA & 36.5/125 & 52.5/250 \\
+Answerable ESQA & 36.5/125 & 27.5/225 \\
+Abstained if answerable & 22/125 & 171/225 \\
+Full correct if attempted & 60/103 & 14/54 \\
+Near-duplicate pairs & 293/2463 & 814/3587 \\
+Steps with eviction & 76/250 & 161/415 \\
+\bottomrule
+\end{tabular}
+\caption{Five fixed baselines per dataset. ESQA entries are score credit
+over evaluations. Full correctness precedes citation and evidence
+checks. Near duplicates are nonidentical within-snapshot note pairs
+with word-set Jaccard similarity at least 0.65. Eviction counts item
+steps with a logged eviction. M3-Robot denotes frames-only M3-Bench-Robot.}
+\label{tab:srmag-final-failure}
+\end{table}

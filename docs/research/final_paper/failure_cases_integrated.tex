@@ -1,0 +1,88 @@
+\paragraph{Abstention and attempted answers.}
+The earlier fixed-baseline archives provide a comparison separate from
+the V3 worked example. Figure~\ref{fig:srmag-publication-failures}(a)
+shows that frames-only M3-Bench-Robot abstained on a much larger share
+of answerable evaluations than DisasterVQA. Its attempted answers
+also less often received full credit before citation and evidence
+checks. This second comparison is conditional on each system's
+attempts, which may differ in difficulty. Reducing abstention alone
+would therefore not necessarily close the score gap. All 25 M3
+unanswerable control evaluations correctly abstained and are excluded
+from panel (a).
+
+\paragraph{Source coverage and answer-bearing detail.}
+Figure~\ref{fig:srmag-publication-failures}(b) distinguishes annotated
+sources present at the answer snapshot, sources seen earlier but absent
+then, and sources never observed in a saved snapshot through that
+point. These histories separate disappearance from lack of observed
+representation. Panel (c) shows that abstention persisted even in
+33 of 61 evaluations with at least one annotated source ID present.
+An ID records where a note came from. It does not ensure that the
+note preserved the attribute or event relation needed to answer.
+For \texttt{office\_01\_G03}, E03 shows the orange container on the
+round table and E05 shows it in the yellow-jacketed person's hands.
+The question asks which state came first. V2 \texttt{m3\_evolution}
+node 6 retained both IDs at the answer snapshot, but both notes
+described office fixtures and omitted the container's change in
+position. The answerer abstained. The snapshots establish the detail's
+absence from the saved notes without identifying whether perception
+or editing first omitted it.
+
+\paragraph{Memory consolidation.}
+The M3-Bench-Robot fixed baselines showed more lexical near-duplicate
+pairs and more item steps with logged eviction than DisasterVQA.
+In the separate M3-Bench-Robot V2 evolution archive, additions
+dominated the last valid edit proposals, with almost no updates
+or deletions. Proposed operations differ from committed edits, and
+budget eviction can occur without a proposed deletion. These patterns
+motivate testing whether consolidation can preserve specific details
+under the 512-token budget.
+% Change \iffalse to \iftrue to put the memory figure here instead of
+% using the appendix block. Use only one placement.
+\iffalse
+Figure~\ref{fig:srmag-publication-memory}(a) separates lexical overlap
+between notes from logged eviction at the item-step level. Panel (b)
+shows that the archived V2 proposals overwhelmingly favored adding
+notes over rewriting or deleting them. The comparison identifies
+candidate mechanisms for the audit, with no measured causal effect
+on answer quality.
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{failure_analysis_memory_behavior.pdf}
+\caption{Memory behavior in the earlier archives. (a) The share of
+nonidentical within-snapshot note pairs with word-set Jaccard similarity
+of at least 0.65 and the share of item steps with logged eviction,
+pooled across five fixed baselines per dataset. (b) Edit counts from
+the last valid proposal per step in the M3-Bench-Robot V2 evolutionary
+archive. Proposals do not establish which edits were committed.}
+\label{fig:srmag-publication-memory}
+\end{figure*}
+\else
+\ifcsname r@fig:srmag-publication-memory\endcsname
+Figure~\ref{fig:srmag-publication-memory} in the appendix details the
+fixed-baseline memory statistics and the V2 proposal counts.
+\fi
+\fi
+
+\paragraph{Implications for evolutionary feedback.}
+The reviewed M3-Bench-Robot V2 logs record question outcomes,
+predictions, citations when available, and final memory. Annotated
+source histories and question-specific note text at the answer
+snapshot could help distinguish source loss from missing detail in
+retained notes or a possible answering error. Questions without
+item-level annotations would retain an uncertain status. Our offline
+preview illustrates this feedback without measuring an effect on
+ESQA.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{failure_analysis_three_panel.pdf}
+\caption{Failure analysis of the earlier fixed baselines. (a) Incorrect
+abstention among answerable evaluations and full correctness among
+attempts, before citation and evidence checks. (b) Annotated source-ID
+history through the answer snapshot for 120 M3-Bench-Robot generated-question
+evaluations. (c) Abstention grouped by the presence of at least one
+annotated source ID at the answer snapshot. Labels give counts and
+denominators. The conditional rates are descriptive.}
+\label{fig:srmag-publication-failures}
+\end{figure*}

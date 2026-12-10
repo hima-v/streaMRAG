@@ -1,0 +1,67 @@
+\paragraph{Abstention and answer correctness.}
+We audited the earlier archives separately from the V3 worked example
+in this paper. The audit reconstructed 3,525 question evaluations
+across 116 scored nodes and 19 archives with no saved ESQA mismatches.
+The evaluations reuse questions across methods and nodes. Across five
+fixed baselines, pooled ESQA was 0.292 on DisasterVQA and 0.210 on
+frames-only M3-Bench-Robot. On answerable questions, it was 0.292 and
+0.122. Incorrect abstention on answerable evaluations was 22/125
+(17.6\%) versus 171/225 (76.0\%). All 25 M3-Bench-Robot unanswerable
+control evaluations correctly abstained. Full correctness among
+attempts, before citation and evidence checks, was 60/103 (58.3\%)
+versus 14/54 (25.9\%). Of 45 distinct answerable M3-Bench-Robot
+questions, 26 received zero credit from all five baselines.
+Abstention was the largest component of the observed gap, but lower
+correctness among attempts means that increasing the attempt rate
+alone may yield little improvement.
+
+\paragraph{Source coverage and answer-bearing detail.}
+We traced source IDs through the answer snapshot for 120 annotated
+generated-question evaluations on M3-Bench-Robot. In 61, at least one
+annotated ID was present at that snapshot. In 41, at least one had
+appeared earlier but none remained. In 18, none appeared in any saved
+snapshot through that point. This last group can include a source
+omitted, rejected, or evicted within a step before a snapshot was
+saved. Abstention occurred in 33/61 (54.1\%) cases with source coverage
+and 47/59 (79.7\%) without it. An ID can survive in a note that omits
+an entity attribute, a transient state, or the relationship between
+two events.
+
+\paragraph{Two cases from the saved snapshots.}
+\texttt{office\_01\_G03} asks which happened first in the sampled views:
+the orange container was on the round table, or the person in the
+yellow jacket was holding it. The gold answer is that it was on the
+table first, as shown by E03 and E05. In V2 \texttt{m3\_evolution}
+node 6, the step-6 snapshot retained both IDs in notes that repeat
+office fixtures and omit the container's position change. The answerer
+returned \texttt{NOT\_ENOUGH\_EVIDENCE}. This is a semantic omission
+in the notes despite source coverage. The notes do not reveal whether
+perception or editing first omitted the detail. In
+\texttt{living\_room\_23\_G04}, the question asks for the shape of the
+flat black cutout on the near left side of the coffee table at 15:00.
+E08 shows a ring. In \texttt{transfer5\_frames\_fifo} node 0, an E08
+note appeared at step 8 and was absent from the step-17 answer snapshot.
+The answerer abstained. The earlier note itself did not describe the ring.
+
+\paragraph{Consolidation under a fixed budget.}
+Using word-set Jaccard similarity of at least 0.65 for nonidentical
+note pairs in the same snapshot, 293/2463 (11.9\%) DisasterVQA pairs
+and 814/3587 (22.7\%) M3-Bench-Robot pairs were near duplicates.
+Logged eviction occurred on 76/250 (30.4\%) versus 161/415 (38.8\%)
+item steps. Across 830 M3-Bench-Robot V2 evolution steps, the last valid
+edit proposal per step contained 827 additions, one update, and zero
+deletions in total. These are proposal counts, distinct from committed
+snapshot changes and budget evictions. Under a 512-token budget,
+repeated content can compete with specific details. These associations
+motivate consolidation and separate tests of V3 perception and editing.
+
+\paragraph{Feedback and credit assignment.}
+DisasterVQA feedback reports source history and, for failed cases,
+relevant note text. The reviewed M3-Bench-Robot V2 logs give question
+outcomes, gold and predicted answers, available citations, per-step
+memory summaries, and final notes. They lack annotated source history
+and paired ask-time note text, limiting the distinction between source
+omission, source loss, missing detail, and answering failure. Originals
+without item-level labels add uncertainty. The offline feedback preview
+illustrates what richer diagnosis could expose. A matched experiment
+is needed to establish any effect on ESQA.

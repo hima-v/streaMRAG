@@ -1,0 +1,28 @@
+\paragraph{Memory behavior and proposed consolidation.}
+Figure~\ref{fig:srmag-publication-memory}(a) distinguishes lexical
+overlap within saved snapshots from the frequency of item steps
+with logged eviction. The M3-Bench-Robot fixed baselines showed higher
+rates on both measures. The pair metric weights snapshots by their
+number of note pairs, whereas the eviction metric uses item steps
+as its denominator. Neither quantity measures the amount of
+answer-bearing information lost. Figure~\ref{fig:srmag-publication-memory}(b)
+shows the imbalance in the earlier M3-Bench-Robot V2 evolution run.
+Across 830 item steps the last valid proposals contained 827 additions,
+one update, and zero deletions. The proposals are distinct from
+successful edits and from budget-triggered eviction. Under the fixed
+512-token budget, this pattern motivates testing whether rewriting
+or merging repeated descriptions preserves useful details. The
+retrospective comparison cannot establish whether such consolidation
+would improve ESQA.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{failure_analysis_memory_behavior.pdf}
+\caption{Memory behavior in the earlier archives. (a) The share of
+nonidentical within-snapshot note pairs with word-set Jaccard similarity
+of at least 0.65 and the share of item steps with logged eviction,
+pooled across five fixed baselines per dataset. (b) Edit counts from
+the last valid proposal per step in the M3-Bench-Robot V2 evolutionary
+archive. Proposals do not establish which edits were committed.}
+\label{fig:srmag-publication-memory}
+\end{figure*}

@@ -1,0 +1,45 @@
+\paragraph{Evaluation scope and generalization.}
+The retrospective comparison uses five streams per dataset. Strategies
+and archive nodes repeatedly answer the same questions, while evolution
+and selection reuse their evaluation streams. Best-node scores
+therefore do not demonstrate held-out generalization. The results
+compare saved protocols that differ in stream length, modality, question
+format, and judging requirements. DisasterVQA includes closed-form
+questions and a separate evidence judge, whereas M3-Bench-Robot uses
+open answers and a citation check.
+
+\paragraph{Perception, modality, and temporal alignment.}
+Representing two-minute M3 windows by midpoint keyframes can miss
+brief events and fine-grained visual details. The frames-only runs
+exclude dialogue, yet one dialogue-only original was still scored as
+answerable. Answers use the snapshot after the item containing the
+ask timestamp. Six of the 50 distinct M3 evaluation questions received
+a frame captured 3--48 seconds after their ask time. This exposure
+compromises a strictly causal interpretation, though the audit did
+not establish that a gold answer leaked or scores changed. V3's
+96-token perception cap is a potential information bottleneck. The
+V3 worked example does not establish the effect of this cap on the
+earlier retrospective results.
+
+\paragraph{Diagnostic and evaluator reliability.}
+An annotated ID in memory establishes provenance coverage. Semantic
+sufficiency requires the relevant detail and, for some questions, a
+relationship across items. Missing item-level annotations for originals
+and snapshot-only histories make some causes indistinguishable. Lexical
+near-duplicate rates can flag repeated wording even when notes encode
+distinct facts. Model-based judgments can disagree with the reference.
+In the M3-Bench-Robot entity-index baseline, an answer describing a
+black shirt and pants earned full credit against an off-white hoodie
+and black trousers. The M3 citation check can accept a delivered source
+outside the annotated evidence set. This may reflect alternate evidence
+or loose grounding. The audit did not independently adjudicate every
+model judgment.
+
+\paragraph{Confounding and causal limits.}
+V1 and V2 differ in prompt wording, item metadata layout, and
+memory-editing instructions as well as image-marker placement. Their
+scores cannot isolate image placement. The links between abstention,
+retention, redundancy, and eviction are retrospective associations.
+The offline evidence-aware feedback preview has not been tested in a
+matched experiment, and these results do not establish gains from V3
+or enriched feedback.

@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{@{}lrr@{}}
+\hline
+Metric & DisasterVQA & M3-Bench \\
+\hline
+Source ID present at ask & 75/125 (60.0\%) & 61/120 (50.8\%) \\
+Previously present, then lost & 25/125 (20.0\%) & 41/120 (34.2\%) \\
+Never observed in snapshots & 25/125 (20.0\%) & 18/120 (15.0\%) \\
+Abstention with source ID present & 12/75 (16.0\%) & 33/61 (54.1\%) \\
+\hline
+\end{tabular}
+\caption{Annotated source coverage. The M3-Bench denominator covers generated answerable questions with evidence IDs. Coverage is measured over saved snapshots.}
+\label{tab:streamrag-failure-sources}
+\end{table}

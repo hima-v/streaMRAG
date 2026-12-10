@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{@{}lrr@{}}
+\hline
+Metric & DisasterVQA & M3-Bench \\
+\hline
+Pooled ESQA & 36.5/125 (29.2\%) & 52.5/250 (21.0\%) \\
+Answerable-only ESQA & 36.5/125 (29.2\%) & 27.5/225 (12.2\%) \\
+Answerable abstention & 22/125 (17.6\%) & 171/225 (76.0\%) \\
+Full correctness given attempt & 60/103 (58.3\%) & 14/54 (25.9\%) \\
+Partial correctness given attempt & 5/103 (4.9\%) & 27/54 (50.0\%) \\
+\hline
+\end{tabular}
+\caption{Fixed baselines pooled within each dataset. Counts represent method--question evaluations. Correctness given attempt is measured before citation and evidence checks.}
+\label{tab:streamrag-failure-baselines}
+\end{table}
